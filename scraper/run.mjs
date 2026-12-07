@@ -2,7 +2,7 @@
 // Lee las tiendas de sources.mjs, guarda el histórico de precios y publica data/deals.json.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
-import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE } from "./sources.mjs";
+import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY } from "./sources.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
@@ -184,6 +184,10 @@ function classify(item) {
   const t = ` ${item.title} ${item.cats} `.toLowerCase();
   if (has(t, EXCLUDE)) return null;
   if (has(t, TOY)) return { section: "juguete", sub: "Juguete" };
+  if (has(t, STABILIZED) && !has(t, DJI_FPV)) {
+    if (has(t, ACCESSORY)) return null;
+    return { section: "comercial", sub: "Drones con cámara" };
+  }
   const isDJI = t.includes("dji");
   if (has(t, COMMERCIAL_BRANDS) && !(isDJI && has(t, DJI_FPV)) && /drone|dron|mini|air|mavic|neo|flip|lito|evo|atom|antigravity|hoverair/.test(t))
     return { section: "comercial", sub: "Drones con cámara" };
