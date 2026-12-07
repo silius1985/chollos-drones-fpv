@@ -3,6 +3,8 @@
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* --- Estelas de luz (como un dron con LEDs en larga exposición) --- */
+/* Logo gigante difuminado en el fondo (hélice y radar animados) */
+{const src=document.querySelector('.nav .lg');if(src){const w=document.createElement('div');w.className='bglogo';w.setAttribute('aria-hidden','true');const c=src.cloneNode(true);c.removeAttribute('width');c.removeAttribute('height');w.appendChild(c);document.body.prepend(w)}}
 const cv=document.createElement('canvas');cv.id='trails';cv.setAttribute('aria-hidden','true');document.body.prepend(cv);
 const cx=cv.getContext('2d');let W,H,dpr;
 const COLS=['255,77,0','200,240,0','0,212,255','255,0,170','255,170,0'];
@@ -33,7 +35,7 @@ function newMan(t){
   const type=Math.random()<.45?'cruise':MANS[Math.floor(Math.random()*MANS.length)];
   const m={type,t:0};
   if(type==='cruise'){m.dur=rnd(60,140);m.turn=rnd(-.02,.02)}
-  if(type==='loop'){m.dur=rnd(70,95);m.r=rnd(55,95)*t.s/48;m.dir=Math.random()<.5?1:-1;m.cx=t.x+Math.cos(t.a+m.dir*Math.PI/2)*m.r;m.cy=t.y+Math.sin(t.a+m.dir*Math.PI/2)*m.r;m.a0=Math.atan2(t.y-m.cy,t.x-m.cx)}
+  if(type==='loop'){m.dur=rnd(70,95);m.r=rnd(45,80);m.dir=Math.random()<.5?1:-1;m.cx=t.x+Math.cos(t.a+m.dir*Math.PI/2)*m.r;m.cy=t.y+Math.sin(t.a+m.dir*Math.PI/2)*m.r;m.a0=Math.atan2(t.y-m.cy,t.x-m.cx)}
   if(type==='orbit'){m.dur=rnd(110,160);m.r=rnd(90,150);m.dir=Math.random()<.5?1:-1;m.cx=t.x+Math.cos(t.a+m.dir*Math.PI/2)*m.r;m.cy=t.y+Math.sin(t.a+m.dir*Math.PI/2)*m.r;m.a0=Math.atan2(t.y-m.cy,t.x-m.cx)}
   if(type==='trippy'){m.dur=rnd(70,110);m.spin=rnd(.22,.34)*(Math.random()<.5?1:-1)}
   if(type==='flip'||type==='roll'){m.dur=type==='flip'?36:48}
@@ -54,7 +56,7 @@ function fly(t){
   if(Math.abs(t.sx)<.08)t.sx=t.sx<0?-.08:.08;
   if(p>=1){if(m.type==='trippy')t.a=t.spinA%(Math.PI*2);t.spinA=null;t.m=newMan(t)}
 }
-function trail(){const c=COLS[Math.floor(Math.random()*COLS.length)];const t={s:rnd(40,58),c,x:rnd(.1,.9)*W,y:rnd(.15,.85)*H,a:rnd(0,Math.PI*2),v:rnd(2,3.2),w:rnd(1.2,2.4),pts:[],life:0,max:rnd(700,1200)};t.m=newMan(t);return t}
+function trail(){const c=COLS[Math.floor(Math.random()*COLS.length)];const t={s:rnd(20,29),c,x:rnd(.1,.9)*W,y:rnd(.15,.85)*H,a:rnd(0,Math.PI*2),v:rnd(2,3.2),w:rnd(1.2,2.4),pts:[],life:0,max:rnd(700,1200)};t.m=newMan(t);return t}
 const trails=Array.from({length:Math.max(3,Math.min(6,Math.round(innerWidth/260)))},trail);
 function step(){
   cx.clearRect(0,0,W,H);cx.globalCompositeOperation='lighter';
