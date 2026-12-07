@@ -1,0 +1,224 @@
+// Genera la web estática de RadarFPV en site/ a partir de web/src y data/.
+// Las ofertas y la normativa se escriben ya en el HTML para que Google las lea sin ejecutar nada.
+// Uso: SITE_URL=https://radarfpv.es node scraper/build-site.mjs   (PREVIEW=1 enlaza a index.html)
+import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
+import { createHash } from "node:crypto";
+
+const ROOT = new URL("../", import.meta.url);
+const SRC = new URL("web/src/", ROOT);
+const OUT = new URL(process.env.OUT_DIR ? `${process.env.OUT_DIR.replace(/\/?$/, "/")}` : "site/", ROOT);
+const SITE_URL = (process.env.SITE_URL || "https://radarfpv.es").replace(/\/$/, "");
+const PREVIEW = !!process.env.PREVIEW;
+const NOW = new Date();
+
+const read = (p) => readFile(new URL(p, SRC), "utf8");
+const readData = async (f, d) => { try { return JSON.parse(await readFile(new URL(`data/${f}`, ROOT), "utf8")); } catch { return d; } };
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const eur = (n) => Number(n).toLocaleString("es-ES", { style: "currency", currency: "EUR" });
+const json = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
+const slug = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+const deals = await readData("deals.json", { deals: [], stores: [] });
+const curated = await readData("curated.json", { deals: [] });
+const norma = await readData("normativa.json", { guia: [], historial: [] });
+const seen = new Set();
+const ALL = [...(deals.deals || []), ...(curated.deals || [])].filter((d) => d && d.url && !seen.has(d.url) && seen.add(d.url));
+const UPDATED = [deals.updated, curated.updated].filter(Boolean).sort().pop() || NOW.toISOString();
+const STORES_OK = (deals.stores || []).filter((s) => s.ok).length || new Set(ALL.map((d) => d.store)).size;
+
+const SECS = [
+  ["fpv", "FPV y piezas", "fpv", "Ofertas de material FPV", "Drones FPV, motores, controladoras, gafas, radios, baterías y hélices con descuento en tiendas de España y Europa. Precio final con IVA y sin aduanas, actualizado cada 4 horas."],
+  ["comercial", "Drones con cámara", "drones-con-camara", "Ofertas de drones con cámara", "Rebajas reales de drones DJI, Autel, Insta360 y otras marcas buenas en El Corte Inglés, Fnac, PcComponentes, MediaMarkt, Amazon y más. Precio final, revisado cada 4 horas."],
+  ["juguete", "Drones de juguete", "drones-de-juguete", "Ofertas de drones de juguete", "Drones para niños y de iniciación en oferta en jugueterías y grandes tiendas de España. Solo descuentos reales y precio final."],
+];
+
+// ---------- Enlaces (relativos, para que funcione en cualquier dominio o subcarpeta) ----------
+const depth = (path) => (path ? path.split("/").filter(Boolean).length : 0);
+const linker = (from) => (to) => {
+  const r = "../".repeat(depth(from)) || "./";
+  return r + (to ? `${to}/` : "") + (PREVIEW ? "index.html" : "");
+};
+
+// ---------- Plantillas ----------
+const css = await read("assets/style.css");
+const cssV = createHash("md5").update(css).digest("hex").slice(0, 8);
+const logo = await read("assets/logo-mark.svg");
+const favicon = "data:image/svg+xml," + encodeURIComponent(logo);
+const navRaw = await read("nav.html");
+const footerRaw = await read("footer.html");
+const P = {};
+P.ad = await read("ad.html");
+P.adBanner = await read("ad-banner.html");
+for (const f of ["hero", "ofertas", "cintro", "videos", "spots", "pilotos", "mercado", "eventos", "comunidad", "normativa", "recompensas", "anunciate"]) P[f] = await read(`pages/${f}.html`);
+
+const NAV = [["", "Ofertas", "ofertas"], ["spots", "Spots"], ["videos", "Vídeos"], ["pilotos", "Pilotos"], ["segunda-mano", "Segunda mano"], ["eventos", "Eventos"], ["comunidad", "Comunidad"], ["normativa", "Normativa"], ["recompensas", "Recompensas"], ["anunciate", "Anúnciate"]];
+
+function nav(path, L) {
+  const cur = path.startsWith("ofertas") || path === "" ? "" : path.split("/")[0];
+  const links = NAV.map(([p, label]) => `<a href="${L(p)}"${p === cur ? ' aria-current="page"' : ""}>${label}</a>`).join("");
+  return navRaw.replace('href="#top"', `href="${L("")}" aria-label="RadarFPV, inicio"`).replace(/<div class="scroll">[\s\S]*?<\/div>/, `<div class="scroll">${links}</div>`);
+}
+function footer(L) {
+  const links = NAV.map(([p, label]) => `<a href="${L(p)}" style="color:#aab0b9">${label}</a>`).join(" · ");
+  const cats = SECS.map(([, label, s]) => `<a href="${L(`ofertas/${s}`)}" style="color:#aab0b9">${label}</a>`).join(" · ");
+  return footerRaw.replace(/<div>Ofertas · Spots[^<]*<\/div>/, `<div>${links}<br>Ofertas: ${cats}</div>`);
+}
+function crumbs(trail, L) {
+  return `<nav class="crumbs" aria-label="Migas de pan"><a href="${L("")}">Inicio</a>${trail.map(([p, t]) => ` › ${p == null ? esc(t) : `<a href="${L(p)}">${esc(t)}</a>`}`).join("")}</nav>`;
+}
+function breadcrumbLd(trail) {
+  const items = [["", "Inicio"], ...trail].map(([p, t], i) => ({ "@type": "ListItem", position: i + 1, name: t, ...(p != null ? { item: `${SITE_URL}/${p ? p + "/" : ""}` } : {}) }));
+  return { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items };
+}
+
+function card(d) {
+  return `<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><div class="ph${d.image ? "" : " no"}">${d.image ? `<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" style="width:100%;height:100%;object-fit:contain">` : ""}<span class="off">-${esc(d.discount)}%</span>${d.lowest ? '<span class="low">Mínimo</span>' : ""}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(d.shipping)}</div></div></a>`;
+}
+function itemListLd(list, name) {
+  return {
+    "@context": "https://schema.org", "@type": "ItemList", name, numberOfItems: list.length,
+    itemListElement: list.slice(0, 30).map((d, i) => ({
+      "@type": "ListItem", position: i + 1,
+      item: { "@type": "Product", name: d.title, ...(d.image ? { image: d.image } : {}), offers: { "@type": "Offer", price: d.price.toFixed(2), priceCurrency: "EUR", url: d.url, availability: "https://schema.org/InStock", seller: { "@type": "Organization", name: d.store } } },
+    })),
+  };
+}
+
+function page({ path, title, desc, body, scripts = [], ld = [], head = "" }) {
+  const L = linker(path);
+  const canon = `${SITE_URL}/${path ? path + "/" : ""}`;
+  const r = "../".repeat(depth(path)) || "./";
+  const scriptTags = scripts.map((s) => (s.startsWith("http") ? `<script src="${s}"></script>` : s.startsWith("<") ? s : `<script src="${r}assets/${s}.js?v=${cssV}"></script>`)).join("\n");
+  return `<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${canon}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#121418">
+<link rel="icon" href="${favicon}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="RadarFPV"><meta property="og:locale" content="es_ES">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}">
+<meta property="og:image" content="${SITE_URL}/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="${r}assets/style.css?v=${cssV}">
+${head}${ld.map((o) => `<script type="application/ld+json">${json(o)}</script>`).join("\n")}
+</head>
+<body>
+${nav(path, L)}
+<main>
+${body}
+</main>
+${footer(L)}
+<script src="${r}assets/common.js?v=${cssV}"></script>
+${scriptTags}
+</body>
+</html>
+`;
+}
+
+// ---------- Ofertas ----------
+const counts = Object.fromEntries(SECS.map(([k]) => [k, ALL.filter((d) => d.section === k).length]));
+const byDiscount = (a, b) => b.discount - a.discount;
+const maxDisc = ALL.length ? Math.max(...ALL.map((d) => d.discount)) : 0;
+const agoTxt = (() => { const m = Math.max(1, Math.round((NOW - new Date(UPDATED)) / 6e4)); return m < 60 ? `${m} min` : m < 1440 ? `${Math.round(m / 60)} h` : `${Math.round(m / 1440)} días`; })();
+const linksFrom = (path) => { const L = linker(path); return Object.fromEntries(SECS.map(([k, , s]) => [k, L(`ofertas/${s}`)])); };
+
+function ofertasBlock({ path, sec, sub, list, h, lead, home }) {
+  const L = linker(path);
+  const tabs = SECS.map(([k, label, s]) => `<a class="of-tab${k === sec ? " on" : ""}" href="${L(`ofertas/${s}`)}" style="display:inline-flex;align-items:center;text-decoration:none">${label}<small>${counts[k]}</small></a>`).join("");
+  const shown = list.filter((d) => d.section === sec && (!sub || d.sub === sub)).sort(byDiscount);
+  const empty = { fpv: "No hay ofertas FPV ahora mismo.", comercial: "Ahora mismo no hay rebajas reales de drones con cámara. En cuanto aparezca una, saldrá aquí.", juguete: "Ahora mismo no hay ofertas de drones de juguete con descuento real. En cuanto aparezca una, saldrá aquí." }[sec];
+  let html = P.ofertas
+    .replace('<div class="of-tabs" id="ofTabs" role="tablist"></div>', `<div class="of-tabs" id="ofTabs" role="tablist">${tabs}</div>`)
+    .replace('<div class="grid" id="ofGrid"></div>', `<div class="grid" id="ofGrid">${shown.slice(0, 120).map(card).join("") || `<div class="of-empty">${empty}</div>`}</div>`)
+    .replace('<p class="sample" id="ofStores"></p>', `${home ? "" : P.adBanner}<p class="sample" id="ofStores"></p>`)
+    .replace(/<span id="ofUpd">[^<]*<\/span>/, `<span id="ofUpd">Actualizado hace ${agoTxt} · ${ALL.length} ofertas</span>`);
+  if (!home) html = html.replace(/<h2>Todas las ofertas<\/h2>\s*<p class="lead">[\s\S]*?<\/p>/, `${crumbs(sub ? [["ofertas/" + SECS.find((s) => s[0] === sec)[2], SECS.find((s) => s[0] === sec)[1]], [null, sub]] : [[null, SECS.find((s) => s[0] === sec)[1]]], L)}<h1 class="ph1">${esc(h)}</h1><p class="lead">${esc(lead)}</p>`);
+  const emb = { j: { updated: deals.updated, stores: (deals.stores || []).map((s) => ({ ok: s.ok })), deals: (deals.deals || []).filter((d) => home || d.section === sec).slice(0, 600) }, c: { updated: curated.updated, deals: (curated.deals || []).filter((d) => home || d.section === sec) } };
+  html += `\n<script type="application/json" id="ofData">${json(emb)}</script>\n<script>window.OF=${json({ sec: home ? undefined : sec, sub: sub || undefined, links: linksFrom(path), counts })}</script>`;
+  return html;
+}
+
+const pages = [];
+// Portada
+{
+  const path = "";
+  const L = linker(path);
+  const top = [...ALL].sort((a, b) => (b.lowest - a.lowest) || byDiscount(a, b)).slice(0, 4);
+  let hero = P.hero.replace("{{AD_BANNER}}", P.adBanner)
+    .replace('<div class="topdeals" id="topDeals"></div>', `<div class="topdeals" id="topDeals">${top.map(card).join("")}</div>`)
+    .replace('<b id="stDeals">…</b>', `<b id="stDeals">${ALL.length}</b>`).replace('<b id="stStores">…</b>', `<b id="stStores">${STORES_OK}</b>`)
+    .replace('<b id="stTop">…</b>', `<b id="stTop">${maxDisc ? "-" + maxDisc + "%" : "—"}</b>`).replace('<b id="stUpd">…</b>', `<b id="stUpd">${agoTxt}</b>`);
+  const cintro = P.cintro.replace(/href="#mapa"/g, `href="${L("spots")}"`).replace(/href="#pilotos"/g, `href="${L("pilotos")}"`).replace(/href="#mercado"/g, `href="${L("segunda-mano")}"`)
+    .replace(/href="#eventos"/g, `href="${L("eventos")}"`).replace(/href="#comunidad"/g, `href="${L("comunidad")}"`).replace(/href="#videos"/g, `href="${L("videos")}"`).replace(/href="#normativa"/g, `href="${L("normativa")}"`);
+  const body = hero + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + cintro;
+  pages.push({ path, title: "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas", desc: `Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 120 tiendas de España y Europa. Precio final con IVA y sin aduanas. ${ALL.length} ofertas activas ahora.`, body, scripts: ["ofertas"],
+    ld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "RadarFPV", url: `${SITE_URL}/`, inLanguage: "es-ES", description: "Buscador de ofertas de drones y material FPV en tiendas europeas." }, { "@context": "https://schema.org", "@type": "Organization", name: "RadarFPV", url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/og.png` }, itemListLd(top.length ? [...ALL].sort(byDiscount) : [], "Mejores ofertas de drones y FPV")] });
+}
+// Categorías y subcategorías
+const subPages = [];
+for (const [k, label, s, h, lead] of SECS) {
+  const path = `ofertas/${s}`;
+  const list = ALL.filter((d) => d.section === k).sort(byDiscount);
+  pages.push({ path, title: `${h}: ${list.length} chollos con precio final · RadarFPV`, desc: lead, body: `<div style="height:8px"></div>` + ofertasBlock({ path, sec: k, list: ALL, h, lead }), scripts: ["ofertas"], ld: [breadcrumbLd([[null, label]]), itemListLd(list, h)] });
+  if (k === "fpv") {
+    for (const sub of [...new Set(list.map((d) => d.sub))].filter((x) => x && x !== "Otros")) {
+      const sp = `${path}/${slug(sub)}`;
+      const sl = list.filter((d) => d.sub === sub);
+      const sh = `Ofertas de ${sub.toLowerCase()} FPV`;
+      const slead = `${sl.length} ofertas de ${sub.toLowerCase()} para drones FPV en tiendas de España y Europa, con precio final con IVA y sin aduanas. Se actualiza cada 4 horas.`;
+      subPages.push(sub);
+      pages.push({ path: sp, title: `${sh} · ${sl.length} chollos · RadarFPV`, desc: slead, body: `<div style="height:8px"></div>` + ofertasBlock({ path: sp, sec: k, sub, list: ALL, h: sh, lead: slead }), scripts: ["ofertas"], ld: [breadcrumbLd([[path, label], [null, sub]]), itemListLd(sl, sh)] });
+    }
+  }
+}
+// Secciones de la comunidad
+function section(path, raw, label) {
+  const L = linker(path);
+  return raw.replace(/(<section class="band"[^>]*><div class="wrap">)\s*<h2>([\s\S]*?)<\/h2>/, (m, open, h) => `${open}\n  ${crumbs([[null, label]], L)}<h1 class="ph1">${h}</h1>`);
+}
+const COMMUNITY = [
+  ["spots", "Spots", P.spots, ["https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js", "spots"], "Spots para volar drones FPV en España y Europa · RadarFPV", "Mapa de spots para volar FPV en España y toda Europa, compartidos y confirmados por la comunidad: bandos, campos de club, long range, costa y racing. Añade el tuyo y gana puntos."],
+  ["videos", "Vídeos", P.videos.replace('<p class="sample">Vídeos de ejemplo', P.adBanner + '<p class="sample">Vídeos de ejemplo'), ["videos"], "Vídeos FPV de pilotos de España y Europa · RadarFPV", "Los mejores vídeos FPV de la comunidad: freestyle, cinematic, racing, long range y tiny whoop. Sube el tuyo desde YouTube o Vimeo y gana puntos."],
+  ["pilotos", "Pilotos", P.pilotos.replace('<p class="sample">Pilotos y puntos ficticios de ejemplo.</p>', P.ad + '<p class="sample">Pilotos y puntos ficticios de ejemplo.</p>'), ["pilotos"], "Pilotos de drones FPV para contratar · RadarFPV", "Directorio gratuito de pilotos de dron FPV para inmobiliarias, eventos, deportes y publicidad en toda España. Pide presupuesto directamente al piloto."],
+  ["segunda-mano", "Segunda mano", P.mercado, ["mercado"], "Drones y material FPV de segunda mano · RadarFPV", "Compra y vende drones FPV, gafas, radios, motores y baterías de segunda mano entre pilotos. Publicar anuncios es gratis."],
+  ["eventos", "Eventos", P.eventos, ["eventos"], "Carreras y quedadas de drones FPV · RadarFPV", "Calendario de carreras de drones, quedadas de freestyle y cursos de FPV en España, publicados por clubes y pilotos."],
+  ["comunidad", "Comunidad", P.comunidad, ["comunidad"], "Comunidad de pilotos FPV · RadarFPV", "Comparte vuelos, configuraciones y dudas con otros pilotos de drones FPV de España."],
+  ["recompensas", "Recompensas", P.recompensas, [], "Recompensas: participa y gana visibilidad · RadarFPV", "Gana puntos añadiendo spots, avisando de ofertas y publicando eventos. Los puntos suben tu perfil de piloto y destacan tus anuncios."],
+  ["anunciate", "Anúnciate", P.anunciate, [], "Publicidad para tiendas y marcas de drones · RadarFPV", "Anuncia tu tienda o marca de drones delante de pilotos que buscan comprar: banners en ofertas, tienda destacada y patrocinio de eventos."],
+];
+for (const [path, label, raw, scripts, title, desc] of COMMUNITY) pages.push({ path, title, desc, body: section(path, raw, label), scripts, ld: [breadcrumbLd([[null, label]])], head: scripts.some((s) => s.includes("leaflet")) ? '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">\n' : "" });
+// Normativa
+{
+  const path = "normativa";
+  const fdate = (d) => { try { return new Date(d + "T12:00:00").toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" }); } catch { return d; } };
+  let body = section(path, P.normativa, "Normativa")
+    .replace(/<div id="nGuide">[\s\S]*?<\/div>\s*<div>/, `<div id="nGuide">${(norma.guia || []).map((g, i) => `<details${i < 2 ? " open" : ""}><summary>${esc(g.q)}</summary><p>${esc(g.a)}</p>${g.url ? `<a href="${esc(g.url)}" target="_blank" rel="noopener">Fuente oficial</a>` : ""}</details>`).join("")}</div>\n    <div>`)
+    .replace('<ul class="hist" id="nHist"></ul>', `<ul class="hist" id="nHist">${(norma.historial || []).slice(0, 6).map((h) => `<li><time datetime="${esc(h.fecha)}">${esc(fdate(h.fecha))}</time><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.titulo)}</a></li>`).join("")}</ul>`);
+  body += `\n<script type="application/json" id="nData">${json(norma)}</script>`;
+  pages.push({ path, title: "Normativa de drones en España y Europa 2026, con mapa de zonas UAS · RadarFPV", desc: "La normativa de drones explicada claro: registro de operador, formación A1/A3, seguro, edad mínima, Remote ID y volar con gafas FPV. Con el mapa de zonas de ENAIRE, los mapas oficiales de cada país europeo y los últimos cambios de AESA y el BOE.",
+    body, head: '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">\n', scripts: ["https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js", "normativa"],
+    ld: [breadcrumbLd([[null, "Normativa"]]), { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: (norma.guia || []).map((g) => ({ "@type": "Question", name: g.q, acceptedAnswer: { "@type": "Answer", text: g.a } })) }] });
+}
+
+// ---------- Escribir ----------
+await rm(OUT, { recursive: true, force: true });
+await mkdir(OUT, { recursive: true });
+await cp(new URL("assets/", SRC), new URL("assets/", OUT), { recursive: true });
+for (const p of pages) {
+  const dir = new URL(p.path ? `${p.path}/` : "", OUT);
+  await mkdir(dir, { recursive: true });
+  await writeFile(new URL("index.html", dir), page(p));
+}
+const notFound = page({ path: "404", title: "Página no encontrada · RadarFPV", desc: "Esta página no existe.", body: `<section class="band"><div class="wrap"><h1 class="ph1">Esta página no existe</h1><p class="lead">Puede que la oferta ya haya caducado. <a href="../" style="color:var(--orD)">Vuelve a las ofertas de hoy</a>.</p></div></section>` });
+await writeFile(new URL("404.html", OUT), notFound.replace(/(href|src)="\.\.\//g, `$1="${SITE_URL}/`));
+const lastmod = (p) => (p.path === "normativa" ? norma.reviewed || NOW.toISOString().slice(0, 10) : p.path.startsWith("ofertas") || p.path === "" ? UPDATED.slice(0, 10) : NOW.toISOString().slice(0, 10));
+await writeFile(new URL("sitemap.xml", OUT), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => `<url><loc>${SITE_URL}/${p.path ? p.path + "/" : ""}</loc><lastmod>${lastmod(p)}</lastmod><changefreq>${p.path === "" || p.path.startsWith("ofertas") ? "hourly" : "weekly"}</changefreq><priority>${p.path === "" ? "1.0" : p.path.startsWith("ofertas") ? "0.9" : "0.6"}</priority></url>`).join("\n")}\n</urlset>\n`);
+await writeFile(new URL("robots.txt", OUT), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
+console.log(`Web generada: ${pages.length} páginas (${subPages.length} subcategorías FPV) en ${OUT.pathname}`);
