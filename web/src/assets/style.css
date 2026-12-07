@@ -207,3 +207,9 @@ body{background-attachment:fixed}
 .nav{height:76px}.logo{font-size:28px!important;gap:10px!important}.logo b{font-size:28px}@media(max-width:600px){.nav{height:auto}.logo{font-size:23px!important}.logo .lg{width:56px;height:35px}}
 #trails{opacity:.9}
 #trails{opacity:1}
+.bglogo{position:fixed;left:50%;top:55%;width:min(1100px,95vw);transform:translate(-50%,-50%);z-index:0;pointer-events:none;opacity:.09;filter:blur(3px) drop-shadow(0 0 40px #ff4d00)}
+.bglogo svg{width:100%;height:auto;display:block}
+.bglogo .lg-prop{animation-duration:.5s}.bglogo .lg-radar{animation-duration:3.2s}
+body>*:not(#trails):not(.bglogo):not(.modal):not(.toast){position:relative;z-index:1}
+@media(max-width:600px){.bglogo{opacity:.07;top:50%}}
+.bglogo{position:fixed!important;z-index:0!important}
