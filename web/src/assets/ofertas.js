@@ -32,7 +32,7 @@ function apply(j,c){
   set('stDeals',all.length);set('stStores',ok||new Set(all.map(d=>d.store)).size);set('stTop',all.length?'-'+Math.max(...all.map(d=>d.discount))+'%':'—');set('stUpd',ago(upd).replace('hace ',''));
   if(q$('#ofStore')){const v=q$('#ofStore').value;q$('#ofStore').innerHTML='<option value="">Todas las tiendas</option>'+[...new Set(all.filter(d=>d.section===sec).map(d=>d.store))].sort().map(s=>`<option${s===v?' selected':''}>${esc(s)}</option>`).join('')}
   const td=document.getElementById('topDeals');
-  if(td){const top=[...all].sort((a,b)=>(b.lowest-a.lowest)||(b.discount-a.discount)).slice(0,4);td.innerHTML=top.map(card).join('')}
+  if(td){const sc=d=>(d.was-d.price)*Math.sqrt(d.discount)*(d.lowest?1.2:1);const top=all.filter(d=>d.price>=15).sort((a,b)=>sc(b)-sc(a)).slice(0,4);td.innerHTML=top.map(card).join('')}
   draw();
 }
 document.addEventListener('click',e=>{const t=e.target.closest('[data-sec]');if(t){sec=t.dataset.sec;sub='';apply(meta.j,meta.c)}const c=e.target.closest('[data-sub]');if(c&&c.closest('#ofSubs')){sub=c.dataset.sub;draw()}});
