@@ -181,11 +181,12 @@ export const COMMERCIAL_BRANDS = ["dji", "autel", "insta360", "antigravity", "ho
 // Productos DJI que en realidad son FPV
 export const DJI_FPV = ["avata", "goggles", "gafas", "dji fpv", "o4", "o3", "air unit", "motion controller", "integra", "rc motion", "fpv remote"];
 // Productos que no son drones ni piezas (se descartan)
-export const EXCLUDE = ["osmo", "power 1000", "power 2000", "power auro", "om 8", "mobile", "rs 4", "ronin", "mic", "drift", "lexan", "carrosserie", "hobbywing xerun", "1/10", "crawler", "camiseta", "t-shirt", "sticker", "pegatina"];
+export const EXCLUDE = [" coche","coches ","rc car"," car ","truck","camión","camion ","crawler","buggy","monster truck","1/5 ","1/6 ","1/7 ","1/8 ","1/10","1/12","1/14","1/16","1/18","1/24","1/28","1/32","traxxas","arrma","losi ","axial ","tamiya","hpi ","voiture","rc-auto","rc auto","auto rc","barco","boat","bateau","boot ","helicop","hélicop","hubschrauber","heli ","align t-rex","t-rex ","tank ","panzer","excavat","bagger","tractor","lkw","short course","rock racer","touring","rally","drift car","servo saver","diferencial","differential","amortiguador","shock absorber","neumático","neumaticos","tyre","tire ","pneu","reifen","llanta","wheel","osmo", "power 1000", "power 2000", "power auro", "om 8", "mobile", "rs 4", "ronin", "mic", "drift", "lexan", "carrosserie", "hobbywing xerun", "1/10", "crawler", "camiseta", "t-shirt", "sticker", "pegatina"];
 // Drones de juguete
 export const TOY = ["toy", "juguete", "niños", "kids", "holy stone hs2", "hs210", "potensic a2", "mini drone para", "eachine e0"];
 
 export const FPV_SUB = [
+  ["Aviones y alas", ["flying wing","fixed wing","ala volante","ala fija","avión","avion ","aviones","airplane"," plane","aile volante","flugzeug","nurflügel","glider","planeador","velero rc","warbird","wingspan","envergadura"," wing "]],
   ["Drones", ["bnf", "pnp", "rtf", "drone", "dron ", "whoop", "cinewhoop", "toothpick", "avata", "cuadricóptero"]],
   ["Electrónica", ["stack", "aio", " esc", "flight controller", "contrôleur", "controlador", " f7", " h7", " f4", "f722", "4-in-1", "4in1"]],
   ["Vídeo y gafas", ["goggles", "gafas", "vtx", "camera", "cámara", "caméra", " o4", " o3", "walksnail", "hdzero", "antenna", "antenne", "antena", "air unit"]],
@@ -198,7 +199,7 @@ export const FPV_SUB = [
 ];
 
 // En tiendas generalistas de radiocontrol solo entran productos con alguna de estas palabras
-export const DRONE_CTX = ["fpv","drone","dron","quad","whoop","multicop","multirot","copter","dji","elrs","expresslrs","crossfire","vtx","goggle","gafas","walksnail","hdzero","caddx","runcam","betafpv","iflight","geprc","foxeer","radiomaster","tbs ","speedybee","t-motor","tmotor","emax","flywoo","diatone","holybro","matek","avata","cinewhoop","toothpick","2207","2306","2306.5","1404","1303","0802","1103","1204","1507","2004","2806","4in1","4-in-1","stack","blheli","bluejay","am32","betaflight","inav"];
+export const DRONE_CTX = ["fpv","gemfan","hqprop","hq prop","5 inch","5\"","3 inch","whoop","flying wing","fixed wing","ala volante","avión","avion ","airplane"," plane","aile volante","flugzeug","nurflügel","glider","planeador","warbird","wingspan","envergadura"," wing ","drone","dron","quad","whoop","multicop","multirot","copter","dji","elrs","expresslrs","crossfire","vtx","goggle","gafas","walksnail","hdzero","caddx","runcam","betafpv","iflight","geprc","foxeer","radiomaster","tbs ","speedybee","t-motor","tmotor","emax","flywoo","diatone","holybro","matek","avata","cinewhoop","toothpick","2207","2306","2306.5","1404","1303","0802","1103","1204","1507","2004","2806","4in1","4-in-1","stack","blheli","bluejay","am32","betaflight","inav"];
 
 // Productos y tecnologías desfasados: no se publican aunque estén muy rebajados
 export const OBSOLETE = ["qav230","qav250","qav-x","zmr250","zmr 250","qav210","x210","x220","wizard x220","mini 250","f330","f450","s500","naze32","naze 32","cc3d","sp racing f3","spracing f3"," f3 ","f3 flight","omnibus f3","betaflight f3","f1 flight","kiss fc v1","simonk","blheli_32 f3","600tvl","650tvl","700tvl","800tvl","ccd camera","cámara ccd","camera ccd","d4r","d8r","x4r","xm+","xm plus","accst","frsky d8","taranis x9d","x9d plus","flysky fs-i6","fs-i6","fs-ia6","mobius","runcam 2 ","runcam split 1","dji fpv goggles v1","fpv goggles v1","air unit lite","caddx vista","dji fpv system","eachine e58","eachine ev800","ev800d","eachine e010","2204 ","2205 ","2206 ","1806 ","2300kv 2204","5.8g 25mw","ts5823","ts832","rc832","rc805","fatshark dominator v2","fatshark hd2","fatshark attitude"];
