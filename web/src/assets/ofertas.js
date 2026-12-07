@@ -11,13 +11,13 @@ const q$=s=>document.querySelector(s);
 const eur=n=>Number(n).toLocaleString("es-ES",{style:"currency",currency:"EUR"});
 const ago=iso=>{const m=Math.max(1,Math.round((Date.now()-new Date(iso))/6e4));return m<60?`hace ${m} min`:m<1440?`hace ${Math.round(m/60)} h`:`hace ${Math.round(m/1440)} días`};
 let all=[],sec=CFG.sec||"fpv",sub=CFG.sub||"",meta={};
-const card=d=>`<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><div class="ph${d.image?'':' no'}">${d.image?`<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" style="width:100%;height:100%;object-fit:contain">`:DRONE}<span class="off">-${esc(d.discount)}%</span>${d.lowest?'<span class="low">Mínimo</span>':''}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(d.shipping)}</div></div></a>`;
+const card=d=>`<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><div class="ph${d.image?'':' no'}">${d.image?`<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" style="width:100%;height:100%;object-fit:contain">`:DRONE}<span class="off">-${esc(d.discount)}%</span>${d.lowest?'<span class="low">Mínimo</span>':''}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(tShip(d.shipping))}</div></div></a>`;
 function draw(){
   if(!q$('#ofGrid'))return;
   const fixed=!!CFG.sec,cnt=k=>{const n=all.filter(d=>d.section===k).length;return n||(CFG.counts||{})[k]||0};
   q$('#ofTabs').innerHTML=SEC.map(([k,l,slug])=>fixed?`<a class="of-tab${k===sec?' on':''}" href="${(CFG.links||{})[k]||'#'}" style="display:inline-flex;align-items:center;text-decoration:none">${l}<small>${cnt(k)}</small></a>`:`<button class="of-tab${k===sec?' on':''}" data-sec="${k}" role="tab" aria-selected="${k===sec}">${l}<small>${cnt(k)}</small></button>`).join('');
   const inS=all.filter(d=>d.section===sec),subs=[...new Set(inS.map(d=>d.sub))];
-  q$('#ofSubs').innerHTML=subs.length>1?[`<button class="chip${!sub?' on':''}" data-sub="">Todo</button>`,...subs.map(s=>`<button class="chip${s===sub?' on':''}" data-sub="${esc(s)}">${esc(s)}</button>`)].join(''):'';
+  q$('#ofSubs').innerHTML=subs.length>1?[`<button class="chip${!sub?' on':''}" data-sub="">Todo</button>`,...subs.map(s=>`<button class="chip${s===sub?' on':''}" data-sub="${esc(s)}">${esc(tSub(s))}</button>`)].join(''):'';
   const q=q$('#ofQ').value.trim().toLowerCase(),st=q$('#ofStore').value,so=q$('#ofSort').value;
   const l=inS.filter(d=>(!sub||d.sub===sub)&&(!st||d.store===st)&&(!q||d.title.toLowerCase().includes(q)));
   l.sort(so==='asc'?(a,b)=>a.price-b.price:so==='desc'?(a,b)=>b.price-a.price:so==='new'?(a,b)=>String(b.firstSeen).localeCompare(a.firstSeen):(a,b)=>b.discount-a.discount);

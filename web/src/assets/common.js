@@ -1,4 +1,8 @@
 /* Utilidades comunes y ventanas (todas las páginas) */
+const PAISES={'España':'España','Portugal':'Portugal','Francia':'Francia','Alemania':'Alemania','Italia':'Italia','Países Bajos':'Países Bajos','Bélgica':'Bélgica','Austria':'Austria','Polonia':'Polonia','Chequia':'Chequia','Eslovaquia':'Eslovaquia','Eslovenia':'Eslovenia','Croacia':'Croacia','Hungría':'Hungría','Rumanía':'Rumanía','Bulgaria':'Bulgaria','Grecia':'Grecia','Lituania':'Lituania','Letonia':'Letonia','Estonia':'Estonia','Finlandia':'Finlandia','Suecia':'Suecia','Dinamarca':'Dinamarca','Irlanda':'Irlanda'};
+const SUBS={'Drones':'Drones','Motores':'Motores','Electrónica':'Electrónica','Vídeo y gafas':'Vídeo y gafas','Radios':'Radios','Baterías':'Baterías','Hélices':'Hélices','Frames':'Frames','Cargadores y taller':'Cargadores y taller','Aviones y alas':'Aviones y alas','Otros':'Otros','Drones con cámara':'Drones con cámara','Juguete':'Juguete'};
+const tSub=s=>SUBS[s]||s;
+const tShip=s=>String(s||'').replace(/^Envío desde ([^,(]+?)( \(gratis desde 149 €\))?(, sin aduanas)?$/,(m,c,f,n)=>'Envío desde '+(PAISES[c]||c)+(f?' (gratis desde 149 €)':'')+(n?', sin aduanas':''));
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const toast=t=>{const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2600)};
