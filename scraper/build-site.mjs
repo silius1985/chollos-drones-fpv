@@ -150,7 +150,8 @@ const pages = [];
 {
   const path = "";
   const L = linker(path);
-  const top = [...ALL].sort((a, b) => (b.lowest - a.lowest) || byDiscount(a, b)).slice(0, 4);
+  const score = (d) => (d.was - d.price) * Math.sqrt(d.discount) * (d.lowest ? 1.2 : 1);
+  const top = ALL.filter((d) => d.price >= 15).sort((a, b) => score(b) - score(a)).slice(0, 4);
   let hero = P.hero.replace("{{AD_BANNER}}", P.adBanner)
     .replace('<div class="topdeals" id="topDeals"></div>', `<div class="topdeals" id="topDeals">${top.map(card).join("")}</div>`)
     .replace('<b id="stDeals">…</b>', `<b id="stDeals">${ALL.length}</b>`).replace('<b id="stStores">…</b>', `<b id="stStores">${STORES_OK}</b>`)

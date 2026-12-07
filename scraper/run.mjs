@@ -2,7 +2,7 @@
 // Lee las tiendas de sources.mjs, guarda el histórico de precios y publica data/deals.json.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
-import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB } from "./sources.mjs";
+import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX } from "./sources.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
@@ -71,7 +71,8 @@ async function prestashop(src) {
   const out = [];
   for (const path of src.pages) {
     for (let page = 1; page <= 6; page++) {
-      const html = await get(`${src.base}${path}${page > 1 ? `?page=${page}` : ""}`);
+      let html;
+      try { html = await get(`${src.base}${path}${page > 1 ? `?page=${page}` : ""}`); } catch (e) { if (page === 1 && path === src.pages[0]) throw e; break; }
       const blocks = html.split(/<article[^>]*product-miniature/i).slice(1);
       if (!blocks.length) break;
       for (const b of blocks) {
@@ -198,6 +199,11 @@ async function processSource(src) {
       if (discount < MIN_DISCOUNT || discount > 85) continue;
       const cls = classify(it);
       if (!cls) continue;
+      if (!src.fpv && src.type !== "aliexpress") {
+        const t = ` ${it.title} ${it.cats} `.toLowerCase();
+        if (cls.sub === "Otros" || !DRONE_CTX.some((w) => t.includes(w))) continue;
+      }
+      if (it.price < 3) continue;
       const h = (history[id] ||= { first: now.toISOString(), prices: [] });
       const last = h.prices.at(-1);
       if (!last || last.p !== +it.price.toFixed(2)) h.prices.push({ d: now.toISOString().slice(0, 10), p: +it.price.toFixed(2) });
