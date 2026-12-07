@@ -1,0 +1,70 @@
+{
+ "checked": "2026-12-07T18:00:00Z",
+ "reviewed": "2026-12-07",
+ "needsReview": false,
+ "sources": {},
+ "guia": [
+  {
+   "q": "Qué normas se aplican",
+   "a": "Desde el 31 de diciembre de 2020 se aplica en toda la UE la normativa europea de drones (Reglamentos 2019/947 y 2019/945), sea cual sea el tamaño o el uso del dron. En España la completa el Real Decreto 517/2024, en vigor desde el 25 de junio de 2024.",
+   "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/normativa-de-uas-drones"
+  },
+  {
+   "q": "Registrarte como operador",
+   "a": "Para volar un dron tienes que registrarte como operador en la sede electrónica de AESA y poner tu número de operador en el dron, en un sitio visible. Hay excepciones en la categoría abierta. Si vuelas para otra persona o empresa, quien se registra es esa organización.",
+   "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/tienes-un-uas-dron"
+  },
+  {
+   "q": "Formación de piloto",
+   "a": "Necesitas una formación mínima según la categoría en la que vueles. Para la categoría abierta, subcategorías A1 y A3, AESA ofrece un curso y un examen online gratuitos; al aprobar te emite el certificado.",
+   "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/tienes-un-uas-dron"
+  },
+  {
+   "q": "Seguro",
+   "a": "Los drones de 20 kg o más necesitan seguro según el Reglamento 785/2004, y los de menos de 20 kg según el Real Decreto 37/2001 (mínimo de 220.000 DEG). Quedan exentos los vuelos en categoría abierta A1, y en A3 con drones de menos de 20 kg. Basta con estar asegurado en cada vuelo; no hace falta una póliza permanente.",
+   "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/normativa-de-uas-drones"
+  },
+  {
+   "q": "Edad mínima",
+   "a": "La edad mínima del piloto es de 16 años. En la categoría abierta puede ser menor según la clase del dron.",
+   "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/normativa-de-uas-drones"
+  },
+  {
+   "q": "Identificación a distancia (Remote ID)",
+   "a": "Los drones con marcado de clase C1, C2 o C3 que vuelen en categoría abierta, y los que vuelen en categoría específica, deben llevar un sistema de identificación a distancia directa y un número de serie único.",
+   "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/tienes-un-uas-dron"
+  },
+  {
+   "q": "Volar con gafas FPV",
+   "a": "En la categoría abierta el dron tiene que estar siempre a la vista. Si vuelas con gafas no lo ves directamente, así que necesitas un observador a tu lado que lo mantenga a la vista y te avise.",
+   "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/operaciones-con-uas-drones"
+  },
+  {
+   "q": "Dónde se puede volar",
+   "a": "Además de las reglas generales, hay zonas geográficas de UAS con limitaciones: cerca de aeródromos, zonas militares, infraestructuras críticas, núcleos urbanos y espacios naturales protegidos. Consúltalas en el mapa de abajo o en ENAIRE Drones antes de cada vuelo.",
+   "url": "https://drones.enaire.es/"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-04-14",
+   "titulo": "AESA actualiza su página de normativa de UAS/drones",
+   "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/normativa-de-uas-drones"
+  },
+  {
+   "fecha": "2026-01-28",
+   "titulo": "AESA actualiza los requisitos mínimos para volar un dron",
+   "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/tienes-un-uas-dron"
+  },
+  {
+   "fecha": "2025-07-11",
+   "titulo": "El BOE publica la sentencia del Tribunal Supremo que anula en parte el Real Decreto 517/2024",
+   "url": "https://www.boe.es/boe/dias/2025/07/11/pdfs/BOE-A-2025-14308.pdf"
+  },
+  {
+   "fecha": "2024-06-25",
+   "titulo": "Entra en vigor el Real Decreto 517/2024 de drones",
+   "url": "https://www.seguridadaerea.gob.es/es/noticias/entra-en-vigor-del-nuevo-real-decreto-sobre-el-uso-civil-de-uas"
+  }
+ ]
+}

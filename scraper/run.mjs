@@ -1,0 +1,235 @@
+// Buscador de chollos de drones y FPV. Se ejecuta cada 4 h en GitHub Actions.
+// Lee las tiendas de sources.mjs, guarda el histórico de precios y publica data/deals.json.
+import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { createHmac } from "node:crypto";
+import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB } from "./sources.mjs";
+
+const DATA = new URL("../data/", import.meta.url);
+const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
+const HISTORY_DAYS = 60;
+const UA = "Mozilla/5.0 (compatible; ChollosDronesBot/1.0; +https://github.com/silius1985/chollos-drones-fpv)";
+const now = new Date();
+const log = [];
+
+async function get(url, asJson = false) {
+  const res = await fetch(url, { headers: { "User-Agent": UA, Accept: asJson ? "application/json" : "text/html" }, signal: AbortSignal.timeout(25000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
+  return asJson ? res.json() : res.text();
+}
+
+const num = (s) => {
+  if (s == null) return NaN;
+  let t = String(s).replace(/[^\d.,]/g, "");
+  if (t.includes(",") && t.lastIndexOf(",") > t.lastIndexOf(".")) t = t.replace(/\./g, "").replace(",", ".");
+  else t = t.replace(/,/g, "");
+  return parseFloat(t);
+};
+const decode = (s) => s.replace(/&amp;/g, "&").replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&nbsp;/g, " ").replace(/&#8211;/g, "–").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n)).replace(/<[^>]+>/g, "").trim();
+
+// ---------- Adaptadores por tipo de tienda ----------
+async function woo(src) {
+  const out = [];
+  for (let page = 1; page <= 10; page++) {
+    const list = await get(`${src.base}/wp-json/wc/store/v1/products?on_sale=true&per_page=100&page=${page}`, true);
+    if (!Array.isArray(list) || !list.length) break;
+    for (const p of list) {
+      const d = 10 ** (p.prices?.currency_minor_unit ?? 2);
+      out.push({
+        title: decode(p.name), url: p.permalink, image: p.images?.[0]?.src || "",
+        price: +p.prices.price / d, was: +p.prices.regular_price / d, currency: p.prices.currency_code || "EUR",
+        inStock: p.is_in_stock !== false, cats: (p.categories || []).map((c) => c.name).join(" "),
+      });
+    }
+    if (list.length < 100) break;
+  }
+  return out;
+}
+
+async function shopify(src) {
+  const out = [];
+  // Si no se puede saber la moneda de una tienda de fuera del euro, sus precios se descartan
+  let currency = ["CZ", "PL", "HU", "RO", "SE", "DK"].includes(src.country) ? "DESCONOCIDA" : "EUR";
+  try { currency = (await get(`${src.base}/cart.js`, true)).currency || currency; } catch {}
+  for (let page = 1; page <= 8; page++) {
+    const { products } = await get(`${src.base}/products.json?limit=250&page=${page}`, true);
+    if (!products?.length) break;
+    for (const p of products) {
+      const v = p.variants?.find((x) => x.available && +x.compare_at_price > +x.price) || null;
+      if (!v) continue;
+      out.push({
+        title: decode(p.title), url: `${src.base}/products/${p.handle}`, image: p.images?.[0]?.src || "",
+        price: +v.price, was: +v.compare_at_price, currency, inStock: true,
+        cats: `${p.product_type || ""} ${(p.tags || []).join(" ")} ${p.vendor || ""}`,
+      });
+    }
+    if (products.length < 250) break;
+  }
+  return out;
+}
+
+async function prestashop(src) {
+  const out = [];
+  for (const path of src.pages) {
+    for (let page = 1; page <= 6; page++) {
+      const html = await get(`${src.base}${path}${page > 1 ? `?page=${page}` : ""}`);
+      const blocks = html.split(/<article[^>]*product-miniature/i).slice(1);
+      if (!blocks.length) break;
+      for (const b of blocks) {
+        const link = b.match(/class="[^"]*product-title[^"]*"[^>]*>\s*<a[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i) || b.match(/<a[^>]*href="([^"]+)"[^>]*class="[^"]*product-title/i);
+        const price = b.match(/class="(?:[^"]*\s)?price(?:\s[^"]*)?"[^>]*>([^<]+)</i);
+        const was = b.match(/class="[^"]*regular-price[^"]*"[^>]*>([^<]+)</i);
+        const img = b.match(/<img[^>]*(?:data-src|src)="([^"]+)"/i);
+        if (!link || !price || !was) continue;
+        const title = decode(link[2] || (b.match(/alt="([^"]+)"/i) || [])[1] || "");
+        out.push({ title, url: link[1], image: img ? img[1] : "", price: num(price[1]), was: num(was[1]), currency: "EUR", inStock: !/out-of-stock|agotado|rupture/i.test(b), cats: "" });
+      }
+      if (!/rel="next"/i.test(html)) break;
+    }
+  }
+  return out;
+}
+
+async function auto(src) {
+  try { const r = await shopify(src); src.detected = "shopify"; return r; } catch (e1) {
+    try { const r = await woo(src); src.detected = "woo"; return r; } catch (e2) { throw new Error(`ni Shopify ni WooCommerce (${String(e1.message).slice(0, 40)})`); }
+  }
+}
+
+
+// ---------- AliExpress (API oficial de afiliados) ----------
+// Solo productos que salen de un almacén de la UE hacia España; al precio se le suma el envío.
+// Necesita los secretos ALIEXPRESS_APP_KEY, ALIEXPRESS_APP_SECRET y ALIEXPRESS_TRACKING_ID.
+const CNAME = { ES: "España", PT: "Portugal", FR: "Francia", DE: "Alemania", IT: "Italia", NL: "Países Bajos", BE: "Bélgica", PL: "Polonia", CZ: "Chequia" };
+const EU = new Set(["ES","PT","FR","DE","IT","NL","BE","LU","AT","IE","DK","SE","FI","PL","CZ","SK","SI","HR","HU","RO","BG","GR","CY","MT","EE","LV","LT"]);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function aliCall(method, params) {
+  const { ALIEXPRESS_APP_KEY: key, ALIEXPRESS_APP_SECRET: secret } = process.env;
+  const p = { app_key: key, method, sign_method: "sha256", timestamp: String(Date.now()), format: "json", v: "2.0", ...params };
+  const base = Object.keys(p).sort().map((k) => k + p[k]).join("");
+  p.sign = createHmac("sha256", secret).update(base).digest("hex").toUpperCase();
+  const r = await fetch("https://api-sg.aliexpress.com/sync", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded;charset=utf-8" }, body: new URLSearchParams(p), signal: AbortSignal.timeout(25000) });
+  const j = await r.json();
+  const body = j[method.replace(/\./g, "_") + "_response"];
+  if (!body) throw new Error(JSON.stringify(j).slice(0, 160));
+  const rr = body.resp_result;
+  if (rr && String(rr.resp_code) !== "200") throw new Error(`${rr.resp_code} ${rr.resp_msg}`);
+  return rr?.result;
+}
+async function aliexpress(src) {
+  if (!process.env.ALIEXPRESS_APP_KEY || !process.env.ALIEXPRESS_APP_SECRET) throw new Error("sin claves de AliExpress (falta la cuenta de afiliado)");
+  const out = [];
+  for (const kw of src.keywords) {
+    let res;
+    try {
+      res = await aliCall("aliexpress.affiliate.product.query", { keywords: kw, ship_to_country: "ES", target_currency: "EUR", target_language: "ES", tracking_id: process.env.ALIEXPRESS_TRACKING_ID || "", page_size: "50", sort: "LAST_VOLUME_DESC", delivery_days: "7" });
+    } catch (e) { console.log(`AliExpress "${kw}": ${e.message}`); continue; }
+    const list = res?.products?.product || res?.products || [];
+    for (const p of list.slice(0, src.perKeyword || 25)) {
+      const id = `aliexpress:/item/${p.product_id}`;
+      const h = history[id] || {};
+      let ship = h.ship && Date.now() - new Date(h.ship.t).getTime() < 7 * 864e5 ? h.ship : null;
+      if (!ship) {
+        try {
+          const s = await aliCall("aliexpress.affiliate.product.shipping.get", { product_id: String(p.product_id), sku_id: String(p.sku_id || ""), ship_to_country: "ES", target_currency: "EUR", target_sale_price: String(p.target_sale_price), target_language: "ES", tax_rate: String(p.tax_rate || "0") });
+          ship = { from: s?.ship_from_country || "?", fee: +s?.shipping_fee || 0, days: s?.max_delivery_days || s?.delivery_days || "", t: new Date().toISOString() };
+        } catch { ship = { from: "?", fee: 0, t: new Date().toISOString() }; }
+        await sleep(150);
+      }
+      if (!EU.has(ship.from)) continue;
+      const price = +p.target_sale_price + ship.fee;
+      out.push({
+        title: String(p.product_title || "").slice(0, 160), url: p.promotion_link || p.product_detail_url, key: `/item/${p.product_id}`, image: p.product_main_image_url || "",
+        price, listed: +p.target_original_price, currency: "EUR", inStock: true, cats: `${p.first_level_category_name || ""} ${p.second_level_category_name || ""}`,
+        strict: true, ship, shipping: `Almacén en ${CNAME[ship.from] || ship.from}${ship.fee ? `, envío ${ship.fee.toFixed(2).replace(".", ",")} € incluido` : ", envío gratis"}${ship.days ? `, ${ship.days} días` : ""}`,
+      });
+    }
+  }
+  return out;
+}
+
+const ADAPTERS = { woo, shopify, prestashop, auto, aliexpress };
+
+// Cambio de divisa (BCE) para tiendas que no cobran en euros
+let FX = { EUR: 1 };
+try {
+  const xml = await get("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml");
+  for (const m of xml.matchAll(/currency='([A-Z]{3})' rate='([\d.]+)'/g)) FX[m[1]] = +m[2];
+} catch { console.log("Sin tipos de cambio del BCE: solo se usarán tiendas en euros"); }
+
+// ---------- Clasificación ----------
+const has = (t, words) => words.some((w) => t.includes(w));
+function classify(item) {
+  const t = ` ${item.title} ${item.cats} `.toLowerCase();
+  if (has(t, EXCLUDE)) return null;
+  if (has(t, TOY)) return { section: "juguete", sub: "Juguete" };
+  const isDJI = t.includes("dji");
+  if (has(t, COMMERCIAL_BRANDS) && !(isDJI && has(t, DJI_FPV)) && /drone|dron|mini|air|mavic|neo|flip|lito|evo|atom|antigravity|hoverair/.test(t))
+    return { section: "comercial", sub: "Drones con cámara" };
+  for (const [sub, words] of FPV_SUB) if (has(t, words)) return { section: "fpv", sub };
+  return { section: "fpv", sub: "Otros" };
+}
+
+// ---------- Principal ----------
+const readJson = async (f, def) => { try { return JSON.parse(await readFile(new URL(f, DATA), "utf8")); } catch { return def; } };
+const history = await readJson("history.json", {});
+const deals = [];
+const stores = [];
+
+async function processSource(src) {
+  try {
+    const items = await ADAPTERS[src.type](src);
+    let kept = 0;
+    for (const it of items) {
+      const id = `${src.id}:${(it.key || it.url.replace(/^https?:\/\/[^/]+/, "")).replace(/[?#].*$/, "")}`;
+      if (it.strict) {
+        // AliExpress infla el "precio original": solo cuenta como chollo si baja respecto a lo que hemos visto nosotros
+        const hh = (history[id] ||= { first: now.toISOString(), prices: [] });
+        if (it.ship) hh.ship = it.ship;
+        const recent = hh.prices.filter((x) => Date.now() - new Date(x.d).getTime() < 30 * 864e5).map((x) => x.p);
+        it.was = recent.length ? Math.max(...recent) : 0;
+        if (!(it.was > it.price)) { const last = hh.prices.at(-1); if (!last || last.p !== +it.price.toFixed(2)) hh.prices.push({ d: now.toISOString().slice(0, 10), p: +it.price.toFixed(2) }); hh.seen = now.toISOString(); continue; }
+      }
+      if (!it.title || !(it.price > 0) || !(it.was > it.price) || !it.inStock) continue;
+      if (it.currency && it.currency !== "EUR") {
+        const rate = FX[it.currency]; if (!rate) continue;
+        it.price = it.price / rate; it.was = it.was / rate;
+      }
+      const discount = Math.round((1 - it.price / it.was) * 100);
+      if (discount < MIN_DISCOUNT || discount > 85) continue;
+      const cls = classify(it);
+      if (!cls) continue;
+      const h = (history[id] ||= { first: now.toISOString(), prices: [] });
+      const last = h.prices.at(-1);
+      if (!last || last.p !== +it.price.toFixed(2)) h.prices.push({ d: now.toISOString().slice(0, 10), p: +it.price.toFixed(2) });
+      h.seen = now.toISOString();
+      const min = Math.min(...h.prices.map((x) => x.p));
+      deals.push({
+        id, store: src.name, storeCountry: src.country, shipping: it.shipping || src.shipping, ...cls,
+        title: it.title, url: it.url, image: it.image, price: +it.price.toFixed(2), was: +it.was.toFixed(2), discount,
+        lowest: it.price <= min, firstSeen: h.first,
+      });
+      kept++;
+    }
+    stores.push({ name: src.name, ok: true, items: items.length, deals: kept });
+    log.push(`OK  ${src.name}: ${items.length} en oferta, ${kept} chollos`);
+  } catch (e) {
+    stores.push({ name: src.name, ok: false, error: String(e.message || e).slice(0, 120) });
+    log.push(`ERR ${src.name}: ${e.message || e}`);
+  }
+}
+
+
+const queue = [...SOURCES];
+await Promise.all(Array.from({ length: 10 }, async () => { while (queue.length) await processSource(queue.shift()); }));
+
+// Limpieza del histórico
+const cutoff = Date.now() - HISTORY_DAYS * 864e5;
+for (const [k, v] of Object.entries(history)) if (new Date(v.seen).getTime() < cutoff) delete history[k];
+
+deals.sort((a, b) => b.discount - a.discount);
+await mkdir(DATA, { recursive: true });
+await writeFile(new URL("deals.json", DATA), JSON.stringify({ updated: now.toISOString(), stores, deals }, null, 1));
+await writeFile(new URL("history.json", DATA), JSON.stringify(history));
+console.log(log.join("\n"));
+console.log(`Total: ${deals.length} chollos`);
+if (!stores.some((s) => s.ok)) process.exit(1);

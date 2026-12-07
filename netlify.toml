@@ -1,0 +1,4 @@
+# Alternativa a GitHub Pages: si conectas este repositorio a Netlify, genera la web así.
+[build]
+  command = "node scraper/build-site.mjs"
+  publish = "site"
