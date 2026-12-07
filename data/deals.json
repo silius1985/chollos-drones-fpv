@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:43:55.193Z",
+ "updated": "2026-12-07T22:54:19.802Z",
  "stores": [
   {
    "name": "AliExpress (almacén UE)",
@@ -13,10 +13,9 @@
    "deals": 22
   },
   {
-   "name": "iFlight Europe",
-   "ok": true,
-   "items": 145,
-   "deals": 117
+   "name": "seriouslypro.com",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
   },
   {
    "name": "Drone-FPV-Racer",
@@ -25,9 +24,15 @@
    "deals": 0
   },
   {
-   "name": "seriouslypro.com",
+   "name": "iFlight Europe",
+   "ok": true,
+   "items": 145,
+   "deals": 117
+  },
+  {
+   "name": "maisondudrone.com",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.maisondudrone.com/p)"
   },
   {
    "name": "myfpvworld.com",
@@ -36,14 +41,30 @@
    "deals": 3
   },
   {
+   "name": "rc-innovations.es",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rc-innovations.es/p)"
+  },
+  {
    "name": "hpmodelismo.com",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.hpmodelismo.com/pro)"
   },
   {
-   "name": "rc-innovations.es",
+   "name": "aerial-shop.com",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rc-innovations.es/p)"
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.aerial-shop.com/pro)"
+  },
+  {
+   "name": "mercadorc.es",
+   "ok": true,
+   "items": 0,
+   "deals": 0
+  },
+  {
+   "name": "rc-drone-3d.com",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
   },
   {
    "name": "maxterdrone.com",
@@ -94,14 +115,10 @@
    "deals": 0
   },
   {
-   "name": "copterfarm.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.copterfarm.de/produ)"
-  },
-  {
-   "name": "all-drones-racers.fr",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!doctype \"... is)"
+   "name": "flyingmachines.de",
+   "ok": true,
+   "items": 23,
+   "deals": 9
   },
   {
    "name": "studiosport.fr",
@@ -116,10 +133,9 @@
    "deals": 0
   },
   {
-   "name": "flyingmachines.de",
-   "ok": true,
-   "items": 23,
-   "deals": 9
+   "name": "freakware.de",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.freakware.de/produc)"
   },
   {
    "name": "fpv-power.de",
@@ -127,19 +143,19 @@
    "error": "ni Shopify ni WooCommerce (HTTP 503 https://www.fpv-power.de/produc)"
   },
   {
+   "name": "ka-nickel.eu",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
+  },
+  {
    "name": "antennenfreund.de",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.antennenfreund.de/p)"
   },
   {
-   "name": "freakware.de",
+   "name": "n-factory.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.freakware.de/produc)"
-  },
-  {
-   "name": "ka-nickel.eu",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.n-factory.de/produc)"
   },
   {
    "name": "gensace.de",
@@ -148,17 +164,17 @@
    "deals": 0
   },
   {
-   "name": "n-factory.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.n-factory.de/produc)"
-  },
-  {
    "name": "mylipo.de",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.mylipo.de/products.)"
   },
   {
-   "name": "flyingfolk.com",
+   "name": "fpvcopter.de",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvcopter.de/produc)"
+  },
+  {
+   "name": "druckbaer-racing-frames.de",
    "ok": true,
    "items": 84,
    "deals": 12
@@ -175,30 +191,30 @@
    "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
   },
   {
+   "name": "stefansliposhop.de",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.stefansliposhop.de/)"
+  },
+  {
    "name": "rcfox.de",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcfox.de/products.j)"
   },
   {
-   "name": "fpvcopter.de",
+   "name": "rctech.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvcopter.de/produc)"
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rctech.de/products.)"
+  },
+  {
+   "name": "premium-modellbau.de",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.premium-modellbau.d)"
   },
   {
    "name": "dynamrc.eu",
    "ok": true,
    "items": 31,
    "deals": 8
-  },
-  {
-   "name": "stefansliposhop.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.stefansliposhop.de/)"
-  },
-  {
-   "name": "rctech.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rctech.de/products.)"
   },
   {
    "name": "farinsframes.com",
@@ -211,15 +227,15 @@
    "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.jonathan.it/product)"
   },
   {
+   "name": "personaldrones.it",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<html><hea\"... is)"
+  },
+  {
    "name": "drone24hours.com",
    "ok": true,
    "items": 9,
    "deals": 9
-  },
-  {
-   "name": "premium-modellbau.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.premium-modellbau.d)"
   },
   {
    "name": "costruzionedroni.it",
@@ -227,19 +243,20 @@
    "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.costruzionedroni.it)"
   },
   {
-   "name": "droneshop.nl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.droneshop.nl/produc)"
-  },
-  {
-   "name": "personaldrones.it",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
    "name": "rc-model.it",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rc-model.it/product)"
+  },
+  {
+   "name": "flyingfolk.com",
+   "ok": true,
+   "items": 84,
+   "deals": 12
+  },
+  {
+   "name": "droneshop.nl",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.droneshop.nl/produc)"
   },
   {
    "name": "drones.nl",
@@ -252,10 +269,9 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.kds-rc-helishop.nl/)"
   },
   {
-   "name": "druckbaer-racing-frames.de",
-   "ok": true,
-   "items": 4,
-   "deals": 4
+   "name": "speeddrones.nl",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.speeddrones.nl/prod)"
   },
   {
    "name": "quadcopter-shop.nl",
@@ -263,9 +279,9 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.quadcopter-shop.nl/)"
   },
   {
-   "name": "speeddrones.nl",
+   "name": "toprc.nl",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.speeddrones.nl/prod)"
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.toprc.nl/products.j)"
   },
   {
    "name": "quadcoptersenzo.nl",
@@ -273,19 +289,14 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.quadcoptersenzo.nl/)"
   },
   {
-   "name": "toprc.nl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.toprc.nl/products.j)"
-  },
-  {
    "name": "lindinger.at",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.lindinger.at/produc)"
   },
   {
-   "name": "droneful.de",
+   "name": "modell-hubschrauber.at",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.droneful.de/product)"
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.modell-hubschrauber)"
   },
   {
    "name": "rotorama.cz",
@@ -293,9 +304,15 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rotorama.cz/product)"
   },
   {
-   "name": "modell-hubschrauber.at",
+   "name": "Iha Race",
+   "ok": true,
+   "items": 75,
+   "deals": 47
+  },
+  {
+   "name": "6sfull.cz",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.modell-hubschrauber)"
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.6sfull.cz/products.)"
   },
   {
    "name": "sastekwads.be",
@@ -314,9 +331,20 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.6sfull.cz/products.)"
   },
   {
+   "name": "rhobbyfpv.it",
+   "ok": true,
+   "items": 65,
+   "deals": 51
+  },
+  {
+   "name": "fn-prototyping.com",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
+  },
+  {
    "name": "fyft.cz",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fyft.cz/products.js)"
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.fyft.cz/products.js)"
   },
   {
    "name": "flytime.cz",
@@ -326,12 +354,12 @@
   {
    "name": "koptery.cz",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.koptery.cz/products)"
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.koptery.cz/products)"
   },
   {
    "name": "n4q.cz",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.n4q.cz/products.jso)"
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.n4q.cz/products.jso)"
   },
   {
    "name": "jbmodel.sk",
@@ -354,6 +382,16 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.peckamodel.sk/produ)"
   },
   {
+   "name": "avifly.pl",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.avifly.pl/products.)"
+  },
+  {
+   "name": "droneful.de",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.droneful.de/product)"
+  },
+  {
    "name": "rcprofi.sk",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcprofi.sk/products)"
@@ -363,11 +401,6 @@
    "ok": true,
    "items": 65,
    "deals": 51
-  },
-  {
-   "name": "avifly.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.avifly.pl/products.)"
   },
   {
    "name": "rcsvet.sk",
@@ -400,11 +433,6 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.flyfpv.pl/products.)"
   },
   {
-   "name": "fpv.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
-  },
-  {
    "name": "rcmaniak.pl",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (fetch failed)"
@@ -415,19 +443,24 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.nobshop.pl/products)"
   },
   {
+   "name": "megadron.pl",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.megadron.pl/product)"
+  },
+  {
    "name": "shop.prodrone.pl",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://shop.prodrone.pl/produc)"
   },
   {
+   "name": "fpv.pl",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
+  },
+  {
    "name": "tojalece.pl",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.tojalece.pl/product)"
-  },
-  {
-   "name": "megadron.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.megadron.pl/product)"
   },
   {
    "name": "xorr.pl",
@@ -476,29 +509,9 @@
    "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!doctype \"... is)"
   },
   {
-   "name": "der-schweighofer.at",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
    "name": "fxmodells.ro",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fxmodells.ro/produc)"
-  },
-  {
-   "name": "idrones.ro",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "drones.bg",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 502 https://www.drones.bg/products.)"
-  },
-  {
-   "name": "fpvracestore.eu",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvracestore.eu/pro)"
   },
   {
    "name": "dronshop.ro",
@@ -506,24 +519,24 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronshop.ro/product)"
   },
   {
-   "name": "fpvscape.com",
+   "name": "flyrabbit.pl",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvscape.com/produc)"
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
   },
   {
-   "name": "ariesrc.gr",
+   "name": "drones.bg",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.ariesrc.gr/products)"
+   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<html><hea\"... is)"
   },
   {
-   "name": "mydroneparts.eu",
+   "name": "idrones.ro",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.mydroneparts.eu/pro)"
+   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<html><hea\"... is)"
   },
   {
-   "name": "hobbytrip.gr",
+   "name": "fpvracestore.eu",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.hobbytrip.gr/produc)"
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvracestore.eu/pro)"
   },
   {
    "name": "lipo.si",
@@ -532,9 +545,50 @@
    "deals": 1
   },
   {
+   "name": "ariesrc.gr",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.ariesrc.gr/products)"
+  },
+  {
+   "name": "fpvscape.com",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvscape.com/produc)"
+  },
+  {
+   "name": "hobbytrip.gr",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.hobbytrip.gr/produc)"
+  },
+  {
+   "name": "drone-parts-center.com",
+   "ok": true,
+   "items": 179,
+   "deals": 59
+  },
+  {
+   "name": "mydroneparts.eu",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.mydroneparts.eu/pro)"
+  },
+  {
    "name": "rcdalys.lt",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcdalys.lt/products)"
+  },
+  {
+   "name": "der-schweighofer.at",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
+  },
+  {
+   "name": "brickracing.com",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.brickracing.com/pro)"
+  },
+  {
+   "name": "shop.fpv.ee",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://shop.fpv.ee/products.js)"
   },
   {
    "name": "iflyfpv.ro",
@@ -543,19 +597,9 @@
    "deals": 25
   },
   {
-   "name": "brickracing.com",
+   "name": "rcshop.lt",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.brickracing.com/pro)"
-  },
-  {
-   "name": "4fpvquad.cz",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "shop.fpv.ee",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://shop.fpv.ee/products.js)"
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcshop.lt/products.)"
   },
   {
    "name": "verticalhobby.com",
@@ -565,12 +609,7 @@
   {
    "name": "droneit.se",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "rcshop.lt",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcshop.lt/products.)"
+   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<html><hea\"... is)"
   },
   {
    "name": "nordfpv.com",
@@ -589,11 +628,6 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcflight.se/product)"
   },
   {
-   "name": "dronubode.lv",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronubode.lv/produc)"
-  },
-  {
    "name": "dronist.dk",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronist.dk/products)"
@@ -602,6 +636,11 @@
    "name": "elefun.dk",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.elefun.dk/products.)"
+  },
+  {
+   "name": "dronubode.lv",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronubode.lv/produc)"
   },
   {
    "name": "holte-modelhobby.dk",
@@ -618,6 +657,12 @@
    "name": "radiocontrolledshop.ie",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.radiocontrolledshop)"
+  },
+  {
+   "name": "dronai.lt",
+   "ok": true,
+   "items": 21,
+   "deals": 4
   },
   {
    "name": "rc-netbutik.dk",
@@ -637,6 +682,11 @@
    "deals": 39
   },
   {
+   "name": "4fpvquad.cz",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
+  },
+  {
    "name": "1dronas.lt",
    "ok": true,
    "items": 53,
@@ -649,22 +699,16 @@
    "deals": 0
   },
   {
-   "name": "toemen.nl",
-   "ok": true,
-   "items": 1000,
-   "deals": 0
-  },
-  {
    "name": "heliland.com",
    "ok": true,
    "items": 627,
    "deals": 9
   },
   {
-   "name": "maisondudrone.com",
+   "name": "toemen.nl",
    "ok": true,
-   "items": 119,
-   "deals": 17
+   "items": 1000,
+   "deals": 0
   }
  ],
  "deals": [
@@ -2794,7 +2838,7 @@
    "was": 34.99,
    "discount": 37,
    "lowest": true,
-   "firstSeen": "2026-12-07T22:43:55.193Z"
+   "firstSeen": "2026-12-07T22:54:19.802Z"
   },
   {
    "id": "ampow_com:/products/ovonic-roam-series-6s-lipo-battery-3500mah-6s1p-150c-22-2v-long-range-lipo-battery-with-xt60-plug-for-6-8-inch-long-range-x-class-6s-hd-cinelifter",
@@ -3096,38 +3140,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0403/6516/2652/products/O-100C-1550-6S1P-XT60-2.jpg?v=1749193653",
    "price": 46.21,
    "was": 68.69,
-   "discount": 33,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/dji/mavic-mini-2/moteur-original-2nde-main-pour-drones-dji-mini-2-se/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Moteur Original 2nde Main pour Drones DJI Mini 2 / SE / 2 SE / 4K",
-   "url": "https://www.maisondudrone.com/produit/dji/mavic-mini-2/moteur-original-2nde-main-pour-drones-dji-mini-2-se/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2022/06/moteur-original-drones-dji-mini-2-se.jpg",
-   "price": 19.9,
-   "was": 29.9,
-   "discount": 33,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/accessoires-pieces-detachees-pour-drones/alimentation-chargeurs/station-de-charge-pour-zerotech-dobby/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "Station de Charge pour ZEROTECH Dobby",
-   "url": "https://www.maisondudrone.com/produit/accessoires-pieces-detachees-pour-drones/alimentation-chargeurs/station-de-charge-pour-zerotech-dobby/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2020/10/HTB1nvuDNFXXXXXHapXXq6xXFXXXh.jpg",
-   "price": 29.9,
-   "was": 44.85,
    "discount": 33,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -3613,38 +3625,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
-   "id": "maisondudrone_com:/produit/dji/phantom/cordon-sangle-largeur-2cm-pour-telecommande-dji-phantom/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Cordon Sangle Largeur 2cm pour Télécommande DJI Phantom",
-   "url": "https://www.maisondudrone.com/produit/dji/phantom/cordon-sangle-largeur-2cm-pour-telecommande-dji-phantom/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2020/10/Cordon-Sangle-Largeur-2cm-pour-Telecommande-DJI-Phantom.jpg",
-   "price": 6.79,
-   "was": 9.53,
-   "discount": 29,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/accessoires-pieces-detachees-pour-drones/alimentation-chargeurs/batterie-3s-11-1v-5400mah-pour-yuneec-typhoon-q500/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "Batterie 3S 11.1V 5400mAh pour Yuneec Typhoon Q500",
-   "url": "https://www.maisondudrone.com/produit/accessoires-pieces-detachees-pour-drones/alimentation-chargeurs/batterie-3s-11-1v-5400mah-pour-yuneec-typhoon-q500/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2020/10/batterie-3s-11-1v-5400mah-yuneec-typhoon-q500.jpg",
-   "price": 99.9,
-   "was": 139.9,
-   "discount": 29,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
    "id": "electroya_com:/producto/frame-kit-diatone-crusader-gt2-175-chasis-copiar/",
    "store": "electroya.com",
    "storeCountry": "ES",
@@ -3754,7 +3734,7 @@
    "was": 29.99,
    "discount": 27,
    "lowest": true,
-   "firstSeen": "2026-12-07T22:43:55.193Z"
+   "firstSeen": "2026-12-07T22:54:19.802Z"
   },
   {
    "id": "iflyfpv_ro:/produs/pacer-v2-p2306-smooth-freestyle/",
@@ -5325,150 +5305,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
-   "id": "maisondudrone_com:/produit/dji/mini-2-se/cable-flexible-cardan-nacelle-original-drone-dji-mini-2-se/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Câble Flexible Cardan Nacelle Original pour drones DJI Mini 2 SE / Mini 4K",
-   "url": "https://www.maisondudrone.com/produit/dji/mini-2-se/cable-flexible-cardan-nacelle-original-drone-dji-mini-2-se/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2024/05/cable-flexible-cardan-nacelle-original-drone-dji-mini-2-se.jpg",
-   "price": 19.9,
-   "was": 24.9,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/dji/mini-4-pro/moteur-original-pour-drone-dji-mini-4-pro/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Moteur Original pour drone DJI Mini 4 Pro",
-   "url": "https://www.maisondudrone.com/produit/dji/mini-4-pro/moteur-original-pour-drone-dji-mini-4-pro/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2023/11/Moteur-Original-drone-DJI-Mini-4-Pro-1.jpg",
-   "price": 19.9,
-   "was": 24.9,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/cable-plat-flexible-transmission-signal-camera-cardan-7-en-1-pour-drone-dji-mini-3-pro/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Câble Plat Flexible Transmission Signal Caméra Cardan 7 en 1 pour drone DJI Mini 3 Pro",
-   "url": "https://www.maisondudrone.com/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/cable-plat-flexible-transmission-signal-camera-cardan-7-en-1-pour-drone-dji-mini-3-pro/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2022/09/Cable-Plat-Flexible-Transmission-Signal-Camera-Cardan-7-en-1-drone-DJI-Mini-3-Pro.jpg",
-   "price": 27.9,
-   "was": 34.9,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/dji/dji-avata/sac-a-bandouliere-pour-drone-dji-avata-lunettes-fpv-goggles-v2-goggles-2/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "Sac à Bandoulière pour drone DJI Avata & Lunettes FPV Goggles V2 / Goggles 2",
-   "url": "https://www.maisondudrone.com/produit/dji/dji-avata/sac-a-bandouliere-pour-drone-dji-avata-lunettes-fpv-goggles-v2-goggles-2/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2022/09/Sac-Bandouliere-drone-DJI-Avata-Lunettes-FPV-Goggles-V2-Goggles-2-1b.jpg",
-   "price": 36.9,
-   "was": 45.9,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/dji/mini-3-pro/sac-a-bandouliere-transport-rangement-pour-drone-dji-mini-3-pro-et-telecommande-rc-n1-noir/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Sac à Bandoulière Transport Rangement pour Drone DJI Mini 3 Pro et Télécommande RC-N1 – NOIR",
-   "url": "https://www.maisondudrone.com/produit/dji/mini-3-pro/sac-a-bandouliere-transport-rangement-pour-drone-dji-mini-3-pro-et-telecommande-rc-n1-noir/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2022/05/Sac-a-Bandouliere-Transport-Rangement-pour-Drone-DJI-Mini-3-Pro-et-Telecommande-RC-N1-black-1.jpg",
-   "price": 19.9,
-   "was": 24.9,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/cable-ruban-flexible-plat-pour-nacelle-pour-dji-mavic-mini-2/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Câble Ruban Flexible Plat Cardan Nacelle Original pour drones DJI Mini 2/SE",
-   "url": "https://www.maisondudrone.com/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/cable-ruban-flexible-plat-pour-nacelle-pour-dji-mavic-mini-2/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2021/03/Cable-Ruban-Flexible-Plat-pour-Nacelle-pour-DJI-Mavic-Mini-2.jpg",
-   "price": 19.9,
-   "was": 24.9,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/accessoires-pieces-detachees-pour-drones/alimentation-chargeurs/batterie-7-4v-1200mah-pour-wltoys-v666/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "juguete",
-   "sub": "Juguete",
-   "title": "Batterie 7.4V 1200mAh pour Wltoys V666",
-   "url": "https://www.maisondudrone.com/produit/accessoires-pieces-detachees-pour-drones/alimentation-chargeurs/batterie-7-4v-1200mah-pour-wltoys-v666/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2020/10/SKU18230001.jpg",
-   "price": 12.9,
-   "was": 16.09,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "electroya_com:/producto/frame-diatone-crusader-190/",
-   "store": "electroya.com",
-   "storeCountry": "ES",
-   "shipping": "Envío desde España",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "FRAME DIATONE CRUSADER 225",
-   "url": "https://www.electroya.com/producto/frame-diatone-crusader-190/",
-   "image": "https://www.electroya.com/wp-content/uploads/2016/07/016.jpg",
-   "price": 49.95,
-   "was": 62.5,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "dynamrc_eu:/products/4inch-rubber-foam-wheels-for-airplane",
-   "store": "dynamrc.eu",
-   "storeCountry": "DE",
-   "shipping": "Envío desde Alemania, sin aduanas",
-   "section": "fpv",
-   "sub": "Aviones y alas",
-   "title": "Dynam 4-Zoll-Gummischaumräder mit glatter Oberfläche für RC-Flugzeuge (2 Stück – 3,6 mm Loch/Achse)",
-   "url": "https://www.dynamrc.eu/products/4inch-rubber-foam-wheels-for-airplane",
-   "image": "https://cdn.shopify.com/s/files/1/0708/9258/5214/files/Dynam-4-inches-Smooth-Surface-Rubber-Foam-Wheel-Set-for-RC-Airplane-2pcs-3.6mm-Hole-axle.jpg?v=1745033630",
-   "price": 11.99,
-   "was": 14.99,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
    "id": "drone24hours_com:/products/ag01-cnc-hall-gimbal-hollow-shaft",
    "store": "drone24hours.com",
    "storeCountry": "IT",
@@ -5992,54 +5828,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0602/3957/7286/products/tuning-motor-cl0820-super-fast-dark-edition-2-cw-2-ccw_1.jpg?v=1635912475",
    "price": 24.9,
    "was": 29.9,
-   "discount": 17,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/support-absorbeur-de-chocs-cardan-nacelle-original-pour-drone-dji-mavic-3/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Support Absorbeur de Chocs Cardan Nacelle pour drone DJI Mavic 3 / Mavic 3 Cine / Mavic 3 Classic",
-   "url": "https://www.maisondudrone.com/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/support-absorbeur-de-chocs-cardan-nacelle-original-pour-drone-dji-mavic-3/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2022/08/Support-Absorbeur-de-Chocs-Cardan-Nacelle-pour-drone-DJI-Mavic-3.jpg",
-   "price": 24.9,
-   "was": 29.9,
-   "discount": 17,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/cable-signal-camera-cardan-nacelle-original-pour-drone-dji-mini-3-pro/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Câble Signal Caméra Cardan Nacelle Original pour drones DJI Mini 3 / Mini 3 Pro",
-   "url": "https://www.maisondudrone.com/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/cable-signal-camera-cardan-nacelle-original-pour-drone-dji-mini-3-pro/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2022/06/Cable-Signal-Camera-Cardan-Nacelle-Original-Drone-DJI-Mini-3-Pro.jpeg",
-   "price": 24.9,
-   "was": 29.9,
-   "discount": 17,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/dji/mavic-air-2s/coque-de-protection-en-silicone-pour-telecommande-dji-rc-drone-dji-mini-3-pro/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Coque de Protection en Silicone pour Télécommande DJI RC (drones DJI Mini 3 / Mini 3 Pro / Mavic 3 / Air 2S)",
-   "url": "https://www.maisondudrone.com/produit/dji/mavic-air-2s/coque-de-protection-en-silicone-pour-telecommande-dji-rc-drone-dji-mini-3-pro/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2022/06/Coque-Protection-Silicone-Telecommande-DJI-RC-drone-DJI-Mini-3-Pro-1.jpg",
-   "price": 9.9,
-   "was": 11.9,
    "discount": 17,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -6794,7 +6582,7 @@
    "was": 25.99,
    "discount": 15,
    "lowest": true,
-   "firstSeen": "2026-12-07T22:43:55.193Z"
+   "firstSeen": "2026-12-07T22:54:19.802Z"
   },
   {
    "id": "rhobbyfpv_it:/prodotto/t-motor-p1804-albero-5mm-3-4-motore-brushless-per-cinewhoop/",
@@ -6810,7 +6598,7 @@
    "was": 25.99,
    "discount": 15,
    "lowest": true,
-   "firstSeen": "2026-12-07T22:43:55.193Z"
+   "firstSeen": "2026-12-07T22:54:19.802Z"
   },
   {
    "id": "rhobbyfpv_it:/prodotto/tattu-r-line-lipo-750mah-3s-95c-xt30-per-cinewhoop/",
@@ -7322,7 +7110,7 @@
    "was": 199.99,
    "discount": 14,
    "lowest": true,
-   "firstSeen": "2026-12-07T22:43:55.193Z"
+   "firstSeen": "2026-12-07T22:54:19.802Z"
   },
   {
    "id": "rhobbyfpv_it:/prodotto/t-motor-f1404-3-4-motore-brushless-per-cinewhoop/",
@@ -7656,6 +7444,38 @@
    "image": "https://druckbaer-racing-frames.de/wordpress/wp-content/uploads/2024/11/X_Fighter_2021-Apr-13_10-29-08AM-000_CustomizedView472794422.png",
    "price": 70,
    "was": 80,
+   "discount": 13,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "electroya_com:/producto/shiva-pro-race-frame/",
+   "store": "electroya.com",
+   "storeCountry": "ES",
+   "shipping": "Envío desde España",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "Shiva PRO Race frame",
+   "url": "https://www.electroya.com/producto/shiva-pro-race-frame/",
+   "image": "https://www.electroya.com/wp-content/uploads/2018/11/shiva-pro-race-frame-01.jpg",
+   "price": 52.5,
+   "was": 60,
+   "discount": 13,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "electroya_com:/producto/gafas-fpv-58g-40ch/",
+   "store": "electroya.com",
+   "storeCountry": "ES",
+   "shipping": "Envío desde España",
+   "section": "fpv",
+   "sub": "Vídeo y gafas",
+   "title": "GAFAS FPV 5,8G 40CH",
+   "url": "https://www.electroya.com/producto/gafas-fpv-58g-40ch/",
+   "image": "https://www.electroya.com/wp-content/uploads/2018/04/gafas-1.jpg",
+   "price": 69.95,
+   "was": 79.95,
    "discount": 13,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -9178,7 +8998,7 @@
    "was": 109.99,
    "discount": 10,
    "lowest": true,
-   "firstSeen": "2026-12-07T22:43:55.193Z"
+   "firstSeen": "2026-12-07T22:54:19.802Z"
   },
   {
    "id": "rhobbyfpv_it:/prodotto/truerc-x%c2%b2-air-5-8ghz-mk-ii-lhcp-kit-antenne-fpv-per-visore-walksnail-x/",
@@ -9306,7 +9126,7 @@
    "was": 79,
    "discount": 10,
    "lowest": true,
-   "firstSeen": "2026-12-07T22:43:55.193Z"
+   "firstSeen": "2026-12-07T22:54:19.802Z"
   },
   {
    "id": "drone_parts_center_com:/produit/sunnylife-sangle-de-cou-basique-pour-radiocommande-dji-rc-rc-pro-smart-controller/",
