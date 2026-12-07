@@ -49,9 +49,9 @@ const footerRaw = await read("footer.html");
 const P = {};
 P.ad = await read("ad.html");
 P.adBanner = await read("ad-banner.html");
-for (const f of ["hero", "ofertas", "cintro", "videos", "spots", "pilotos", "mercado", "eventos", "comunidad", "normativa", "recompensas", "anunciate"]) P[f] = await read(`pages/${f}.html`);
+for (const f of ["hero", "ofertas", "cintro", "buscar", "videos", "spots", "pilotos", "mercado", "eventos", "comunidad", "normativa", "recompensas", "anunciate"]) P[f] = await read(`pages/${f}.html`);
 
-const NAV = [["", "Ofertas", "ofertas"], ["spots", "Spots"], ["videos", "Vídeos"], ["pilotos", "Pilotos"], ["segunda-mano", "Segunda mano"], ["eventos", "Eventos"], ["comunidad", "Comunidad"], ["normativa", "Normativa"], ["recompensas", "Recompensas"], ["anunciate", "Anúnciate"]];
+const NAV = [["", "Ofertas", "ofertas"], ["buscar", "Comparador"], ["spots", "Spots"], ["videos", "Vídeos"], ["pilotos", "Pilotos"], ["segunda-mano", "Segunda mano"], ["eventos", "Eventos"], ["comunidad", "Comunidad"], ["normativa", "Normativa"], ["recompensas", "Recompensas"], ["anunciate", "Anúnciate"]];
 
 function nav(path, L) {
   const cur = path.startsWith("ofertas") || path === "" ? "" : path.split("/")[0];
@@ -152,7 +152,7 @@ const pages = [];
   const L = linker(path);
   const score = (d) => (d.was - d.price) * Math.sqrt(d.discount) * (d.lowest ? 1.2 : 1);
   const top = ALL.filter((d) => d.price >= 15).sort((a, b) => score(b) - score(a)).slice(0, 4);
-  let hero = P.hero.replace("{{AD_BANNER}}", P.adBanner)
+  let hero = P.hero.replace("{{AD_BANNER}}", P.adBanner).replace("{{BUSCAR}}", L("buscar").replace(/index\.html$/, ""))
     .replace('<div class="topdeals" id="topDeals"></div>', `<div class="topdeals" id="topDeals">${top.map(card).join("")}</div>`)
     .replace('<b id="stDeals">…</b>', `<b id="stDeals">${ALL.length}</b>`).replace('<b id="stStores">…</b>', `<b id="stStores">${STORES_OK}</b>`)
     .replace('<b id="stTop">…</b>', `<b id="stTop">${maxDisc ? "-" + maxDisc + "%" : "—"}</b>`).replace('<b id="stUpd">…</b>', `<b id="stUpd">${agoTxt}</b>`);
@@ -195,6 +195,12 @@ const COMMUNITY = [
   ["anunciate", "Anúnciate", P.anunciate, [], "Publicidad para tiendas y marcas de drones · RadarFPV", "Anuncia tu tienda o marca de drones delante de pilotos que buscan comprar: banners en ofertas, tienda destacada y patrocinio de eventos."],
 ];
 for (const [path, label, raw, scripts, title, desc] of COMMUNITY) pages.push({ path, title, desc, body: section(path, raw, label), scripts, ld: [breadcrumbLd([[null, label]])], head: scripts.some((s) => s.includes("leaflet")) ? '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">\n' : "" });
+// Comparador de precios
+{
+  const path = "buscar";
+  pages.push({ path, title: "Comparador de precios FPV: encuentra la tienda más barata · RadarFPV", desc: "Busca cualquier producto FPV (motores, gafas, radios, baterías, drones…) y compara su precio en más de 30 tiendas europeas, de más barato a más caro. Precio con IVA y sin aduanas.",
+    body: section(path, P.buscar.replace("{{AD_BANNER}}", P.adBanner), "Comparador"), scripts: ["buscar"], ld: [breadcrumbLd([[null, "Comparador"]]), { "@context": "https://schema.org", "@type": "WebSite", name: "RadarFPV", url: `${SITE_URL}/`, potentialAction: { "@type": "SearchAction", target: `${SITE_URL}/buscar/?q={search_term_string}`, "query-input": "required name=search_term_string" } }] });
+}
 // Normativa
 {
   const path = "normativa";
@@ -219,6 +225,16 @@ for (const p of pages) {
 }
 const notFound = page({ path: "404", title: "Página no encontrada · RadarFPV", desc: "Esta página no existe.", body: `<section class="band"><div class="wrap"><h1 class="ph1">Esta página no existe</h1><p class="lead">Puede que la oferta ya haya caducado. <a href="../" style="color:var(--orD)">Vuelve a las ofertas de hoy</a>.</p></div></section>` });
 await writeFile(new URL("404.html", OUT), notFound.replace(/(href|src)="\.\.\//g, `$1="${SITE_URL}/`));
+// Catálogo del comparador, repartido en trozos para que cargue rápido
+try {
+  const cat = JSON.parse(await readFile(new URL("build/catalog.json", ROOT), "utf8"));
+  const SH = 4, shards = Array.from({ length: SH }, () => []);
+  cat.items.forEach((it, i) => shards[i % SH].push(it));
+  await mkdir(new URL("data/", OUT), { recursive: true });
+  await writeFile(new URL("data/catalogo-meta.json", OUT), JSON.stringify({ updated: cat.updated, stores: cat.stores, shards: SH, count: cat.items.length }));
+  for (let i = 0; i < SH; i++) await writeFile(new URL(`data/catalogo-${i}.json`, OUT), JSON.stringify(shards[i]));
+  console.log(`Comparador: ${cat.items.length} productos`);
+} catch { console.log("Comparador: sin catálogo en esta publicación"); }
 const lastmod = (p) => (p.path === "normativa" ? norma.reviewed || NOW.toISOString().slice(0, 10) : p.path.startsWith("ofertas") || p.path === "" ? UPDATED.slice(0, 10) : NOW.toISOString().slice(0, 10));
 await writeFile(new URL("sitemap.xml", OUT), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => `<url><loc>${SITE_URL}/${p.path ? p.path + "/" : ""}</loc><lastmod>${lastmod(p)}</lastmod><changefreq>${p.path === "" || p.path.startsWith("ofertas") ? "hourly" : "weekly"}</changefreq><priority>${p.path === "" ? "1.0" : p.path.startsWith("ofertas") ? "0.9" : "0.6"}</priority></url>`).join("\n")}\n</urlset>\n`);
 await writeFile(new URL("robots.txt", OUT), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);

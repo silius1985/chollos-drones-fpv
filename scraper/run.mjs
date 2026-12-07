@@ -26,6 +26,10 @@ const num = (s) => {
 };
 const decode = (s) => s.replace(/&amp;/g, "&").replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&nbsp;/g, " ").replace(/&#8211;/g, "–").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n)).replace(/<[^>]+>/g, "").trim();
 
+// Catálogo completo (todos los productos, en oferta o no) para el comparador de precios
+const CATALOG = [];
+const MAX_CATALOG_PER_STORE = 5000;
+
 // ---------- Adaptadores por tipo de tienda ----------
 async function woo(src) {
   const out = [];
@@ -45,15 +49,32 @@ async function woo(src) {
   return out;
 }
 
+async function wooCatalog(src) {
+  let n = 0;
+  for (let page = 1; page <= 50 && n < MAX_CATALOG_PER_STORE; page++) {
+    const list = await get(`${src.base}/wp-json/wc/store/v1/products?per_page=100&page=${page}&stock_status=instock`, true);
+    if (!Array.isArray(list) || !list.length) break;
+    for (const p of list) {
+      const d = 10 ** (p.prices?.currency_minor_unit ?? 2);
+      if (p.is_in_stock === false) continue;
+      CATALOG.push({ src, title: decode(p.name), url: p.permalink, price: +p.prices.price / d, was: +p.prices.regular_price / d, currency: p.prices.currency_code || "EUR", cats: (p.categories || []).map((c) => c.name).join(" ") });
+      n++;
+    }
+    if (list.length < 100) break;
+  }
+}
+
 async function shopify(src) {
   const out = [];
   // Si no se puede saber la moneda de una tienda de fuera del euro, sus precios se descartan
   let currency = ["CZ", "PL", "HU", "RO", "SE", "DK"].includes(src.country) ? "DESCONOCIDA" : "EUR";
   try { currency = (await get(`${src.base}/cart.js`, true)).currency || currency; } catch {}
-  for (let page = 1; page <= 8; page++) {
+  for (let page = 1; page <= 20; page++) {
     const { products } = await get(`${src.base}/products.json?limit=250&page=${page}`, true);
     if (!products?.length) break;
     for (const p of products) {
+      const avail = (p.variants || []).filter((x) => x.available && +x.price > 0).sort((a, b) => +a.price - +b.price)[0];
+      if (avail) CATALOG.push({ src, title: decode(p.title), url: `${src.base}/products/${p.handle}`, price: +avail.price, was: +avail.compare_at_price || 0, currency, cats: `${p.product_type || ""} ${(p.tags || []).join(" ")} ${p.vendor || ""}` });
       const v = p.variants?.find((x) => x.available && +x.compare_at_price > +x.price) || null;
       if (!v) continue;
       out.push({
@@ -219,6 +240,7 @@ async function processSource(src) {
       });
       kept++;
     }
+    if (src.type === "woo" || src.detected === "woo") { try { await wooCatalog(src); } catch (e) { log.push(`    (catálogo de ${src.name} no disponible: ${e.message})`); } }
     stores.push({ name: src.name, ok: true, items: items.length, deals: kept });
     log.push(`OK  ${src.name}: ${items.length} en oferta, ${kept} chollos`);
   } catch (e) {
@@ -239,6 +261,26 @@ deals.sort((a, b) => b.discount - a.discount);
 await mkdir(DATA, { recursive: true });
 await writeFile(new URL("deals.json", DATA), JSON.stringify({ updated: now.toISOString(), stores, deals }, null, 1));
 await writeFile(new URL("history.json", DATA), JSON.stringify(history));
+// ---------- Catálogo para el comparador ----------
+{
+  const storeIdx = new Map(), storesOut = [], items = [];
+  const seenUrl = new Set();
+  for (const c of CATALOG) {
+    if (seenUrl.has(c.url)) continue;
+    let price = c.price, was = c.was;
+    if (c.currency && c.currency !== "EUR") { const r = FX[c.currency]; if (!r) continue; price /= r; was /= r; }
+    if (!(price >= 1) || !c.title) continue;
+    const t = ` ${c.title} ${c.cats} `.toLowerCase();
+    if (EXCLUDE.some((w) => t.includes(w)) || OBSOLETE.some((w) => ` ${c.title.toLowerCase()} `.includes(w))) continue;
+    if (!c.src.fpv && !DRONE_CTX.some((w) => t.includes(w))) continue;
+    if (!storeIdx.has(c.src.id)) { storeIdx.set(c.src.id, storesOut.length); storesOut.push([c.src.name, c.src.shipping, c.src.country]); }
+    seenUrl.add(c.url);
+    items.push([c.title.slice(0, 140), +price.toFixed(2), storeIdx.get(c.src.id), c.url, was > price ? Math.round((1 - price / was) * 100) : 0]);
+  }
+  await mkdir(new URL("../build/", import.meta.url), { recursive: true });
+  await writeFile(new URL("../build/catalog.json", import.meta.url), JSON.stringify({ updated: now.toISOString(), stores: storesOut, items }));
+  log.push(`Catálogo del comparador: ${items.length} productos de ${storesOut.length} tiendas`);
+}
 console.log(log.join("\n"));
 console.log(`Total: ${deals.length} chollos`);
 if (!stores.some((s) => s.ok)) process.exit(1);
