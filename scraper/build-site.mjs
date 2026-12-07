@@ -1,6 +1,6 @@
 // Genera la web estática de RadarFPV en site/ a partir de web/src y data/.
 // Las ofertas y la normativa se escriben ya en el HTML para que Google las lea sin ejecutar nada.
-// Uso: SITE_URL=https://radarfpv.es node scraper/build-site.mjs   (PREVIEW=1 enlaza a index.html)
+// Uso: SITE_URL=https://radarfpv.com node scraper/build-site.mjs   (PREVIEW=1 enlaza a index.html)
 import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { buildLanguages } from "./i18n.mjs";
@@ -8,7 +8,7 @@ import { buildLanguages } from "./i18n.mjs";
 const ROOT = new URL("../", import.meta.url);
 const SRC = new URL("web/src/", ROOT);
 const OUT = new URL(process.env.OUT_DIR ? `${process.env.OUT_DIR.replace(/\/?$/, "/")}` : "site/", ROOT);
-const SITE_URL = (process.env.SITE_URL || "https://radarfpv.es").replace(/\/$/, "");
+const SITE_URL = (process.env.SITE_URL || "https://radarfpv.com").replace(/\/$/, "");
 const PREVIEW = !!process.env.PREVIEW;
 const NOW = new Date();
 
