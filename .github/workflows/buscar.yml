@@ -42,7 +42,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/
           git diff --cached --quiet || git commit -m "Ofertas actualizadas $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git pull --rebase --autostash && git push
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && break; sleep 5; done
       - name: Generar la web
         run: node scraper/build-site.mjs
       - uses: actions/upload-pages-artifact@v3
