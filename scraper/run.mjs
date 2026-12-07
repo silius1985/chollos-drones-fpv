@@ -2,7 +2,7 @@
 // Lee las tiendas de sources.mjs, guarda el histórico de precios y publica data/deals.json.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
-import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX } from "./sources.mjs";
+import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE } from "./sources.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
@@ -204,6 +204,9 @@ async function processSource(src) {
         if (cls.sub === "Otros" || !DRONE_CTX.some((w) => t.includes(w))) continue;
       }
       if (it.price < 3) continue;
+      // Fuera lo desfasado y las liquidaciones de restos viejos
+      if (OBSOLETE.some((w) => ` ${it.title.toLowerCase()} `.includes(w))) continue;
+      if (discount >= 70 && it.price < 10) continue;
       const h = (history[id] ||= { first: now.toISOString(), prices: [] });
       const last = h.prices.at(-1);
       if (!last || last.p !== +it.price.toFixed(2)) h.prices.push({ d: now.toISOString().slice(0, 10), p: +it.price.toFixed(2) });
