@@ -256,7 +256,8 @@
   "Envío desde España": "Enviado de Espanha",
   "Envío desde España (gratis desde 149 €)": "Enviado de Espanha (grátis a partir de 149 €)",
   "Mensaje": "Mensagem",
-  "Entrar ": "Entrar"
+  "Entrar ": "Entrar",
+  "Los puntos se activarán cuando abramos las cuentas de usuario.": "Os pontos vão ser ativados quando abrirmos as contas de utilizador."
  },
  "patterns": [
   [
@@ -643,6 +644,13 @@
   "m:'ENE'": "m:'JAN'",
   "m:'ABR'": "m:'ABR'",
   "u:'Tú'": "u:'Tu'",
-  ">Destacado<": ">Destacado<"
+  ">Destacado<": ">Destacado<",
+  "Muy pronto podrás hacerlo: estamos preparando las cuentas de usuario.": "Muito em breve vais poder fazê-lo: estamos a preparar as contas de utilizador.",
+  "Esta sección abre muy pronto, cuando activemos las cuentas de usuario.": "Esta secção abre muito em breve, quando ativarmos as contas de utilizador.",
+  "Todavía no hay anuncios de segunda mano. ": "Ainda não há anúncios de usados. ",
+  "Todavía no hay pilotos en el directorio. ": "Ainda não há pilotos no diretório. ",
+  "Todavía no hay eventos publicados. ": "Ainda não há eventos publicados. ",
+  "Todavía no hay publicaciones. ": "Ainda não há publicações. ",
+  "Todavía no hay vídeos. ": "Ainda não há vídeos. "
  }
 }

@@ -256,7 +256,8 @@
   "Envío desde España": "Ships from Spain",
   "Envío desde España (gratis desde 149 €)": "Ships from Spain (free over €149)",
   "Mensaje": "Message",
-  "Entrar ": "Sign in"
+  "Entrar ": "Sign in",
+  "Los puntos se activarán cuando abramos las cuentas de usuario.": "Points will start once we open user accounts."
  },
  "patterns": [
   [
@@ -643,6 +644,13 @@
   "m:'ENE'": "m:'JAN'",
   "m:'ABR'": "m:'APR'",
   "u:'Tú'": "u:'You'",
-  ">Destacado<": ">Featured<"
+  ">Destacado<": ">Featured<",
+  "Muy pronto podrás hacerlo: estamos preparando las cuentas de usuario.": "Coming very soon: we're getting user accounts ready.",
+  "Esta sección abre muy pronto, cuando activemos las cuentas de usuario.": "This section opens very soon, once we switch on user accounts.",
+  "Todavía no hay anuncios de segunda mano. ": "No second-hand listings yet. ",
+  "Todavía no hay pilotos en el directorio. ": "No pilots in the directory yet. ",
+  "Todavía no hay eventos publicados. ": "No events published yet. ",
+  "Todavía no hay publicaciones. ": "No posts yet. ",
+  "Todavía no hay vídeos. ": "No videos yet. "
  }
 }
