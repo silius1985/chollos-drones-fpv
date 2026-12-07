@@ -204,3 +204,6 @@ body>*:not(#trails):not(.modal):not(.toast){position:relative;z-index:1}
 .hero{background:radial-gradient(1200px 400px at 85% 0,#ff4d0022,transparent 60%),linear-gradient(180deg,#08090bcc,#0b0d1099)!important}
 section.band:nth-of-type(even){background:linear-gradient(180deg,#0f121799,#0b0d1066)!important}
 body{background-attachment:fixed}
+.nav{height:76px}.logo{font-size:28px!important;gap:10px!important}.logo b{font-size:28px}@media(max-width:600px){.nav{height:auto}.logo{font-size:23px!important}.logo .lg{width:56px;height:35px}}
+#trails{opacity:.9}
+#trails{opacity:1}
