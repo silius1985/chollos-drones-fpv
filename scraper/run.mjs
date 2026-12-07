@@ -224,7 +224,7 @@ async function processSource(src) {
         const t = ` ${it.title} ${it.cats} `.toLowerCase();
         if (cls.sub === "Otros" || !DRONE_CTX.some((w) => t.includes(w))) continue;
       }
-      if (it.price < 3) continue;
+      if (it.price < 3 || it.price > 6000) continue;
       // Fuera lo desfasado y las liquidaciones de restos viejos
       if (OBSOLETE.some((w) => ` ${it.title.toLowerCase()} `.includes(w))) continue;
       if (discount >= 70 && it.price < 10) continue;

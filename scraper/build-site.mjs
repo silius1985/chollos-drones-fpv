@@ -117,6 +117,7 @@ ${body}
 ${footer(L)}
 <script src="${r}assets/common.js?v=${cssV}"></script>
 ${scriptTags}
+<script src="${r}assets/fx.js?v=${cssV}"></script>
 </body>
 </html>
 `;
@@ -158,7 +159,9 @@ const pages = [];
     .replace('<b id="stTop">…</b>', `<b id="stTop">${maxDisc ? "-" + maxDisc + "%" : "—"}</b>`).replace('<b id="stUpd">…</b>', `<b id="stUpd">${agoTxt}</b>`);
   const cintro = P.cintro.replace(/href="#mapa"/g, `href="${L("spots")}"`).replace(/href="#pilotos"/g, `href="${L("pilotos")}"`).replace(/href="#mercado"/g, `href="${L("segunda-mano")}"`)
     .replace(/href="#eventos"/g, `href="${L("eventos")}"`).replace(/href="#comunidad"/g, `href="${L("comunidad")}"`).replace(/href="#videos"/g, `href="${L("videos")}"`).replace(/href="#normativa"/g, `href="${L("normativa")}"`);
-  const body = hero + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + cintro;
+  const tk = ALL.filter((d) => d.price >= 15).sort((a, b) => score(b) - score(a)).slice(0, 20).map((d) => `<a href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><b>-${d.discount}%</b>${esc(d.title.slice(0, 48))}<i>${eur(d.price)}</i></a>`).join("");
+  const ticker = tk ? `<div class="ticker" aria-label="Últimos chollos"><div class="tk">${tk}${tk}</div></div>` : "";
+  const body = ticker + hero + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + cintro;
   pages.push({ path, title: "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas", desc: `Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 120 tiendas de España y Europa. Precio final con IVA y sin aduanas. ${ALL.length} ofertas activas ahora.`, body, scripts: ["ofertas"],
     ld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "RadarFPV", url: `${SITE_URL}/`, inLanguage: "es-ES", description: "Buscador de ofertas de drones y material FPV en tiendas europeas." }, { "@context": "https://schema.org", "@type": "Organization", name: "RadarFPV", url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/og.png` }, itemListLd(top.length ? [...ALL].sort(byDiscount) : [], "Mejores ofertas de drones y FPV")] });
 }
