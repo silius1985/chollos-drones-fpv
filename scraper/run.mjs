@@ -185,7 +185,7 @@ function classify(item) {
   if (has(t, EXCLUDE)) return null;
   if (has(t, TOY)) return { section: "juguete", sub: "Juguete" };
   if (has(t, STABILIZED) && !has(t, DJI_FPV)) {
-    if (has(t, ACCESSORY)) return null;
+    if (has(t, ACCESSORY) || !has(t, COMMERCIAL_BRANDS)) return null; // solo marcas buenas en "Drones con cámara"
     return { section: "comercial", sub: "Drones con cámara" };
   }
   const isDJI = t.includes("dji");
