@@ -19,7 +19,7 @@ concurrency:
 
 env:
   # Dirección pública de la web (cámbiala en Settings > Variables cuando tengas dominio propio)
-  SITE_URL: ${{ vars.SITE_URL || 'https://silius1985.github.io/chollos-drones-fpv' }}
+  SITE_URL: ${{ vars.SITE_URL || 'https://radarfpv.com' }}
 
 jobs:
   buscar:
