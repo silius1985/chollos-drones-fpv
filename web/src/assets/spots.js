@@ -84,6 +84,6 @@ if(window.L){
   layer=L.layerGroup().addTo(map);
   map.on('click',e=>{if(!adding)return;adding=false;$('#map').classList.remove('adding');$('#addSpot').textContent='+ Añadir spot';openM('spot',{lat:e.latlng.lat,lon:e.latlng.lng})});
 }
-HOOKS.spot=ctx=>{spots.push({n:$('#nn').value,p:$('#np').value,c:$('#nc').value,t:$('#nt').value,e:$('#ne').value,d:$('#nd').value||'Sin notas todavía.',lat:ctx.lat,lon:ctx.lon});sel=spots.length-1;cf='Todos';[...$('#countryF').children].forEach(x=>x.classList.toggle('on',x.dataset.c==='Todos'));draw();toast('Spot añadido: ganarás 50 puntos cuando otros pilotos lo confirmen')};
+HOOKS.spot=()=>toast(SOON);
 draw();
 }

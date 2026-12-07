@@ -217,3 +217,4 @@ body>*:not(#trails):not(.bglogo):not(.modal):not(.toast){position:relative;z-ind
 .langsel summary::after{content:"▾";margin-left:6px;color:#ff4d00}.langsel[open] summary{border-color:#ff4d00}
 .langsel div{position:absolute;right:0;top:calc(100% + 6px);background:#0f1217;border:1px solid #ff4d00;border-radius:10px;padding:6px;display:grid;grid-template-columns:repeat(2,minmax(120px,1fr));gap:2px;z-index:50;max-height:70vh;overflow:auto;box-shadow:0 12px 30px #000a}
 .langsel a{color:#cfd4dc;text-decoration:none;padding:8px 10px;border-radius:6px;font-size:14px}.langsel a:hover,.langsel a[aria-current]{background:#ff4d00;color:#fff}
+.empty{grid-column:1/-1;padding:28px 20px;border:1px dashed rgba(255,255,255,.18);border-radius:14px;text-align:center;color:#a9b0bb;margin:0}
