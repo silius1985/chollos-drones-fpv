@@ -72,7 +72,7 @@ export const SOURCES = [
   { id: "studiosport_fr", name: "studiosport.fr", country: "FR", type: "auto", base: "https://www.studiosport.fr", shipping: "Envío desde Francia, sin aduanas" },
   { id: "flyingfolk_com", name: "flyingfolk.com", country: "DE", type: "auto", base: "https://www.flyingfolk.com", shipping: "Envío desde Alemania, sin aduanas" },
   { id: "copterfarm_de", name: "copterfarm.de", country: "DE", type: "auto", base: "https://www.copterfarm.de", shipping: "Envío desde Alemania, sin aduanas" },
-  { id: "ampow_com", name: "ampow.com", country: "DE", type: "auto", base: "https://www.ampow.com", shipping: "Envío desde Alemania, sin aduanas" },
+  { id: "ampow_com", fpv: true, name: "AMPOW (Ovonic)", country: "DE", type: "auto", base: "https://www.ampow.com", shipping: "Envío desde Alemania, sin aduanas" },
   { id: "antennenfreund_de", name: "antennenfreund.de", country: "DE", type: "auto", base: "https://www.antennenfreund.de", shipping: "Envío desde Alemania, sin aduanas" },
   { id: "droneful_de", name: "droneful.de", country: "DE", type: "auto", base: "https://www.droneful.de", shipping: "Envío desde Alemania, sin aduanas" },
   { id: "druckbaer_racing_frames_de", fpv: true, name: "druckbaer-racing-frames.de", country: "DE", type: "auto", base: "https://www.druckbaer-racing-frames.de", shipping: "Envío desde Alemania, sin aduanas" },
