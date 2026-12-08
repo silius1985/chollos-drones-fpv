@@ -5,17 +5,25 @@
 const SUPABASE_URL = "https://tazczpgmyztfzwdforah.supabase.co";
 const SUPABASE_KEY = "sb_publishable_vXxmtYhi7p4aLRZN-vl_QA_fv_A98TR"; // clave pública
 const ORIGINS = ["https://radarfpv.com", "https://www.radarfpv.com"];
-const MAX = 95 * 1024 * 1024; // límite del cuerpo de petición en el plan gratuito de Workers: 100 MB
+const MAX = 95 * 1024 * 1024; // subida en un solo envío (límite de Workers gratis: 100 MB)
+const MAX_TOTAL = 520 * 1024 * 1024; // subida por partes: 30 s de DJI O4 Pro en 4K caben de sobra
+const PART = 50 * 1024 * 1024;
 const PER_DAY = 5;
 const TYPES = { "video/mp4": "mp4", "video/quicktime": "mov", "video/webm": "webm" };
 
 const cors = (o) => ({
   "Access-Control-Allow-Origin": o,
-  "Access-Control-Allow-Methods": "GET,HEAD,POST,OPTIONS",
+  "Access-Control-Allow-Methods": "GET,HEAD,POST,PUT,OPTIONS",
   "Access-Control-Allow-Headers": "Authorization,Content-Type,Range",
   "Access-Control-Expose-Headers": "Content-Length,Content-Range,Accept-Ranges,ETag",
   "Vary": "Origin",
 });
+async function who(req) {
+  const tok = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
+  if (!tok) return null;
+  const u = await fetch(`${SUPABASE_URL}/auth/v1/user`, { headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${tok}` } });
+  return u.ok ? u.json() : null;
+}
 const json = (o, status, ao) => new Response(JSON.stringify(o), { status, headers: { ...cors(ao), "Content-Type": "application/json; charset=utf-8" } });
 
 export default {
@@ -25,7 +33,46 @@ export default {
     const ao = ORIGINS.includes(origin) ? origin : ORIGINS[0];
     if (req.method === "OPTIONS") return new Response(null, { headers: cors(url.pathname.startsWith("/v/") ? "*" : ao) });
 
-    // ---- Subida ----
+    // ---- Subida por partes (vídeos de hasta ~500 MB) ----
+    if (url.pathname.startsWith("/mpu/")) {
+      if (!ORIGINS.includes(origin)) return json({ error: "Origen no permitido" }, 403, ao);
+      const user = await who(req);
+      if (!user) return json({ error: "Tu sesión ha caducado. Vuelve a entrar." }, 401, ao);
+      const step = url.pathname.slice(5);
+      if (step === "create" && req.method === "POST") {
+        const { type, size } = await req.json().catch(() => ({}));
+        const ext = TYPES[String(type || "").toLowerCase()];
+        if (!ext) return json({ error: "Formato no válido: sube un vídeo MP4, MOV o WebM" }, 415, ao);
+        if (!(size > 0) || size > MAX_TOTAL) return json({ error: "El vídeo puede pesar como máximo 500 MB" }, 413, ao);
+        const day = new Date().toISOString().slice(0, 10);
+        const prev = await env.VIDEOS.list({ prefix: `u/${user.id}/${day}` });
+        if (prev.objects.length >= PER_DAY) return json({ error: `Máximo ${PER_DAY} subidas al día` }, 429, ao);
+        const key = `u/${user.id}/${day}-${crypto.randomUUID().slice(0, 12)}.${ext}`;
+        const up = await env.VIDEOS.createMultipartUpload(key, { httpMetadata: { contentType: type }, customMetadata: { user: user.id } });
+        return json({ key, uploadId: up.uploadId, partSize: PART }, 200, ao);
+      }
+      const key = url.searchParams.get("key") || "", uploadId = url.searchParams.get("uploadId") || "";
+      if (!key.startsWith(`u/${user.id}/`) || !uploadId) return json({ error: "Subida no válida" }, 400, ao);
+      const up = env.VIDEOS.resumeMultipartUpload(key, uploadId);
+      if (step === "part" && req.method === "PUT") {
+        const n = Number(url.searchParams.get("part"));
+        const len = Number(req.headers.get("Content-Length") || 0);
+        if (!(n >= 1 && n <= 12) || !len || len > PART) return json({ error: "Trozo de vídeo no válido" }, 400, ao);
+        const part = await up.uploadPart(n, req.body);
+        return json({ partNumber: part.partNumber, etag: part.etag }, 200, ao);
+      }
+      if (step === "complete" && req.method === "POST") {
+        const { parts } = await req.json().catch(() => ({}));
+        if (!Array.isArray(parts) || !parts.length) return json({ error: "Subida incompleta" }, 400, ao);
+        const obj = await up.complete(parts);
+        if (obj.size > MAX_TOTAL) { await env.VIDEOS.delete(key); return json({ error: "El vídeo puede pesar como máximo 500 MB" }, 413, ao); }
+        return json({ key, url: `${url.origin}/v/${key}` }, 200, ao);
+      }
+      if (step === "abort" && req.method === "POST") { try { await up.abort(); } catch {} return json({ ok: true }, 200, ao); }
+      return json({ error: "No encontrado" }, 404, ao);
+    }
+
+    // ---- Subida en un solo envío ----
     if (url.pathname === "/upload" && req.method === "POST") {
       if (!ORIGINS.includes(origin)) return json({ error: "Origen no permitido" }, 403, ao);
       const tok = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");

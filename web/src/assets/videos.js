@@ -29,23 +29,36 @@ $('#vidGrid').addEventListener('click',async e=>{
       draw();return}
     const rb=e.target.closest('[data-rep]');if(rb){await RF.report('videos',+rb.dataset.rep);return}
     const p=e.target.closest('[data-play]');if(!p)return;const v=vids.find(x=>x.id==p.dataset.play),em=v&&embed(v.url);
-    if(em)p.outerHTML=em.video?`<video class="vframe" src="${esc(em.video)}" controls autoplay playsinline preload="metadata" style="background:#000"></video>`:`<iframe class="vframe" src="${esc(em.src)}" title="${esc(v.title)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;document.body.classList.add('vplaying');
+    if(em)p.outerHTML=em.video?`<video class="vframe" src="${esc(em.video)}" controls autoplay playsinline preload="metadata" style="background:#000;aspect-ratio:9/16;max-height:80vh;width:auto;margin:0 auto"></video>`:`<iframe class="vframe" src="${esc(em.src)}" title="${esc(v.title)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;document.body.classList.add('vplaying');
   }catch(err){toast(RF.msg(err))}
 });
-M.video=()=>`<h3 style="font-size:26px">Subir vídeo FPV</h3><p class="sample">+50 mAh por cada vídeo publicado.</p><div class="row" id="vmode" style="gap:8px;margin:6px 0 10px"><button type="button" class="chip on" data-vm="link">Enlace de YouTube o Vimeo</button><button type="button" class="chip" data-vm="file">Subir archivo</button></div><div id="vmLink">${F('Enlace del vídeo','<input id="vu" type="url" placeholder="https://youtu.be/…">')}<p class="sample" style="margin-top:-6px">Se publica al momento si pasa el filtro.</p></div><div id="vmFile" hidden>${F('Archivo de vídeo','<input id="vfile" type="file" accept="video/mp4,video/quicktime,video/webm">')}<p class="sample" style="margin-top:-6px">MP4, MOV o WebM de hasta 95 MB. Lo revisamos antes de publicarlo y te avisamos.</p></div>${F('Título','<input id="vt" required minlength="3" maxlength="120">')}${F('Tipo',`<select id="vk">${TYPES.map(t=>`<option>${t}</option>`).join('')}</select>`)}${F('Spot o lugar (opcional)','<input id="vs" maxlength="80">')}<label style="flex-direction:row;align-items:flex-start;gap:8px;font-size:13px"><input type="checkbox" required style="width:auto;min-height:0;margin-top:3px"> El vídeo es mío y lo he volado cumpliendo la normativa.</label><p class="sample" id="vprog" hidden></p><button class="btn p">Publicar vídeo</button>`;
+M.video=()=>`<h3 style="font-size:26px">Subir vídeo FPV</h3><p class="sample">+50 mAh por cada vídeo publicado.</p><div class="row" id="vmode" style="gap:8px;margin:6px 0 10px"><button type="button" class="chip on" data-vm="link">Enlace de YouTube o Vimeo</button><button type="button" class="chip" data-vm="file">Subir archivo</button></div><div id="vmLink">${F('Enlace del vídeo','<input id="vu" type="url" placeholder="https://youtu.be/…">')}<p class="sample" style="margin-top:-6px">Se publica al momento si pasa el filtro.</p></div><div id="vmFile" hidden>${F('Archivo de vídeo','<input id="vfile" type="file" accept="video/mp4,video/quicktime,video/webm,.mp4,.mov,.m4v,.webm">')}<p class="sample" style="margin-top:-6px">Vídeo <b>vertical</b> de hasta <b>30 segundos</b> (MP4, MOV o WebM, máx. 500 MB: caben 30 s de una O4 Pro en 4K). Lo revisamos antes de publicarlo y te avisamos.</p></div>${F('Título','<input id="vt" required minlength="3" maxlength="120">')}${F('Tipo',`<select id="vk">${TYPES.map(t=>`<option>${t}</option>`).join('')}</select>`)}${F('Spot o lugar (opcional)','<input id="vs" maxlength="80">')}<label style="flex-direction:row;align-items:flex-start;gap:8px;font-size:13px"><input type="checkbox" required style="width:auto;min-height:0;margin-top:3px"> El vídeo es mío y lo he volado cumpliendo la normativa.</label><p class="sample" id="vprog" hidden></p><button class="btn p">Publicar vídeo</button>`;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-vm]');if(!b)return;const f=b.dataset.vm==='file';[...b.parentNode.children].forEach(c=>c.classList.toggle('on',c===b));$('#vmLink').hidden=f;$('#vmFile').hidden=!f});
-const MAXV=95*1024*1024;
-function sendFile(file,token,onp){return new Promise((ok,ko)=>{const x=new XMLHttpRequest();x.open('POST',VW+'/upload');x.setRequestHeader('Authorization','Bearer '+token);x.setRequestHeader('Content-Type',file.type);
-  x.upload.onprogress=e=>{if(e.lengthComputable)onp(Math.round(e.loaded/e.total*100))};
-  x.onload=()=>{let j={};try{j=JSON.parse(x.responseText)}catch{}if(x.status===200&&j.key)ok(j);else ko(new Error(j.error||'No se ha podido subir el vídeo'))};
-  x.onerror=()=>ko(new Error('Se ha cortado la conexión. Vuelve a intentarlo.'));x.send(file)})}
+const MAXV=500*1024*1024,MAXS=31;
+const vtype=f=>f.type||({mp4:'video/mp4',m4v:'video/mp4',mov:'video/quicktime',webm:'video/webm'}[(f.name.split('.').pop()||'').toLowerCase()]||'');
+function vmeta(file){return new Promise(ok=>{const v=document.createElement('video');v.preload='metadata';v.muted=true;const u=URL.createObjectURL(file);const done=r=>{URL.revokeObjectURL(u);ok(r)};
+  v.onloadedmetadata=()=>done({d:v.duration,w:v.videoWidth,h:v.videoHeight});v.onerror=()=>done(null);setTimeout(()=>done(null),8000);v.src=u})}
+function xput(url,body,token,onp){return new Promise((ok,ko)=>{const x=new XMLHttpRequest();x.open('PUT',url);x.setRequestHeader('Authorization','Bearer '+token);
+  x.upload.onprogress=e=>{if(e.lengthComputable)onp(e.loaded)};x.onload=()=>{let j={};try{j=JSON.parse(x.responseText)}catch{}x.status===200?ok(j):ko(new Error(j.error||'No se ha podido subir el vídeo'))};
+  x.onerror=()=>ko(new Error('Se ha cortado la conexión. Vuelve a intentarlo.'));x.send(body)})}
+async function api(path,token,body){const r=await fetch(VW+path,{method:'POST',headers:{'Authorization':'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify(body||{})});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'No se ha podido subir el vídeo');return j}
+async function sendFile(file,type,token,onp){
+  const c=await api('/mpu/create',token,{type,size:file.size});const q=`key=${encodeURIComponent(c.key)}&uploadId=${encodeURIComponent(c.uploadId)}`;
+  const parts=[];let sent=0;
+  try{for(let n=1,off=0;off<file.size;n++,off+=c.partSize){const chunk=file.slice(off,Math.min(off+c.partSize,file.size));
+      const p=await xput(`${VW}/mpu/part?${q}&part=${n}`,chunk,token,l=>onp(Math.round((sent+l)/file.size*100)));sent+=chunk.size;parts.push({partNumber:p.partNumber,etag:p.etag})}
+    return await api(`/mpu/complete?${q}`,token,{parts})}
+  catch(e){api(`/mpu/abort?${q}`,token).catch(()=>{});throw e}}
 HOOKS.video=async()=>{RF.need();const isFile=!$('#vmFile').hidden;const base={title:$('#vt').value.trim(),kind:$('#vk').value,spot:$('#vs').value.trim()||null};
   if(isFile){const file=$('#vfile').files[0];if(!file)throw new Error('Elige el archivo de vídeo');
-    if(!['video/mp4','video/quicktime','video/webm'].includes(file.type))throw new Error('Formato no válido: sube un MP4, MOV o WebM');
-    if(file.size>MAXV)throw new Error('El vídeo pesa más de 95 MB. Recórtalo o súbelo a YouTube y pega el enlace.');
+    const type=vtype(file);if(!['video/mp4','video/quicktime','video/webm'].includes(type))throw new Error('Formato no válido: sube un MP4, MOV o WebM');
+    if(file.size>MAXV)throw new Error('El vídeo pesa más de 500 MB. Recórtalo a 30 segundos o bájale la calidad.');
+    const md=await vmeta(file);
+    if(md&&md.d>MAXS)throw new Error(`El vídeo dura ${Math.round(md.d)} s: el máximo son 30 segundos. Recórtalo y vuelve a subirlo.`);
+    if(md&&md.w&&md.h&&md.w>=md.h)throw new Error('El vídeo tiene que ser vertical (9:16), como un Reel o un Short.');
     const {data:{session}}=await RF.sb.auth.getSession();if(!session)throw new Error('Tu sesión ha caducado. Vuelve a entrar.');
     const pr=$('#vprog');pr.hidden=false;pr.textContent='Subiendo… 0%';
-    const up=await sendFile(file,session.access_token,n=>{pr.textContent=`Subiendo… ${n}%`});pr.textContent='Guardando…';
+    const up=await sendFile(file,type,session.access_token,n=>{pr.textContent=`Subiendo… ${n}%`});pr.textContent='Guardando…';
     const {error}=await RF.sb.from('videos').insert({...base,url:up.url,file_key:up.key,source:'upload'});if(error)throw error;
     toast('Vídeo subido. Lo revisaremos y te avisaremos cuando esté publicado (+50 mAh).');return}
   const url=$('#vu').value.trim();if(!embed(url)||embed(url).video)throw new Error('Pega un enlace de YouTube o Vimeo');
