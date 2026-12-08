@@ -54,7 +54,7 @@ P.adBanner = await read("ad-banner.html");
 P.shirt = await read("shirt-banner.html");
 for (const f of ["hero", "ofertas", "cintro", "buscar", "videos", "spots", "pilotos", "mercado", "eventos", "comunidad", "normativa", "recompensas", "anunciate", "admin"]) P[f] = await read(`pages/${f}.html`);
 
-const NAV = [["", "Ofertas", "ofertas"], ["buscar", "Comparador"], ["spots", "Spots"], ["videos", "Vídeos"], ["pilotos", "Pilotos"], ["segunda-mano", "Segunda mano"], ["eventos", "Eventos"], ["comunidad", "Comunidad"], ["normativa", "Normativa"], ["recompensas", "Recompensas"], ["anunciate", "Anúnciate"]];
+const NAV = [["", "Ofertas", "ofertas"], ["buscar", "Comparador"], ["spots", "Spots"], ["videos", "Vídeos"], ["pilotos", "Pilotos"], ["segunda-mano", "Segunda mano"], ["eventos", "Eventos"], ["comunidad", "Comunidad"], ["noticias", "Noticias"], ["normativa", "Normativa"], ["recompensas", "Recompensas"], ["anunciate", "Anúnciate"]];
 
 function nav(path, L) {
   const cur = path.startsWith("ofertas") || path === "" ? "" : path.split("/")[0];
@@ -204,6 +204,41 @@ const COMMUNITY = [
   ["anunciate", "Anúnciate", P.anunciate, [], "Publicidad para tiendas y marcas de drones · RadarFPV", "Anuncia tu tienda o marca de drones delante de pilotos que buscan comprar: banners en ofertas, tienda destacada y patrocinio de eventos."],
 ];
 for (const [path, label, raw, scripts, title, desc] of COMMUNITY) pages.push({ path, title, desc, body: section(path, raw, label), scripts, ld: [breadcrumbLd([[null, label]])], head: scripts.some((s) => s.includes("leaflet")) ? '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">\n' : "" });
+
+// ---------- Noticias: titulares automáticos (data/noticias.json) + noticias propias (Supabase) ----------
+const NEWS_AUTO = (await readData("noticias.json", { items: [] })).items || [];
+let NEWS_OWN = [];
+try {
+  NEWS_OWN = await fetch("https://tazczpgmyztfzwdforah.supabase.co/rest/v1/news?select=slug,title,summary,body,image_url,tag,published_at,updated_at&order=published_at.desc&limit=300", { headers: { apikey: "sb_publishable_vXxmtYhi7p4aLRZN-vl_QA_fv_A98TR" }, signal: AbortSignal.timeout(15000) }).then((r) => (r.ok ? r.json() : []));
+} catch { NEWS_OWN = []; }
+const mdHtml = (t) => esc(t).split(/\n{2,}/).map((p) => `<p>${p.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(https:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\n/g, "<br>")}</p>`).join("");
+const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Madrid" });
+{
+  const path = "noticias", L = linker(path);
+  const own = NEWS_OWN.map((n) => `<a class="ncard own" data-tag="RadarFPV ${esc(n.tag)}" data-slug="${esc(n.slug)}" href="${L(`noticias/${n.slug}`)}">${n.image_url ? `<img src="${esc(n.image_url)}" alt="" loading="lazy">` : ""}<div><span class="tag">RadarFPV · ${esc(n.tag)}</span><h3>${esc(n.title)}</h3>${n.summary ? `<p class="sample">${esc(n.summary)}</p>` : ""}<small>${esc(fdate(n.published_at))}</small></div></a>`).join("");
+  const auto = NEWS_AUTO.map((n) => `<a class="ncard" data-tag="${esc(n.tag)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<div><span class="tag">${esc(n.tag)}</span><h3>${esc(n.title)}</h3><small>${esc(n.source)}${n.lang === "en" ? " (EN)" : ""} · ${esc(fdate(n.date))}</small></div></a>`).join("");
+  const body = `<section class="band"><div class="wrap">
+  ${crumbs([[null, "Noticias"]], L)}
+  <h1 class="ph1">Noticias de drones y FPV</h1>
+  <p class="lead">Lo último del mundo de los drones: lanzamientos, FPV, DJI y normativa. Los titulares se actualizan solos varias veces al día desde webs especializadas, y aquí también publicamos las noticias de RadarFPV.</p>
+  <div class="row" id="nf" style="flex-wrap:wrap;gap:8px;margin:12px 0 18px">${["Todas", "RadarFPV", "FPV", "Normativa", "Lanzamientos", "DJI"].map((t, i) => `<button class="chip${i ? "" : " on"}" data-nt="${t}">${t}</button>`).join("")}</div>
+  <div id="nreader"></div>
+  <div class="ngrid" id="ngrid">${own}${auto || '<p class="empty">Cargando noticias…</p>'}</div>
+  <p class="sample" style="margin-top:18px">Los titulares enlazan a la web de cada fuente, que es donde se lee la noticia completa.</p>
+</div></section>`;
+  pages.push({ path, title: "Noticias de drones y FPV: lanzamientos, DJI y normativa · RadarFPV", desc: "Últimas noticias de drones y FPV: lanzamientos, novedades de DJI, BetaFPV y otras marcas, y cambios de normativa. Se actualiza varias veces al día.", body, scripts: ["noticias"], ld: [breadcrumbLd([[null, "Noticias"]])] });
+  for (const n of NEWS_OWN) {
+    const p = `noticias/${n.slug}`, L2 = linker(p);
+    const b = `<section class="band"><div class="wrap narrow">
+  ${crumbs([["noticias", "Noticias"], [null, n.title]], L2)}
+  <article class="nart"><span class="tag">${esc(n.tag)}</span><h1 class="ph1">${esc(n.title)}</h1><p class="sample">RadarFPV · ${esc(fdate(n.published_at))}</p>${n.image_url ? `<img src="${esc(n.image_url)}" alt="${esc(n.title)}" class="nimg">` : ""}${n.summary ? `<p class="lead">${esc(n.summary)}</p>` : ""}${mdHtml(n.body)}</article>
+  <p style="margin-top:24px"><a class="btn" href="${L2("noticias")}">← Todas las noticias</a></p>
+</div></section>`;
+    pages.push({ path: p, title: `${n.title} · RadarFPV`, desc: (n.summary || n.body).replace(/\s+/g, " ").slice(0, 155), body: b, scripts: [],
+      ld: [breadcrumbLd([["noticias", "Noticias"], [null, n.title]]), { "@context": "https://schema.org", "@type": "NewsArticle", headline: n.title, datePublished: n.published_at, dateModified: n.updated_at || n.published_at, ...(n.image_url ? { image: [n.image_url] } : {}), author: { "@type": "Organization", name: "RadarFPV", url: `${SITE_URL}/` }, publisher: { "@type": "Organization", name: "RadarFPV" } }] });
+  }
+  console.log(`Noticias: ${NEWS_AUTO.length} titulares, ${NEWS_OWN.length} propias`);
+}
 // Comparador de precios
 {
   const path = "buscar";

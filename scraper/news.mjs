@@ -1,0 +1,62 @@
+// Noticias de drones: lee los titulares de webs especializadas (RSS) y los guarda en data/noticias.json.
+// Solo se guarda titular, fuente, fecha, enlace e imagen: el texto es de sus autores y se lee en su web.
+import { writeFile, readFile } from "node:fs/promises";
+
+const FEEDS = [
+  { name: "Oscar Liang", url: "https://oscarliang.com/feed/", fpv: true, lang: "en" },
+  { name: "DroneDJ", url: "https://dronedj.com/feed/", lang: "en" },
+  { name: "DroneXL", url: "https://dronexl.co/feed/", lang: "en" },
+  { name: "DroneLife", url: "https://dronelife.com/feed/", lang: "en" },
+  { name: "sUAS News", url: "https://www.suasnews.com/feed/", lang: "en" },
+  { name: "Drone Rush", url: "https://dronerush.com/feed/", lang: "en" },
+  { name: "Xataka", url: "https://www.xataka.com/tag/drones/rss2.xml", lang: "es" },
+  { name: "Hipertextual", url: "https://hipertextual.com/tag/drones/feed", lang: "es" },
+  { name: "Todrone", url: "https://www.todrone.com/feed/", lang: "es" },
+  { name: "Drones.es", url: "https://www.drones.es/feed/", lang: "es" },
+];
+const DRONE = /\b(drone|drones|dron|droni|drohne|fpv|uav|uas|dji|betafpv|quad|quadcopter|whoop|goggles|avata|mavic|aesa|easa|remote id|elrs|expresslrs|walksnail|hdzero|radiomaster|tbs)\b/i;
+const TAGS = [
+  ["Normativa", /\b(faa|easa|aesa|regulat|rule|rules|law|ley|normativa|ban|prohib|remote id|licen|permit|registro|certific|airspace|espacio a[eé]reo|zona|u-space)\b/i],
+  ["FPV", /\b(fpv|whoop|betafpv|elrs|expresslrs|walksnail|hdzero|radiomaster|tbs|betaflight|freestyle|goggles|gafas|cinewhoop|iflight|geprc|speedybee|flywoo)\b/i],
+  ["DJI", /\bdji\b/i],
+  ["Lanzamientos", /\b(launch|launches|announc|unveil|release|new|nuevo|nueva|lanza|presenta|review|análisis|hands-on)\b/i],
+];
+const dec = (s) => String(s || "").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/<[^>]+>/g, "").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
+  .replace(/&(amp|lt|gt|quot|apos|nbsp|rsquo|lsquo|ldquo|rdquo|hellip|ndash|mdash);/g, (_, e) => ({ amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rsquo: "’", lsquo: "‘", ldquo: "“", rdquo: "”", hellip: "…", ndash: "–", mdash: "—" }[e])).replace(/\s+/g, " ").trim();
+const tag = (s, re) => { const m = s.match(re); return m ? m[1] : ""; };
+
+async function readFeed(f) {
+  const r = await fetch(f.url, { headers: { "User-Agent": "RadarFPVBot/1.0 (+https://radarfpv.com)", Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml" }, signal: AbortSignal.timeout(20000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  const xml = await r.text();
+  const blocks = [...xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/g)].map((m) => m[0]).slice(0, 30);
+  const out = [];
+  for (const b of blocks) {
+    const title = dec(tag(b, /<title[^>]*>([\s\S]*?)<\/title>/));
+    let link = dec(tag(b, /<link>([\s\S]*?)<\/link>/)) || tag(b, /<link[^>]*rel="alternate"[^>]*href="([^"]+)"/) || tag(b, /<link[^>]*href="([^"]+)"/);
+    const date = dec(tag(b, /<(?:pubDate|published|updated|dc:date)>([\s\S]*?)<\/(?:pubDate|published|updated|dc:date)>/));
+    const img = tag(b, /<media:content[^>]*url="([^"]+)"/) || tag(b, /<media:thumbnail[^>]*url="([^"]+)"/) || tag(b, /<enclosure[^>]*url="([^"]+\.(?:jpe?g|png|webp)[^"]*)"/i) || tag(b, /<img[^>]*src="(https:[^"]+)"/);
+    const cats = [...b.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/g)].map((m) => dec(m[1])).join(" ");
+    if (!title || !/^https:\/\//.test(link)) continue;
+    const t = `${title} ${cats}`;
+    if (!f.fpv && !DRONE.test(t)) continue;
+    const d = new Date(date);
+    if (isNaN(d) || Date.now() - d > 21 * 864e5) continue;
+    out.push({ title: title.slice(0, 200), url: link, source: f.name, lang: f.lang, date: d.toISOString(), image: /^https:\/\//.test(img) ? img : "", tag: (TAGS.find(([, re]) => re.test(t)) || ["Drones"])[0] });
+  }
+  return out;
+}
+
+let prev = [];
+try { prev = JSON.parse(await readFile(new URL("../data/noticias.json", import.meta.url), "utf8")).items || []; } catch {}
+const all = [], log = [];
+await Promise.all(FEEDS.map(async (f) => { try { const r = await readFeed(f); all.push(...r); log.push(`OK  ${f.name}: ${r.length}`); } catch (e) { log.push(`ERR ${f.name}: ${e.message}`); } }));
+// mezcla con lo anterior (por si una fuente falla un día) y quita duplicados
+const seen = new Set(), items = [];
+for (const n of [...all, ...prev].sort((a, b) => b.date.localeCompare(a.date))) {
+  const k = n.url.replace(/[?#].*$/, ""); const kt = n.title.toLowerCase().replace(/\W+/g, " ").trim();
+  if (seen.has(k) || seen.has(kt) || Date.now() - new Date(n.date) > 30 * 864e5) continue;
+  seen.add(k); seen.add(kt); items.push(n);
+}
+await writeFile(new URL("../data/noticias.json", import.meta.url), JSON.stringify({ updated: new Date().toISOString(), items: items.slice(0, 150) }, null, 1));
+console.log(log.sort().join("\n"), `\nNoticias guardadas: ${Math.min(items.length, 150)}`);
