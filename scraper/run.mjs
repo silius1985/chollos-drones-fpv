@@ -88,7 +88,7 @@ async function shopify(src) {
     } catch {}
   }
   for (let page = 1; page <= 20; page++) {
-    const { products } = await get(`${src.base}/products.json?limit=250&page=${page}`, true);
+    const { products } = await get(`${src.base}${src.collection ? `/collections/${src.collection}` : ""}/products.json?limit=250&page=${page}`, true);
     if (!products?.length) break;
     for (const p of products) {
       const avail = (p.variants || []).filter((x) => x.available && +x.price > 0).sort((a, b) => +a.price - +b.price)[0];
