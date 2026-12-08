@@ -225,3 +225,4 @@ body>*:not(#trails):not(.bglogo):not(.modal):not(.toast){position:relative;z-ind
 .admrow{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}.admrow a{color:#ff9a5c}
 .card.sold{opacity:.6}
 @media(max-width:700px){.admrow{grid-template-columns:1fr}}
+.newpin span{display:block;width:26px;height:26px;border-radius:50% 50% 50% 0;background:#ff4d00;border:3px solid #fff;transform:rotate(-45deg);box-shadow:0 0 0 6px rgba(255,77,0,.35);animation:pinpulse 1.2s infinite}@keyframes pinpulse{50%{box-shadow:0 0 0 12px rgba(255,77,0,.1)}}
