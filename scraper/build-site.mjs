@@ -222,7 +222,8 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
   const MIL = /\b(military|army|russia|russian|ukrain\w*|war|bomber|weapon|kamikaze|munition|pentagon|battlefield)\b/i; // noticias bélicas fuera: es una web de hobby
   const pool = NEWS_AUTO.filter((n) => !MIL.test(n.title)).filter((n) => { const k = `${n.source}|${n.date.slice(0, 10)}`; perDay[k] = (perDay[k] || 0) + 1; return perDay[k] <= 4; });
   const fresh = pool.filter((n) => Date.now() - new Date(n.date) < 7 * 864e5 && !WAR.test(n.title)).sort((a, b) => score(b) - score(a));
-  const feat = [...fresh.filter((n) => n.image), ...fresh.filter((n) => !n.image)].slice(0, NEWS_OWN.length ? 2 : 3); // destacadas: mejor con foto
+  const DEAL = /\$\d|€\d|\bamazon\b|\bdeals?\b|black friday|cyber monday|discount|coupon|% off|\bsale\b|price|cheaper|bundle/i; // ofertas de tiendas de EE. UU.: nunca destacadas
+  const feat = fresh.filter((n) => !DEAL.test(n.title)).slice(0, NEWS_OWN.length ? 2 : 3);
   const rest = pool.filter((n) => !feat.includes(n));
   const dayLabel = (d) => new Date(d).toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Madrid" }).replace(/^./, (c) => c.toUpperCase());
   const hhmm = (d) => new Date(d).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" });
