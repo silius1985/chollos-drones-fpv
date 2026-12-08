@@ -284,7 +284,18 @@
   "entre todos los que participan.": "parmi tous les participants.",
   "Subir mi vídeo →": "Publier ma vidéo →",
   "Si ganas, te llegará un mensaje a tu buzón de RadarFPV. Ojo con los correos que digan ser de RadarFPV desde otras direcciones.": "Si vous gagnez, vous recevrez un message dans votre messagerie RadarFPV. Méfiez-vous des e-mails se disant de RadarFPV envoyés depuis d’autres adresses.",
-  "La moneda de RadarFPV son los mAh: como en tus baterías, cuantos más acumules, más lejos llegas.": "La monnaie de RadarFPV, ce sont les mAh : comme pour vos batteries, plus vous en accumulez, plus vous allez loin."
+  "La moneda de RadarFPV son los mAh: como en tus baterías, cuantos más acumules, más lejos llegas.": "La monnaie de RadarFPV, ce sont les mAh : comme pour vos batteries, plus vous en accumulez, plus vous allez loin.",
+  "Buscar más variantes en el comparador": "Chercher d’autres variantes dans le comparateur",
+  "Otros precios que te pueden interesar": "D’autres prix qui pourraient vous intéresser",
+  "Más barato →": "Le moins cher →",
+  "Ver →": "Voir →",
+  "Precios": "Prix",
+  "Comparar precios de drones y material FPV": "Comparer les prix des drones et du matériel FPV",
+  "Los productos FPV más buscados, con el precio más barato de cada uno en tiendas europeas. Se actualiza varias veces al día.": "Les produits FPV les plus recherchés, avec le prix le plus bas de chacun dans les boutiques européennes. Mis à jour plusieurs fois par jour.",
+  "Comparar precios de drones FPV: los más buscados · RadarFPV": "Comparer les prix des drones FPV : les plus recherchés · RadarFPV",
+  "Precio más barato de los drones, radios, gafas y componentes FPV más buscados en tiendas europeas, actualizado varias veces al día.": "Le prix le plus bas des drones, radios, lunettes et composants FPV les plus recherchés dans les boutiques européennes, mis à jour plusieurs fois par jour.",
+  "Comparativas de precio más buscadas": "Comparatifs de prix les plus recherchés",
+  "Ver todas →": "Tout voir →"
  },
  "patterns": [
   [
@@ -342,6 +353,38 @@
   [
    "^Envío desde (.+), sin aduanas$",
    "Expédié depuis : {1|t}, sans douane"
+  ],
+  [
+   "^(.+): precio desde (.+) en (\\d+) tiendas? · RadarFPV$",
+   "{1} : prix à partir de {2} dans {3} boutiques · RadarFPV"
+  ],
+  [
+   "^Compara el precio del (.+) en (\\d+) tiendas? europeas\\. El más barato hoy: (.+) en (.+)\\. Envío desde la UE, sin aduanas\\.$",
+   "Comparez le prix du {1} dans {2} boutiques européennes. Le moins cher aujourd’hui : {3} chez {4}. Expédition depuis l’UE, sans douane."
+  ],
+  [
+   "^(.+): precio más barato en Europa$",
+   "{1} : le prix le plus bas en Europe"
+  ],
+  [
+   "^Comparamos (\\d+) ofertas del (.+) en (\\d+) tiendas? europeas\\. Ahora mismo el precio más bajo es (.+?) en (.+) y el más alto (.+)\\. Todas envían desde la UE: sin aduanas ni sorpresas\\.$",
+   "Nous comparons {1} offres du {2} dans {3} boutiques européennes. En ce moment, le prix le plus bas est de {4} chez {5} et le plus élevé de {6}. Toutes expédient depuis l’UE : ni douane ni surprise."
+  ],
+  [
+   "^Precios actualizados el (\\d+) de (\\w+)(?:,| a las) (\\d+:\\d+)\\. Antes de comprar, comprueba en la tienda el precio final y los gastos de envío a tu país\\.$",
+   "Prix mis à jour le {1} {2|m}, {3}. Avant d’acheter, vérifiez dans la boutique le prix final et les frais de port vers votre pays."
+  ],
+  [
+   "^¿Dónde comprar el (.+) más barato\\?$",
+   "Où acheter le {1} le moins cher ?"
+  ],
+  [
+   "^Hoy la oferta más barata del (.+) está en (.+) por (.+)\\. RadarFPV revisa cada pocas horas el catálogo completo de más de 100 tiendas de drones y FPV de toda Europa \\(sin las secciones de outlet\\) y ordena los resultados de más barato a más caro\\.$",
+   "Aujourd’hui, l’offre la moins chère du {1} est chez {2} à {3}. Toutes les quelques heures, RadarFPV parcourt le catalogue complet de plus de 100 boutiques de drones et FPV dans toute l’Europe (hors sections outlet) et classe les résultats du moins cher au plus cher."
+  ],
+  [
+   "^(.+) · desde (\\d[\\d.,]*\\s€)$",
+   "{1} · dès {2}"
   ]
  ],
  "months": [

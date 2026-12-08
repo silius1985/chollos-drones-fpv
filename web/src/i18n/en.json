@@ -284,7 +284,18 @@
   "entre todos los que participan.": "among everyone who takes part.",
   "Subir mi vídeo →": "Upload my video →",
   "Si ganas, te llegará un mensaje a tu buzón de RadarFPV. Ojo con los correos que digan ser de RadarFPV desde otras direcciones.": "If you win, you'll get a message in your RadarFPV inbox. Beware of emails claiming to be RadarFPV from other addresses.",
-  "La moneda de RadarFPV son los mAh: como en tus baterías, cuantos más acumules, más lejos llegas.": "RadarFPV's currency is mAh: just like your batteries, the more you stack up, the further you go."
+  "La moneda de RadarFPV son los mAh: como en tus baterías, cuantos más acumules, más lejos llegas.": "RadarFPV's currency is mAh: just like your batteries, the more you stack up, the further you go.",
+  "Buscar más variantes en el comparador": "Search more variants in the price comparison",
+  "Otros precios que te pueden interesar": "Other prices you may like",
+  "Más barato →": "Cheapest →",
+  "Ver →": "View →",
+  "Precios": "Prices",
+  "Comparar precios de drones y material FPV": "Compare prices of drones and FPV gear",
+  "Los productos FPV más buscados, con el precio más barato de cada uno en tiendas europeas. Se actualiza varias veces al día.": "The most searched FPV products, with the cheapest price for each in European shops. Updated several times a day.",
+  "Comparar precios de drones FPV: los más buscados · RadarFPV": "Compare FPV drone prices: most searched · RadarFPV",
+  "Precio más barato de los drones, radios, gafas y componentes FPV más buscados en tiendas europeas, actualizado varias veces al día.": "Cheapest price of the most searched FPV drones, radios, goggles and parts in European shops, updated several times a day.",
+  "Comparativas de precio más buscadas": "Most searched price comparisons",
+  "Ver todas →": "See all →"
  },
  "patterns": [
   [
@@ -342,6 +353,38 @@
   [
    "^Envío desde (.+), sin aduanas$",
    "Ships from {1|t}, no customs"
+  ],
+  [
+   "^(.+): precio desde (.+) en (\\d+) tiendas? · RadarFPV$",
+   "{1}: price from {2} in {3} shops · RadarFPV"
+  ],
+  [
+   "^Compara el precio del (.+) en (\\d+) tiendas? europeas\\. El más barato hoy: (.+) en (.+)\\. Envío desde la UE, sin aduanas\\.$",
+   "Compare {1} prices in {2} European shops. Cheapest today: {3} at {4}. Ships from the EU, no customs."
+  ],
+  [
+   "^(.+): precio más barato en Europa$",
+   "{1}: cheapest price in Europe"
+  ],
+  [
+   "^Comparamos (\\d+) ofertas del (.+) en (\\d+) tiendas? europeas\\. Ahora mismo el precio más bajo es (.+?) en (.+) y el más alto (.+)\\. Todas envían desde la UE: sin aduanas ni sorpresas\\.$",
+   "We compare {1} offers for the {2} in {3} European shops. Right now the lowest price is {4} at {5} and the highest {6}. All ship from the EU: no customs, no surprises."
+  ],
+  [
+   "^Precios actualizados el (\\d+) de (\\w+)(?:,| a las) (\\d+:\\d+)\\. Antes de comprar, comprueba en la tienda el precio final y los gastos de envío a tu país\\.$",
+   "Prices updated on {2|m} {1}, {3}. Before buying, check the final price and shipping costs to your country in the shop."
+  ],
+  [
+   "^¿Dónde comprar el (.+) más barato\\?$",
+   "Where to buy the {1} cheapest?"
+  ],
+  [
+   "^Hoy la oferta más barata del (.+) está en (.+) por (.+)\\. RadarFPV revisa cada pocas horas el catálogo completo de más de 100 tiendas de drones y FPV de toda Europa \\(sin las secciones de outlet\\) y ordena los resultados de más barato a más caro\\.$",
+   "Today the cheapest {1} offer is at {2} for {3}. Every few hours RadarFPV checks the full catalogue of more than 100 drone and FPV shops across Europe (excluding outlet sections) and sorts the results from cheapest to most expensive."
+  ],
+  [
+   "^(.+) · desde (\\d[\\d.,]*\\s€)$",
+   "{1} · from {2}"
   ]
  ],
  "months": [

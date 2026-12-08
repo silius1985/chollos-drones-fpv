@@ -4,6 +4,7 @@
 import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { buildLanguages } from "./i18n.mjs";
+import { MODELS } from "./models.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const SRC = new URL("web/src/", ROOT);
@@ -63,7 +64,7 @@ function nav(path, L) {
 function footer(L) {
   const links = NAV.map(([p, label]) => `<a href="${L(p)}" style="color:#aab0b9">${label}</a>`).join(" · ");
   const cats = SECS.map(([, label, s]) => `<a href="${L(`ofertas/${s}`)}" style="color:#aab0b9">${label}</a>`).join(" · ");
-  return footerRaw.replace(/<div>Ofertas · Spots[^<]*<\/div>/, `<div>${links}<br>Ofertas: ${cats}</div>`);
+  return footerRaw.replace(/<div>Ofertas · Spots[^<]*<\/div>/, `<div>${links}<br>Ofertas: ${cats} · <a href="${L("precio")}" style="color:#aab0b9">Comparar precios</a></div>`);
 }
 function crumbs(trail, L) {
   return `<nav class="crumbs" aria-label="Migas de pan"><a href="${L("")}">Inicio</a>${trail.map(([p, t]) => ` › ${p == null ? esc(t) : `<a href="${L(p)}">${esc(t)}</a>`}`).join("")}</nav>`;
@@ -221,6 +222,78 @@ for (const [path, label, raw, scripts, title, desc] of COMMUNITY) pages.push({ p
     ld: [breadcrumbLd([[null, "Normativa"]]), { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: (norma.guia || []).map((g) => ({ "@type": "Question", name: g.q, acceptedAnswer: { "@type": "Answer", text: g.a } })) }] });
 }
 
+
+// ---------- Páginas de precio por producto (para salir en Google al buscar un modelo) ----------
+async function loadCatalog() {
+  try { const c = JSON.parse(await readFile(new URL("build/catalog.json", ROOT), "utf8")); return { updated: c.updated, stores: c.stores, items: c.items, local: true }; } catch {}
+  try {
+    const meta = await fetch(`${SITE_URL}/data/catalogo-meta.json`).then((r) => { if (!r.ok) throw 0; return r.json(); });
+    const parts = await Promise.all(Array.from({ length: meta.shards }, (_, i) => fetch(`${SITE_URL}/data/catalogo-${i}.json`).then((r) => r.json())));
+    return { updated: meta.updated, stores: meta.stores, items: parts.flat(), meta };
+  } catch { return null; }
+}
+const CAT = await loadCatalog();
+const PRICE_PAGES = [];
+{
+  const nrm = (t) => ` ${String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9.]+/g, " ").trim()} `;
+  const PARTE = /\b(arm|arms|brazo|brazos|replacement|repuesto|recambio|spare|ersatz|bras|case|funda|estuche|bag|bolsa|protector|guard|strap|correa|lanyard|sticker|pegatina|skin|screw|tornillo|cable|antenna strap|mount|soporte|lens|lente|film|canopy|bumper|stand|tpu|mod|upgrade kit|parts|pieza|piezas|sostituzione|ricambio)\b/;
+  const idx = CAT ? CAT.items.map((it) => nrm(it[0])) : [];
+  const median = (a) => { const b = [...a].sort((x, y) => x - y); return b[Math.floor(b.length / 2)]; };
+  const seen = new Set();
+  for (const m of CAT ? MODELS : []) {
+    const qs = m.q.map((q) => nrm(q).trim()), xs = (m.x || []).map((x) => nrm(x));
+    let hits = [];
+    CAT.items.forEach((it, i) => { const t = idx[i]; if (qs.some((q) => q.split(" ").every((w) => t.includes(` ${w} `))) && !xs.some((x) => t.includes(x)) && !PARTE.test(t)) hits.push(it); });
+    if (hits.length < 2) continue;
+    const med = median(hits.map((h) => h[1]));
+    hits = hits.filter((h) => h[1] >= med * 0.4 && h[1] <= med * 4);
+    const uniq = new Map(); for (const h of hits) { const k = `${h[2]}|${h[1]}|${h[0].toLowerCase()}`; if (!uniq.has(k)) uniq.set(k, h); }
+    hits = [...uniq.values()].sort((a, b) => a[1] - b[1]);
+    const shops = new Set(hits.map((h) => h[2]));
+    if (hits.length < 2) continue;
+    const sl = slug(m.n); if (seen.has(sl)) continue; seen.add(sl);
+    PRICE_PAGES.push({ m, sl, hits, shops: shops.size });
+  }
+  const upd = CAT ? new Date(CAT.updated).toLocaleString("es-ES", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" }) : "";
+  for (const { m, sl, hits, shops } of PRICE_PAGES) {
+    const path = `precio/${sl}`, L = linker(path), st = CAT.stores, lo = hits[0], hi = hits[hits.length - 1];
+    const others = PRICE_PAGES.filter((o) => o.sl !== sl && o.m.n.split(" ")[0] === m.n.split(" ")[0]).slice(0, 10);
+    const more = others.length < 6 ? PRICE_PAGES.filter((o) => o.sl !== sl && !others.includes(o)).slice(0, 10 - others.length) : [];
+    const shopTxt = shops === 1 ? "1 tienda" : `${shops} tiendas`;
+    const rows = hits.slice(0, 40).map((it, n) => `<a class="srow${n === 0 ? " best" : ""}" href="${esc(it[3])}" target="_blank" rel="noopener sponsored nofollow"><span class="sp">${eur(it[1])}${it[4] ? `<small>-${esc(it[4])}%</small>` : ""}</span><span class="st"><b>${esc(it[0])}</b><span>${esc((st[it[2]] || [])[0] || "")}${(st[it[2]] || [])[1] ? " · " + esc(st[it[2]][1]) : ""}</span></span><span class="sgo">${n === 0 ? "Más barato →" : "Ver →"}</span></a>`).join("");
+    const body = `<section class="band"><div class="wrap">
+  ${crumbs([["precio", "Precios"], [null, m.n]], L)}
+  <h1 class="ph1">${esc(m.n)}: precio más barato en Europa</h1>
+  <p class="lead">Comparamos ${hits.length} ofertas del ${esc(m.n)} en ${shopTxt} europeas. Ahora mismo el precio más bajo es ${eur(lo[1])} en ${esc((st[lo[2]] || [])[0] || "")} y el más alto ${eur(hi[1])}. Todas envían desde la UE: sin aduanas ni sorpresas.</p>
+  <p class="sample">Precios actualizados el ${esc(upd)}. Antes de comprar, comprueba en la tienda el precio final y los gastos de envío a tu país.</p>
+  <div class="sres" style="display:grid;gap:10px;margin:18px 0">${rows}</div>
+  <p><a class="btn p" href="${L("buscar")}?q=${encodeURIComponent(m.n)}">Buscar más variantes en el comparador</a></p>
+  <h2 style="margin-top:28px">¿Dónde comprar el ${esc(m.n)} más barato?</h2>
+  <p>Hoy la oferta más barata del ${esc(m.n)} está en ${esc((st[lo[2]] || [])[0] || "")} por ${eur(lo[1])}. RadarFPV revisa cada pocas horas el catálogo completo de más de 100 tiendas de drones y FPV de toda Europa (sin las secciones de outlet) y ordena los resultados de más barato a más caro.</p>
+  ${others.concat(more).length ? `<h2 style="margin-top:28px">Otros precios que te pueden interesar</h2><div class="row" style="flex-wrap:wrap;gap:8px">${others.concat(more).map((o) => `<a class="chip" href="${L(`precio/${o.sl}`)}">${esc(o.m.n)}</a>`).join("")}</div>` : ""}
+</div></section>`;
+    pages.push({
+      path, title: `${m.n}: precio desde ${eur(lo[1])} en ${shopTxt} · RadarFPV`,
+      desc: `Compara el precio del ${m.n} en ${shopTxt} europeas. El más barato hoy: ${eur(lo[1])} en ${(st[lo[2]] || [])[0] || ""}. Envío desde la UE, sin aduanas.`,
+      body, scripts: [],
+      ld: [breadcrumbLd([["precio", "Precios"], [null, m.n]]), { "@context": "https://schema.org", "@type": "Product", name: m.n, brand: { "@type": "Brand", name: m.n.split(" ")[0] }, offers: { "@type": "AggregateOffer", priceCurrency: "EUR", lowPrice: lo[1].toFixed(2), highPrice: hi[1].toFixed(2), offerCount: hits.length } }],
+    });
+  }
+  if (PRICE_PAGES.length) {
+    const path = "precio", L = linker(path);
+    const body = `<section class="band"><div class="wrap">
+  ${crumbs([[null, "Precios"]], L)}
+  <h1 class="ph1">Comparar precios de drones y material FPV</h1>
+  <p class="lead">Los productos FPV más buscados, con el precio más barato de cada uno en tiendas europeas. Se actualiza varias veces al día.</p>
+  <div class="row" style="flex-wrap:wrap;gap:8px;margin-top:14px">${PRICE_PAGES.map((o) => `<a class="chip" href="${L(`precio/${o.sl}`)}">${esc(o.m.n)} · desde ${eur(o.hits[0][1])}</a>`).join("")}</div>
+</div></section>`;
+    pages.push({ path, title: "Comparar precios de drones FPV: los más buscados · RadarFPV", desc: "Precio más barato de los drones, radios, gafas y componentes FPV más buscados en tiendas europeas, actualizado varias veces al día.", body, scripts: [], ld: [breadcrumbLd([[null, "Precios"]])] });
+  }
+  const bp = pages.find((p) => p.path === "buscar");
+  if (bp && PRICE_PAGES.length) { const L = linker("buscar"); bp.body = bp.body.replace(/<\/div><\/section>\s*$/, `<h2 style="margin-top:30px">Comparativas de precio más buscadas</h2><div class="row" style="flex-wrap:wrap;gap:8px">${PRICE_PAGES.slice(0, 40).map((o) => `<a class="chip" href="${L(`precio/${o.sl}`)}">${esc(o.m.n)}</a>`).join("")}<a class="chip" href="${L("precio")}">Ver todas →</a></div></div></section>`); }
+  console.log(`Páginas de precio: ${PRICE_PAGES.length}`);
+}
+
 // ---------- Escribir ----------
 await rm(OUT, { recursive: true, force: true });
 await mkdir(OUT, { recursive: true });
@@ -250,10 +323,12 @@ try {
 } catch {
   // Publicación rápida (solo cambios de la web): se reutiliza el catálogo que ya está publicado
   try {
-    const meta = await fetch(`${SITE_URL}/data/catalogo-meta.json`).then((r) => { if (!r.ok) throw 0; return r.json(); });
+    if (!CAT?.meta) throw 0;
+    const meta = CAT.meta, SH = meta.shards, shards = Array.from({ length: SH }, () => []);
+    CAT.items.forEach((it, i) => shards[i % SH].push(it));
     await mkdir(new URL("data/", OUT), { recursive: true });
     await writeFile(new URL("data/catalogo-meta.json", OUT), JSON.stringify(meta));
-    for (let i = 0; i < meta.shards; i++) await writeFile(new URL(`data/catalogo-${i}.json`, OUT), await fetch(`${SITE_URL}/data/catalogo-${i}.json`).then((r) => r.text()));
+    for (let i = 0; i < SH; i++) await writeFile(new URL(`data/catalogo-${i}.json`, OUT), JSON.stringify(shards[i]));
     console.log(`Comparador: catálogo publicado reutilizado (${meta.count} productos)`);
   } catch { console.log("Comparador: sin catálogo en esta publicación"); }
 }
