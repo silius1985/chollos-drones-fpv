@@ -31,3 +31,14 @@ $('#modal').onclick=e=>{if(e.target.id==='modal')closeM()};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b){e.preventDefault();openM(b.dataset.open,b.dataset.who||'')}});
 
+
+/* País de envío: solo se muestran tiendas que envían a ese país */
+const SHIP_C={ES:'España',PT:'Portugal',FR:'Francia',IT:'Italia',DE:'Alemania',AT:'Austria',BE:'Bélgica',NL:'Países Bajos',LU:'Luxemburgo',IE:'Irlanda',DK:'Dinamarca',SE:'Suecia',FI:'Finlandia',PL:'Polonia',CZ:'Chequia',SK:'Eslovaquia',SI:'Eslovenia',HR:'Croacia',HU:'Hungría',RO:'Rumanía',BG:'Bulgaria',GR:'Grecia',CY:'Chipre',MT:'Malta',EE:'Estonia',LV:'Letonia',LT:'Lituania',CH:'Suiza',NO:'Noruega'};
+const TZ_C={'Europe/Madrid':'ES','Atlantic/Canary':'ES','Africa/Ceuta':'ES','Europe/Lisbon':'PT','Atlantic/Madeira':'PT','Atlantic/Azores':'PT','Europe/Paris':'FR','Europe/Rome':'IT','Europe/Berlin':'DE','Europe/Vienna':'AT','Europe/Brussels':'BE','Europe/Amsterdam':'NL','Europe/Luxembourg':'LU','Europe/Dublin':'IE','Europe/Copenhagen':'DK','Europe/Stockholm':'SE','Europe/Helsinki':'FI','Europe/Warsaw':'PL','Europe/Prague':'CZ','Europe/Bratislava':'SK','Europe/Ljubljana':'SI','Europe/Zagreb':'HR','Europe/Budapest':'HU','Europe/Bucharest':'RO','Europe/Sofia':'BG','Europe/Athens':'GR','Asia/Nicosia':'CY','Europe/Malta':'MT','Europe/Tallinn':'EE','Europe/Riga':'LV','Europe/Vilnius':'LT','Europe/Zurich':'CH','Europe/Oslo':'NO'};
+let SHIPTO=(()=>{try{const v=localStorage.getItem('rf_ship');if(v&&SHIP_C[v])return v}catch{}
+  const tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||'');if(TZ_C[tz])return TZ_C[tz];
+  const r=(navigator.language||'').split('-')[1];return r&&SHIP_C[r.toUpperCase()]?r.toUpperCase():'ES'})();
+const okShip=s=>!s||!s.length||s.includes(SHIPTO);
+const SHIP_CBS=[];
+{const sel=document.getElementById('shipTo');if(sel){sel.innerHTML=Object.entries(SHIP_C).sort((a,b)=>a[1].localeCompare(b[1],'es')).map(([c,n])=>`<option value="${c}"${c===SHIPTO?' selected':''}>📦 ${n}</option>`).join('');
+  sel.onchange=()=>{SHIPTO=sel.value;try{localStorage.setItem('rf_ship',SHIPTO)}catch{}SHIP_CBS.forEach(f=>f());toast('Mostrando tiendas que envían a '+SHIP_C[SHIPTO])}}}

@@ -3,7 +3,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
 import { gunzipSync } from "node:zlib";
-import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS } from "./sources.mjs";
+import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS } from "./sources.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
@@ -211,8 +211,12 @@ async function productUrls(src) {
   const urls = []; const seen = new Set();
   for (let i = 0; i < queue.length && i < 60 && urls.length < 12000; i++) {
     let xml; try { xml = await getXml(queue[i]); } catch { continue; }
-    const locs = [...xml.matchAll(/<loc>\s*(?:<!\[CDATA\[)?([^<\]]+?)(?:\]\]>)?\s*<\/loc>(?:[\s\S]*?<lastmod>([^<]+)<\/lastmod>)?/gi)];
-    if (/<sitemapindex/i.test(xml)) {
+    const isIndex = /<sitemapindex/i.test(xml.slice(0, 2000));
+    // Recorrido ligero del sitemap (sin cargar todas las coincidencias a la vez)
+    const locs = []; const reLoc = /<loc>\s*(?:<!\[CDATA\[)?([^<\]]+?)(?:\]\]>)?\s*<\/loc>\s*(?:<lastmod>([^<]+)<\/lastmod>)?/gi; let mm;
+    while ((mm = reLoc.exec(xml)) && locs.length < 15000) locs.push([null, mm[1], mm[2]]);
+    xml = null;
+    if (isIndex) {
       const subs = locs.map((m) => m[1]).filter((u) => !seen.has(u));
       subs.forEach((u) => seen.add(u));
       const prod = subs.filter((u) => /product|produkt|prodotti|producto|artikel|article|item/i.test(u));
@@ -383,9 +387,16 @@ const history = await readJson("history.json", {});
 const deals = [];
 const stores = [];
 
+const hostOf = (u) => String(u || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/.*$/, "");
+async function shopifyShips(src) {
+  try { const m = await get(`${src.base}/meta.json`, true); const c = m?.ships_to_countries; if (Array.isArray(c) && c.length && !c.includes("*")) return c.map((x) => String(x).toUpperCase()); } catch {}
+  return null;
+}
 async function processSource(src) {
   try {
+    src.ships = SHIPS[hostOf(src.base)] || null;
     const items = await ADAPTERS[src.type](src);
+    if (!src.ships && (src.type === "shopify" || src.detected === "shopify")) src.ships = await shopifyShips(src);
     let kept = 0;
     for (const it of items) {
       const id = `${src.id}:${(it.key || it.url.replace(/^https?:\/\/[^/]+/, "")).replace(/[?#].*$/, "")}`;
@@ -426,22 +437,24 @@ async function processSource(src) {
       deals.push({
         id, store: src.name, storeCountry: src.country, shipping: it.shipping || src.shipping, ...cls,
         title: it.title, url: it.url, image: it.image, price: +it.price.toFixed(2), was: +it.was.toFixed(2), discount,
-        lowest: it.price <= min, firstSeen: h.first,
+        lowest: it.price <= min, firstSeen: h.first, ...(src.ships ? { ships: src.ships } : {}),
       });
       kept++;
     }
     if (src.type === "woo" || src.detected === "woo") { try { await wooCatalog(src); } catch (e) { log.push(`    (catálogo de ${src.name} no disponible: ${e.message})`); } }
-    stores.push({ name: src.name, ok: true, items: items.length, deals: kept });
+    stores.push({ name: src.name, ok: true, items: items.length, deals: kept, ships: src.ships || null });
     log.push(`OK  ${src.name}: ${items.length} en oferta, ${kept} chollos`);
+    console.log(`OK  ${src.name}: ${items.length} en oferta, ${kept} chollos · memoria ${Math.round(process.memoryUsage().heapUsed / 1e6)} MB · catálogo ${CATALOG.length}`);
   } catch (e) {
     stores.push({ name: src.name, ok: false, error: String(e.message || e).slice(0, 120) });
     log.push(`ERR ${src.name}: ${e.message || e}`);
+    console.log(`ERR ${src.name}: ${String(e.message || e).slice(0, 80)}`);
   }
 }
 
 
 const queue = [...SOURCES];
-await Promise.all(Array.from({ length: 10 }, async () => { while (queue.length) await processSource(queue.shift()); }));
+await Promise.all(Array.from({ length: 8 }, async () => { while (queue.length) await processSource(queue.shift()); }));
 
 // Limpieza del histórico
 const cutoff = Date.now() - HISTORY_DAYS * 864e5;
@@ -490,7 +503,7 @@ try { await mkdir(new URL("../.cache/", import.meta.url), { recursive: true }); 
     const t = ` ${c.title} ${c.cats} `.toLowerCase();
     if (EXCLUDE.some((w) => t.includes(w)) || OUTLET.some((w) => `${t} ${c.url}`.toLowerCase().includes(w)) || OBSOLETE.some((w) => ` ${c.title.toLowerCase()} `.includes(w))) continue;
     if (!c.src.fpv && !DRONE_CTX.some((w) => t.includes(w)) && !FPV_BRANDS.some((b) => t.includes(b))) continue;
-    if (!storeIdx.has(c.src.id)) { storeIdx.set(c.src.id, storesOut.length); storesOut.push([c.src.name, c.src.shipping, c.src.country]); }
+    if (!storeIdx.has(c.src.id)) { storeIdx.set(c.src.id, storesOut.length); storesOut.push([c.src.name, c.src.shipping, c.src.country, c.src.ships || null]); }
     seenUrl.add(c.url);
     items.push([c.title.slice(0, 140), +price.toFixed(2), storeIdx.get(c.src.id), c.url, was > price ? Math.round((1 - price / was) * 100) : 0]);
   }

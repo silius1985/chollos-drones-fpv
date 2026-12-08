@@ -18,7 +18,7 @@ function run(){
   const q=norm($('#sq').value);if(!q){$('#sRes').innerHTML='';return}
   if(!items.length){info('Cargando el catálogo…');return}
   const toks=q.split(' ').filter(Boolean);
-  const res=[];for(let i=0;i<items.length;i++){const t=idx[i];if(toks.every(k=>t.includes(k)))res.push(items[i])}
+  const res=[];for(let i=0;i<items.length;i++){const t=idx[i];if(toks.every(k=>t.includes(k))&&okShip((meta.stores[items[i][2]]||[])[3]))res.push(items[i])}
   res.sort((a,b)=>a[1]-b[1]);
   try{history.replaceState(null,'','?q='+encodeURIComponent($('#sq').value.trim()))}catch{}
   const st=meta.stores,shown=res.slice(0,80);
@@ -30,3 +30,4 @@ $('#sHints').innerHTML=['O4 Pro','Pocket','2207','6S 1300','ELRS','Walksnail','A
 $('#sHints').onclick=e=>{const b=e.target.closest('[data-h]');if(!b)return;$('#sq').value=b.dataset.h;run()};
 load();
 }
+SHIP_CBS.push(()=>{try{run()}catch{}});

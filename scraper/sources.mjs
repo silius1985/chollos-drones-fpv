@@ -231,3 +231,9 @@ export const TRENDING = [
 ];
 // Marcas FPV de referencia (también se usan para destacar)
 export const FPV_BRANDS = ["sub250","newbeedrone","iflight","geprc","betafpv","darwinfpv","darwin fpv","hglrc","skystars","jhemcu","aikon","diatone mamba","mamba f","diatone","flywoo","happymodel","axisflying","hobbywing","xilo","uruav","rotorama","ethix","rotorriot","rotor riot","five33","five 33","newbee","pyrodrone","rush fpv","rushfpv","sequre","mepsking","iflight","truerc","true rc","lumenier","video aerial","vas ","triplefeather","pandarc","aokitec","eachine","holybro","matek","mateksys","brainfpv","flightone","kiss ","ummagawd","rcinpower"," xing","amaxinno","uangel","hyperlite","catalyst machineworks","ovonic","sunpadow","tattu","cnhl","gnb","auline","dogcom","dinogy","isdt","toolkitrc","skyrc","hota ","gemfan","hqprop","dalprop","azure power","ethix","emax","t-motor","tmotor","brotherhobby","sunnysky","foxeer","runcam","caddx","walksnail","hdzero","fatshark","skyzone","orqa","dji","tbs","team blacksheep","radiomaster","jumper","frsky","flysky","speedybee","iflight","geprc","tbs","team blacksheep","radiomaster","foxeer","speedybee","t-motor","tmotor","emax","happymodel","flywoo","diatone","gemfan","hqprop","tattu","caddx","runcam","walksnail","hdzero","dji","axisflying","holybro","rushfpv","rush fpv","brotherhobby","lumenier","jumper"];
+
+// A qué países envía cada tienda (ISO de 2 letras). Si una tienda no está aquí y es Shopify, se lee de su /meta.json;
+// si no se sabe, se da por hecho que envía a toda la UE. Revisado a mano en sus páginas de envío.
+export const SHIPS = {
+  "1dronas.lt": ["LT","LV","EE","FI","PL"],
+};

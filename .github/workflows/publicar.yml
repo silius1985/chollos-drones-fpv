@@ -1,0 +1,37 @@
+name: Publicar la web (rápido)
+
+# Para cambios de diseño o de la web: publica en un par de minutos sin volver a buscar ofertas
+on:
+  push:
+    branches: [main]
+    paths: ["web/src/**", "scraper/build-site.mjs", "scraper/i18n.mjs"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: true
+
+env:
+  SITE_URL: ${{ vars.SITE_URL || 'https://radarfpv.com' }}
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generar la web
+        run: node scraper/build-site.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
