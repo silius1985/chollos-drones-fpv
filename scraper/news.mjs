@@ -42,7 +42,7 @@ async function readFeed(f) {
     if (!f.fpv && !DRONE.test(t)) continue;
     const d = new Date(date);
     if (isNaN(d) || Date.now() - d > 21 * 864e5) continue;
-    out.push({ title: title.slice(0, 200), url: link, source: f.name, lang: f.lang, date: d.toISOString(), image: /^https:\/\//.test(img) ? img : "", tag: (TAGS.find(([, re]) => re.test(t)) || ["Drones"])[0] });
+    out.push({ title: title.slice(0, 200), url: link, source: f.name, lang: f.lang, date: d.toISOString(), image: /^https:\/\//.test(img) ? img : "", tag: (TAGS.find(([, re]) => re.test(title)) || [f.fpv ? "FPV" : "Drones"])[0], fpv: !!f.fpv });
   }
   return out;
 }
