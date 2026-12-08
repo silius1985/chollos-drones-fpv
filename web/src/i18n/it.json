@@ -282,7 +282,8 @@
   "y": "e",
   "sorteo": "estrazione",
   "entre todos los que participan.": "tra tutti quelli che partecipano.",
-  "Subir mi vídeo →": "Carica il mio video →"
+  "Subir mi vídeo →": "Carica il mio video →",
+  "Si ganas, te llegará un mensaje a tu buzón de RadarFPV. Ojo con los correos que digan ser de RadarFPV desde otras direcciones.": "Se vinci, riceverai un messaggio nella tua casella di RadarFPV. Attenzione alle e-mail che dicono di essere RadarFPV da altri indirizzi."
  },
  "patterns": [
   [
@@ -677,6 +678,8 @@
   "Todavía no hay eventos publicados. ": "Ancora nessun evento pubblicato. ",
   "Todavía no hay publicaciones. ": "Ancora nessun post. ",
   "Todavía no hay vídeos. ": "Ancora nessun video. ",
-  "{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}": "{nuevo:'Novità',top:'Più venduto',tendencia:'Di tendenza'}"
+  "{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}": "{nuevo:'Novità',top:'Più venduto',tendencia:'Di tendenza'}",
+  "'<h3>Últimos ganadores</h3><ul>'": "'<h3>Ultimi vincitori</h3><ul>'",
+  "{primeros50:'50 primeras',video_mes:'Vídeo del mes',sorteo:'Sorteo mensual'}": "{primeros50:'Prime 50',video_mes:'Video del mese',sorteo:'Estrazione mensile'}"
  }
 }
