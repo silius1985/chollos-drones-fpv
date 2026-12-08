@@ -236,4 +236,11 @@ export const FPV_BRANDS = ["sub250","newbeedrone","iflight","geprc","betafpv","d
 // si no se sabe, se da por hecho que envía a toda la UE. Revisado a mano en sus páginas de envío.
 export const SHIPS = {
   "1dronas.lt": ["LT","LV","EE","FI","PL"],
+  // Revisión manual de condiciones de envío (dic 2026)
+  "drone-fpv-racer.com": ["FR","MC","BE","LU","CH"],
+  "lipo.si": ["SI","HR"],
+  "emofpvdrones.com": ["FI"],
+  "skanehobby.se": ["SE"],
+  "iha-race.com": ["ES"],
+  "rotorama.cz": ["CZ","SK","PL","DE","AT","HU","BE","DK","HR","LU","NL","EE","LT","LV","RO","SI","IT","FR","SE","ES","PT","FI","LI","GR"],
 };
