@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-08T02:14:22.214Z",
+ "updated": "2026-12-08T03:15:24.548Z",
  "stores": [
   {
    "name": "AliExpress (almacén UE)",
    "ok": false,
    "error": "sin claves de AliExpress (falta la cuenta de afiliado)"
+  },
+  {
+   "name": "iFlight Europe",
+   "ok": true,
+   "items": 74,
+   "deals": 56
   },
   {
    "name": "KoneX Drone",
@@ -17,12 +23,6 @@
    "ok": true,
    "items": 0,
    "deals": 0
-  },
-  {
-   "name": "iFlight Europe",
-   "ok": true,
-   "items": 74,
-   "deals": 56
   },
   {
    "name": "seriouslypro.com",
@@ -51,15 +51,15 @@
    "error": "ni Shopify ni WooCommerce (HTTP 503 https://www.maxterdrone.com/pro)"
   },
   {
-   "name": "aerial-shop.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.aerial-shop.com/pro)"
-  },
-  {
    "name": "mercadorc.es",
    "ok": true,
    "items": 0,
    "deals": 0
+  },
+  {
+   "name": "aerial-shop.com",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.aerial-shop.com/pro)"
   },
   {
    "name": "dauch.fr",
@@ -67,14 +67,14 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dauch.fr/products.j)"
   },
   {
-   "name": "drone-doctors.fr",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.drone-doctors.fr/pr)"
-  },
-  {
    "name": "fpv-fly.fr",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpv-fly.fr/products)"
+  },
+  {
+   "name": "drone-doctors.fr",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.drone-doctors.fr/pr)"
   },
   {
    "name": "rc-drone-3d.com",
@@ -87,15 +87,15 @@
    "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!doctype \"... is)"
   },
   {
-   "name": "copterfarm.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.copterfarm.de/produ)"
-  },
-  {
    "name": "ampow.com",
    "ok": true,
    "items": 155,
    "deals": 24
+  },
+  {
+   "name": "copterfarm.de",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.copterfarm.de/produ)"
   },
   {
    "name": "FPV Capital",
@@ -104,21 +104,16 @@
    "deals": 0
   },
   {
-   "name": "dronefpvshop.com",
-   "ok": true,
-   "items": 0,
-   "deals": 0
-  },
-  {
-   "name": "antennenfreund.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.antennenfreund.de/p)"
-  },
-  {
    "name": "studiosport.fr",
    "ok": true,
    "items": 1181,
    "deals": 37
+  },
+  {
+   "name": "dronefpvshop.com",
+   "ok": true,
+   "items": 0,
+   "deals": 0
   },
   {
    "name": "flyingmachines.de",
@@ -132,6 +127,11 @@
    "error": "ni Shopify ni WooCommerce (HTTP 503 https://www.fpv-power.de/produc)"
   },
   {
+   "name": "antennenfreund.de",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.antennenfreund.de/p)"
+  },
+  {
    "name": "druckbaer-racing-frames.de",
    "ok": true,
    "items": 4,
@@ -140,17 +140,12 @@
   {
    "name": "freakware.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 418 https://www.freakware.de/produc)"
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.freakware.de/produc)"
   },
   {
    "name": "ka-nickel.eu",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "n-factory.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.n-factory.de/produc)"
   },
   {
    "name": "gensace.de",
@@ -159,14 +154,9 @@
    "deals": 0
   },
   {
-   "name": "mylipo.de",
+   "name": "n-factory.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.mylipo.de/products.)"
-  },
-  {
-   "name": "rcfox.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.rcfox.de/products.j)"
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.n-factory.de/produc)"
   },
   {
    "name": "Iha Race",
@@ -175,15 +165,25 @@
    "deals": 47
   },
   {
+   "name": "mylipo.de",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.mylipo.de/products.)"
+  },
+  {
+   "name": "rctech.de",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rctech.de/products.)"
+  },
+  {
    "name": "flyingfolk.com",
    "ok": true,
    "items": 84,
    "deals": 12
   },
   {
-   "name": "shop.rc-hangar15.de",
+   "name": "rcfox.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcfox.de/products.j)"
   },
   {
    "name": "fpvcopter.de",
@@ -191,9 +191,9 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvcopter.de/produc)"
   },
   {
-   "name": "rctech.de",
+   "name": "shop.rc-hangar15.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rctech.de/products.)"
+   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
   },
   {
    "name": "stefansliposhop.de",
@@ -207,14 +207,20 @@
    "deals": 8
   },
   {
+   "name": "farinsframes.com",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.farinsframes.com/pr)"
+  },
+  {
    "name": "premium-modellbau.de",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.premium-modellbau.d)"
   },
   {
-   "name": "farinsframes.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.farinsframes.com/pr)"
+   "name": "drone24hours.com",
+   "ok": true,
+   "items": 9,
+   "deals": 9
   },
   {
    "name": "jonathan.it",
@@ -227,25 +233,19 @@
    "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.costruzionedroni.it)"
   },
   {
-   "name": "personaldrones.it",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
    "name": "droneshop.nl",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.droneshop.nl/produc)"
   },
   {
+   "name": "personaldrones.it",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
+  },
+  {
    "name": "rc-model.it",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rc-model.it/product)"
-  },
-  {
-   "name": "drone24hours.com",
-   "ok": true,
-   "items": 9,
-   "deals": 9
   },
   {
    "name": "drones.nl",
@@ -258,11 +258,6 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.kds-rc-helishop.nl/)"
   },
   {
-   "name": "toprc.nl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 429 https://www.toprc.nl/products.j)"
-  },
-  {
    "name": "quadcopter-shop.nl",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.quadcopter-shop.nl/)"
@@ -271,6 +266,11 @@
    "name": "speeddrones.nl",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.speeddrones.nl/prod)"
+  },
+  {
+   "name": "toprc.nl",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 429 https://www.toprc.nl/products.j)"
   },
   {
    "name": "quadcoptersenzo.nl",
@@ -283,25 +283,24 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.lindinger.at/produc)"
   },
   {
-   "name": "modell-hubschrauber.at",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.modell-hubschrauber)"
-  },
-  {
-   "name": "sastekwads.be",
-   "ok": true,
-   "items": 6,
-   "deals": 2
-  },
-  {
    "name": "droneful.de",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.droneful.de/product)"
   },
   {
+   "name": "modell-hubschrauber.at",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.modell-hubschrauber)"
+  },
+  {
    "name": "rotorama.cz",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rotorama.cz/product)"
+  },
+  {
+   "name": "fn-prototyping.com",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
   },
   {
    "name": "6sfull.cz",
@@ -314,19 +313,31 @@
    "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
   },
   {
-   "name": "fn-prototyping.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
    "name": "fyft.cz",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fyft.cz/products.js)"
   },
   {
+   "name": "rhobbyfpv.it",
+   "ok": true,
+   "items": 66,
+   "deals": 52
+  },
+  {
+   "name": "sastekwads.be",
+   "ok": true,
+   "items": 6,
+   "deals": 2
+  },
+  {
    "name": "koptery.cz",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.koptery.cz/products)"
+  },
+  {
+   "name": "model-rc.sk",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.model-rc.sk/product)"
   },
   {
    "name": "n4q.cz",
@@ -339,11 +350,6 @@
    "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
   },
   {
-   "name": "model-rc.sk",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.model-rc.sk/product)"
-  },
-  {
    "name": "rcstudio.cz",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcstudio.cz/product)"
@@ -354,20 +360,14 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.peckamodel.sk/produ)"
   },
   {
-   "name": "rcprofi.sk",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcprofi.sk/products)"
-  },
-  {
    "name": "avifly.pl",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.avifly.pl/products.)"
   },
   {
-   "name": "rhobbyfpv.it",
-   "ok": true,
-   "items": 65,
-   "deals": 51
+   "name": "rcprofi.sk",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcprofi.sk/products)"
   },
   {
    "name": "rcsvet.sk",
@@ -455,7 +455,7 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.kopterworx.com/prod)"
   },
   {
-   "name": "fpvgarage.eu",
+   "name": "der-schweighofer.at",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (fetch failed)"
   },
@@ -465,20 +465,20 @@
    "error": "ni Shopify ni WooCommerce (fetch failed)"
   },
   {
-   "name": "onedrone.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!doctype \"... is)"
-  },
-  {
    "name": "drone-parts-center.com",
    "ok": true,
-   "items": 179,
+   "items": 178,
    "deals": 59
   },
   {
-   "name": "fxmodells.ro",
+   "name": "fpvgarage.eu",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fxmodells.ro/produc)"
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
+  },
+  {
+   "name": "onedrone.com",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!doctype \"... is)"
   },
   {
    "name": "idrones.ro",
@@ -486,9 +486,9 @@
    "error": "ni Shopify ni WooCommerce (fetch failed)"
   },
   {
-   "name": "der-schweighofer.at",
+   "name": "fxmodells.ro",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fxmodells.ro/produc)"
   },
   {
    "name": "drones.bg",
@@ -501,30 +501,15 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronshop.ro/product)"
   },
   {
-   "name": "fpvscape.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvscape.com/produc)"
-  },
-  {
    "name": "lipo.si",
    "ok": true,
    "items": 125,
    "deals": 1
   },
   {
-   "name": "ariesrc.gr",
+   "name": "fpvscape.com",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.ariesrc.gr/products)"
-  },
-  {
-   "name": "hobbytrip.gr",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.hobbytrip.gr/produc)"
-  },
-  {
-   "name": "mydroneparts.eu",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.mydroneparts.eu/pro)"
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvscape.com/produc)"
   },
   {
    "name": "fpvracestore.eu",
@@ -532,14 +517,24 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvracestore.eu/pro)"
   },
   {
+   "name": "ariesrc.gr",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.ariesrc.gr/products)"
+  },
+  {
+   "name": "mydroneparts.eu",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.mydroneparts.eu/pro)"
+  },
+  {
+   "name": "hobbytrip.gr",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.hobbytrip.gr/produc)"
+  },
+  {
    "name": "rcdalys.lt",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcdalys.lt/products)"
-  },
-  {
-   "name": "brickracing.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.brickracing.com/pro)"
   },
   {
    "name": "iflyfpv.ro",
@@ -548,29 +543,9 @@
    "deals": 25
   },
   {
-   "name": "shop.fpv.ee",
+   "name": "brickracing.com",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://shop.fpv.ee/products.js)"
-  },
-  {
-   "name": "dronubode.lv",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronubode.lv/produc)"
-  },
-  {
-   "name": "verticalhobby.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.verticalhobby.com/p)"
-  },
-  {
-   "name": "droneit.se",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "elefun.se",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.elefun.se/products.)"
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.brickracing.com/pro)"
   },
   {
    "name": "4fpvquad.cz",
@@ -578,10 +553,24 @@
    "error": "ni Shopify ni WooCommerce (fetch failed)"
   },
   {
-   "name": "dronai.lt",
-   "ok": true,
-   "items": 21,
-   "deals": 4
+   "name": "shop.fpv.ee",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://shop.fpv.ee/products.js)"
+  },
+  {
+   "name": "verticalhobby.com",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.verticalhobby.com/p)"
+  },
+  {
+   "name": "dronubode.lv",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronubode.lv/produc)"
+  },
+  {
+   "name": "droneit.se",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
   },
   {
    "name": "nordfpv.com",
@@ -595,15 +584,20 @@
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcflight.se/product)"
   },
   {
-   "name": "electroya.com",
-   "ok": true,
-   "items": 192,
-   "deals": 28
+   "name": "elefun.se",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.elefun.se/products.)"
   },
   {
    "name": "dronist.dk",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronist.dk/products)"
+  },
+  {
+   "name": "dronai.lt",
+   "ok": true,
+   "items": 21,
+   "deals": 4
   },
   {
    "name": "elefun.dk",
@@ -614,6 +608,12 @@
    "name": "holte-modelhobby.dk",
    "ok": false,
    "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.holte-modelhobby.dk)"
+  },
+  {
+   "name": "electroya.com",
+   "ok": true,
+   "items": 192,
+   "deals": 28
   },
   {
    "name": "radiocontrolledshop.ie",
@@ -632,15 +632,15 @@
    "error": "ni Shopify ni WooCommerce (fetch failed)"
   },
   {
+   "name": "rcshop.lt",
+   "ok": false,
+   "error": "ni Shopify ni WooCommerce (fetch failed)"
+  },
+  {
    "name": "1dronas.lt",
    "ok": true,
    "items": 53,
    "deals": 21
-  },
-  {
-   "name": "rcshop.lt",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
   },
   {
    "name": "maisondudrone.com",
@@ -649,9 +649,9 @@
    "deals": 17
   },
   {
-   "name": "skanehobby.se",
+   "name": "toemen.nl",
    "ok": true,
-   "items": 25,
+   "items": 1000,
    "deals": 0
   },
   {
@@ -661,9 +661,9 @@
    "deals": 9
   },
   {
-   "name": "toemen.nl",
+   "name": "skanehobby.se",
    "ok": true,
-   "items": 1000,
+   "items": 25,
    "deals": 0
   }
  ],
@@ -2029,22 +2029,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
-   "id": "electroya_com:/producto/frame-diatone-beta-110/",
-   "store": "electroya.com",
-   "storeCountry": "ES",
-   "shipping": "Envío desde España",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "Frame DIATONE Beta 110",
-   "url": "https://www.electroya.com/producto/frame-diatone-beta-110/",
-   "image": "https://www.electroya.com/wp-content/uploads/2017/01/Diatone-Beta110-3.jpg",
-   "price": 8,
-   "was": 14.5,
-   "discount": 45,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
    "id": "flyingmachines_de:/products/menacerc-raptor-pagoda-lhcp-5-8ghz-sma-1st",
    "store": "flyingmachines.de",
    "storeCountry": "DE",
@@ -2056,6 +2040,22 @@
    "image": "https://cdn.shopify.com/s/files/1/0602/3957/7286/products/menacerc-raptor-pagoda-lhcp-58ghz-sma-1st.jpg?v=1637585260",
    "price": 9.9,
    "was": 17.9,
+   "discount": 45,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "electroya_com:/producto/frame-diatone-beta-110/",
+   "store": "electroya.com",
+   "storeCountry": "ES",
+   "shipping": "Envío desde España",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "Frame DIATONE Beta 110",
+   "url": "https://www.electroya.com/producto/frame-diatone-beta-110/",
+   "image": "https://www.electroya.com/wp-content/uploads/2017/01/Diatone-Beta110-3.jpg",
+   "price": 8,
+   "was": 14.5,
    "discount": 45,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -2845,6 +2845,22 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
+   "id": "studiosport_fr:/products/dji-lecteur-cinessd-usb",
+   "store": "studiosport.fr",
+   "storeCountry": "FR",
+   "shipping": "Envío desde Francia, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "DJI Lecteur CINESSD (USB)",
+   "url": "https://www.studiosport.fr/products/dji-lecteur-cinessd-usb",
+   "image": "https://cdn.shopify.com/s/files/1/1062/7579/9378/files/station-ssd-dji-inspire-2-p-image-183878-grande_8dc97a1c-aec2-4908-abb1-7f321dbdc5e5.jpg?v=1796139228",
+   "price": 109,
+   "was": 169,
+   "discount": 36,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
    "id": "electroya_com:/producto/frame-fpv250-transparente/",
    "store": "electroya.com",
    "storeCountry": "ES",
@@ -2872,22 +2888,6 @@
    "image": "https://www.electroya.com/wp-content/uploads/2016/03/CX30S_23.jpg",
    "price": 15,
    "was": 23.43,
-   "discount": 36,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "studiosport_fr:/products/dji-lecteur-cinessd-usb",
-   "store": "studiosport.fr",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "DJI Lecteur CINESSD (USB)",
-   "url": "https://www.studiosport.fr/products/dji-lecteur-cinessd-usb",
-   "image": "https://cdn.shopify.com/s/files/1/1062/7579/9378/files/station-ssd-dji-inspire-2-p-image-183878-grande_8dc97a1c-aec2-4908-abb1-7f321dbdc5e5.jpg?v=1796139228",
-   "price": 109,
-   "was": 169,
    "discount": 36,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -3085,6 +3085,22 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
+   "id": "ampow_com:/products/ovonic-100c-1550mah-6s1p-22-2v-xt60-2pcs-lipo-battery",
+   "store": "ampow.com",
+   "storeCountry": "DE",
+   "shipping": "Envío desde Alemania, sin aduanas",
+   "section": "fpv",
+   "sub": "Aviones y alas",
+   "title": "2×Ovonic 1550mAh 6S 100C 22.2V LiPo Battery Pack with XT60 Plug for FPV RC Airplane Freestyle",
+   "url": "https://www.ampow.com/products/ovonic-100c-1550mah-6s1p-22-2v-xt60-2pcs-lipo-battery",
+   "image": "https://cdn.shopify.com/s/files/1/0403/6516/2652/products/O-100C-1550-6S1P-XT60-2.jpg?v=1749193653",
+   "price": 46.21,
+   "was": 68.69,
+   "discount": 33,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
    "id": "maisondudrone_com:/produit/dji/mavic-mini-2/moteur-original-2nde-main-pour-drones-dji-mini-2-se/",
    "store": "maisondudrone.com",
    "storeCountry": "FR",
@@ -3112,22 +3128,6 @@
    "image": "https://www.maisondudrone.com/wp-content/uploads/2020/10/HTB1nvuDNFXXXXXHapXXq6xXFXXXh.jpg",
    "price": 29.9,
    "was": 44.85,
-   "discount": 33,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "ampow_com:/products/ovonic-100c-1550mah-6s1p-22-2v-xt60-2pcs-lipo-battery",
-   "store": "ampow.com",
-   "storeCountry": "DE",
-   "shipping": "Envío desde Alemania, sin aduanas",
-   "section": "fpv",
-   "sub": "Aviones y alas",
-   "title": "2×Ovonic 1550mAh 6S 100C 22.2V LiPo Battery Pack with XT60 Plug for FPV RC Airplane Freestyle",
-   "url": "https://www.ampow.com/products/ovonic-100c-1550mah-6s1p-22-2v-xt60-2pcs-lipo-battery",
-   "image": "https://cdn.shopify.com/s/files/1/0403/6516/2652/products/O-100C-1550-6S1P-XT60-2.jpg?v=1749193653",
-   "price": 46.21,
-   "was": 68.69,
    "discount": 33,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -3325,38 +3325,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
-   "id": "electroya_com:/producto/antena-omni-direccional-sma-geprc/",
-   "store": "electroya.com",
-   "storeCountry": "ES",
-   "shipping": "Envío desde España",
-   "section": "fpv",
-   "sub": "Vídeo y gafas",
-   "title": "Antena Omni direccional  SMA de GEPRC",
-   "url": "https://www.electroya.com/producto/antena-omni-direccional-sma-geprc/",
-   "image": "https://www.electroya.com/wp-content/uploads/2018/03/antenna-dipolo-sma.jpg",
-   "price": 3.5,
-   "was": 5,
-   "discount": 30,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "electroya_com:/producto/recambio-protector-runcam3/",
-   "store": "electroya.com",
-   "storeCountry": "ES",
-   "shipping": "Envío desde España",
-   "section": "fpv",
-   "sub": "Vídeo y gafas",
-   "title": "Recambio Protector Runcam3",
-   "url": "https://www.electroya.com/producto/recambio-protector-runcam3/",
-   "image": "https://www.electroya.com/wp-content/uploads/2017/06/RC3-13-2.jpg",
-   "price": 7.99,
-   "was": 11.45,
-   "discount": 30,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
    "id": "studiosport_fr:/products/drone-cineon-c35-v3-o3-pnp-axisflying",
    "store": "studiosport.fr",
    "storeCountry": "FR",
@@ -3435,6 +3403,38 @@
    "discount": 30,
    "lowest": true,
    "firstSeen": "2026-12-07T21:08:03.847Z"
+  },
+  {
+   "id": "electroya_com:/producto/antena-omni-direccional-sma-geprc/",
+   "store": "electroya.com",
+   "storeCountry": "ES",
+   "shipping": "Envío desde España",
+   "section": "fpv",
+   "sub": "Vídeo y gafas",
+   "title": "Antena Omni direccional  SMA de GEPRC",
+   "url": "https://www.electroya.com/producto/antena-omni-direccional-sma-geprc/",
+   "image": "https://www.electroya.com/wp-content/uploads/2018/03/antenna-dipolo-sma.jpg",
+   "price": 3.5,
+   "was": 5,
+   "discount": 30,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "electroya_com:/producto/recambio-protector-runcam3/",
+   "store": "electroya.com",
+   "storeCountry": "ES",
+   "shipping": "Envío desde España",
+   "section": "fpv",
+   "sub": "Vídeo y gafas",
+   "title": "Recambio Protector Runcam3",
+   "url": "https://www.electroya.com/producto/recambio-protector-runcam3/",
+   "image": "https://www.electroya.com/wp-content/uploads/2017/06/RC3-13-2.jpg",
+   "price": 7.99,
+   "was": 11.45,
+   "discount": 30,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
    "id": "rhobbyfpv_it:/prodotto/tattu-r-line-v6-lipo-1300mah-6s-st-160c-xt60/",
@@ -3565,38 +3565,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
-   "id": "maisondudrone_com:/produit/dji/phantom/cordon-sangle-largeur-2cm-pour-telecommande-dji-phantom/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Cordon Sangle Largeur 2cm pour Télécommande DJI Phantom",
-   "url": "https://www.maisondudrone.com/produit/dji/phantom/cordon-sangle-largeur-2cm-pour-telecommande-dji-phantom/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2020/10/Cordon-Sangle-Largeur-2cm-pour-Telecommande-DJI-Phantom.jpg",
-   "price": 6.79,
-   "was": 9.53,
-   "discount": 29,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "maisondudrone_com:/produit/accessoires-pieces-detachees-pour-drones/alimentation-chargeurs/batterie-3s-11-1v-5400mah-pour-yuneec-typhoon-q500/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "Batterie 3S 11.1V 5400mAh pour Yuneec Typhoon Q500",
-   "url": "https://www.maisondudrone.com/produit/accessoires-pieces-detachees-pour-drones/alimentation-chargeurs/batterie-3s-11-1v-5400mah-pour-yuneec-typhoon-q500/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2020/10/batterie-3s-11-1v-5400mah-yuneec-typhoon-q500.jpg",
-   "price": 99.9,
-   "was": 139.9,
-   "discount": 29,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
    "id": "ampow_com:/products/2x-ovonic-130c-6s-1400mah-lipo-battery-xt60",
    "store": "ampow.com",
    "storeCountry": "DE",
@@ -3629,17 +3597,33 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
-   "id": "electroya_com:/producto/frame-kit-diatone-crusader-gt2-175-chasis-copiar/",
-   "store": "electroya.com",
-   "storeCountry": "ES",
-   "shipping": "Envío desde España",
+   "id": "maisondudrone_com:/produit/dji/phantom/cordon-sangle-largeur-2cm-pour-telecommande-dji-phantom/",
+   "store": "maisondudrone.com",
+   "storeCountry": "FR",
+   "shipping": "Envío desde Francia, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "Cordon Sangle Largeur 2cm pour Télécommande DJI Phantom",
+   "url": "https://www.maisondudrone.com/produit/dji/phantom/cordon-sangle-largeur-2cm-pour-telecommande-dji-phantom/",
+   "image": "https://www.maisondudrone.com/wp-content/uploads/2020/10/Cordon-Sangle-Largeur-2cm-pour-Telecommande-DJI-Phantom.jpg",
+   "price": 6.79,
+   "was": 9.53,
+   "discount": 29,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "maisondudrone_com:/produit/accessoires-pieces-detachees-pour-drones/alimentation-chargeurs/batterie-3s-11-1v-5400mah-pour-yuneec-typhoon-q500/",
+   "store": "maisondudrone.com",
+   "storeCountry": "FR",
+   "shipping": "Envío desde Francia, sin aduanas",
    "section": "fpv",
    "sub": "Drones",
-   "title": "FRAME KIT DIATONE CRUSADER GT2 175 (Chasis)",
-   "url": "https://www.electroya.com/producto/frame-kit-diatone-crusader-gt2-175-chasis-copiar/",
-   "image": "https://www.electroya.com/wp-content/uploads/2016/10/001-4.jpg",
-   "price": 45.95,
-   "was": 64.95,
+   "title": "Batterie 3S 11.1V 5400mAh pour Yuneec Typhoon Q500",
+   "url": "https://www.maisondudrone.com/produit/accessoires-pieces-detachees-pour-drones/alimentation-chargeurs/batterie-3s-11-1v-5400mah-pour-yuneec-typhoon-q500/",
+   "image": "https://www.maisondudrone.com/wp-content/uploads/2020/10/batterie-3s-11-1v-5400mah-yuneec-typhoon-q500.jpg",
+   "price": 99.9,
+   "was": 139.9,
    "discount": 29,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -3656,6 +3640,22 @@
    "image": "https://cdn.shopify.com/s/files/1/0602/3957/7286/products/VKGnWAgw.png?v=1661076544",
    "price": 599,
    "was": 849,
+   "discount": 29,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "electroya_com:/producto/frame-kit-diatone-crusader-gt2-175-chasis-copiar/",
+   "store": "electroya.com",
+   "storeCountry": "ES",
+   "shipping": "Envío desde España",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "FRAME KIT DIATONE CRUSADER GT2 175 (Chasis)",
+   "url": "https://www.electroya.com/producto/frame-kit-diatone-crusader-gt2-175-chasis-copiar/",
+   "image": "https://www.electroya.com/wp-content/uploads/2016/10/001-4.jpg",
+   "price": 45.95,
+   "was": 64.95,
    "discount": 29,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -3949,22 +3949,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
-   "id": "maisondudrone_com:/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/6-pieces-detachees-caches-coque-cardan-nacelle-pour-drone-dji-mavic-3/",
-   "store": "maisondudrone.com",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "6 Pièces Détachées Caches Coque Cardan Nacelle pour Drone DJI Mavic 3",
-   "url": "https://www.maisondudrone.com/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/6-pieces-detachees-caches-coque-cardan-nacelle-pour-drone-dji-mavic-3/",
-   "image": "https://www.maisondudrone.com/wp-content/uploads/2022/06/6-Pieces-Detachees-Caches-Coque-Cardan-Nacelle-Drone-DJI-Mavic-3-1.jpeg",
-   "price": 29.9,
-   "was": 39.9,
-   "discount": 25,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
    "id": "ampow_com:/products/ovonic-35c-14-8v-2200mah-4s1p-xt60-lipo-battery",
    "store": "ampow.com",
    "storeCountry": "DE",
@@ -3981,17 +3965,17 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
-   "id": "electroya_com:/producto/frame-diatone-tyrant-150/",
-   "store": "electroya.com",
-   "storeCountry": "ES",
-   "shipping": "Envío desde España",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "FRAME DIATONE TYRANT 150 NEGRO",
-   "url": "https://www.electroya.com/producto/frame-diatone-tyrant-150/",
-   "image": "https://www.electroya.com/wp-content/uploads/2016/05/150.jpg",
-   "price": 29.99,
-   "was": 39.99,
+   "id": "maisondudrone_com:/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/6-pieces-detachees-caches-coque-cardan-nacelle-pour-drone-dji-mavic-3/",
+   "store": "maisondudrone.com",
+   "storeCountry": "FR",
+   "shipping": "Envío desde Francia, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "6 Pièces Détachées Caches Coque Cardan Nacelle pour Drone DJI Mavic 3",
+   "url": "https://www.maisondudrone.com/produit/accessoires-pieces-detachees-pour-drones/autres-pieces-detachees-pour-drones/6-pieces-detachees-caches-coque-cardan-nacelle-pour-drone-dji-mavic-3/",
+   "image": "https://www.maisondudrone.com/wp-content/uploads/2022/06/6-Pieces-Detachees-Caches-Coque-Cardan-Nacelle-Drone-DJI-Mavic-3-1.jpeg",
+   "price": 29.9,
+   "was": 39.9,
    "discount": 25,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -4024,6 +4008,22 @@
    "image": "https://cdn.shopify.com/s/files/1/1062/7579/9378/files/antigravity-a1-follow-me-bundle-p-image-296832-grande_40fb77f3-275b-4864-bdd5-63e75a6aba55.jpg?v=1796138940",
    "price": 539,
    "was": 719,
+   "discount": 25,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "electroya_com:/producto/frame-diatone-tyrant-150/",
+   "store": "electroya.com",
+   "storeCountry": "ES",
+   "shipping": "Envío desde España",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "FRAME DIATONE TYRANT 150 NEGRO",
+   "url": "https://www.electroya.com/producto/frame-diatone-tyrant-150/",
+   "image": "https://www.electroya.com/wp-content/uploads/2016/05/150.jpg",
+   "price": 29.99,
+   "was": 39.99,
    "discount": 25,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -4637,22 +4637,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
-   "id": "konex:/products/konex-racing-frame-stretch-v3",
-   "store": "KoneX Drone",
-   "storeCountry": "ES",
-   "shipping": "Envío desde España (gratis desde 149 €)",
-   "section": "fpv",
-   "sub": "Frames",
-   "title": "KoneX Racing Frame Stretch V3",
-   "url": "https://konexdrone.com/products/konex-racing-frame-stretch-v3",
-   "image": "https://cdn.shopify.com/s/files/1/0938/7917/3386/files/IMG_6792-Photoroom.png?v=1780257767",
-   "price": 49,
-   "was": 61,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
    "id": "iflighteu:/products/xt60-battery-charge-indicator-caps",
    "store": "iFlight Europe",
    "storeCountry": "AT",
@@ -4664,6 +4648,22 @@
    "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/files/xt60-battery-charge-indicator-caps-5411235.jpg?v=1756429820",
    "price": 23.9,
    "was": 29.7,
+   "discount": 20,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "konex:/products/konex-racing-frame-stretch-v3",
+   "store": "KoneX Drone",
+   "storeCountry": "ES",
+   "shipping": "Envío desde España (gratis desde 149 €)",
+   "section": "fpv",
+   "sub": "Frames",
+   "title": "KoneX Racing Frame Stretch V3",
+   "url": "https://konexdrone.com/products/konex-racing-frame-stretch-v3",
+   "image": "https://cdn.shopify.com/s/files/1/0938/7917/3386/files/IMG_6792-Photoroom.png?v=1780257767",
+   "price": 49,
+   "was": 61,
    "discount": 20,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -4877,22 +4877,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
-   "id": "electroya_com:/producto/frame-diatone-crusader-190/",
-   "store": "electroya.com",
-   "storeCountry": "ES",
-   "shipping": "Envío desde España",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "FRAME DIATONE CRUSADER 225",
-   "url": "https://www.electroya.com/producto/frame-diatone-crusader-190/",
-   "image": "https://www.electroya.com/wp-content/uploads/2016/07/016.jpg",
-   "price": 49.95,
-   "was": 62.5,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
    "id": "studiosport_fr:/products/moteur-mamba-toka-2306-5-3-6s-diatone",
    "store": "studiosport.fr",
    "storeCountry": "FR",
@@ -5080,6 +5064,22 @@
    "image": "https://cdn.shopify.com/s/files/1/0602/3957/7286/products/truerc-x-air-24-rhcp_3.jpg?v=1651211356",
    "price": 39.95,
    "was": 49.95,
+   "discount": 20,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "electroya_com:/producto/frame-diatone-crusader-190/",
+   "store": "electroya.com",
+   "storeCountry": "ES",
+   "shipping": "Envío desde España",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "FRAME DIATONE CRUSADER 225",
+   "url": "https://www.electroya.com/producto/frame-diatone-crusader-190/",
+   "image": "https://www.electroya.com/wp-content/uploads/2016/07/016.jpg",
+   "price": 49.95,
+   "was": 62.5,
    "discount": 20,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -5885,22 +5885,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
-   "id": "electroya_com:/producto/dys-xsd12/",
-   "store": "electroya.com",
-   "storeCountry": "ES",
-   "shipping": "Envío desde España",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "DYS XSD12",
-   "url": "https://www.electroya.com/producto/dys-xsd12/",
-   "image": "https://www.electroya.com/wp-content/uploads/2017/07/DYS-XSD12-top.jpg",
-   "price": 7.5,
-   "was": 8.96,
-   "discount": 16,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
    "id": "studiosport_fr:/products/batterie-lipo-6s-4000mah-130c-xt90-maniax",
    "store": "studiosport.fr",
    "storeCountry": "FR",
@@ -5931,6 +5915,22 @@
    "discount": 16,
    "lowest": true,
    "firstSeen": "2026-12-07T21:08:03.847Z"
+  },
+  {
+   "id": "electroya_com:/producto/dys-xsd12/",
+   "store": "electroya.com",
+   "storeCountry": "ES",
+   "shipping": "Envío desde España",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "DYS XSD12",
+   "url": "https://www.electroya.com/producto/dys-xsd12/",
+   "image": "https://www.electroya.com/wp-content/uploads/2017/07/DYS-XSD12-top.jpg",
+   "price": 7.5,
+   "was": 8.96,
+   "discount": 16,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
    "id": "rhobbyfpv_it:/prodotto/tattu-r-line-v6-lipo-1480mah-6s-st-160c-xt60/",
@@ -6009,6 +6009,54 @@
    "price": 26.99,
    "was": 31.99,
    "discount": 16,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "iflighteu:/products/vci-4215-630kv",
+   "store": "iFlight Europe",
+   "storeCountry": "AT",
+   "shipping": "Envío desde Austria, sin aduanas",
+   "section": "fpv",
+   "sub": "Motores",
+   "title": "VCI 4215 630KV FPV-Motor",
+   "url": "https://iflight-rc.eu/products/vci-4215-630kv",
+   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/files/vci-4215-630kv-fpv-motor-iflight-europe-4494626.jpg?v=1779288735",
+   "price": 50.92,
+   "was": 59.9,
+   "discount": 15,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "iflighteu:/products/vci-4218-350kv",
+   "store": "iFlight Europe",
+   "storeCountry": "AT",
+   "shipping": "Envío desde Austria, sin aduanas",
+   "section": "fpv",
+   "sub": "Vídeo y gafas",
+   "title": "VCI 4218 350KV FPV-Motor",
+   "url": "https://iflight-rc.eu/products/vci-4218-350kv",
+   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/files/vci-4218-350kv-fpv-motor-iflight-europe-7111018.jpg?v=1779288736",
+   "price": 59.42,
+   "was": 69.9,
+   "discount": 15,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "iflighteu:/products/helion-10-o4-replacement-parts",
+   "store": "iFlight Europe",
+   "storeCountry": "AT",
+   "shipping": "Envío desde Austria, sin aduanas",
+   "section": "fpv",
+   "sub": "Vídeo y gafas",
+   "title": "Helion 10 O4 Ersatzteile",
+   "url": "https://iflight-rc.eu/products/helion-10-o4-replacement-parts",
+   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/files/helion-10-o4-replacement-parts-6758691.png?v=1761176078",
+   "price": 24.57,
+   "was": 28.9,
+   "discount": 15,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
@@ -6104,54 +6152,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0938/7917/3386/files/Konex-led-rgb.webp?v=1783896869",
    "price": 16.85,
    "was": 19.85,
-   "discount": 15,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "iflighteu:/products/vci-4215-630kv",
-   "store": "iFlight Europe",
-   "storeCountry": "AT",
-   "shipping": "Envío desde Austria, sin aduanas",
-   "section": "fpv",
-   "sub": "Motores",
-   "title": "VCI 4215 630KV FPV-Motor",
-   "url": "https://iflight-rc.eu/products/vci-4215-630kv",
-   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/files/vci-4215-630kv-fpv-motor-iflight-europe-4494626.jpg?v=1779288735",
-   "price": 50.92,
-   "was": 59.9,
-   "discount": 15,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "iflighteu:/products/vci-4218-350kv",
-   "store": "iFlight Europe",
-   "storeCountry": "AT",
-   "shipping": "Envío desde Austria, sin aduanas",
-   "section": "fpv",
-   "sub": "Vídeo y gafas",
-   "title": "VCI 4218 350KV FPV-Motor",
-   "url": "https://iflight-rc.eu/products/vci-4218-350kv",
-   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/files/vci-4218-350kv-fpv-motor-iflight-europe-7111018.jpg?v=1779288736",
-   "price": 59.42,
-   "was": 69.9,
-   "discount": 15,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "iflighteu:/products/helion-10-o4-replacement-parts",
-   "store": "iFlight Europe",
-   "storeCountry": "AT",
-   "shipping": "Envío desde Austria, sin aduanas",
-   "section": "fpv",
-   "sub": "Vídeo y gafas",
-   "title": "Helion 10 O4 Ersatzteile",
-   "url": "https://iflight-rc.eu/products/helion-10-o4-replacement-parts",
-   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/files/helion-10-o4-replacement-parts-6758691.png?v=1761176078",
-   "price": 24.57,
-   "was": 28.9,
    "discount": 15,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -6957,6 +6957,22 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
+   "id": "studiosport_fr:/products/filtre-mcuv-pour-dji-action-2-tilta",
+   "store": "studiosport.fr",
+   "storeCountry": "FR",
+   "shipping": "Envío desde Francia, sin aduanas",
+   "section": "fpv",
+   "sub": "Vídeo y gafas",
+   "title": "Filtre MCUV pour DJI Action 2 - Tilta",
+   "url": "https://www.studiosport.fr/products/filtre-mcuv-pour-dji-action-2-tilta",
+   "image": "https://cdn.shopify.com/s/files/1/1062/7579/9378/files/filtre-mcuv-pour-dji-action-2---tilta-p-image-232197-grande_5e8c978c-6814-40ee-b171-fc8a54b0d325.jpg?v=1796139148",
+   "price": 25.9,
+   "was": 29.9,
+   "discount": 13,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
    "id": "electroya_com:/producto/shiva-pro-race-frame/",
    "store": "electroya.com",
    "storeCountry": "ES",
@@ -6984,22 +7000,6 @@
    "image": "https://www.electroya.com/wp-content/uploads/2018/04/gafas-1.jpg",
    "price": 69.95,
    "was": 79.95,
-   "discount": 13,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "studiosport_fr:/products/filtre-mcuv-pour-dji-action-2-tilta",
-   "store": "studiosport.fr",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "fpv",
-   "sub": "Vídeo y gafas",
-   "title": "Filtre MCUV pour DJI Action 2 - Tilta",
-   "url": "https://www.studiosport.fr/products/filtre-mcuv-pour-dji-action-2-tilta",
-   "image": "https://cdn.shopify.com/s/files/1/1062/7579/9378/files/filtre-mcuv-pour-dji-action-2---tilta-p-image-232197-grande_5e8c978c-6814-40ee-b171-fc8a54b0d325.jpg?v=1796139148",
-   "price": 25.9,
-   "was": 29.9,
    "discount": 13,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
@@ -7341,6 +7341,22 @@
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
   {
+   "id": "rhobbyfpv_it:/prodotto/pacco-batteria-li-ion-21700-samsung-50s-35a/",
+   "store": "rhobbyfpv.it",
+   "storeCountry": "IT",
+   "shipping": "Envío desde Italia, sin aduanas",
+   "section": "fpv",
+   "sub": "Baterías",
+   "title": "Pacco Batteria Li-ion 21700 Samsung 50S 35A",
+   "url": "https://rhobbyfpv.it/prodotto/pacco-batteria-li-ion-21700-samsung-50s-35a/",
+   "image": "https://rhobbyfpv.it/wp-content/uploads/2024/10/P1060217-scaled.jpg",
+   "price": 29.49,
+   "was": 33,
+   "discount": 11,
+   "lowest": true,
+   "firstSeen": "2026-12-08T03:15:24.548Z"
+  },
+  {
    "id": "rhobbyfpv_it:/prodotto/foxeer-lollipop-4-plus-sma-6cm-lhcp-antenna-fpv-5-8ghz/",
    "store": "rhobbyfpv.it",
    "storeCountry": "IT",
@@ -7465,22 +7481,6 @@
    "price": 15.99,
    "was": 17.99,
    "discount": 11,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z"
-  },
-  {
-   "id": "konex:/products/drone-fpv-konex-freestyle-bando-cinematic-with-dji-o4-pro",
-   "store": "KoneX Drone",
-   "storeCountry": "ES",
-   "shipping": "Envío desde España (gratis desde 149 €)",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "Drone FPV 5\" KoneX Freestyle Bando con DJI O4 Pro – RTF 6S montado y ajustado",
-   "url": "https://konexdrone.com/products/drone-fpv-konex-freestyle-bando-cinematic-with-dji-o4-pro",
-   "image": "https://cdn.shopify.com/s/files/1/0938/7917/3386/files/drone-fpv-freestyle-konex-basher-5-RTF_1.png?v=1796646450",
-   "price": 590,
-   "was": 655,
-   "discount": 10,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
   },
@@ -8088,6 +8088,22 @@
    "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/products/xing2-2207-fpv-motor-964675.png?v=1692835087",
    "price": 26.01,
    "was": 28.9,
+   "discount": 10,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z"
+  },
+  {
+   "id": "konex:/products/drone-fpv-konex-freestyle-bando-cinematic-with-dji-o4-pro",
+   "store": "KoneX Drone",
+   "storeCountry": "ES",
+   "shipping": "Envío desde España (gratis desde 149 €)",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "Drone FPV 5\" KoneX Freestyle Bando con DJI O4 Pro – RTF 6S montado y ajustado",
+   "url": "https://konexdrone.com/products/drone-fpv-konex-freestyle-bando-cinematic-with-dji-o4-pro",
+   "image": "https://cdn.shopify.com/s/files/1/0938/7917/3386/files/drone-fpv-freestyle-konex-basher-5-RTF_1.png?v=1796646450",
+   "price": 590,
+   "was": 655,
    "discount": 10,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z"
