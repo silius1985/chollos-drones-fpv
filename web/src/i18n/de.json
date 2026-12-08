@@ -264,7 +264,15 @@
   "Destacados": "Empfohlen",
   "Novedad": "Neuheit",
   "Top ventas": "Bestseller",
-  "Tendencia": "Im Trend"
+  "Tendencia": "Im Trend",
+  "Camisetas RadarFPV": "RadarFPV-T-Shirts",
+  "Las 50 primeras:": "Die ersten 50:",
+  "para los 50 primeros pilotos que suban un vídeo FPV propio, volado cumpliendo la normativa. Una por piloto.": "für die ersten 50 Piloten, die ein eigenes, regelkonform geflogenes FPV-Video hochladen. Eins pro Pilot.",
+  "Vídeo del mes:": "Video des Monats:",
+  "los 3 vídeos más votados de cada mes ganan una camiseta. El ranking se cierra el día 1.": "die 3 meistgewählten Videos jedes Monats gewinnen ein T-Shirt. Das Ranking schließt am 1.",
+  "Sorteo mensual:": "Monatliche Verlosung:",
+  "cada mes sorteamos 5 camisetas entre todos los que participan. Cada vídeo, spot, anuncio, evento o publicación del mes es una papeleta más.": "jeden Monat verlosen wir 5 T-Shirts unter allen, die mitmachen. Jedes Video, jeder Spot, jede Anzeige, jedes Event und jeder Beitrag des Monats ist ein Los mehr.",
+  "Te escribiremos desde info@radarfpv.com si ganas. Ojo con los correos que digan ser de RadarFPV desde otras direcciones.": "Wenn du gewinnst, schreiben wir dir von info@radarfpv.com. Vorsicht bei E-Mails, die sich als RadarFPV ausgeben und von anderen Adressen kommen."
  },
  "patterns": [
   [

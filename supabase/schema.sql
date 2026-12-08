@@ -378,3 +378,39 @@ do $$ begin
     alter table public.spots add constraint spots_state_check check (state in ('libre','permiso','club'));
   end if;
 end $$;
+
+-- ───────────── Camisetas: vídeo del mes y sorteo mensual (solo admin) ─────────────
+-- Los 3 vídeos más votados de un mes (por defecto, el mes anterior)
+create or replace function public.admin_video_of_month(m date default (date_trunc('month', now()) - interval '1 month')::date)
+returns table (video_id bigint, title text, username text, email text, votes bigint)
+language plpgsql stable security definer set search_path = public as $$
+begin
+  if not public.is_admin() then raise exception 'Solo administradores'; end if;
+  return query
+    select v.id, v.title, p.username, u.email::text, count(vv.*) as votes
+    from public.videos v join public.profiles p on p.id = v.user_id join auth.users u on u.id = v.user_id
+    join public.video_votes vv on vv.video_id = v.id and vv.created_at >= m and vv.created_at < (m + interval '1 month')
+    where v.status = 'publicado' and not p.banned
+    group by v.id, p.username, u.email order by votes desc, v.published_at limit 3;
+end $$;
+-- Sorteo: n pilotos al azar entre los que publicaron algo ese mes (una papeleta por aportación publicada)
+create or replace function public.admin_monthly_draw(n int default 5, m date default (date_trunc('month', now()) - interval '1 month')::date)
+returns table (username text, email text, tickets bigint)
+language plpgsql volatile security definer set search_path = public as $$
+begin
+  if not public.is_admin() then raise exception 'Solo administradores'; end if;
+  return query
+    with t as (
+      select user_id from public.videos where status = 'publicado' and created_at >= m and created_at < m + interval '1 month'
+      union all select user_id from public.spots where status = 'publicado' and created_at >= m and created_at < m + interval '1 month'
+      union all select user_id from public.events where status = 'publicado' and created_at >= m and created_at < m + interval '1 month'
+      union all select user_id from public.listings where status in ('publicado','vendido') and created_at >= m and created_at < m + interval '1 month'
+      union all select user_id from public.posts where status = 'publicado' and created_at >= m and created_at < m + interval '1 month'
+    ), c as (select user_id, count(*) as k from t group by user_id)
+    select p.username, u.email::text, c.k
+    from c join public.profiles p on p.id = c.user_id join auth.users u on u.id = c.user_id
+    where not p.banned
+    order by -ln(random()) / c.k   -- sorteo ponderado: más aportaciones, más papeletas
+    limit n;
+end $$;
+grant execute on function public.admin_video_of_month(date), public.admin_monthly_draw(int, date) to authenticated;
