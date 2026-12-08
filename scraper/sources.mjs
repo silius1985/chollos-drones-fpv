@@ -51,6 +51,7 @@ export const SOURCES = [
   },
   // Resto de tiendas FPV de la UE: el buscador detecta solo si son Shopify o WooCommerce.
   // Si una tienda no se puede leer, se salta y queda apuntada en el registro.
+  { id: "itsfpv", fpv: true, name: "ITSFPV", country: "DE", type: "shopify", base: "https://itsfpv.de", shipping: "Envío desde Alemania" },
   { id: "fpvcapital",
     fpv: true, name: "FPV Capital", country: "ES", type: "woo", base: "https://fpvcapital.store", shipping: "Envío desde España" },
   { id: "dronefpvshop_com", name: "dronefpvshop.com", country: "ES", type: "auto", base: "https://www.dronefpvshop.com", shipping: "Envío desde España" },
@@ -177,6 +178,39 @@ export const SOURCES = [
 ];
 
 // Drones comerciales: solo marcas buenas
+// Tiendas de fuera de la UE: SOLO para el comparador (nunca en ofertas). Se avisa de aduanas e IVA de importación.
+const W = (id, name, country, base, from) => ({ id, name, country, base, type: "auto", fpv: true, world: true, shipping: `Envío desde ${from}: aduanas e IVA al recibir` });
+export const WORLD = [
+  // Tiendas oficiales de marcas
+  W("w_betafpv", "BetaFPV (oficial)", "CN", "https://betafpv.com", "China/EE. UU."),
+  W("w_radiomaster", "RadioMaster (oficial)", "CN", "https://www.radiomasterrc.com", "China"),
+  W("w_tbs", "Team BlackSheep (oficial)", "HK", "https://www.team-blacksheep.com", "Hong Kong"),
+  W("w_iflight", "iFlight (oficial)", "CN", "https://shop.iflight.com", "China"),
+  W("w_geprc", "GEPRC (oficial)", "CN", "https://geprc.com", "China"),
+  W("w_speedybee", "SpeedyBee (oficial)", "CN", "https://www.speedybee.com", "China"),
+  W("w_flywoo", "Flywoo (oficial)", "CN", "https://flywoo.net", "China"),
+  W("w_hdzero", "HDZero (oficial)", "US", "https://www.hd-zero.com", "EE. UU."),
+  W("w_caddx", "Caddx / Walksnail (oficial)", "CN", "https://caddxfpv.com", "China"),
+  W("w_foxeer", "Foxeer (oficial)", "CN", "https://www.foxeer.com", "China"),
+  W("w_axisflying", "Axisflying (oficial)", "CN", "https://www.axisflying.com", "China"),
+  W("w_hglrc", "HGLRC (oficial)", "CN", "https://www.hglrc.com", "China"),
+  W("w_darwin", "DarwinFPV (oficial)", "CN", "https://darwinfpv.com", "China"),
+  W("w_emax", "EMAX (oficial)", "CN", "https://emaxmodel.com", "China"),
+  W("w_holybro", "Holybro (oficial)", "CN", "https://holybro.com", "China"),
+  W("w_newbee", "NewBeeDrone (oficial)", "US", "https://newbeedrone.com", "EE. UU."),
+  W("w_mepsking", "MEPS King / FPVware (oficial)", "CN", "https://www.fpvware.com", "China (o almacén de EE. UU./UE)"),
+  W("w_tattu", "Tattu / Gens Ace (oficial)", "US", "https://genstattu.com", "EE. UU."),
+  // Grandes tiendas FPV de EE. UU. y Reino Unido
+  W("w_getfpv", "GetFPV", "US", "https://www.getfpv.com", "EE. UU."),
+  W("w_rdq", "RaceDayQuads", "US", "https://www.racedayquads.com", "EE. UU."),
+  W("w_pyrodrone", "Pyrodrone", "US", "https://pyrodrone.com", "EE. UU."),
+  W("w_rotorriot", "Rotor Riot", "US", "https://rotorriot.com", "EE. UU."),
+  W("w_myfpvstore", "MyFPVStore", "US", "https://myfpvstore.com", "EE. UU."),
+  W("w_quadcopters_uk", "Quadcopters.co.uk", "GB", "https://www.quadcopters.co.uk", "Reino Unido"),
+  W("w_unmanned", "Unmanned Tech", "GB", "https://www.unmannedtechshop.co.uk", "Reino Unido"),
+  W("w_hobbyrc", "HobbyRC", "GB", "https://www.hobbyrc.co.uk", "Reino Unido"),
+];
+
 export const COMMERCIAL_BRANDS = ["dji", "autel", "insta360", "antigravity", "hoverair", "potensic atom"];
 // Productos DJI que en realidad son FPV
 export const DJI_FPV = ["avata", "goggles", "gafas", "dji fpv", "o4", "o3", "air unit", "motion controller", "integra", "rc motion", "fpv remote"];

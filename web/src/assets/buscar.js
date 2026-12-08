@@ -2,6 +2,10 @@
 {
 const BASE=(window.BUSCAR||{}).data||'../data/';
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9.]+/g,' ').trim();
+/* IVA de importación estimado por país (tiendas de fuera de la UE: el precio de la tienda va sin IVA) */
+const VAT={AT:20,BE:21,BG:20,HR:25,CY:19,CZ:21,DK:25,EE:24,FI:25.5,FR:20,DE:19,GR:24,HU:27,IE:23,IT:22,LV:21,LT:21,LU:17,MT:18,NL:21,PL:23,PT:23,RO:21,SK:23,SI:22,ES:21,SE:25,CH:8.1,NO:25};
+const far=it=>!!(meta.stores[it[2]]||[])[4];
+const fin=it=>far(it)?it[1]*(1+(VAT[SHIPTO]??21)/100):it[1];
 const eur=n=>Number(n).toLocaleString('es-ES',{style:'currency',currency:'EUR'});
 let meta=null,items=[],idx=[];
 const info=t=>{$('#sInfo').textContent=t};
@@ -19,10 +23,10 @@ function run(){
   if(!items.length){info('Cargando el catálogo…');return}
   const toks=q.split(' ').filter(Boolean);
   const res=[];for(let i=0;i<items.length;i++){const t=idx[i];if(toks.every(k=>t.includes(k))&&okShip((meta.stores[items[i][2]]||[])[3]))res.push(items[i])}
-  res.sort((a,b)=>a[1]-b[1]);
+  res.sort((a,b)=>fin(a)-fin(b));
   try{history.replaceState(null,'','?q='+encodeURIComponent($('#sq').value.trim()))}catch{}
   const st=meta.stores,shown=res.slice(0,80);
-  $('#sRes').innerHTML=shown.length?`<p class="sample">${res.length} resultado${res.length>1?'s':''}${res.length>80?' (mostramos los 80 más baratos)':''}</p>`+shown.map((it,n)=>`<a class="srow${n===0?' best':''}" href="${esc(it[3])}" target="_blank" rel="noopener sponsored nofollow"><span class="sp">${eur(it[1])}${it[4]?`<small>-${esc(it[4])}%</small>`:''}</span><span class="st"><b>${esc(it[0])}</b><span>${esc(st[it[2]][0])} · ${esc(tShip(st[it[2]][1]))}</span></span><span class="sgo">${n===0?'Más barato →':'Ver →'}</span></a>`).join(''):`<div class="of-empty">No hemos encontrado "${esc($('#sq').value)}" en las tiendas que comparamos. Prueba con menos palabras o con el modelo (por ejemplo "pocket" en vez de "radiomaster pocket elrs").</div>`;
+  $('#sRes').innerHTML=shown.length?`<p class="sample">${res.length} resultado${res.length>1?'s':''}${res.length>80?' (mostramos los 80 más baratos)':''}${shown.some(far)?' · 🌍 = tienda de fuera de la UE: precio estimado con IVA de importación':''}</p>`+shown.map((it,n)=>`<a class="srow${n===0?' best':''}" href="${esc(it[3])}" target="_blank" rel="noopener sponsored nofollow"><span class="sp">${far(it)?'≈ ':''}${eur(fin(it))}${it[4]?`<small>-${esc(it[4])}%</small>`:''}</span><span class="st"><b>${esc(it[0])}</b><span>${esc(st[it[2]][0])} · ${esc(tShip(st[it[2]][1]))}</span>${far(it)?`<span class="farw">🌍 Fuera de la UE: ${eur(it[1])} en la tienda + IVA de importación incluido en el precio estimado. Puede haber aranceles, gastos de aduana y envío.</span>`:''}</span><span class="sgo">${n===0?'Más barato →':'Ver →'}</span></a>`).join(''):`<div class="of-empty">No hemos encontrado "${esc($('#sq').value)}" en las tiendas que comparamos. Prueba con menos palabras o con el modelo (por ejemplo "pocket" en vez de "radiomaster pocket elrs").</div>`;
 }
 $('#sForm').addEventListener('submit',e=>{e.preventDefault();run()});
 let tmr;$('#sq').addEventListener('input',()=>{clearTimeout(tmr);tmr=setTimeout(run,250)});
