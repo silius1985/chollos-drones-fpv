@@ -23,8 +23,9 @@ const MSG={login:SOON,pro:SOON,ads:SOON,contact:SOON,buy:SOON,event:SOON};
 let cur,ctx;
 const HOOKS={};
 const openM=(k,c)=>{cur=k;ctx=c;$('#mbox').innerHTML=`<form id="mf" style="display:contents">${M[k](c)}<button type="button" class="btn" id="mc">Cancelar</button></form>`;$('#modal').classList.add('on');$('#mbox').querySelector('input,textarea,select')?.focus();
-  $('#mc').onclick=closeM;$('#mf').onsubmit=e=>{e.preventDefault();
-    if(HOOKS[cur])HOOKS[cur](ctx);else toast(MSG[cur]);closeM()}};
+  $('#mc').onclick=closeM;$('#mf').onsubmit=async e=>{e.preventDefault();const b=e.submitter;if(b)b.disabled=true;
+    try{const r=HOOKS[cur]?await HOOKS[cur](ctx):toast(MSG[cur]);if(r!==false)closeM()}
+    catch(err){toast(window.RF?RF.msg(err):String(err.message||err))}finally{if(b)b.disabled=false}}};
 const closeM=()=>$('#modal').classList.remove('on');
 $('#modal').onclick=e=>{if(e.target.id==='modal')closeM()};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});

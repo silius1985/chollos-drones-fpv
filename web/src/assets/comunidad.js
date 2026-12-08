@@ -1,10 +1,14 @@
+/* Comunidad: publicaciones de los pilotos */
 {
-/* COMUNIDAD */
-const posts=[];
-const liked=new Set();
-const drawF=()=>{$('#feed').innerHTML=!posts.length?'<p class="empty">Todavía no hay publicaciones. Esta sección abre muy pronto, cuando activemos las cuentas de usuario.</p>':posts.map((p,i)=>`<div class="post"><div class="h"><div class="av" style="background:${p.c}">${esc(p.u.split(' ').map(w=>w[0]).join(''))}</div><div><b>${esc(p.u)}</b><br><span class="sample">${esc(p.t)}</span></div></div><p>${esc(p.x)}</p>${p.v?`<div class="vid" style="background:linear-gradient(135deg,#2b4a7a,#f08a4b)">▶ ${esc(p.v)}</div>`:''}<div class="row" style="margin-top:10px"><button class="like${liked.has(i)?' on':''}" data-l="${i}">Me gusta · ${p.l+(liked.has(i)?1:0)}</button><button class="like" data-open="login">Comentar</button></div></div>`).join('')};
-$('#feed').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;const i=+b.dataset.l;liked.has(i)?liked.delete(i):liked.add(i);drawF()});
-$('#compose').onsubmit=e=>{e.preventDefault();toast(SOON)};
-
-drawF();
+let posts=[];
+const COLS=['#ff4d00','#0a8f7a','#1240e0','#7a3cff','#c2185b','#5d7a12'];
+async function load(){const sb=await RF.ready;if(!sb)return;
+  const {data}=await sb.from('posts').select('id,body,created_at,user_id,profiles(username)').eq('status','publicado').order('created_at',{ascending:false}).limit(100);
+  posts=data||[];drawF()}
+const drawF=()=>{$('#feed').innerHTML=!posts.length?'<p class="empty">Todavía no hay publicaciones. ¡Escribe la primera!</p>':posts.map((p,i)=>`<div class="post"><div class="h"><div class="av" style="background:${COLS[i%COLS.length]}">${esc(RF.name(p).slice(0,2).toUpperCase())}</div><div><b>${esc(RF.name(p))}</b><br><span class="sample">${esc(RF.when(p.created_at))}</span></div><button class="chip" data-prep="${p.id}" style="margin-left:auto" title="Denunciar">⚑</button></div><p style="white-space:pre-line">${esc(p.body)}</p></div>`).join('')};
+$('#feed').addEventListener('click',async e=>{const r=e.target.closest('[data-prep]');if(r)try{await RF.report('posts',+r.dataset.prep)}catch(err){toast(RF.msg(err))}});
+$('#compose').onsubmit=async e=>{e.preventDefault();const t=$('#ct').value.trim();if(!t)return;
+  try{RF.need();const {data,error}=await RF.sb.from('posts').insert({body:t}).select('status').single();if(error)throw error;
+    $('#ct').value='';toast(data.status==='publicado'?'Publicado: +5 puntos':'Recibido: lo revisaremos antes de publicarlo');load();RF.setUser(RF.user)}catch(err){toast(RF.msg(err))}};
+load();
 }

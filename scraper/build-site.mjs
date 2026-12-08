@@ -50,7 +50,7 @@ const footerRaw = await read("footer.html");
 const P = {};
 P.ad = await read("ad.html");
 P.adBanner = await read("ad-banner.html");
-for (const f of ["hero", "ofertas", "cintro", "buscar", "videos", "spots", "pilotos", "mercado", "eventos", "comunidad", "normativa", "recompensas", "anunciate"]) P[f] = await read(`pages/${f}.html`);
+for (const f of ["hero", "ofertas", "cintro", "buscar", "videos", "spots", "pilotos", "mercado", "eventos", "comunidad", "normativa", "recompensas", "anunciate", "admin"]) P[f] = await read(`pages/${f}.html`);
 
 const NAV = [["", "Ofertas", "ofertas"], ["buscar", "Comparador"], ["spots", "Spots"], ["videos", "Vídeos"], ["pilotos", "Pilotos"], ["segunda-mano", "Segunda mano"], ["eventos", "Eventos"], ["comunidad", "Comunidad"], ["normativa", "Normativa"], ["recompensas", "Recompensas"], ["anunciate", "Anúnciate"]];
 
@@ -117,6 +117,7 @@ ${body}
 </main>
 ${footer(L)}
 <script src="${r}assets/common.js?v=${cssV}"></script>
+<script src="${r}assets/supa.js?v=${cssV}"></script>
 ${scriptTags}
 <script src="${r}assets/fx.js?v=${cssV}"></script>
 </body>
@@ -226,6 +227,12 @@ for (const p of pages) {
   const dir = new URL(p.path ? `${p.path}/` : "", OUT);
   await mkdir(dir, { recursive: true });
   await writeFile(new URL("index.html", dir), page(p));
+}
+// Panel de administración (no se indexa ni sale en el menú)
+{
+  const html = page({ path: "admin", title: "Administración · RadarFPV", desc: "Panel de moderación de RadarFPV.", body: P.admin, scripts: ["admin"] }).replace('content="index,follow,max-image-preview:large"', 'content="noindex,nofollow"');
+  await mkdir(new URL("admin/", OUT), { recursive: true });
+  await writeFile(new URL("admin/index.html", OUT), html);
 }
 const notFound = page({ path: "404", title: "Página no encontrada · RadarFPV", desc: "Esta página no existe.", body: `<section class="band"><div class="wrap"><h1 class="ph1">Esta página no existe</h1><p class="lead">Puede que la oferta ya haya caducado. <a href="../" style="color:var(--orD)">Vuelve a las ofertas de hoy</a>.</p></div></section>` });
 await writeFile(new URL("404.html", OUT), notFound.replace(/(href|src)="\.\.\//g, `$1="${SITE_URL}/`));

@@ -98,7 +98,7 @@ export async function buildLanguages({ OUT, SRC, SITE_URL, PREVIEW }) {
     if (p === "404.html") return "";
     return all.map((c) => `<link rel="alternate" hreflang="${c}" href="${SITE_URL}/${c === "es" ? "" : c + "/"}${p}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE_URL}/${p}">`;
   };
-  const inject = (html, f, lang) => html.replace("</head>", `${hreflang(f)}\n</head>`).replace(/(<button class="btn" data-open="login">)/, `${selector(f, lang)}$1`);
+  const inject = (html, f, lang) => html.replace("</head>", `${hreflang(f)}\n</head>`).replace(/(<button class="btn" id="authBtn" data-open="login">)/, `${selector(f, lang)}$1`);
 
   for (const f of htmlFiles) {
     const u = new URL(f, OUT);
