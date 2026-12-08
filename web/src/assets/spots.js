@@ -69,7 +69,7 @@ function draw(fit){
   detail();
   if(!map)return;
   layer.clearLayers();
-  v.forEach(s=>L.circleMarker([s.lat,s.lon],{radius:s.i===sel?11:7,color:'#fff',weight:2,fillColor:COL[s.e],fillOpacity:1}).addTo(layer).bindTooltip(s.n).on('click',()=>{sel=s.i;draw()}));
+  v.forEach(s=>L.circleMarker([s.lat,s.lon],{radius:s.i===sel?12:7,color:s.i===sel?'#ff7a33':'#fff',weight:s.i===sel?4:2,fillColor:COL[s.e],fillOpacity:1}).addTo(layer).bindTooltip(s.n).on('click',()=>{sel=s.i;draw()}));
   if(fit&&v.length)map.fitBounds(L.latLngBounds(v.map(s=>[s.lat,s.lon])).pad(.25),{maxZoom:8});
 }
 $('#countryF').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;cf=b.dataset.c;[...$('#countryF').children].forEach(x=>x.classList.toggle('on',x===b));const v=vis();if(v.length)sel=v[0].i;draw(true)};
@@ -109,7 +109,11 @@ if(window.L){
   map=L.map('map',{scrollWheelZoom:false}).setView([46.5,6],4);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap'}).addTo(map);
   layer=L.layerGroup().addTo(map);
-  map.on('click',e=>{if(!adding)return;adding=false;$('#map').classList.remove('adding');$('#addSpot').textContent='+ Añadir spot';openM('spot',{lat:e.latlng.lat,lon:e.latlng.lng})});
+  map.on('click',e=>{if(!adding)return;adding=false;$('#map').classList.remove('adding');$('#addSpot').textContent='+ Añadir spot';
+    if(window.tmpPin)map.removeLayer(tmpPin);
+    window.tmpPin=L.marker(e.latlng,{icon:L.divIcon({className:'newpin',html:'<span></span>',iconSize:[26,26],iconAnchor:[13,26]})}).addTo(map);
+    map.panTo(e.latlng);openM('spot',{lat:e.latlng.lat,lon:e.latlng.lng})});
+  new MutationObserver(()=>{if(!$('#modal').classList.contains('on')&&window.tmpPin){map.removeLayer(tmpPin);window.tmpPin=null}}).observe($('#modal'),{attributes:true,attributeFilter:['class']});
 }
 setCountries();
 draw();
