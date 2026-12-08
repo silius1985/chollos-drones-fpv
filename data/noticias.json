@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:24:28.796Z",
+ "updated": "2026-12-08T22:49:12.833Z",
  "items": [
   {
    "title": "DJI Mini 3 Combo Is $609 Again, but Two Batteries Push It Past 250 g",
@@ -8,7 +8,8 @@
    "lang": "en",
    "date": "2026-12-08T20:20:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-mini-3-fly-more-combo-rc-n1-charging-hub.webp",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "New Federal Drone Rule Puts Foreign Batteries in the Crosshairs",
@@ -16,8 +17,9 @@
    "source": "DroneLife",
    "lang": "en",
    "date": "2026-12-08T20:15:30.000Z",
-   "image": "",
-   "tag": "Normativa"
+   "image": "https://dronelife.com/wp-content/uploads/2023/04/Battery-compartment-without-batteries-horizontal-version.jpg",
+   "tag": "Normativa",
+   "fpv": false
   },
   {
    "title": "Federal Drone Parts List Names Motors It Says Carry No Cyber Risk",
@@ -26,7 +28,8 @@
    "lang": "en",
    "date": "2026-12-08T16:31:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/marine-solders-drone-flight-controller.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Oakland Police Want 13 Skydio 911 Drones Inside a $12.9M Axon Deal",
@@ -35,7 +38,8 @@
    "lang": "en",
    "date": "2026-12-08T16:14:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-docks-rooftop-three-units.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Fighting Wildfires Before They Spread: Seneca Launches Autonomous Firefighting Aircraft",
@@ -43,8 +47,9 @@
    "source": "DroneLife",
    "lang": "en",
    "date": "2026-12-08T16:08:12.000Z",
-   "image": "",
-   "tag": "Lanzamientos"
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Seneca.jpg",
+   "tag": "Lanzamientos",
+   "fpv": false
   },
   {
    "title": "U.S. Mapping Standards Are Changing: Is Your Drone Data Ready?",
@@ -52,8 +57,9 @@
    "source": "DroneLife",
    "lang": "en",
    "date": "2026-12-08T15:51:02.000Z",
-   "image": "",
-   "tag": "Drones"
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/drone-operators-from-the-us-army-corps-of-engineers-2889f6.jpg",
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "BVLOS Rule Deadline Passes as Industry Calls for Regulatory Certainty",
@@ -61,8 +67,9 @@
    "source": "DroneLife",
    "lang": "en",
    "date": "2026-12-08T15:23:42.000Z",
-   "image": "",
-   "tag": "Normativa"
+   "image": "https://dronelife.com/wp-content/uploads/2022/08/White_House_Washington-scaled-e1718465630530.jpg",
+   "tag": "Normativa",
+   "fpv": false
   },
   {
    "title": "Wing and DoorDash are bringing drone delivery to 7 more US cities",
@@ -71,7 +78,8 @@
    "lang": "en",
    "date": "2026-12-08T15:23:29.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/wing-doordash-drone-delivery-2027-cities.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "DJI Lightbridge Chipmaker Kuxin More Than Doubles in Hong Kong Debut",
@@ -80,7 +88,8 @@
    "lang": "en",
    "date": "2026-12-08T14:20:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-rc-2-controller-pilot-drone-in-flight.webp",
-   "tag": "FPV"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "ePropelled Expands UAV Electronics Portfolio with New Motor Controllers and 4-in-1 ESC",
@@ -89,7 +98,8 @@
    "lang": "en",
    "date": "2026-12-08T14:15:50.000Z",
    "image": "",
-   "tag": "Lanzamientos"
+   "tag": "Lanzamientos",
+   "fpv": false
   },
   {
    "title": "FCC Clears xCraft's $599 FLYKR, a Consumer Drone Headed to Kickstarter",
@@ -98,7 +108,8 @@
    "lang": "en",
    "date": "2026-12-08T13:46:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/xcraft-drone-american-flag-hayden-idaho.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Shield AI Fires Up X-BAT in Kansas; Untethered Flight Set for 2027",
@@ -107,7 +118,8 @@
    "lang": "en",
    "date": "2026-12-08T13:31:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/shield-x-bat-prototype-hangar.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Quantum Systems and LightWare LiDAR: autonomous flight, anywhere",
@@ -116,7 +128,8 @@
    "lang": "en",
    "date": "2026-12-08T12:55:50.000Z",
    "image": "",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Legal Notice regarding STARK Equity",
@@ -124,8 +137,9 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-08T12:50:51.000Z",
-   "image": "",
-   "tag": "FPV"
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2025/07/stark-airframe.jpeg?fit=800%2C533&#038;ssl=1",
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "DJI Pocket 4P Teleconverter Leaks At Zhuhai With A 30x Zoom Claim",
@@ -134,7 +148,8 @@
    "lang": "en",
    "date": "2026-12-08T12:30:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-osmo-pocket-4p-wide-and-tele-cameras.webp",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "Shield AI Lights X-BAT's Engine in Kansas; Free Flight Slips to 2027",
@@ -143,7 +158,8 @@
    "lang": "en",
    "date": "2026-12-08T12:11:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/shield-ai-x-bat-prototype-wing-hivemind.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Helsing's West Virginia Plant Builds 115 HX-2 Strike Drones In A Week",
@@ -152,7 +168,8 @@
    "lang": "en",
    "date": "2026-12-08T11:57:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/helsing-hx-2-strike-drones-warehouse.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "L3Harris Wins Up to $500M Army Deal for Domestic Shield Drone Defense",
@@ -161,7 +178,8 @@
    "lang": "en",
    "date": "2026-12-08T11:37:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/aerovironment-locust-x3-laser-weapon-system.webp",
-   "tag": "Lanzamientos"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Red Cat Sued by Investors Over Military Pipeline Behind Its $150M Goal",
@@ -170,7 +188,8 @@
    "lang": "en",
    "date": "2026-12-08T11:26:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/red-cat-black-widow-golden-hour-flight.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "The Engine Room Comes Home",
@@ -178,8 +197,9 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-08T05:08:53.000Z",
-   "image": "",
-   "tag": "Drones"
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2019/09/uav-engines.jpg?fit=1200%2C817&#038;ssl=1",
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "How public aircraft rules govern unmanned aircraft in United States airspace",
@@ -187,8 +207,20 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-08T04:50:02.000Z",
-   "image": "",
-   "tag": "Normativa"
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2016/12/FAA-Puma1-OPTIMIZED.jpg?fit=1100%2C600&#038;ssl=1",
+   "tag": "Normativa",
+   "fpv": false
+  },
+  {
+   "title": "Q&A Livestream - December 7, 2026",
+   "url": "https://www.youtube.com/watch?v=gqSMNTKtZGg",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-08T03:05:00.000Z",
+   "image": "https://www.youtube.com/v/gqSMNTKtZGg?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true
   },
   {
    "title": "DroneXL Jobs Launches With 4,461 Drone Roles; 1,170 Need a Clearance",
@@ -197,7 +229,8 @@
    "lang": "en",
    "date": "2026-12-08T00:18:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dronexl-jobs-drone-companies-hiring.webp",
-   "tag": "Lanzamientos"
+   "tag": "Lanzamientos",
+   "fpv": false
   },
   {
    "title": "FAA Misses Part 108 Deadline After 150 Days Under White House Review",
@@ -206,7 +239,8 @@
    "lang": "en",
    "date": "2026-12-07T22:45:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/eisenhower-executive-office-building-omb-oira.webp",
-   "tag": "Normativa"
+   "tag": "Normativa",
+   "fpv": false
   },
   {
    "title": "As Drone Companies Expand into the U.S., Who Will They Hire? DRONELIFE Exclusive Guest Post.",
@@ -214,8 +248,9 @@
    "source": "DroneLife",
    "lang": "en",
    "date": "2026-12-07T17:33:36.000Z",
-   "image": "",
-   "tag": "Drones"
+   "image": "https://dronelife.com/wp-content/uploads/2026/11/Meteobase_fly.jpg",
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "W.A. Island Declared Mouse Free With Help From Drones",
@@ -223,8 +258,20 @@
    "source": "DroneLife",
    "lang": "en",
    "date": "2026-12-07T17:29:30.000Z",
-   "image": "",
-   "tag": "Lanzamientos"
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/DroneBaiting_12_@DBCA-scaled-e1796664250724.jpg",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "🚩 🙏 श्री विठोबाची जत्रा व पालखी सोहळा 📍 वरसोली अलिबाग",
+   "url": "https://www.youtube.com/shorts/DCJedOZgRdQ",
+   "source": "Mads Tech",
+   "lang": "en",
+   "date": "2026-12-07T17:19:48.000Z",
+   "image": "https://www.youtube.com/v/DCJedOZgRdQ?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true
   },
   {
    "title": "Wing and DoorDash Plan 2027 Drone Delivery Expansion Across 10 U.S. Metros",
@@ -232,8 +279,9 @@
    "source": "DroneLife",
    "lang": "en",
    "date": "2026-12-07T17:18:18.000Z",
-   "image": "",
-   "tag": "Drones"
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/1796582307413-e1796663428493.jpeg",
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "FCC Exempts More Drones From Covered List as Onshoring Strategy Takes Shape",
@@ -241,8 +289,9 @@
    "source": "DroneLife",
    "lang": "en",
    "date": "2026-12-07T17:14:42.000Z",
-   "image": "",
-   "tag": "Drones"
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Nano-Black-Ops.jpeg",
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "DJI Flip Is $389 on Amazon, $120 Above Its Black Friday Price",
@@ -251,7 +300,8 @@
    "lang": "en",
    "date": "2026-12-07T15:13:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-flip-palm-autumn-forest-269-amazon.webp",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "Neiry Now Sells Pigeon Aerial Photography as a Way Around Drone Rules",
@@ -260,7 +310,8 @@
    "lang": "en",
    "date": "2026-12-07T14:02:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/neiry-pigeon-biodrone-glove.webp",
-   "tag": "Normativa"
+   "tag": "Normativa",
+   "fpv": false
   },
   {
    "title": "Houthi Drone Hits Riyadh's Faisaliah Tower a Day After Naming It",
@@ -269,7 +320,8 @@
    "lang": "en",
    "date": "2026-12-07T13:42:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/faisaliah-tower-riyadh.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "DJI Stores Say Dec. 19 Price Hike Reaches Drones This Time",
@@ -278,7 +330,8 @@
    "lang": "en",
    "date": "2026-12-07T13:09:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-osmo-action-6-action-camera-size-comparison-in-hand.webp",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "Wing and DoorDash Bring Drones to Detroit, Where Amazon Already Flies",
@@ -287,7 +340,8 @@
    "lang": "en",
    "date": "2026-12-07T12:53:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2025/11/cx-wing-dd-au.jpg",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "RAF Jet Downed Drone Flying at HMS Prince of Wales, MoD Says No Attack",
@@ -296,7 +350,8 @@
    "lang": "en",
    "date": "2026-12-07T12:27:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/hms-prince-of-wales-red-sea-transit-carrier-strike-group.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Anno.ai Plans Lake Superior Drone Range; UMD Ties Draw Pushback",
@@ -305,7 +360,8 @@
    "lang": "en",
    "date": "2026-12-07T12:03:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/anno-ai-quadcopter-versus-camp-grafton.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Camera Drone Crashes Onto Beaver Creek World Cup Course Behind Racer",
@@ -314,7 +370,8 @@
    "lang": "en",
    "date": "2026-12-07T11:31:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/beaver-creek-birds-of-prey-world-cup-course.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Claude Flies a $100 Tello Without the Map That Sank Anthropic's Test",
@@ -323,7 +380,8 @@
    "lang": "en",
    "date": "2026-12-07T11:15:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ryze-tello-ai-pilot-oleksandr-gorpynich.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Sky Spy raises $6.7m to scale signal intelligence systems after 150+ successful combat missions in Ukraine",
@@ -331,8 +389,19 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-07T10:06:25.000Z",
-   "image": "",
-   "tag": "Drones"
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/spy-sky.jpeg?fit=617%2C324&#038;ssl=1",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Best FPV Drone Propellers: Beginner’s Guide to Size, Pitch and Recommendations",
+   "url": "https://oscarliang.com/propellers/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-07T00:00:09.000Z",
+   "image": "https://oscarliang.com/wp-content/uploads/2020/07/best-tiny-whoop-propellers-shoot-out-comparison-testing-thrust-response-efficiency-micro-fpv-drone-.jpg",
+   "tag": "FPV",
+   "fpv": true
   },
   {
    "title": "FBI: Local Police Detected 578 Drones Since July, Mitigated 32",
@@ -341,7 +410,8 @@
    "lang": "en",
    "date": "2026-12-06T21:43:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-military-police-dronegun-counter-drone-training-bavaria.webp",
-   "tag": "Normativa"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "DJI Amazon Deals: A '6% Off' Mini 5 Pro Bundle Costs $201 More",
@@ -350,7 +420,8 @@
    "lang": "en",
    "date": "2026-12-06T17:51:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mini-5-pro-controller-in-hand-hovering-meadow.webp",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "Air Force Seeks DJI Mavic 4 Pro For ICBM Base. DJI Never Sold It Here",
@@ -359,7 +430,8 @@
    "lang": "en",
    "date": "2026-12-06T16:11:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-mavic-3-air-force-counter-drone-training.webp",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "Tokyo Lab's Tello Drone Smells With Antennae Cut From Silk Moths",
@@ -368,7 +440,8 @@
    "lang": "en",
    "date": "2026-12-06T15:22:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/silkmoth-antenna-odor-sensing-drone-university-of-tokyo.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "QuantX Drone Detects a Sunken Shipwreck Without Ever Seeing It",
@@ -377,7 +450,8 @@
    "lang": "en",
    "date": "2026-12-06T14:36:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/quantx-labs-sentio-quantum-magnetometer.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Netherlands Buys Polish Piorun Missiles as US Stingers Run Short",
@@ -386,7 +460,8 @@
    "lang": "en",
    "date": "2026-12-06T13:22:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/piorun-manpads-soldier-aiming-netherlands.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Pueblo Police Drone Finds 3 People and a Bearded Dragon Lost in Smoke",
@@ -395,7 +470,8 @@
    "lang": "en",
    "date": "2026-12-06T12:36:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pueblo-police-drone-thermal-lake-minnequa-rescue.webp",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Vampire Bomber Downs Four Russian FPVs With Its Props, SkyFall Says",
@@ -404,7 +480,8 @@
    "lang": "en",
    "date": "2026-12-06T11:48:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukraine-vampire-bomber-drone-soldiers.webp",
-   "tag": "FPV"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "DJI Mimo update makes editing camera footage a one-tap affair",
@@ -413,7 +490,8 @@
    "lang": "en",
    "date": "2026-12-06T07:20:10.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-dji-mimo-app-update.jpg?quality=82&#038;strip=all&#038;w=1340",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "A Chinese office-space company just bet $135M on US drones",
@@ -422,7 +500,8 @@
    "lang": "en",
    "date": "2026-12-05T07:58:05.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Aero-Velocity-ucommune-drone-us.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "DJI Matrice 5T drone update brings better thermal inspections",
@@ -431,7 +510,8 @@
    "lang": "en",
    "date": "2026-12-05T07:16:47.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-matrice-5t-drone-firmware.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "DJI Goggles 3: The New King of Analog FPV Goggles? Visor Analog Plugin Review & Tutorial",
@@ -439,8 +519,10 @@
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-12-04T17:52:02.000Z",
-   "image": "",
-   "tag": "FPV"
+   "image": "https://oscarliang.com/wp-content/uploads/2026/12/DJI-Goggles-3-Visor-analog-plugin-fpv-goggles.jpg",
+   "tag": "FPV",
+   "fpv": true,
+   "hot": "Visor"
   },
   {
    "title": "From Drone Data to Asset Intelligence: Trevor Perrott, Co-Founder Censys Technologies on the Drone Radio Show!",
@@ -448,8 +530,9 @@
    "source": "DroneLife",
    "lang": "en",
    "date": "2026-12-04T16:51:07.000Z",
-   "image": "",
-   "tag": "Normativa"
+   "image": "https://dronelife.com/wp-content/uploads/2022/06/4Y0A1653-e1656527364874.jpg",
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Heavy-Cargo Drones Attract New Investment as Elroy Air Goes Public",
@@ -457,8 +540,9 @@
    "source": "DroneLife",
    "lang": "en",
    "date": "2026-12-04T16:36:30.000Z",
-   "image": "",
-   "tag": "Lanzamientos"
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/IMG_8720.jpg",
+   "tag": "Lanzamientos",
+   "fpv": false
   },
   {
    "title": "Dronavia launches discounted replacement programme for Kronos drone parachutes",
@@ -466,8 +550,9 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-04T15:03:37.000Z",
-   "image": "",
-   "tag": "DJI"
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/kronos-parachute-system.jpeg?fit=800%2C800&#038;ssl=1",
+   "tag": "Lanzamientos",
+   "fpv": false
   },
   {
    "title": "How to Setup the RadioMaster GX10: Beginner’s Guide and Best Settings",
@@ -475,8 +560,9 @@
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-12-03T22:38:47.000Z",
-   "image": "",
-   "tag": "FPV"
+   "image": "https://oscarliang.com/wp-content/uploads/2026/11/Radiomaster-GX10-radio-zorro-v2-transmitter-unbox-accessories.jpg",
+   "tag": "FPV",
+   "fpv": true
   },
   {
    "title": "Palladyne AI tests 300-drone swarm against jamming and aircraft losses",
@@ -485,7 +571,8 @@
    "lang": "en",
    "date": "2026-12-03T07:15:22.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Palladyne-AI-SwarmOS-autonomous-drones.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
@@ -494,7 +581,8 @@
    "lang": "en",
    "date": "2026-12-02T07:58:18.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "DJI Osmo Action 6 gets new Film Tones, FrameTap remote support",
@@ -503,7 +591,8 @@
    "lang": "en",
    "date": "2026-12-02T07:38:01.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/11/dji-osmo-action-6-camera-global-launch.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "DJI Goggles 3 Hacked to Support Analog FPV – No Extra Hardware Needed!",
@@ -511,8 +600,9 @@
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-12-01T22:59:17.000Z",
-   "image": "",
-   "tag": "FPV"
+   "image": "https://oscarliang.com/wp-content/uploads/2026/12/DJI-Goggles-3-Hack-exploit-Unlocks-Analog-fpv-Support.jpg",
+   "tag": "FPV",
+   "fpv": true
   },
   {
    "title": "DJI opens Pilot 2 to custom plugins for enterprise drone operations",
@@ -521,7 +611,8 @@
    "lang": "en",
    "date": "2026-12-01T07:57:43.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/11/dji-pilot-2-custom-plugins-enterprise-drones.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "Building a Budget 7-inch Long Range FPV Drone with 5km Range, Still Worth It in 2026?",
@@ -529,8 +620,20 @@
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-11-30T00:00:50.000Z",
-   "image": "",
-   "tag": "FPV"
+   "image": "https://oscarliang.com/wp-content/uploads/2024/08/cheap-7inch-fpv-drone-build-long-range-2024-18.jpg",
+   "tag": "FPV",
+   "fpv": true
+  },
+  {
+   "title": "Tu Mile Dil Khile | Kumar Sanu | Alka Yagnik | Nagarjuna | Criminal | 90's Romantic Hindi Song😍🎹🎻",
+   "url": "https://www.youtube.com/shorts/QoGHoQQZQiM",
+   "source": "Mads Tech",
+   "lang": "en",
+   "date": "2026-11-29T17:54:03.000Z",
+   "image": "https://www.youtube.com/v/QoGHoQQZQiM?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true
   },
   {
    "title": "Best FPV Drone Gifts in 2026 (That Pilots Actually Want)",
@@ -538,8 +641,9 @@
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-11-29T00:00:30.000Z",
-   "image": "",
-   "tag": "FPV"
+   "image": "https://oscarliang.com/wp-content/uploads/2017/11/quadcopter-rc-drone-gift-present.jpg",
+   "tag": "FPV",
+   "fpv": true
   },
   {
    "title": "A 727 km/h y con batería: el dron récord con el que Alemania quiere cazar drones a reacción",
@@ -548,7 +652,8 @@
    "lang": "es",
    "date": "2026-11-28T18:30:00.000Z",
    "image": "https://i.blogs.es/7a8929/captura-de-pantalla-2026-11-28-a-las-11.26.54/1024_2000.jpeg",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Want to take gaming outdoors? This DJI 360-degree FPV drone is now $98 cheaper",
@@ -557,7 +662,8 @@
    "lang": "en",
    "date": "2026-11-28T07:41:50.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/10/dji-avata-360-drone-new-firmware-update-2026.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "FPV"
+   "tag": "FPV",
+   "fpv": false
   },
   {
    "title": "Your next travel camera might not be a DJI. Insta360 Luna Pro is now $100 off",
@@ -566,7 +672,8 @@
    "lang": "en",
    "date": "2026-11-28T07:17:30.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/11/insta360-luna-pro-pocket-camera.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "New LSM6DSK320X Gyro for FPV Flight Controllers: Is It Better Than the ICM-42688-P?",
@@ -574,8 +681,20 @@
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-11-27T12:11:50.000Z",
-   "image": "",
-   "tag": "FPV"
+   "image": "https://oscarliang.com/wp-content/uploads/2026/11/icm-42688-p-vs-ST-LSM6DSK320X-gyro-flight-controller-fpv.jpg",
+   "tag": "FPV",
+   "fpv": true
+  },
+  {
+   "title": "DJI Goggles 3 Visor Mod: Custom OSD, 60Mbps USB and Fewer Padlocks",
+   "url": "https://blog.unmanned.tech/dji-goggles-3-visor-mod-osd-usb/",
+   "source": "Unmanned Tech",
+   "lang": "en",
+   "date": "2026-11-26T22:42:31.000Z",
+   "image": "https://cdn.getmidnight.com/8aee729bc77d09ed01e86b375983212f/2026/11/337a9716-e064-4d13-b1e3-5f0eb55e31f0.webp",
+   "tag": "FPV",
+   "fpv": true,
+   "hot": "Visor"
   },
   {
    "title": "StickTime: This FPV Simulator Runs Directly on Your Radio, No Computer Needed!",
@@ -583,8 +702,9 @@
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-11-26T13:16:08.000Z",
-   "image": "",
-   "tag": "FPV"
+   "image": "https://oscarliang.com/wp-content/uploads/2026/11/sticktime-edgetx-lua-radio-fpv-simulator.jpg",
+   "tag": "FPV",
+   "fpv": true
   },
   {
    "title": "DJI retires official support for 11 products next week. Check full list",
@@ -593,7 +713,8 @@
    "lang": "en",
    "date": "2026-11-26T07:51:00.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/10/dji-logo.jpeg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "Looking for your first drone? This may be the best Black Friday deal",
@@ -602,7 +723,8 @@
    "lang": "en",
    "date": "2026-11-26T07:09:00.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/08/dji-flip-drone-discount-best-beginner-price.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "DJI’s dual-camera Air 3 hits its lowest price of 2026",
@@ -611,7 +733,19 @@
    "lang": "en",
    "date": "2026-11-25T07:54:10.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/06/dji-air-3-drone-buy-now-specs.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
+  },
+  {
+   "title": "अलिबाग वडखळ रस्ता सुट्टी आली की नेहमीचेच चित्र #अलिबाग #alibag #kokan",
+   "url": "https://www.youtube.com/shorts/T2DQdfvgGZc",
+   "source": "Mads Tech",
+   "lang": "en",
+   "date": "2026-11-24T12:11:09.000Z",
+   "image": "https://www.youtube.com/v/T2DQdfvgGZc?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true
   },
   {
    "title": "Want a drone that captures everything? The A1 is $660 off",
@@ -620,7 +754,8 @@
    "lang": "en",
    "date": "2026-11-24T07:50:14.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/11/antigravity-a1-drone-black-friday-discount-deal.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Best FPV Goggles in 2026: Beginner’s Guide to Analog and Digital FPV",
@@ -628,8 +763,20 @@
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-11-22T18:00:01.000Z",
-   "image": "",
-   "tag": "FPV"
+   "image": "https://oscarliang.com/wp-content/uploads/2020/01/fpv-goggles-buyer-guide-eduardo.jpg",
+   "tag": "FPV",
+   "fpv": true
+  },
+  {
+   "title": "श्री काळबादेवी मंदिर मेढा मालवण #मालवण #malvan #कोकण",
+   "url": "https://www.youtube.com/shorts/gyE4FDUUV_k",
+   "source": "Mads Tech",
+   "lang": "en",
+   "date": "2026-11-22T08:40:04.000Z",
+   "image": "https://www.youtube.com/v/gyE4FDUUV_k?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true
   },
   {
    "title": "Black Friday makes DJI Flip’s complete drone bundle $234 cheaper",
@@ -638,7 +785,8 @@
    "lang": "en",
    "date": "2026-11-22T07:21:10.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/03/dji-flip-best-beginner-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "FPV Deals, Coupons, Discounts & Sales (Updated Regularly)",
@@ -646,8 +794,9 @@
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-11-22T00:00:31.000Z",
-   "image": "",
-   "tag": "FPV"
+   "image": "https://oscarliang.com/wp-content/uploads/2026/11/fpv-product-coupon-deals-sales-promotions-discount.jpg",
+   "tag": "FPV",
+   "fpv": true
   },
   {
    "title": "SkyeBrowse adds photorealism to drone 3D models, speeds up processing 3X",
@@ -656,7 +805,8 @@
    "lang": "en",
    "date": "2026-11-21T07:24:05.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/11/drone-3d-model-SkyeBrowse-Realistic.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones"
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Nearly 500 entries later, DJI names its World Heritage 3D winners",
@@ -665,7 +815,8 @@
    "lang": "en",
    "date": "2026-11-21T07:20:51.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/11/dji-drone-3d-world-heritage-sites.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "Black Friday Sale 2026: Top Discounted FPV Products on Banggood",
@@ -673,7 +824,7 @@
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-11-21T00:00:36.000Z",
-   "image": "",
+   "image": "https://oscarliang.com/wp-content/uploads/2026/11/banggood-banner-261122.jpg",
    "tag": "FPV"
   },
   {
@@ -683,7 +834,8 @@
    "lang": "en",
    "date": "2026-11-20T07:59:43.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/02/dji-pocket-3-vlogging-camera-firmware-update.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "Don’t wait for Black Friday to grab this DJI drone deal",
@@ -692,7 +844,8 @@
    "lang": "en",
    "date": "2026-11-20T07:58:50.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/07/dji-mini-3-dji-rc-deal-price-2024-sale-1.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   },
   {
    "title": "DJI Osmo Action 4 hits record-low price of just $179",
@@ -701,7 +854,8 @@
    "lang": "en",
    "date": "2026-11-20T07:38:40.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/07/Osmo-action-4-camera-dji-mimo-app-update.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI"
+   "tag": "DJI",
+   "fpv": false
   }
  ]
 }
