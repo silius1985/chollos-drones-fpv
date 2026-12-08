@@ -222,12 +222,12 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
   const MIL = /\b(military|army|russia|russian|ukrain\w*|war|bomber|weapon|kamikaze|munition|pentagon|battlefield)\b/i; // noticias bélicas fuera: es una web de hobby
   const pool = NEWS_AUTO.filter((n) => !MIL.test(n.title)).filter((n) => { const k = `${n.source}|${n.date.slice(0, 10)}`; perDay[k] = (perDay[k] || 0) + 1; return perDay[k] <= 4; });
   const fresh = pool.filter((n) => Date.now() - new Date(n.date) < 7 * 864e5 && !WAR.test(n.title)).sort((a, b) => score(b) - score(a));
-  const feat = fresh.slice(0, NEWS_OWN.length ? 2 : 3);
+  const feat = [...fresh.filter((n) => n.image), ...fresh.filter((n) => !n.image)].slice(0, NEWS_OWN.length ? 2 : 3); // destacadas: mejor con foto
   const rest = pool.filter((n) => !feat.includes(n));
   const dayLabel = (d) => new Date(d).toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Madrid" }).replace(/^./, (c) => c.toUpperCase());
   const hhmm = (d) => new Date(d).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" });
   const ownCard = (n) => `<a class="nfeat own" data-tag="RadarFPV ${esc(n.tag)}" data-slug="${esc(n.slug)}" href="${L(`noticias/${n.slug}`)}">${n.image_url ? `<img src="${esc(n.image_url)}" alt="" loading="lazy">` : ""}<div><span class="tag">RadarFPV · ${esc(n.tag)}</span><h3>${esc(n.title)}</h3>${n.summary ? `<p class="sample">${esc(n.summary)}</p>` : ""}<small>${esc(fdate(n.published_at))}</small></div></a>`;
-  const featCard = (n) => `<a class="nfeat" data-tag="${esc(n.tag)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<div><span class="tag">${esc(n.tag)}</span><h3>${esc(n.title)}</h3><small>${esc(n.source)}${n.lang === "en" ? " (EN)" : ""} · ${esc(fdate(n.date))}</small></div></a>`;
+  const featCard = (n) => `<a class="nfeat" data-tag="${esc(n.tag)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` :'<span class="nph"></span>'}<div><span class="tag">${esc(n.tag)}</span><h3>${esc(n.title)}</h3><small>${esc(n.source)}${n.lang === "en" ? " (EN)" : ""} · ${esc(fdate(n.date))}</small></div></a>`;
   let lastDay = "", rows = "";
   rest.forEach((n, k) => {
     const dl = dayLabel(n.date);
