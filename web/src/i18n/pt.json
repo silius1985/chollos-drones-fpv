@@ -304,7 +304,9 @@
   "Los titulares enlazan a la web de cada fuente, que es donde se lee la noticia completa.": "Os títulos ligam ao site de cada fonte, onde se lê a notícia completa.",
   "← Todas las noticias": "← Todas as notícias",
   "Noticias de drones y FPV: lanzamientos, DJI y normativa · RadarFPV": "Notícias de drones e FPV: lançamentos, DJI e regulamentação · RadarFPV",
-  "Cargando noticias…": "A carregar notícias…"
+  "Cargando noticias…": "A carregar notícias…",
+  "Cada 4 días revisamos las páginas de AESA, el Real Decreto en el BOE y la normativa europea (EASA y el Diario Oficial de la UE); cuando cambian, lo verás aquí y se revisa la guía.": "De 4 em 4 dias revemos as páginas da AESA, o Real Decreto no BOE e a regulamentação europeia (EASA e Jornal Oficial da UE); quando mudam, vês aqui e o guia é revisto.",
+  "Comprobando AESA, BOE y EASA…": "A verificar AESA, BOE e EASA…"
  },
  "patterns": [
   [
