@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:26:36.750Z",
+ "updated": "2026-12-08T03:33:25.378Z",
  "stores": [
   {
    "name": "AliExpress (almacén UE)",
@@ -33,42 +33,28 @@
   {
    "name": "hpmodelismo.com",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.hpmodelismo.com/pro)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "seriouslypro.com",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "rc-innovations.es",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rc-innovations.es/p)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "aerial-shop.com",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.aerial-shop.com/pro)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "seriouslypro.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "rc-innovations.es",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rc-innovations.es/p)"
-  },
-  {
-   "name": "aerial-shop.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.aerial-shop.com/pro)"
+   "name": "dronefpvshop.com",
+   "ok": true,
+   "items": 0,
+   "deals": 0
   },
   {
    "name": "maxterdrone.com",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 503 https://www.maxterdrone.com/pro)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "FPV Capital",
@@ -77,31 +63,26 @@
    "deals": 0
   },
   {
-   "name": "dronefpvshop.com",
+   "name": "mercadorc.es",
    "ok": true,
    "items": 0,
    "deals": 0
   },
   {
-   "name": "dauch.fr",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dauch.fr/products.j)"
-  },
-  {
-   "name": "fpv-fly.fr",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpv-fly.fr/products)"
-  },
-  {
-   "name": "studiosport.fr",
-   "ok": true,
-   "items": 1181,
-   "deals": 42
-  },
-  {
    "name": "drone-doctors.fr",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.drone-doctors.fr/pr)"
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "rc-drone-3d.com",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "Iha Race",
+   "ok": true,
+   "items": 75,
+   "deals": 39
   },
   {
    "name": "ampow.com",
@@ -110,15 +91,20 @@
    "deals": 34
   },
   {
-   "name": "mercadorc.es",
-   "ok": true,
-   "items": 0,
-   "deals": 0
+   "name": "all-drones-racers.fr",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "rc-drone-3d.com",
+   "name": "studiosport.fr",
+   "ok": true,
+   "items": 1181,
+   "deals": 42
+  },
+  {
+   "name": "copterfarm.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "flyingmachines.de",
@@ -127,41 +113,26 @@
    "deals": 10
   },
   {
-   "name": "droneful.de",
+   "name": "dauch.fr",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.droneful.de/product)"
-  },
-  {
-   "name": "copterfarm.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.copterfarm.de/produ)"
-  },
-  {
-   "name": "all-drones-racers.fr",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!doctype \"... is)"
-  },
-  {
-   "name": "dronefpvshop.com",
-   "ok": true,
-   "items": 0,
-   "deals": 0
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "fpv-power.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 503 https://www.fpv-power.de/produc)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "freakware.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.freakware.de/produc)"
-  },
-  {
-   "name": "Iha Race",
+   "name": "flyingfolk.com",
    "ok": true,
-   "items": 75,
-   "deals": 39
+   "items": 84,
+   "deals": 13
+  },
+  {
+   "name": "druckbaer-racing-frames.de",
+   "ok": true,
+   "items": 4,
+   "deals": 4
   },
   {
    "name": "gensace.de",
@@ -172,49 +143,42 @@
   {
    "name": "ka-nickel.eu",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "n-factory.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.n-factory.de/produc)"
-  },
-  {
-   "name": "rcfox.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.rcfox.de/products.j)"
-  },
-  {
-   "name": "flyingfolk.com",
-   "ok": true,
-   "items": 84,
-   "deals": 13
-  },
-  {
-   "name": "shop.rc-hangar15.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "mylipo.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.mylipo.de/products.)"
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "antennenfreund.de",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "n-factory.de",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "rcfox.de",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "fpvcopter.de",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "shop.rc-hangar15.de",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "rctech.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rctech.de/products.)"
-  },
-  {
-   "name": "druckbaer-racing-frames.de",
-   "ok": true,
-   "items": 4,
-   "deals": 4
-  },
-  {
-   "name": "rctech.de",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rctech.de/products.)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "dynamrc.eu",
@@ -223,9 +187,9 @@
    "deals": 8
   },
   {
-   "name": "stefansliposhop.de",
+   "name": "freakware.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.stefansliposhop.de/)"
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "drone24hours.com",
@@ -234,19 +198,24 @@
    "deals": 9
   },
   {
-   "name": "antennenfreund.de",
+   "name": "rc-innovations.es",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.antennenfreund.de/p)"
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
-   "name": "fpvcopter.de",
+   "name": "farinsframes.com",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvcopter.de/produc)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "premium-modellbau.de",
+   "name": "personaldrones.it",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.premium-modellbau.d)"
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "droneful.de",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "farinsframes.com",
@@ -261,37 +230,23 @@
   {
    "name": "rc-model.it",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rc-model.it/product)"
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "stefansliposhop.de",
+   "ok": true,
+   "items": 0,
+   "deals": 0
   },
   {
    "name": "droneshop.nl",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.droneshop.nl/produc)"
-  },
-  {
-   "name": "drones.nl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.drones.nl/products.)"
-  },
-  {
-   "name": "personaldrones.it",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "kds-rc-helishop.nl",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.kds-rc-helishop.nl/)"
-  },
-  {
-   "name": "costruzionedroni.it",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected end of JSON input)"
-  },
-  {
-   "name": "jonathan.it",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.jonathan.it/product)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "rhobbyfpv.it",
@@ -300,141 +255,25 @@
    "deals": 52
   },
   {
-   "name": "modell-hubschrauber.at",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
-  },
-  {
-   "name": "speeddrones.nl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.speeddrones.nl/prod)"
-  },
-  {
-   "name": "quadcopter-shop.nl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.quadcopter-shop.nl/)"
-  },
-  {
-   "name": "toprc.nl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 429 https://www.toprc.nl/products.j)"
-  },
-  {
    "name": "jonathan.it",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.jonathan.it/product)"
-  },
-  {
-   "name": "rhobbyfpv.it",
    "ok": true,
-   "items": 66,
-   "deals": 52
+   "items": 69,
+   "deals": 0
   },
   {
-   "name": "modell-hubschrauber.at",
+   "name": "drones.nl",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
-   "name": "rotorama.cz",
+   "name": "quadcoptersenzo.nl",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rotorama.cz/product)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "lindinger.at",
+   "name": "premium-modellbau.de",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.lindinger.at/produc)"
-  },
-  {
-   "name": "6sfull.cz",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.6sfull.cz/products.)"
-  },
-  {
-   "name": "flytime.cz",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
-  },
-  {
-   "name": "fyft.cz",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fyft.cz/products.js)"
-  },
-  {
-   "name": "koptery.cz",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.koptery.cz/products)"
-  },
-  {
-   "name": "n4q.cz",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.n4q.cz/products.jso)"
-  },
-  {
-   "name": "sastekwads.be",
-   "ok": true,
-   "items": 6,
-   "deals": 3
-  },
-  {
-   "name": "model-rc.sk",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.model-rc.sk/product)"
-  },
-  {
-   "name": "jbmodel.sk",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
-  },
-  {
-   "name": "peckamodel.sk",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.peckamodel.sk/produ)"
-  },
-  {
-   "name": "rcstudio.cz",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcstudio.cz/product)"
-  },
-  {
-   "name": "rcprofi.sk",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcprofi.sk/products)"
-  },
-  {
-   "name": "avifly.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 403 https://www.avifly.pl/products.)"
-  },
-  {
-   "name": "tatramodel.sk",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
-  },
-  {
-   "name": "rcsvet.sk",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcsvet.sk/products.)"
-  },
-  {
-   "name": "dronavista.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronavista.pl/produ)"
-  },
-  {
-   "name": "dronopedia.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronopedia.pl/produ)"
-  },
-  {
-   "name": "flyfpv.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.flyfpv.pl/products.)"
-  },
-  {
-   "name": "dronexpert.eu",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronexpert.eu/produ)"
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "electroya.com",
@@ -443,30 +282,41 @@
    "deals": 35
   },
   {
-   "name": "fpv.pl",
+   "name": "quadcopter-shop.nl",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!DOCTYPE \"... is)"
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
-   "name": "drone-parts-center.com",
+   "name": "speeddrones.nl",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "lindinger.at",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "sastekwads.be",
    "ok": true,
-   "items": 178,
-   "deals": 68
+   "items": 6,
+   "deals": 3
   },
   {
-   "name": "nobshop.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.nobshop.pl/products)"
+   "name": "toprc.nl",
+   "ok": true,
+   "items": 0,
+   "deals": 0
   },
   {
-   "name": "shop.prodrone.pl",
+   "name": "modell-hubschrauber.at",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 429 https://shop.prodrone.pl/produc)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "xorr.pl",
+   "name": "6sfull.cz",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 401 https://www.xorr.pl/products.js)"
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "maisondudrone.com",
@@ -475,182 +325,20 @@
    "deals": 19
   },
   {
-   "name": "megadron.pl",
+   "name": "rotorama.cz",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.megadron.pl/product)"
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
-   "name": "tojalece.pl",
+   "name": "koptery.cz",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.tojalece.pl/product)"
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "flyrabbit.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "rcmaniak.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "znowodronach.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.znowodronach.pl/pro)"
-  },
-  {
-   "name": "megadron.pl",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.megadron.pl/product)"
-  },
-  {
-   "name": "cizfpv.ro",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "kopterworx.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.kopterworx.com/prod)"
-  },
-  {
-   "name": "fpvgarage.eu",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "lipo.si",
+   "name": "drone-parts-center.com",
    "ok": true,
-   "items": 125,
-   "deals": 11
-  },
-  {
-   "name": "fxmodells.ro",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fxmodells.ro/produc)"
-  },
-  {
-   "name": "fn-prototyping.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "idrones.ro",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "onedrone.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!doctype \"... is)"
-  },
-  {
-   "name": "drones.bg",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<html><hea\"... is)"
-  },
-  {
-   "name": "ariesrc.gr",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.ariesrc.gr/products)"
-  },
-  {
-   "name": "fpvscape.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvscape.com/produc)"
-  },
-  {
-   "name": "onedrone.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (Unexpected token '<', \"<!doctype \"... is)"
-  },
-  {
-   "name": "fpvscape.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvscape.com/produc)"
-  },
-  {
-   "name": "ariesrc.gr",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.ariesrc.gr/products)"
-  },
-  {
-   "name": "dronshop.ro",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronshop.ro/product)"
-  },
-  {
-   "name": "mydroneparts.eu",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.mydroneparts.eu/pro)"
-  },
-  {
-   "name": "rcdalys.lt",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcdalys.lt/products)"
-  },
-  {
-   "name": "hobbytrip.gr",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.hobbytrip.gr/produc)"
-  },
-  {
-   "name": "iflyfpv.ro",
-   "ok": true,
-   "items": 73,
-   "deals": 25
-  },
-  {
-   "name": "fpvracestore.eu",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.fpvracestore.eu/pro)"
-  },
-  {
-   "name": "brickracing.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.brickracing.com/pro)"
-  },
-  {
-   "name": "shop.fpv.ee",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://shop.fpv.ee/products.js)"
-  },
-  {
-   "name": "verticalhobby.com",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.verticalhobby.com/p)"
-  },
-  {
-   "name": "der-schweighofer.at",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "dronubode.lv",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronubode.lv/produc)"
-  },
-  {
-   "name": "nordfpv.com",
-   "ok": true,
-   "items": 2,
-   "deals": 2
-  },
-  {
-   "name": "droneit.se",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
-   "name": "rcflight.se",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.rcflight.se/product)"
-  },
-  {
-   "name": "elefun.se",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.elefun.se/products.)"
+   "items": 178,
+   "deals": 68
   },
   {
    "name": "toemen.nl",
@@ -659,30 +347,229 @@
    "deals": 3
   },
   {
+   "name": "jbmodel.sk",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "n4q.cz",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "fyft.cz",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "model-rc.sk",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "flytime.cz",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "rcsvet.sk",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "tatramodel.sk",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "avifly.pl",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "dronavista.pl",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "peckamodel.sk",
+   "ok": true,
+   "items": 0,
+   "deals": 0
+  },
+  {
+   "name": "megadron.pl",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "costruzionedroni.it",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "rcstudio.cz",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "flyfpv.pl",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "fpv.pl",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "rcmaniak.pl",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "megadron.pl",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "dronopedia.pl",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "xorr.pl",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "shop.prodrone.pl",
+   "ok": true,
+   "items": 0,
+   "deals": 0
+  },
+  {
+   "name": "tojalece.pl",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "znowodronach.pl",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "nobshop.pl",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "flyrabbit.pl",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "orqafpv.com",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "fn-prototyping.com",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "lipo.si",
+   "ok": true,
+   "items": 125,
+   "deals": 11
+  },
+  {
+   "name": "cizfpv.ro",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "fpv-fly.fr",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "fxmodells.ro",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "idrones.ro",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "drones.bg",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "fpvscape.com",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "iflyfpv.ro",
+   "ok": true,
+   "items": 73,
+   "deals": 25
+  },
+  {
+   "name": "rcprofi.sk",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "ariesrc.gr",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "mydroneparts.eu",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "hobbytrip.gr",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "dronexpert.eu",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "kopterworx.com",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "der-schweighofer.at",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "brickracing.com",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "rcdalys.lt",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
    "name": "dronai.lt",
    "ok": true,
    "items": 21,
    "deals": 5
-  },
-  {
-   "name": "dronist.dk",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.dronist.dk/products)"
-  },
-  {
-   "name": "holte-modelhobby.dk",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.holte-modelhobby.dk)"
-  },
-  {
-   "name": "elefun.dk",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.elefun.dk/products.)"
-  },
-  {
-   "name": "radiocontrolledshop.ie",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (HTTP 404 https://www.radiocontrolledshop)"
   },
   {
    "name": "1dronas.lt",
@@ -691,9 +578,35 @@
    "deals": 26
   },
   {
-   "name": "rc-netbutik.dk",
+   "name": "verticalhobby.com",
    "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "der-schweighofer.at",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "elefun.se",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "nordfpv.com",
+   "ok": true,
+   "items": 2,
+   "deals": 2
+  },
+  {
+   "name": "rcflight.se",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "shop.fpv.ee",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "4fpvquad.cz",
@@ -707,21 +620,72 @@
    "deals": 39
   },
   {
+   "name": "dronist.dk",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "elefun.dk",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "holte-modelhobby.dk",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "radiocontrolledshop.ie",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "rc-netbutik.dk",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "fpvracestore.eu",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "4fpvquad.cz",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "dronshop.ro",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "dronubode.lv",
+   "ok": true,
+   "items": 0,
+   "deals": 0
+  },
+  {
    "name": "skanehobby.se",
    "ok": true,
    "items": 25,
    "deals": 0
   },
   {
-   "name": "rcshop.lt",
-   "ok": false,
-   "error": "ni Shopify ni WooCommerce (fetch failed)"
-  },
-  {
    "name": "heliland.com",
    "ok": true,
    "items": 627,
    "deals": 12
+  },
+  {
+   "name": "rcshop.lt",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "onedrone.com",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
   }
  ],
  "deals": [
@@ -814,24 +778,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 89.8,
    "tag": "tendencia"
-  },
-  {
-   "id": "studiosport_fr:/products/dji-flip-fly-more-combo-avec-radiocommande-dji-rc-2",
-   "store": "studiosport.fr",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "DJI Flip Fly More Combo avec radiocommande DJI RC 2",
-   "url": "https://www.studiosport.fr/products/dji-flip-fly-more-combo-avec-radiocommande-dji-rc-2",
-   "image": "https://cdn.shopify.com/s/files/1/1062/7579/9378/files/dji-flip-fly-more-combo-avec-radiocommande-dji-rc-2-p-image-271661-grande_528b4e49-28f5-448e-974a-9e29f9078fc2.jpg?v=1796136689",
-   "price": 479,
-   "was": 619,
-   "discount": 23,
-   "lowest": true,
-   "firstSeen": "2026-12-07T21:08:03.847Z",
-   "score": 89.2,
-   "tag": "nuevo"
   },
   {
    "id": "drone_parts_center_com:/produit/dji-mini-3-pro-charniere-arriere-gauche/",
@@ -942,6 +888,24 @@
    "tag": "nuevo"
   },
   {
+   "id": "studiosport_fr:/products/dji-flip-fly-more-combo-avec-radiocommande-dji-rc-2",
+   "store": "studiosport.fr",
+   "storeCountry": "FR",
+   "shipping": "Envío desde Francia, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "DJI Flip Fly More Combo avec radiocommande DJI RC 2",
+   "url": "https://www.studiosport.fr/products/dji-flip-fly-more-combo-avec-radiocommande-dji-rc-2",
+   "image": "https://cdn.shopify.com/s/files/1/1062/7579/9378/files/dji-flip-fly-more-combo-avec-radiocommande-dji-rc-2-p-image-271661-grande_528b4e49-28f5-448e-974a-9e29f9078fc2.jpg?v=1796136689",
+   "price": 479,
+   "was": 619,
+   "discount": 23,
+   "lowest": true,
+   "firstSeen": "2026-12-07T21:08:03.847Z",
+   "score": 83.2,
+   "tag": "nuevo"
+  },
+  {
    "id": "drone_parts_center_com:/produit/dji-mini-3-pro-couvercle-nacelle-avant-droite/",
    "store": "drone-parts-center.com",
    "storeCountry": "BE",
@@ -990,6 +954,24 @@
    "price": 9.99,
    "was": 28.9,
    "discount": 65,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 82,
+   "tag": "top"
+  },
+  {
+   "id": "drone_parts_center_com:/produit/tattu450mah-75c-xt30/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Baterías",
+   "title": "Tattu 450mAh 4S 75C XT30",
+   "url": "https://drone-parts-center.com/produit/tattu450mah-75c-xt30/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2020/08/tattu-450mah-4s-75c-xt30.jpg",
+   "price": 12.74,
+   "was": 14.99,
+   "discount": 15,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 82,
@@ -1080,7 +1062,7 @@
    "was": 589.99,
    "discount": 26,
    "lowest": true,
-   "firstSeen": "2026-12-08T03:26:36.750Z",
+   "firstSeen": "2026-12-08T03:33:25.378Z",
    "score": 78.4,
    "tag": "nuevo"
   },
@@ -1330,7 +1312,7 @@
    "was": 649.99,
    "discount": 25,
    "lowest": true,
-   "firstSeen": "2026-12-08T03:26:36.750Z",
+   "firstSeen": "2026-12-08T03:33:25.378Z",
    "score": 72,
    "tag": "nuevo"
   },
@@ -1348,7 +1330,7 @@
    "was": 699.99,
    "discount": 25,
    "lowest": true,
-   "firstSeen": "2026-12-08T03:26:36.750Z",
+   "firstSeen": "2026-12-08T03:33:25.378Z",
    "score": 72,
    "tag": "nuevo"
   },
@@ -1509,24 +1491,6 @@
    "score": 67.4
   },
   {
-   "id": "drone_parts_center_com:/produit/dji-mini-2-chassis-inferieur/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "DJI Mini 2 – Châssis inférieur",
-   "url": "https://drone-parts-center.com/produit/dji-mini-2-chassis-inferieur/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2019/12/dji-mavic-mini-chassis-inferieur-3.jpg",
-   "price": 5.96,
-   "was": 14.9,
-   "discount": 60,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 67,
-   "tag": "top"
-  },
-  {
    "id": "drone_parts_center_com:/produit/dji-o3-air-unit-cable-3-en-1/",
    "store": "drone-parts-center.com",
    "storeCountry": "BE",
@@ -1560,40 +1524,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 66.2,
    "tag": "top"
-  },
-  {
-   "id": "drone_parts_center_com:/produit/tbs-tbs-tango-2-protection-ecran/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "fpv",
-   "sub": "Otros",
-   "title": "TBS – TBS Tango 2 protection écran",
-   "url": "https://drone-parts-center.com/produit/tbs-tbs-tango-2-protection-ecran/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2021/05/tbs-tbs-tango-2-protection-ecran.jpg",
-   "price": 5.18,
-   "was": 6.9,
-   "discount": 25,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 66
-  },
-  {
-   "id": "drone_parts_center_com:/produit/tbs-tbs-tango-2-gimbal-de-remplacement-1pce/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "fpv",
-   "sub": "Otros",
-   "title": "TBS – TBS Tango 2 Gimbal de remplacement (1pce)",
-   "url": "https://drone-parts-center.com/produit/tbs-tbs-tango-2-gimbal-de-remplacement-1pce/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2021/04/tbs-tbs-tango-2-gimbal-de-remplacement-1pce.jpg",
-   "price": 12.68,
-   "was": 16.9,
-   "discount": 25,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 66
   },
   {
    "id": "iflyfpv_ro:/produs/sequre-si012-pro-max/",
@@ -1631,24 +1561,6 @@
    "score": 64
   },
   {
-   "id": "drone_parts_center_com:/produit/dji-avata-2-gps-component-cover-module/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "DJI Avata 2 GPS Component Cover Module",
-   "url": "https://drone-parts-center.com/produit/dji-avata-2-gps-component-cover-module/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2025/02/DJI-Avata-2-GPS-Component-Cover-Module.png",
-   "price": 14.25,
-   "was": 19,
-   "discount": 25,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 64,
-   "tag": "tendencia"
-  },
-  {
    "id": "konex:/products/stack-axisflying-argus-eco-60a-fc-f405-30x30-6s-para-dron-fpv",
    "store": "KoneX Drone",
    "storeCountry": "ES",
@@ -1665,24 +1577,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 63.8,
    "tag": "nuevo"
-  },
-  {
-   "id": "drone_parts_center_com:/produit/dji-air-2s-chassis-avant/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "DJI Air 2S – Châssis Avant",
-   "url": "https://drone-parts-center.com/produit/dji-air-2s-chassis-avant/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2021/05/dji-air-2s-chassis-avant.jpg",
-   "price": 7.56,
-   "was": 18.9,
-   "discount": 60,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 63,
-   "tag": "top"
   },
   {
    "id": "rhobbyfpv_it:/prodotto/tattu-r-line-v5-lipo-850mah-6s-150c-xt30u-f/",
@@ -1737,6 +1631,24 @@
    "score": 61.6
   },
   {
+   "id": "drone_parts_center_com:/produit/dji-mini-2-chassis-inferieur/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "DJI Mini 2 – Châssis inférieur",
+   "url": "https://drone-parts-center.com/produit/dji-mini-2-chassis-inferieur/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2019/12/dji-mavic-mini-chassis-inferieur-3.jpg",
+   "price": 5.96,
+   "was": 14.9,
+   "discount": 60,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 61,
+   "tag": "top"
+  },
+  {
    "id": "1dronas_lt:/produktas/baterija-betafpv-bt2-0-550mah-1s/",
    "store": "1dronas.lt",
    "storeCountry": "LT",
@@ -1753,23 +1665,6 @@
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 61,
    "tag": "top"
-  },
-  {
-   "id": "drone_parts_center_com:/produit/tbs-tbs-tracer-nano-tx-starter-set/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "fpv",
-   "sub": "Radios",
-   "title": "TBS – TBS Tracer nano tx starter set",
-   "url": "https://drone-parts-center.com/produit/tbs-tbs-tracer-nano-tx-starter-set/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2020/12/tbs-tbs-tracer-nano-tx-starter-set.jpg",
-   "price": 104.25,
-   "was": 139,
-   "discount": 25,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 61
   },
   {
    "id": "drone_parts_center_com:/produit/dji-avata-antenne-gauche/",
@@ -1802,6 +1697,40 @@
    "price": 38.49,
    "was": 54.99,
    "discount": 30,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 60
+  },
+  {
+   "id": "drone_parts_center_com:/produit/tbs-tbs-tango-2-protection-ecran/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Otros",
+   "title": "TBS – TBS Tango 2 protection écran",
+   "url": "https://drone-parts-center.com/produit/tbs-tbs-tango-2-protection-ecran/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2021/05/tbs-tbs-tango-2-protection-ecran.jpg",
+   "price": 5.18,
+   "was": 6.9,
+   "discount": 25,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 60
+  },
+  {
+   "id": "drone_parts_center_com:/produit/tbs-tbs-tango-2-gimbal-de-remplacement-1pce/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Otros",
+   "title": "TBS – TBS Tango 2 Gimbal de remplacement (1pce)",
+   "url": "https://drone-parts-center.com/produit/tbs-tbs-tango-2-gimbal-de-remplacement-1pce/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2021/04/tbs-tbs-tango-2-gimbal-de-remplacement-1pce.jpg",
+   "price": 12.68,
+   "was": 16.9,
+   "discount": 25,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 60
@@ -1878,24 +1807,6 @@
    "score": 58.6
   },
   {
-   "id": "drone_parts_center_com:/produit/dji-air-2s-chassis-superieur/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "DJI Air 2S – Châssis Supérieur",
-   "url": "https://drone-parts-center.com/produit/dji-air-2s-chassis-superieur/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2021/05/dji-air-2s-chassis-superieur.jpg",
-   "price": 10.7,
-   "was": 17.9,
-   "discount": 40,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 58,
-   "tag": "top"
-  },
-  {
    "id": "iflighteu:/products/nazgul-evoque-f4-o4-frame-kit",
    "store": "iFlight Europe",
    "storeCountry": "AT",
@@ -1913,6 +1824,24 @@
    "score": 58
   },
   {
+   "id": "drone_parts_center_com:/produit/dji-avata-2-gps-component-cover-module/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "DJI Avata 2 GPS Component Cover Module",
+   "url": "https://drone-parts-center.com/produit/dji-avata-2-gps-component-cover-module/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2025/02/DJI-Avata-2-GPS-Component-Cover-Module.png",
+   "price": 14.25,
+   "was": 19,
+   "discount": 25,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 58,
+   "tag": "tendencia"
+  },
+  {
    "id": "drone_parts_center_com:/produit/dji-mavic-3-pro-bras-avant-droit/",
    "store": "drone-parts-center.com",
    "storeCountry": "BE",
@@ -1928,6 +1857,24 @@
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 58
+  },
+  {
+   "id": "drone_parts_center_com:/produit/dji-air-2s-chassis-avant/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "DJI Air 2S – Châssis Avant",
+   "url": "https://drone-parts-center.com/produit/dji-air-2s-chassis-avant/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2021/05/dji-air-2s-chassis-avant.jpg",
+   "price": 7.56,
+   "was": 18.9,
+   "discount": 60,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 57,
+   "tag": "top"
   },
   {
    "id": "drone_parts_center_com:/produit/dji-air-3s-aircraft-middle-frame-module/",
@@ -2035,24 +1982,6 @@
    "tag": "top"
   },
   {
-   "id": "drone_parts_center_com:/produit/dji-avata-nacelle-video/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "DJI Avata – Nacelle Vidéo",
-   "url": "https://drone-parts-center.com/produit/dji-avata-nacelle-video/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2022/08/dji-avata-nacelle-video.png",
-   "price": 83,
-   "was": 139,
-   "discount": 40,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 55,
-   "tag": "top"
-  },
-  {
    "id": "studiosport_fr:/products/controleur-de-vol-ultimate-lux-f4-hd-lumenier",
    "store": "studiosport.fr",
    "storeCountry": "FR",
@@ -2071,22 +2000,21 @@
    "tag": "nuevo"
   },
   {
-   "id": "drone_parts_center_com:/produit/startrc-valise-de-transport-pour-dji-avata/",
+   "id": "drone_parts_center_com:/produit/tbs-tbs-tracer-nano-tx-starter-set/",
    "store": "drone-parts-center.com",
    "storeCountry": "BE",
    "shipping": "Envío desde Bélgica, sin aduanas",
    "section": "fpv",
-   "sub": "Drones",
-   "title": "STARTRC – Valise de transport pour DJI Avata",
-   "url": "https://drone-parts-center.com/produit/startrc-valise-de-transport-pour-dji-avata/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2022/10/startrc-valise-de-transport-pour-dji-avata.jpg",
-   "price": 47,
-   "was": 79,
-   "discount": 41,
+   "sub": "Radios",
+   "title": "TBS – TBS Tracer nano tx starter set",
+   "url": "https://drone-parts-center.com/produit/tbs-tbs-tracer-nano-tx-starter-set/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2020/12/tbs-tbs-tracer-nano-tx-starter-set.jpg",
+   "price": 104.25,
+   "was": 139,
+   "discount": 25,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 54.400000000000006,
-   "tag": "top"
+   "score": 55
   },
   {
    "id": "rhobbyfpv_it:/prodotto/tattu-r-line-v6-lipo-1480mah-6s-st-160c-xt60/",
@@ -2279,6 +2207,24 @@
    "score": 53.2
   },
   {
+   "id": "drone_parts_center_com:/produit/dji-air-2s-chassis-superieur/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "DJI Air 2S – Châssis Supérieur",
+   "url": "https://drone-parts-center.com/produit/dji-air-2s-chassis-superieur/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2021/05/dji-air-2s-chassis-superieur.jpg",
+   "price": 10.7,
+   "was": 17.9,
+   "discount": 40,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 52,
+   "tag": "top"
+  },
+  {
    "id": "iflighteu:/products/nazgul-evoque-f7-frame-kit",
    "store": "iFlight Europe",
    "storeCountry": "AT",
@@ -2414,7 +2360,7 @@
    "was": 679.9,
    "discount": 15,
    "lowest": true,
-   "firstSeen": "2026-12-08T03:26:36.750Z",
+   "firstSeen": "2026-12-08T03:33:25.378Z",
    "score": 50,
    "tag": "nuevo"
   },
@@ -2488,6 +2434,24 @@
    "firstSeen": "2026-12-07T21:08:03.847Z",
    "score": 49.4,
    "tag": "nuevo"
+  },
+  {
+   "id": "drone_parts_center_com:/produit/dji-avata-nacelle-video/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "DJI Avata – Nacelle Vidéo",
+   "url": "https://drone-parts-center.com/produit/dji-avata-nacelle-video/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2022/08/dji-avata-nacelle-video.png",
+   "price": 83,
+   "was": 139,
+   "discount": 40,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 49,
+   "tag": "top"
   },
   {
    "id": "studiosport_fr:/products/drone-cineon-c35-v3-o3-pnp-axisflying",
@@ -2580,6 +2544,24 @@
    "tag": "tendencia"
   },
   {
+   "id": "drone_parts_center_com:/produit/startrc-valise-de-transport-pour-dji-avata/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "STARTRC – Valise de transport pour DJI Avata",
+   "url": "https://drone-parts-center.com/produit/startrc-valise-de-transport-pour-dji-avata/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2022/10/startrc-valise-de-transport-pour-dji-avata.jpg",
+   "price": 47,
+   "was": 79,
+   "discount": 41,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 48.400000000000006,
+   "tag": "top"
+  },
+  {
    "id": "emofpvdrones_com:/tuote/t-motor-f40-pro-ii-2600kv/",
    "store": "emofpvdrones.com",
    "storeCountry": "FI",
@@ -2595,24 +2577,6 @@
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 48
-  },
-  {
-   "id": "drone_parts_center_com:/produit/sunnylife-sangle-de-cou-basique-pour-radiocommande-dji-rc-rc-pro-smart-controller/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Sunnylife – Sangle de cou basique pour radiocommande DJI RC/RC Pro/Smart controller",
-   "url": "https://drone-parts-center.com/produit/sunnylife-sangle-de-cou-basique-pour-radiocommande-dji-rc-rc-pro-smart-controller/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-sangle-de-cou-basique-pour-radiocommande-dji-rc-rc-pro-smart-controller-3.jpg",
-   "price": 8.9,
-   "was": 9.9,
-   "discount": 10,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 48,
-   "tag": "top"
   },
   {
    "id": "iharace:/producto/esc-foxeer-reaper-mini-96k-45a-bl32-4in1/",
@@ -2988,23 +2952,6 @@
    "score": 44.4
   },
   {
-   "id": "drone_parts_center_com:/produit/dji-mini-3-chassis-intermediaire/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "DJI Mini 3 – Châssis intermédiaire",
-   "url": "https://drone-parts-center.com/produit/dji-mini-3-chassis-intermediaire/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2023/05/dji-mini-3-chassis-intermediaire.png",
-   "price": 7.6,
-   "was": 19,
-   "discount": 60,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 44
-  },
-  {
    "id": "emofpvdrones_com:/tuote/caddx-nebula-nano-vista-kit-black/",
    "store": "emofpvdrones.com",
    "storeCountry": "FI",
@@ -3017,23 +2964,6 @@
    "price": 79.99,
    "was": 169.99,
    "discount": 53,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 44
-  },
-  {
-   "id": "drone_parts_center_com:/produit/sunnylife-protection-silicone-pour-radiocommande-dji-rc-pro/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Sunnylife – Protection silicone pour radiocommande DJI RC Pro",
-   "url": "https://drone-parts-center.com/produit/sunnylife-protection-silicone-pour-radiocommande-dji-rc-pro/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-protection-silicone-pour-radiocommande-dji-rc-pro-2.jpg",
-   "price": 6.75,
-   "was": 13.9,
-   "discount": 51,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 44
@@ -3088,6 +3018,23 @@
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 44
+  },
+  {
+   "id": "drone_parts_center_com:/produit/tbs-tbs-tango-spare-switch/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Otros",
+   "title": "TBS – TBS Tango spare switch",
+   "url": "https://drone-parts-center.com/produit/tbs-tbs-tango-spare-switch/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2021/08/tbs-tbs-tango-spare-switch.jpg",
+   "price": 3.9,
+   "was": 5.9,
+   "discount": 34,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 43.6
   },
   {
    "id": "emofpvdrones_com:/tuote/betafpv-f4-1s-aio-brushless-flight-controller/",
@@ -3161,21 +3108,22 @@
    "tag": "nuevo"
   },
   {
-   "id": "drone_parts_center_com:/produit/sunnylife-sangle-de-cou-pro-pour-radiocommande-dji-rc-pro-smart-controller/",
+   "id": "drone_parts_center_com:/produit/sunnylife-sangle-de-cou-basique-pour-radiocommande-dji-rc-rc-pro-smart-controller/",
    "store": "drone-parts-center.com",
    "storeCountry": "BE",
    "shipping": "Envío desde Bélgica, sin aduanas",
    "section": "comercial",
    "sub": "Drones con cámara",
-   "title": "Sunnylife – Sangle de cou Pro pour radiocommande DJI RC Pro/Smart controller",
-   "url": "https://drone-parts-center.com/produit/sunnylife-sangle-de-cou-pro-pour-radiocommande-dji-rc-pro-smart-controller/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-sangle-de-cou-pro-pour-radiocommande-dji-rc-pro-smart-controller-6.jpg",
-   "price": 14,
-   "was": 19.9,
-   "discount": 30,
+   "title": "Sunnylife – Sangle de cou basique pour radiocommande DJI RC/RC Pro/Smart controller",
+   "url": "https://drone-parts-center.com/produit/sunnylife-sangle-de-cou-basique-pour-radiocommande-dji-rc-rc-pro-smart-controller/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-sangle-de-cou-basique-pour-radiocommande-dji-rc-rc-pro-smart-controller-3.jpg",
+   "price": 8.9,
+   "was": 9.9,
+   "discount": 10,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 41
+   "score": 42,
+   "tag": "top"
   },
   {
    "id": "maisondudrone_com:/produit/dji/dji-avata/sac-a-bandouliere-pour-drone-dji-avata-lunettes-fpv-goggles-v2-goggles-2/",
@@ -3281,23 +3229,6 @@
    "score": 40.2
   },
   {
-   "id": "drone_parts_center_com:/produit/sunnylife-pack-de-6-filtres-dji-air-2s/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Sunnylife – Pack de 6 filtres DJI Air 2S",
-   "url": "https://drone-parts-center.com/produit/sunnylife-pack-de-6-filtres-dji-air-2s/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2021/07/sunnylife-pack-de-6-filtres-dji-air-2s-6.jpg",
-   "price": 41.4,
-   "was": 69,
-   "discount": 40,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 40
-  },
-  {
    "id": "dronai_lt:/produktas/dji-avata-360-dji-rc-2/",
    "store": "dronai.lt",
    "storeCountry": "LT",
@@ -3347,57 +3278,6 @@
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 39.8
-  },
-  {
-   "id": "rhobbyfpv_it:/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz-extended/",
-   "store": "rhobbyfpv.it",
-   "storeCountry": "IT",
-   "shipping": "Envío desde Italia, sin aduanas",
-   "section": "fpv",
-   "sub": "Vídeo y gafas",
-   "title": "TBS Immortal T V2 Antenna 900MHz/868MHz – EXTENDED",
-   "url": "https://rhobbyfpv.it/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz-extended/",
-   "image": "https://rhobbyfpv.it/wp-content/uploads/2023/09/tbs-crossfire-immortal-t-v2-antenna-extended.jpg",
-   "price": 7.59,
-   "was": 9.99,
-   "discount": 24,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 39.6
-  },
-  {
-   "id": "rhobbyfpv_it:/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz-extra-extended/",
-   "store": "rhobbyfpv.it",
-   "storeCountry": "IT",
-   "shipping": "Envío desde Italia, sin aduanas",
-   "section": "fpv",
-   "sub": "Vídeo y gafas",
-   "title": "TBS Immortal T V2 Antenna 900MHz/868MHz – EXTRA EXTENDED",
-   "url": "https://rhobbyfpv.it/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz-extra-extended/",
-   "image": "https://rhobbyfpv.it/wp-content/uploads/2022/04/DSC01573-EXexga.jpg",
-   "price": 7.59,
-   "was": 9.99,
-   "discount": 24,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 39.6
-  },
-  {
-   "id": "rhobbyfpv_it:/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz/",
-   "store": "rhobbyfpv.it",
-   "storeCountry": "IT",
-   "shipping": "Envío desde Italia, sin aduanas",
-   "section": "fpv",
-   "sub": "Vídeo y gafas",
-   "title": "TBS Immortal T V2 Antenna 900MHz/868MHz",
-   "url": "https://rhobbyfpv.it/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz/",
-   "image": "https://rhobbyfpv.it/wp-content/uploads/2021/08/TBS-CROSSFIRE-IMMORTAL-T-V2-2-600x600-1.jpeg",
-   "price": 7.59,
-   "was": 9.99,
-   "discount": 24,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 39.6
   },
   {
    "id": "rhobbyfpv_it:/prodotto/radiomaster-ers-gps-modulo-gps-expresslrs-per-pwm-rx/",
@@ -3520,68 +3400,17 @@
    "score": 38
   },
   {
-   "id": "drone_parts_center_com:/produit/sunnylife-sac-de-securite-pour-3-batteries-pour-dji-avata/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "Sunnylife – Sac de sécurité pour 3 batteries pour DJI Avata",
-   "url": "https://drone-parts-center.com/produit/sunnylife-sac-de-securite-pour-3-batteries-pour-dji-avata/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-sac-de-securite-pour-3-batteries-pour-dji-avata-3.jpg",
-   "price": 5.96,
-   "was": 14.9,
-   "discount": 60,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 38
-  },
-  {
-   "id": "drone_parts_center_com:/produit/sunnylife-sac-de-securite-pour-2-batteries-pour-dji-avata/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "Sunnylife – Sac de sécurité pour 2 batteries pour DJI Avata",
-   "url": "https://drone-parts-center.com/produit/sunnylife-sac-de-securite-pour-2-batteries-pour-dji-avata/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-sac-de-securite-pour-2-batteries-pour-dji-avata.jpg",
-   "price": 4.76,
-   "was": 11.9,
-   "discount": 60,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 38
-  },
-  {
-   "id": "drone_parts_center_com:/produit/dji-rc-n1-chassis-avant/",
+   "id": "drone_parts_center_com:/produit/dji-mini-3-chassis-intermediaire/",
    "store": "drone-parts-center.com",
    "storeCountry": "BE",
    "shipping": "Envío desde Bélgica, sin aduanas",
    "section": "comercial",
    "sub": "Drones con cámara",
-   "title": "DJI RC-N1 – Châssis avant",
-   "url": "https://drone-parts-center.com/produit/dji-rc-n1-chassis-avant/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2022/09/dji-rc-n1-chassis-avant.png",
-   "price": 11.6,
-   "was": 29,
-   "discount": 60,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 38
-  },
-  {
-   "id": "drone_parts_center_com:/produit/dji-mavic-3-capot-arriere/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "DJI Mavic 3 – Capot arrière",
-   "url": "https://drone-parts-center.com/produit/dji-mavic-3-capot-arriere/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2022/06/dji-mavic-3-capot-arriere-2.jpg",
-   "price": 3.6,
-   "was": 9,
+   "title": "DJI Mini 3 – Châssis intermédiaire",
+   "url": "https://drone-parts-center.com/produit/dji-mini-3-chassis-intermediaire/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2023/05/dji-mini-3-chassis-intermediaire.png",
+   "price": 7.6,
+   "was": 19,
    "discount": 60,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
@@ -3634,6 +3463,23 @@
    "price": 4.49,
    "was": 9.99,
    "discount": 55,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 38
+  },
+  {
+   "id": "drone_parts_center_com:/produit/sunnylife-protection-silicone-pour-radiocommande-dji-rc-pro/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "Sunnylife – Protection silicone pour radiocommande DJI RC Pro",
+   "url": "https://drone-parts-center.com/produit/sunnylife-protection-silicone-pour-radiocommande-dji-rc-pro/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-protection-silicone-pour-radiocommande-dji-rc-pro-2.jpg",
+   "price": 6.75,
+   "was": 13.9,
+   "discount": 51,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 38
@@ -3756,23 +3602,6 @@
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 37.8
-  },
-  {
-   "id": "drone_parts_center_com:/produit/dji-mavic-3-module-systeme-vision-lateral-et-superieur/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "DJI Mavic 3 – Module Système vision latéral et supérieur",
-   "url": "https://drone-parts-center.com/produit/dji-mavic-3-module-systeme-vision-lateral-et-superieur/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2023/10/dji-mavic-3-module-systeme-vision-lateral-et-superieur.png",
-   "price": 116.76,
-   "was": 229,
-   "discount": 49,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 37.6
   },
   {
    "id": "rhobbyfpv_it:/prodotto/betafpv-cetus-x-betaflight-tinywhoop-kit-pronto-al-volo-rtf/",
@@ -3947,21 +3776,21 @@
    "tag": "nuevo"
   },
   {
-   "id": "drone_parts_center_com:/produit/dji-inspire-3-module-esc/",
+   "id": "drone_parts_center_com:/produit/sunnylife-sangle-de-cou-pro-pour-radiocommande-dji-rc-pro-smart-controller/",
    "store": "drone-parts-center.com",
    "storeCountry": "BE",
    "shipping": "Envío desde Bélgica, sin aduanas",
    "section": "comercial",
    "sub": "Drones con cámara",
-   "title": "DJI Inspire 3 – Module ESC",
-   "url": "https://drone-parts-center.com/produit/dji-inspire-3-module-esc/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2023/06/dji-inspire-3-module-esc.png",
-   "price": 73.53,
-   "was": 129,
-   "discount": 43,
+   "title": "Sunnylife – Sangle de cou Pro pour radiocommande DJI RC Pro/Smart controller",
+   "url": "https://drone-parts-center.com/produit/sunnylife-sangle-de-cou-pro-pour-radiocommande-dji-rc-pro-smart-controller/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-sangle-de-cou-pro-pour-radiocommande-dji-rc-pro-smart-controller-6.jpg",
+   "price": 14,
+   "was": 19.9,
+   "discount": 30,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 35.2
+   "score": 35
   },
   {
    "id": "iharace:/producto/motor-t-motor-pacer-p2207-v2-powerful-freestyle-1950-kv-2/",
@@ -3979,23 +3808,6 @@
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 34.8
-  },
-  {
-   "id": "drone_parts_center_com:/produit/dji-fpv-module-arriere-pour-dji-google-fpv/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "fpv",
-   "sub": "Otros",
-   "title": "DJI FPV – Module arrière pour DJI Google FPV",
-   "url": "https://drone-parts-center.com/produit/dji-fpv-module-arriere-pour-dji-google-fpv/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2021/05/dji-fpv-module-arriere-pour-dji-google-fpv-2.jpg",
-   "price": 41,
-   "was": 69,
-   "discount": 41,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 34.400000000000006
   },
   {
    "id": "konex:/products/sequre-blueson-esc-65a-am32-6s",
@@ -4049,49 +3861,15 @@
    "score": 34
   },
   {
-   "id": "drone_parts_center_com:/produit/dji-rc-chassis-avant-avec-ecran-tactile/",
+   "id": "drone_parts_center_com:/produit/sunnylife-pack-de-6-filtres-dji-air-2s/",
    "store": "drone-parts-center.com",
    "storeCountry": "BE",
    "shipping": "Envío desde Bélgica, sin aduanas",
    "section": "comercial",
    "sub": "Drones con cámara",
-   "title": "DJI RC – Châssis avant avec écran tactile",
-   "url": "https://drone-parts-center.com/produit/dji-rc-chassis-avant-avec-ecran-tactile/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2022/09/dji-rc-chassis-avant-avec-ecran-tactile-2.png",
-   "price": 77.27,
-   "was": 129,
-   "discount": 40,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 34
-  },
-  {
-   "id": "drone_parts_center_com:/produit/dji-fpv-module-haut-pour-dji-google-fpv/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "fpv",
-   "sub": "Otros",
-   "title": "DJI FPV – Module Haut pour DJI Google FPV",
-   "url": "https://drone-parts-center.com/produit/dji-fpv-module-haut-pour-dji-google-fpv/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2022/06/12baf75ac89130c799fad80e01db3f70_1200x1200.webp.jpg",
-   "price": 11.4,
-   "was": 19,
-   "discount": 40,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 34
-  },
-  {
-   "id": "drone_parts_center_com:/produit/dji-inspire-2-module-esc/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "DJI Inspire 2 – Module ESC",
-   "url": "https://drone-parts-center.com/produit/dji-inspire-2-module-esc/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2020/04/dji-inspire-2-module-esc.jpg",
+   "title": "Sunnylife – Pack de 6 filtres DJI Air 2S",
+   "url": "https://drone-parts-center.com/produit/sunnylife-pack-de-6-filtres-dji-air-2s/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2021/07/sunnylife-pack-de-6-filtres-dji-air-2s-6.jpg",
    "price": 41.4,
    "was": 69,
    "discount": 40,
@@ -4100,34 +3878,17 @@
    "score": 34
   },
   {
-   "id": "drone_parts_center_com:/produit/dji-avata-set-de-filtres-nd/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
+   "id": "dronai_lt:/produktas/dji-power-station-500-w/",
+   "store": "dronai.lt",
+   "storeCountry": "LT",
+   "shipping": "Envío desde Lituania, sin aduanas",
    "section": "fpv",
-   "sub": "Drones",
-   "title": "DJI Avata – Set de filtres ND",
-   "url": "https://drone-parts-center.com/produit/dji-avata-set-de-filtres-nd/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2023/12/dji-avata-set-de-filtres-nd-5.png",
-   "price": 59.25,
-   "was": 79,
-   "discount": 25,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 34
-  },
-  {
-   "id": "drone_parts_center_com:/produit/sunnylife-protection-silicone-avec-pare-soleil-pour-radiocommande-dji-rc-pro/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "Sunnylife – Protection silicone avec pare-soleil pour radiocommande DJI RC Pro",
-   "url": "https://drone-parts-center.com/produit/sunnylife-protection-silicone-avec-pare-soleil-pour-radiocommande-dji-rc-pro/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-protection-silicone-avec-pare-soleil-pour-radiocommande-dji-rc-pro-7.jpg",
-   "price": 11.9,
-   "was": 15.9,
+   "sub": "Otros",
+   "title": "DJI Power Station 500 W",
+   "url": "https://dronai.lt/produktas/dji-power-station-500-w/",
+   "image": "https://dronai.lt/wp-content/uploads/2024/08/download-2026-05-03T211147.916.jpg",
+   "price": 399,
+   "was": 529,
    "discount": 25,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
@@ -4166,6 +3927,57 @@
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 34
+  },
+  {
+   "id": "rhobbyfpv_it:/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz-extended/",
+   "store": "rhobbyfpv.it",
+   "storeCountry": "IT",
+   "shipping": "Envío desde Italia, sin aduanas",
+   "section": "fpv",
+   "sub": "Vídeo y gafas",
+   "title": "TBS Immortal T V2 Antenna 900MHz/868MHz – EXTENDED",
+   "url": "https://rhobbyfpv.it/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz-extended/",
+   "image": "https://rhobbyfpv.it/wp-content/uploads/2023/09/tbs-crossfire-immortal-t-v2-antenna-extended.jpg",
+   "price": 7.59,
+   "was": 9.99,
+   "discount": 24,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 33.6
+  },
+  {
+   "id": "rhobbyfpv_it:/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz-extra-extended/",
+   "store": "rhobbyfpv.it",
+   "storeCountry": "IT",
+   "shipping": "Envío desde Italia, sin aduanas",
+   "section": "fpv",
+   "sub": "Vídeo y gafas",
+   "title": "TBS Immortal T V2 Antenna 900MHz/868MHz – EXTRA EXTENDED",
+   "url": "https://rhobbyfpv.it/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz-extra-extended/",
+   "image": "https://rhobbyfpv.it/wp-content/uploads/2022/04/DSC01573-EXexga.jpg",
+   "price": 7.59,
+   "was": 9.99,
+   "discount": 24,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 33.6
+  },
+  {
+   "id": "rhobbyfpv_it:/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz/",
+   "store": "rhobbyfpv.it",
+   "storeCountry": "IT",
+   "shipping": "Envío desde Italia, sin aduanas",
+   "section": "fpv",
+   "sub": "Vídeo y gafas",
+   "title": "TBS Immortal T V2 Antenna 900MHz/868MHz",
+   "url": "https://rhobbyfpv.it/prodotto/tbs-immortal-t-v2-antenna-900mhz-868mhz/",
+   "image": "https://rhobbyfpv.it/wp-content/uploads/2021/08/TBS-CROSSFIRE-IMMORTAL-T-V2-2-600x600-1.jpeg",
+   "price": 7.59,
+   "was": 9.99,
+   "discount": 24,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 33.6
   },
   {
    "id": "studiosport_fr:/products/kit-projecteur-pour-sous-marins-gamme-fifish-v6-qysea",
@@ -4390,6 +4202,40 @@
    "score": 32
   },
   {
+   "id": "drone_parts_center_com:/produit/sunnylife-sac-de-securite-pour-3-batteries-pour-dji-avata/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "Sunnylife – Sac de sécurité pour 3 batteries pour DJI Avata",
+   "url": "https://drone-parts-center.com/produit/sunnylife-sac-de-securite-pour-3-batteries-pour-dji-avata/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-sac-de-securite-pour-3-batteries-pour-dji-avata-3.jpg",
+   "price": 5.96,
+   "was": 14.9,
+   "discount": 60,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 32
+  },
+  {
+   "id": "drone_parts_center_com:/produit/sunnylife-sac-de-securite-pour-2-batteries-pour-dji-avata/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "Sunnylife – Sac de sécurité pour 2 batteries pour DJI Avata",
+   "url": "https://drone-parts-center.com/produit/sunnylife-sac-de-securite-pour-2-batteries-pour-dji-avata/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-sac-de-securite-pour-2-batteries-pour-dji-avata.jpg",
+   "price": 4.76,
+   "was": 11.9,
+   "discount": 60,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 32
+  },
+  {
    "id": "drone_parts_center_com:/produit/dji-rc-n1-chassis-arriere/",
    "store": "drone-parts-center.com",
    "storeCountry": "BE",
@@ -4401,6 +4247,40 @@
    "image": "https://drone-parts-center.com/wp-content/uploads/2022/09/dji-rc-n1-chassis-avant-2.png",
    "price": 11.6,
    "was": 29,
+   "discount": 60,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 32
+  },
+  {
+   "id": "drone_parts_center_com:/produit/dji-rc-n1-chassis-avant/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "DJI RC-N1 – Châssis avant",
+   "url": "https://drone-parts-center.com/produit/dji-rc-n1-chassis-avant/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2022/09/dji-rc-n1-chassis-avant.png",
+   "price": 11.6,
+   "was": 29,
+   "discount": 60,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 32
+  },
+  {
+   "id": "drone_parts_center_com:/produit/dji-mavic-3-capot-arriere/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "DJI Mavic 3 – Capot arrière",
+   "url": "https://drone-parts-center.com/produit/dji-mavic-3-capot-arriere/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2022/06/dji-mavic-3-capot-arriere-2.jpg",
+   "price": 3.6,
+   "was": 9,
    "discount": 60,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
@@ -4643,6 +4523,23 @@
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 32
+  },
+  {
+   "id": "drone_parts_center_com:/produit/dji-mavic-3-module-systeme-vision-lateral-et-superieur/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "DJI Mavic 3 – Module Système vision latéral et supérieur",
+   "url": "https://drone-parts-center.com/produit/dji-mavic-3-module-systeme-vision-lateral-et-superieur/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2023/10/dji-mavic-3-module-systeme-vision-lateral-et-superieur.png",
+   "price": 116.76,
+   "was": 229,
+   "discount": 49,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 31.6
   },
   {
    "id": "ampow_com:/products/ovonic-100c-22-2v-1300mah-6s1p-xt60-2pcs-lipo-battery",
@@ -4953,6 +4850,23 @@
    "score": 29.2
   },
   {
+   "id": "drone_parts_center_com:/produit/dji-inspire-3-module-esc/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "DJI Inspire 3 – Module ESC",
+   "url": "https://drone-parts-center.com/produit/dji-inspire-3-module-esc/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2023/06/dji-inspire-3-module-esc.png",
+   "price": 73.53,
+   "was": 129,
+   "discount": 43,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 29.2
+  },
+  {
    "id": "iflighteu:/products/xing2-2809-fpv-motor",
    "store": "iFlight Europe",
    "storeCountry": "AT",
@@ -5016,23 +4930,6 @@
    "price": 21.65,
    "was": 37.59,
    "discount": 42,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 28.8
-  },
-  {
-   "id": "drone_parts_center_com:/produit/dji-zenmuse-x5s/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "fpv",
-   "sub": "Otros",
-   "title": "DJI Zenmuse X5S",
-   "url": "https://drone-parts-center.com/produit/dji-zenmuse-x5s/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2023/10/dji-zenmuse-x5s.png",
-   "price": 350,
-   "was": 399,
-   "discount": 12,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 28.8
@@ -5151,6 +5048,23 @@
    "image": "https://www.electroya.com/wp-content/uploads/2016/05/BX1306_3100CW.jpg",
    "price": 8.5,
    "was": 14.5,
+   "discount": 41,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 28.400000000000002
+  },
+  {
+   "id": "drone_parts_center_com:/produit/dji-fpv-module-arriere-pour-dji-google-fpv/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Otros",
+   "title": "DJI FPV – Module arrière pour DJI Google FPV",
+   "url": "https://drone-parts-center.com/produit/dji-fpv-module-arriere-pour-dji-google-fpv/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2021/05/dji-fpv-module-arriere-pour-dji-google-fpv-2.jpg",
+   "price": 41,
+   "was": 69,
    "discount": 41,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
@@ -5276,6 +5190,40 @@
    "score": 28
   },
   {
+   "id": "drone_parts_center_com:/produit/dji-rc-chassis-avant-avec-ecran-tactile/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "DJI RC – Châssis avant avec écran tactile",
+   "url": "https://drone-parts-center.com/produit/dji-rc-chassis-avant-avec-ecran-tactile/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2022/09/dji-rc-chassis-avant-avec-ecran-tactile-2.png",
+   "price": 77.27,
+   "was": 129,
+   "discount": 40,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 28
+  },
+  {
+   "id": "drone_parts_center_com:/produit/dji-fpv-module-haut-pour-dji-google-fpv/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Otros",
+   "title": "DJI FPV – Module Haut pour DJI Google FPV",
+   "url": "https://drone-parts-center.com/produit/dji-fpv-module-haut-pour-dji-google-fpv/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2022/06/12baf75ac89130c799fad80e01db3f70_1200x1200.webp.jpg",
+   "price": 11.4,
+   "was": 19,
+   "discount": 40,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 28
+  },
+  {
    "id": "drone_parts_center_com:/produit/dji-fpv-chassis-arriere-radiocommande-v2/",
    "store": "drone-parts-center.com",
    "storeCountry": "BE",
@@ -5287,6 +5235,23 @@
    "image": "https://drone-parts-center.com/wp-content/uploads/2021/07/dji-fpv-chassis-arriere-radiocommande-v2.jpg",
    "price": 23.4,
    "was": 39,
+   "discount": 40,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 28
+  },
+  {
+   "id": "drone_parts_center_com:/produit/dji-inspire-2-module-esc/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "DJI Inspire 2 – Module ESC",
+   "url": "https://drone-parts-center.com/produit/dji-inspire-2-module-esc/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2020/04/dji-inspire-2-module-esc.jpg",
+   "price": 41.4,
+   "was": 69,
    "discount": 40,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
@@ -5305,6 +5270,40 @@
    "price": 9,
    "was": 15,
    "discount": 40,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 28
+  },
+  {
+   "id": "drone_parts_center_com:/produit/dji-avata-set-de-filtres-nd/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "DJI Avata – Set de filtres ND",
+   "url": "https://drone-parts-center.com/produit/dji-avata-set-de-filtres-nd/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2023/12/dji-avata-set-de-filtres-nd-5.png",
+   "price": 59.25,
+   "was": 79,
+   "discount": 25,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 28
+  },
+  {
+   "id": "drone_parts_center_com:/produit/sunnylife-protection-silicone-avec-pare-soleil-pour-radiocommande-dji-rc-pro/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "Sunnylife – Protection silicone avec pare-soleil pour radiocommande DJI RC Pro",
+   "url": "https://drone-parts-center.com/produit/sunnylife-protection-silicone-avec-pare-soleil-pour-radiocommande-dji-rc-pro/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2023/04/sunnylife-protection-silicone-avec-pare-soleil-pour-radiocommande-dji-rc-pro-7.jpg",
+   "price": 11.9,
+   "was": 15.9,
+   "discount": 25,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 28
@@ -5344,18 +5343,18 @@
    "score": 28
   },
   {
-   "id": "iflighteu:/products/defender-16-motor",
-   "store": "iFlight Europe",
-   "storeCountry": "AT",
-   "shipping": "Envío desde Austria, sin aduanas",
+   "id": "ampow_com:/products/ovonic-mate-1-100w-10a-lipo-balance-charger",
+   "store": "ampow.com",
+   "storeCountry": "DE",
+   "shipping": "Envío desde Alemania, sin aduanas",
    "section": "fpv",
-   "sub": "Motores",
-   "title": "Defender 16 Motor",
-   "url": "https://iflight-rc.eu/products/defender-16-motor",
-   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/products/defender-16-motor-380626.png?v=1698194456",
-   "price": 8.9,
-   "was": 15.99,
-   "discount": 44,
+   "sub": "Baterías",
+   "title": "OVONIC Mate 1 100W 10A Smart LiPo Battery Charger for 1-6S LiPo/LiFe & 3-18S NiMH with XT60 Balance Connector",
+   "url": "https://www.ampow.com/products/ovonic-mate-1-100w-10a-lipo-balance-charger",
+   "image": "https://cdn.shopify.com/s/files/1/0403/6516/2652/files/O-CHARGER-Mate1_-US_3.jpg?v=1749193390",
+   "price": 62.64,
+   "was": 101.91,
+   "discount": 39,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 27.6
@@ -6143,23 +6142,6 @@
    "score": 24
   },
   {
-   "id": "drone_parts_center_com:/produit/dji-fpv-antenne-mmcx-droit/",
-   "store": "drone-parts-center.com",
-   "storeCountry": "BE",
-   "shipping": "Envío desde Bélgica, sin aduanas",
-   "section": "fpv",
-   "sub": "Vídeo y gafas",
-   "title": "DJI FPV – Antenne MMCX droit",
-   "url": "https://drone-parts-center.com/produit/dji-fpv-antenne-mmcx-droit/",
-   "image": "https://drone-parts-center.com/wp-content/uploads/2022/03/dji-fpv-antenne-mmcx-droit.jpg",
-   "price": 13.52,
-   "was": 15.9,
-   "discount": 15,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 24
-  },
-  {
    "id": "lipo_si:/izdelek/tattu-funfly-1550mah-6s1p-100c-22-2v-xt60/",
    "store": "lipo.si",
    "storeCountry": "SI",
@@ -6398,6 +6380,23 @@
    "score": 22.8
   },
   {
+   "id": "drone_parts_center_com:/produit/dji-zenmuse-x5s/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Otros",
+   "title": "DJI Zenmuse X5S",
+   "url": "https://drone-parts-center.com/produit/dji-zenmuse-x5s/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2023/10/dji-zenmuse-x5s.png",
+   "price": 350,
+   "was": 399,
+   "discount": 12,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 22.8
+  },
+  {
    "id": "iharace:/producto/placa-aio-emax-tinyhawk-iii-spare-parts/",
    "store": "Iha Race",
    "storeCountry": "ES",
@@ -6413,23 +6412,6 @@
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 22.6
-  },
-  {
-   "id": "toemen_nl:/product/tattu-9000mah-22-2v-25c-6s1p-lipo-accu-met-ec5-stekker",
-   "store": "toemen.nl",
-   "storeCountry": "NL",
-   "shipping": "Envío desde Países Bajos, sin aduanas",
-   "section": "fpv",
-   "sub": "Baterías",
-   "title": "Tattu 9000mAh 22.2V 25C 6S1P LiPo Accu met EC5 stekker",
-   "url": "https://www.toemen.nl/product/tattu-9000mah-22-2v-25c-6s1p-lipo-accu-met-ec5-stekker",
-   "image": "https://mediaupload.toemen.nl/2026/09/1__21_3.webp",
-   "price": 204.95,
-   "was": 229.95,
-   "discount": 11,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 22.4
   },
   {
    "id": "flyingmachines_de:/products/menacerc-raptor-pagoda-lhcp-5-8ghz-sma-1st",
@@ -6631,6 +6613,57 @@
    "price": 4.5,
    "was": 4.99,
    "discount": 10,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 22
+  },
+  {
+   "id": "lipo_si:/izdelek/tattu-funfly-1550mah-3s1p-100c-11-1v-xt60/",
+   "store": "lipo.si",
+   "storeCountry": "SI",
+   "shipping": "Envío desde Eslovenia, sin aduanas",
+   "section": "fpv",
+   "sub": "Baterías",
+   "title": "TATTU FUNFLY 1550MAH 3S1P 100C 11.1V XT60",
+   "url": "https://www.lipo.si/izdelek/tattu-funfly-1550mah-3s1p-100c-11-1v-xt60/",
+   "image": "https://www.lipo.si/wp-content/uploads/2023/06/G-FF15503.jpg",
+   "price": 20.7,
+   "was": 23,
+   "discount": 10,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 22
+  },
+  {
+   "id": "iflyfpv_ro:/produs/sub250-oasisfly25-frame/",
+   "store": "iflyfpv.ro",
+   "storeCountry": "RO",
+   "shipping": "Envío desde Rumanía, sin aduanas",
+   "section": "fpv",
+   "sub": "Frames",
+   "title": "Sub250 Oasisfly25 Frame",
+   "url": "https://iflyfpv.ro/produs/sub250-oasisfly25-frame/",
+   "image": "https://iflyfpv.ro/wp-content/uploads/2024/09/sub250_0001_1.jpg",
+   "price": 34.59,
+   "was": 38.32,
+   "discount": 10,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 22
+  },
+  {
+   "id": "iflighteu:/products/defender-16-motor",
+   "store": "iFlight Europe",
+   "storeCountry": "AT",
+   "shipping": "Envío desde Austria, sin aduanas",
+   "section": "fpv",
+   "sub": "Motores",
+   "title": "Defender 16 Motor",
+   "url": "https://iflight-rc.eu/products/defender-16-motor",
+   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/products/defender-16-motor-380626.png?v=1698194456",
+   "price": 8.9,
+   "was": 15.99,
+   "discount": 44,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 22
@@ -7724,6 +7757,23 @@
    "score": 18
   },
   {
+   "id": "drone_parts_center_com:/produit/dji-fpv-antenne-mmcx-droit/",
+   "store": "drone-parts-center.com",
+   "storeCountry": "BE",
+   "shipping": "Envío desde Bélgica, sin aduanas",
+   "section": "fpv",
+   "sub": "Vídeo y gafas",
+   "title": "DJI FPV – Antenne MMCX droit",
+   "url": "https://drone-parts-center.com/produit/dji-fpv-antenne-mmcx-droit/",
+   "image": "https://drone-parts-center.com/wp-content/uploads/2022/03/dji-fpv-antenne-mmcx-droit.jpg",
+   "price": 13.52,
+   "was": 15.9,
+   "discount": 15,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 18
+  },
+  {
    "id": "drone_parts_center_com:/produit/iflight-r81-spi-recepteur-frsky/",
    "store": "drone-parts-center.com",
    "storeCountry": "BE",
@@ -8076,6 +8126,23 @@
    "price": 12.5,
    "was": 17.99,
    "discount": 31,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 16.4
+  },
+  {
+   "id": "toemen_nl:/product/tattu-9000mah-22-2v-25c-6s1p-lipo-accu-met-ec5-stekker",
+   "store": "toemen.nl",
+   "storeCountry": "NL",
+   "shipping": "Envío desde Países Bajos, sin aduanas",
+   "section": "fpv",
+   "sub": "Baterías",
+   "title": "Tattu 9000mAh 22.2V 25C 6S1P LiPo Accu met EC5 stekker",
+   "url": "https://www.toemen.nl/product/tattu-9000mah-22-2v-25c-6s1p-lipo-accu-met-ec5-stekker",
+   "image": "https://mediaupload.toemen.nl/2026/09/1__21_3.webp",
+   "price": 204.95,
+   "was": 229.95,
+   "discount": 11,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 16.4
@@ -9271,23 +9338,6 @@
    "score": 9.600000000000001
   },
   {
-   "id": "myfpvworld_com:/products/fpv-whoop-kit-analog",
-   "store": "myfpvworld.com",
-   "storeCountry": "PT",
-   "shipping": "Envío desde Portugal, sin aduanas",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "FPV Whoop Kit Analog",
-   "url": "https://www.myfpvworld.com/products/fpv-whoop-kit-analog",
-   "image": "https://cdn.shopify.com/s/files/1/0968/5663/7779/files/FPVWhoopKitAnalog_1.png?v=1786019765",
-   "price": 402.93,
-   "was": 462.93,
-   "discount": 13,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 9.2
-  },
-  {
    "id": "iharace:/producto/motores-sin-escobillas-snow-2306-1860kv-2500kv/",
    "store": "Iha Race",
    "storeCountry": "ES",
@@ -9299,6 +9349,23 @@
    "image": "https://iha-race.com/wp-content/uploads/2022/08/1_8d6e742b-da43-469c-9ac5-6656ebfba899_720x.webp",
    "price": 13.9,
    "was": 15.9,
+   "discount": 13,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 9.2
+  },
+  {
+   "id": "myfpvworld_com:/products/fpv-whoop-kit-analog",
+   "store": "myfpvworld.com",
+   "storeCountry": "PT",
+   "shipping": "Envío desde Portugal, sin aduanas",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "FPV Whoop Kit Analog",
+   "url": "https://www.myfpvworld.com/products/fpv-whoop-kit-analog",
+   "image": "https://cdn.shopify.com/s/files/1/0968/5663/7779/files/FPVWhoopKitAnalog_1.png?v=1786019765",
+   "price": 402.93,
+   "was": 462.93,
    "discount": 13,
    "lowest": true,
    "firstSeen": "2026-12-07T20:59:12.297Z",
