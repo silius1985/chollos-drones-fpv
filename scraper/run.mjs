@@ -129,9 +129,102 @@ async function prestashop(src) {
   return out;
 }
 
+// ---------- Cualquier otra tienda (Shopware, Magento, PrestaShop, webs propias) ----------
+// Lee el mapa de productos (sitemap) y los datos de producto que las tiendas publican para Google (schema.org).
+const MAX_PAGES_PER_STORE = 220;
+const PRICE_OLD_RE = [
+  /data-price-type="oldPrice"[^>]*data-price-amount="([\d.]+)"/i,
+  /data-price-amount="([\d.]+)"[^>]*data-price-type="oldPrice"/i,
+  /class="[^"]*(?:list-price|old-price|price-old|regular-price|was-price|price--compare|compare-at|strike|crossed|uvp|product-price-old|price-before|precio-anterior|prix-barre|streichpreis)[^"]*"[^>]*>\s*(?:<[^>]+>\s*)*([^<]*\d[^<]*)</i,
+  /<(?:del|s)\b[^>]*>\s*(?:<[^>]+>\s*)*([^<]*\d[.,]\d{2}[^<]*)</i,
+];
+function ldProducts(html) {
+  const out = [];
+  for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    let j; try { j = JSON.parse(m[1].trim()); } catch { continue; }
+    const walk = (o) => { if (!o || typeof o !== "object") return; if (Array.isArray(o)) return o.forEach(walk);
+      const t = [].concat(o["@type"] || []); if (t.includes("Product") || t.includes("ProductGroup")) out.push(o);
+      if (o["@graph"]) walk(o["@graph"]); if (o.hasVariant) walk(o.hasVariant); };
+    walk(j);
+  }
+  return out;
+}
+const robotsCache = new Map();
+async function robots(base) {
+  if (robotsCache.has(base)) return robotsCache.get(base);
+  let txt = ""; try { txt = await get(`${base}/robots.txt`); } catch {}
+  const sitemaps = [...txt.matchAll(/^\s*sitemap:\s*(\S+)/gim)].map((m) => m[1]);
+  let blockAll = false, ua = false;
+  for (const line of txt.split(/\r?\n/)) {
+    const l = line.trim().toLowerCase();
+    if (l.startsWith("user-agent:")) ua = l.slice(11).trim() === "*" || l.includes("chollosdronesbot");
+    else if (ua && /^disallow:\s*\/\s*$/.test(l)) blockAll = true;
+  }
+  const r = { sitemaps, blockAll }; robotsCache.set(base, r); return r;
+}
+async function productUrls(src) {
+  const rb = await robots(src.base);
+  if (rb.blockAll) throw new Error("la tienda no permite robots");
+  let queue = rb.sitemaps.length ? rb.sitemaps : [`${src.base}/sitemap.xml`, `${src.base}/sitemap_index.xml`];
+  const urls = []; const seen = new Set();
+  for (let i = 0; i < queue.length && i < 25 && urls.length < 4000; i++) {
+    let xml; try { xml = await get(queue[i]); } catch { continue; }
+    const locs = [...xml.matchAll(/<loc>\s*(?:<!\[CDATA\[)?([^<\]]+?)(?:\]\]>)?\s*<\/loc>(?:[\s\S]*?<lastmod>([^<]+)<\/lastmod>)?/gi)];
+    if (/<sitemapindex/i.test(xml)) {
+      const subs = locs.map((m) => m[1]).filter((u) => !seen.has(u));
+      subs.forEach((u) => seen.add(u));
+      const prod = subs.filter((u) => /product|produkt|prodotti|producto|artikel|article|item/i.test(u));
+      queue = queue.concat(prod.length ? prod : subs.filter((u) => !/categor|cms|blog|page|image|manufacturer|supplier|tag/i.test(u)));
+    } else {
+      for (const m of locs) {
+        const u = m[1].trim();
+        if (/\.(jpe?g|png|webp|gif|pdf)$/i.test(u) || /\/(blog|news|category|categoria|kategorie|cms|content|tag|brand|marca)s?\//i.test(u)) continue;
+        urls.push({ u, d: m[2] || "" });
+      }
+    }
+  }
+  if (!urls.length) throw new Error("sin mapa de productos");
+  urls.sort((a, b) => String(b.d).localeCompare(String(a.d)));   // primero lo más reciente
+  return urls.slice(0, MAX_PAGES_PER_STORE).map((x) => x.u);
+}
+async function schema(src) {
+  const urls = await productUrls(src);
+  const out = []; let parsed = 0;
+  for (let i = 0; i < urls.length; i += 4) {
+    await Promise.all(urls.slice(i, i + 4).map(async (url) => {
+      let html; try { html = await get(url); } catch { return; }
+      const p = ldProducts(html)[0]; if (!p) return;
+      parsed++;
+      const offers = [].concat(p.offers || (p.hasVariant ? [].concat(p.hasVariant).map((v) => v.offers).flat() : []) || []).flatMap((o) => o?.["@type"] === "AggregateOffer" ? [].concat(o.offers || o) : [o]).filter(Boolean);
+      const of = offers.find((o) => /InStock|LimitedAvailability|OnlineOnly|PreSale/i.test(o.availability || "")) || offers[0];
+      if (!of) return;
+      const price = num(of.price ?? of.lowPrice ?? of.priceSpecification?.price);
+      if (!(price > 0)) return;
+      const inStock = !of.availability || /InStock|LimitedAvailability|OnlineOnly/i.test(of.availability);
+      let was = 0;
+      for (const ps of [].concat(of.priceSpecification || [])) if (/Strikethrough|ListPrice|SRP|MSRP/i.test(`${ps.priceType || ""}`)) was = Math.max(was, num(ps.price));
+      if (!was) {
+        // Solo en la ficha principal: fuera carruseles de relacionados, que traen sus propios precios tachados
+        const main = html.split(/class="[^"]*(?:related|upsell|up-sell|crosssell|cross-sell|similar|recommend|recently|accessor)/i)[0];
+        for (const re of PRICE_OLD_RE) { const m = main.match(re); if (m) { const v = num(m[1]); if (v > price && v < price * 4) { was = v; break; } } }
+      }
+      const title = decode(String(p.name || "")).slice(0, 200);
+      const image = [].concat(p.image || [])[0]; const img = typeof image === "string" ? image : image?.url || "";
+      const cats = `${p.category || ""} ${p.brand?.name || p.brand || ""}`;
+      const currency = of.priceCurrency || "EUR";
+      if (inStock) CATALOG.push({ src, title, url, price, was, currency, cats });
+      if (was > price) out.push({ title, url, image: img, price, was, currency, inStock, cats });
+    }));
+  }
+  if (!parsed) throw new Error("sin datos de producto legibles");
+  return out;
+}
+
 async function auto(src) {
   try { const r = await shopify(src); src.detected = "shopify"; return r; } catch (e1) {
-    try { const r = await woo(src); src.detected = "woo"; return r; } catch (e2) { throw new Error(`ni Shopify ni WooCommerce (${String(e1.message).slice(0, 40)})`); }
+    try { const r = await woo(src); src.detected = "woo"; return r; } catch (e2) {
+      try { const r = await schema(src); src.detected = "schema"; return r; } catch (e3) { throw new Error(`no se puede leer (${String(e3.message).slice(0, 60)})`); }
+    }
   }
 }
 
@@ -187,7 +280,7 @@ async function aliexpress(src) {
   return out;
 }
 
-const ADAPTERS = { woo, shopify, prestashop, auto, aliexpress };
+const ADAPTERS = { woo, shopify, prestashop, auto, aliexpress, schema };
 
 // Cambio de divisa (BCE) para tiendas que no cobran en euros
 let FX = { EUR: 1 };
