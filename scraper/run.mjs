@@ -164,7 +164,7 @@ async function prestashop(src) {
 
 // ---------- Cualquier otra tienda (Shopware, Magento, PrestaShop, webs propias) ----------
 // Lee el mapa de productos (sitemap) y los datos de producto que las tiendas publican para Google (schema.org).
-const MAX_PAGES_PER_STORE = 220;
+const MAX_PAGES_PER_STORE = 8000;
 const PRICE_OLD_RE = [
   /data-price-type="oldPrice"[^>]*data-price-amount="([\d.]+)"/i,
   /data-price-amount="([\d.]+)"[^>]*data-price-type="oldPrice"/i,
@@ -209,7 +209,7 @@ async function productUrls(src) {
   const guesses = ["/sitemap.xml", "/sitemap_index.xml", "/sitemap-index.xml", "/1_index_sitemap.xml", "/sitemap.xml.gz", "/media/sitemap.xml", "/sitemap/sitemap.xml", "/product-sitemap.xml", "/sitemap_products_1.xml", "/sitemaps/sitemap.xml", "/pub/sitemap.xml"].map((p) => src.base + p);
   let queue = [...new Set([...rb.sitemaps, ...guesses])];
   const urls = []; const seen = new Set();
-  for (let i = 0; i < queue.length && i < 40 && urls.length < 4000; i++) {
+  for (let i = 0; i < queue.length && i < 60 && urls.length < 12000; i++) {
     let xml; try { xml = await getXml(queue[i]); } catch { continue; }
     const locs = [...xml.matchAll(/<loc>\s*(?:<!\[CDATA\[)?([^<\]]+?)(?:\]\]>)?\s*<\/loc>(?:[\s\S]*?<lastmod>([^<]+)<\/lastmod>)?/gi)];
     if (/<sitemapindex/i.test(xml)) {
@@ -227,30 +227,30 @@ async function productUrls(src) {
   }
   if (!urls.length) throw new Error("sin mapa de productos");
   urls.sort((a, b) => String(b.d).localeCompare(String(a.d)));   // primero lo más reciente
-  return urls.slice(0, MAX_PAGES_PER_STORE).map((x) => x.u);
+  return [...new Set(urls.map((x) => x.u))].slice(0, MAX_PAGES_PER_STORE);
 }
-async function schema(src) {
-  const urls = await productUrls(src);
-  const out = []; let parsed = 0;
-  for (let i = 0; i < urls.length; i += 4) {
-    await Promise.all(urls.slice(i, i + 4).map(async (url) => {
-      let html; try { html = await get(url); } catch { return; }
+// Catálogo completo de estas tiendas sin cargarlas de golpe: en cada búsqueda se leen como mucho
+// SCHEMA_PER_RUN fichas por tienda (primero las nuevas y las más antiguas en caché) y el resto sale de la caché.
+const SCHEMA_PER_RUN = 450, SCHEMA_TTL = 3 * 864e5, SCHEMA_MAX_AGE = 9 * 864e5;
+const CACHE_FILE = new URL("../.cache/schema.json", import.meta.url);
+let SC = {};
+try { SC = JSON.parse(await readFile(CACHE_FILE, "utf8")); } catch {}
+function parseProduct(html) {
       let p = ldProducts(html)[0];
       if (!p) {   // sin JSON-LD: microdatos o metadatos de producto
         const pr = (html.match(/itemprop="price"[^>]*content="([\d.,]+)"/i) || html.match(/property="(?:product|og):price:amount"[^>]*content="([\d.,]+)"/i) || [])[1];
         const nm = (html.match(/property="og:title"[^>]*content="([^"]+)"/i) || html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1];
-        if (!pr || !nm) return;
+        if (!pr || !nm) return null;
         const cur = (html.match(/itemprop="priceCurrency"[^>]*content="([A-Z]{3})"/i) || html.match(/property="(?:product|og):price:currency"[^>]*content="([A-Z]{3})"/i) || [, "EUR"])[1];
         const av = /itemprop="availability"[^>]*(?:content|href)="[^"]*OutOfStock/i.test(html) ? "OutOfStock" : "InStock";
         const im = (html.match(/property="og:image"[^>]*content="([^"]+)"/i) || [])[1];
         p = { name: nm, image: im, offers: { price: pr, priceCurrency: cur, availability: av } };
       }
-      parsed++;
       const offers = [].concat(p.offers || (p.hasVariant ? [].concat(p.hasVariant).map((v) => v.offers).flat() : []) || []).flatMap((o) => o?.["@type"] === "AggregateOffer" ? [].concat(o.offers || o) : [o]).filter(Boolean);
       const of = offers.find((o) => /InStock|LimitedAvailability|OnlineOnly|PreSale/i.test(o.availability || "")) || offers[0];
-      if (!of) return;
+      if (!of) return null;
       const price = num(of.price ?? of.lowPrice ?? of.priceSpecification?.price);
-      if (!(price > 0)) return;
+      if (!(price > 0)) return null;
       const inStock = !of.availability || /InStock|LimitedAvailability|OnlineOnly/i.test(of.availability);
       let was = 0;
       for (const ps of [].concat(of.priceSpecification || [])) if (/Strikethrough|ListPrice|SRP|MSRP/i.test(`${ps.priceType || ""}`)) was = Math.max(was, num(ps.price));
@@ -262,12 +262,32 @@ async function schema(src) {
       const title = decode(String(p.name || "")).slice(0, 200);
       const image = [].concat(p.image || [])[0]; const img = typeof image === "string" ? image : image?.url || "";
       const cats = `${p.category || ""} ${p.brand?.name || p.brand || ""}`;
-      const currency = of.priceCurrency || "EUR";
-      if (inStock) CATALOG.push({ src, title, url, price, was, currency, cats });
-      if (was > price) out.push({ title, url, image: img, price, was, currency, inStock, cats });
+      return [title, price, was, of.priceCurrency || "EUR", inStock ? 1 : 0, img, cats];
+}
+async function schema(src) {
+  const urls = await productUrls(src);
+  const now = Date.now();
+  const todo = urls.filter((u) => !SC[u] || now - SC[u].t > SCHEMA_TTL).sort((x, y) => (SC[x]?.t || 0) - (SC[y]?.t || 0)).slice(0, SCHEMA_PER_RUN);
+  let fetched = 0;
+  for (let i = 0; i < todo.length; i += 5) {
+    await Promise.all(todo.slice(i, i + 5).map(async (url) => {
+      let html; try { html = await get(url); } catch { return; }
+      fetched++;
+      const r = parseProduct(html);
+      SC[url] = { t: now, r };
     }));
   }
-  if (!parsed) throw new Error("sin datos de producto legibles");
+  const out = []; let known = 0;
+  for (const url of urls) {
+    const c = SC[url]; if (!c || !c.r || now - c.t > SCHEMA_MAX_AGE) continue;
+    known++;
+    const [title, price, was, currency, inStock, image, cats] = c.r;
+    if (inStock) CATALOG.push({ src, title, url, price, was, currency, cats });
+    if (was > price) out.push({ title, url, image, price, was, currency, inStock: !!inStock, cats });
+  }
+  if (!known && !fetched) throw new Error("sin datos de producto legibles");
+  log.push(`    ${src.name}: ${urls.length} productos en su mapa, ${known} leídos (${todo.length} actualizados ahora)`);
+  if (!known) throw new Error("sin datos de producto legibles");
   return out;
 }
 
@@ -457,6 +477,7 @@ deals.sort((a, b) => b.score - a.score || b.discount - a.discount);
 await mkdir(DATA, { recursive: true });
 await writeFile(new URL("deals.json", DATA), JSON.stringify({ updated: now.toISOString(), stores, deals }, null, 1));
 await writeFile(new URL("history.json", DATA), JSON.stringify(history));
+try { await mkdir(new URL("../.cache/", import.meta.url), { recursive: true }); await writeFile(CACHE_FILE, JSON.stringify(SC)); } catch (e) { console.log("Sin caché:", e.message); }
 // ---------- Catálogo para el comparador ----------
 {
   const storeIdx = new Map(), storesOut = [], items = [];
@@ -467,7 +488,7 @@ await writeFile(new URL("history.json", DATA), JSON.stringify(history));
     if (c.currency && c.currency !== "EUR") { const r = FX[c.currency]; if (!r) continue; price /= r; was /= r; }
     if (!(price >= 1) || !c.title) continue;
     const t = ` ${c.title} ${c.cats} `.toLowerCase();
-    if (EXCLUDE.some((w) => t.includes(w)) || OBSOLETE.some((w) => ` ${c.title.toLowerCase()} `.includes(w))) continue;
+    if (EXCLUDE.some((w) => t.includes(w)) || OUTLET.some((w) => `${t} ${c.url}`.toLowerCase().includes(w)) || OBSOLETE.some((w) => ` ${c.title.toLowerCase()} `.includes(w))) continue;
     if (!c.src.fpv && !DRONE_CTX.some((w) => t.includes(w)) && !FPV_BRANDS.some((b) => t.includes(b))) continue;
     if (!storeIdx.has(c.src.id)) { storeIdx.set(c.src.id, storesOut.length); storesOut.push([c.src.name, c.src.shipping, c.src.country]); }
     seenUrl.add(c.url);

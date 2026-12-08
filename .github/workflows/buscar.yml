@@ -24,12 +24,18 @@ env:
 jobs:
   buscar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Caché de fichas de producto (catálogos completos que se leen poco a poco)
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: fichas-${{ github.run_id }}
+          restore-keys: fichas-
       - name: Buscar ofertas y catálogo
         run: node scraper/run.mjs
         env:
