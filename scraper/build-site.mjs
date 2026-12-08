@@ -101,6 +101,7 @@ function page({ path, title, desc, body, scripts = [], ld = [], head = "" }) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canon}">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="z0Ode2QS1b813EBwnuRF4S0mtUSnMHepSlwkOwlQ6A8">
 <meta name="theme-color" content="#121418">
 <link rel="icon" href="${favicon}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="RadarFPV"><meta property="og:locale" content="es_ES">
