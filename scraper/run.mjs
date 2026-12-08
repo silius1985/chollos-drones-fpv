@@ -397,7 +397,7 @@ for (const [k, v] of Object.entries(history)) if (new Date(v.seen).getTime() < c
 
 // ---------- Lo más vendido, novedades y lo que está de moda, primero ----------
 {
-  const norm = (t) => ` ${String(t).toLowerCase().replace(/[^a-z0-9áéíóúüñ.]+/g, " ")} `;
+  const norm = (t) => ` ${String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9.]+/g, " ")} `;
   const STOP = new Set(["fpv","drone","dron","kit","pack","set","new","nuevo","pcs","pc","with","con","for","para","and","the","de","la","el","version","edition","black","white","red","blue","negro","blanco","rojo","azul","mm","inch","pulgadas"]);
   // En cuántas tiendas distintas está el mismo modelo (si lo venden muchas, es que se vende)
   const catalog = CATALOG.map((c) => [norm(c.title), c.src.id]);
@@ -414,7 +414,7 @@ for (const [k, v] of Object.entries(history)) if (new Date(v.seen).getTime() < c
     let shops = 1;
     if (key.length >= 2) { const s = new Set(); for (const [ct, id] of catalog) if (key.every((k) => ct.includes(` ${k} `))) s.add(id); shops = Math.max(1, s.size); }
     const brand = FPV_BRANDS.some((b) => t.includes(` ${b} `)) || COMMERCIAL_BRANDS.some((b) => t.includes(` ${b} `)) ? 8 : 0;
-    const part = /(ch[aâ]ssis|charni[eè]re|couvercle|hinge|shell|carcasa|cover|replacement|repuesto|recambio|ersatz|ricambio|pi[eè]ce d[eé]tach|spare|screw|tornill|vis |cable flex|flex cable|nappe|gimbal arm|bras |arm )/.test(t) && !trend;
+    const part = /(chassis|charniere|couvercle|hinge|shell|carcasa|cover|replacement|repuesto|recambio|ersatz|ricambio|piece detach|spare|screw|tornill| vis |cable flex|flex cable|nappe|gimbal arm| bras | arm |housing|frame plate|bottom plate|top plate)/.test(t) && !trend;
     d.score = (part ? 0 : 1) * (trend + best * 0.7 + (isNew ? 25 : 0)) + (part ? -20 : 0) + Math.min(shops - 1, 6) * 6 + brand + Math.min(d.discount, 50) * 0.4 + (d.lowest ? 4 : 0);
     if (!part) { if (trend >= 25) d.tag = "tendencia"; if (best >= 20) d.tag = "top"; if (isNew) d.tag = "nuevo"; }
   }
