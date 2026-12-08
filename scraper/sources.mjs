@@ -237,7 +237,6 @@ export const FPV_BRANDS = ["sub250","newbeedrone","iflight","geprc","betafpv","d
 export const SHIPS = {
   "1dronas.lt": ["LT","LV","EE","FI","PL"],
   // Revisión manual de condiciones de envío (dic 2026)
-  "drone-fpv-racer.com": ["FR","MC","BE","LU","CH"],
   "lipo.si": ["SI","HR"],
   "emofpvdrones.com": ["FI"],
   "skanehobby.se": ["SE"],
