@@ -257,3 +257,4 @@ body.vplaying *,body.vplaying *::before,body.vplaying *::after{animation-play-st
 .admstats{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
 .pthumb{border-radius:10px;margin:4px 0}
 .card .vframe{border-radius:10px;margin:4px 0}
+.srow .st .farw{display:block;margin-top:4px;font-size:12px;color:#ffb000}

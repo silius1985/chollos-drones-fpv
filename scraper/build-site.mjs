@@ -251,6 +251,7 @@ const PRICE_PAGES = [];
       const t = idx[i];
       const q = qs.find((q) => q.split(" ").every((w) => t.includes(` ${w} `)));
       if (!q || xs.some((x) => t.includes(x)) || PARTE.test(t)) return;
+      if ((CAT.stores[it[2]] || [])[4]) return; // páginas de precio: solo tiendas de la UE
       // accesorio "para X" (for/pour/für/pro/per/voor/do…) delante del nombre del modelo
       const pos = t.indexOf(` ${q.split(" ")[0]} `), before = t.slice(0, pos);
       if (PARA.test(before)) return;

@@ -3,7 +3,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
 import { gunzipSync } from "node:zlib";
-import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS } from "./sources.mjs";
+import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD } from "./sources.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
@@ -79,7 +79,7 @@ async function wooCatalog(src) {
 async function shopify(src) {
   const out = [];
   // Si no se puede saber la moneda de una tienda de fuera del euro, sus precios se descartan
-  let currency = ["CZ", "PL", "HU", "RO", "SE", "DK"].includes(src.country) ? "DESCONOCIDA" : "EUR";
+  let currency = ["CZ", "PL", "HU", "RO", "SE", "DK"].includes(src.country) || src.world ? "DESCONOCIDA" : "EUR";
   try { currency = (await get(`${src.base}/cart.js`, true)).currency || currency; } catch {}
   for (const h of ["best-sellers", "bestsellers", "best-seller", "bestseller", "best-selling", "top-sellers", "mas-vendidos", "los-mas-vendidos", "meilleures-ventes", "bestseller-1", "topseller"]) {
     try {
@@ -398,7 +398,7 @@ async function processSource(src) {
     const items = await ADAPTERS[src.type](src);
     if (!src.ships && (src.type === "shopify" || src.detected === "shopify")) src.ships = await shopifyShips(src);
     let kept = 0;
-    for (const it of items) {
+    for (const it of src.world ? [] : items) { // las tiendas de fuera de la UE solo van al comparador
       const id = `${src.id}:${(it.key || it.url.replace(/^https?:\/\/[^/]+/, "")).replace(/[?#].*$/, "")}`;
       if (it.strict) {
         // AliExpress infla el "precio original": solo cuenta como chollo si baja respecto a lo que hemos visto nosotros
@@ -453,7 +453,7 @@ async function processSource(src) {
 }
 
 
-const queue = [...SOURCES];
+const queue = [...SOURCES, ...WORLD];
 await Promise.all(Array.from({ length: 8 }, async () => { while (queue.length) await processSource(queue.shift()); }));
 
 // Limpieza del histórico
@@ -503,7 +503,7 @@ try { await mkdir(new URL("../.cache/", import.meta.url), { recursive: true }); 
     const t = ` ${c.title} ${c.cats} `.toLowerCase();
     if (EXCLUDE.some((w) => t.includes(w)) || OUTLET.some((w) => `${t} ${c.url}`.toLowerCase().includes(w)) || OBSOLETE.some((w) => ` ${c.title.toLowerCase()} `.includes(w))) continue;
     if (!c.src.fpv && !DRONE_CTX.some((w) => t.includes(w)) && !FPV_BRANDS.some((b) => t.includes(b))) continue;
-    if (!storeIdx.has(c.src.id)) { storeIdx.set(c.src.id, storesOut.length); storesOut.push([c.src.name, c.src.shipping, c.src.country, c.src.ships || null]); }
+    if (!storeIdx.has(c.src.id)) { storeIdx.set(c.src.id, storesOut.length); storesOut.push([c.src.name, c.src.shipping, c.src.country, c.src.ships || null, c.src.world ? 1 : 0]); }
     seenUrl.add(c.url);
     items.push([c.title.slice(0, 140), +price.toFixed(2), storeIdx.get(c.src.id), c.url, was > price ? Math.round((1 - price / was) * 100) : 0]);
   }
