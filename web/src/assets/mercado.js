@@ -3,7 +3,7 @@
 const cats=['Todo','Drones','Gafas','Radios','Baterías','Piezas','Otros'];
 let mk=[],mf='Todo',loaded=false;
 async function load(){const sb=await RF.ready;if(!sb)return;
-  const {data}=await sb.from('listings').select('id,title,category,price,city,condition,description,status,created_at,user_id,profiles(username)').in('status',['publicado','vendido']).order('created_at',{ascending:false}).limit(300);
+  const {data}=await sb.from('listings').select('id,title,category,price,city,condition,description,status,created_at,user_id,profiles!listings_user_id_fkey(username)').in('status',['publicado','vendido']).order('created_at',{ascending:false}).limit(300);
   mk=data||[];loaded=true;drawM()}
 $('#mkF').innerHTML=cats.map(t=>`<button class="chip${t==='Todo'?' on':''}" data-t="${t}">${t}</button>`).join('');
 $('#mkF').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;mf=b.dataset.t;[...$('#mkF').children].forEach(c=>c.classList.toggle('on',c===b));drawM()};

@@ -4,7 +4,7 @@ let ev=[];
 const MES=['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'];
 async function load(){const sb=await RF.ready;if(!sb)return;
   const today=new Date().toISOString().slice(0,10);
-  const {data}=await sb.from('events').select('id,title,starts_on,place,type,price,url,user_id,profiles(username)').eq('status','publicado').gte('starts_on',today).order('starts_on').limit(200);
+  const {data}=await sb.from('events').select('id,title,starts_on,place,type,price,url,user_id,profiles!events_user_id_fkey(username)').eq('status','publicado').gte('starts_on',today).order('starts_on').limit(200);
   ev=data||[];draw()}
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'';
 function draw(){$('#evList').innerHTML=!ev.length?'<p class="empty">Todavía no hay eventos publicados. ¿Organizas una carrera o quedada? Publícala gratis.</p>':ev.map(x=>{const d=new Date(x.starts_on+'T12:00');return `<div class="ev"><div class="d">${d.getDate()}<small>${MES[d.getMonth()]} ${d.getFullYear()}</small></div><div><h3>${esc(x.title)}</h3><p>${esc(x.place)} · ${esc(x.type)}${x.price?' · '+esc(x.price):''} · por ${esc(RF.name(x))}</p></div>${safeUrl(x.url)?`<a class="btn p" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener nofollow">Más info</a>`:''}<button class="chip" data-erep="${x.id}" title="Denunciar">⚑</button></div>`}).join('')}
