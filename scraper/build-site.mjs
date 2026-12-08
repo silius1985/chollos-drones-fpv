@@ -215,15 +215,33 @@ const mdHtml = (t) => esc(t).split(/\n{2,}/).map((p) => `<p>${p.replace(/\*\*(.+
 const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Madrid" });
 {
   const path = "noticias", L = linker(path);
-  const own = NEWS_OWN.map((n) => `<a class="ncard own" data-tag="RadarFPV ${esc(n.tag)}" data-slug="${esc(n.slug)}" href="${L(`noticias/${n.slug}`)}">${n.image_url ? `<img src="${esc(n.image_url)}" alt="" loading="lazy">` : ""}<div><span class="tag">RadarFPV · ${esc(n.tag)}</span><h3>${esc(n.title)}</h3>${n.summary ? `<p class="sample">${esc(n.summary)}</p>` : ""}<small>${esc(fdate(n.published_at))}</small></div></a>`).join("");
-  const auto = NEWS_AUTO.map((n) => `<a class="ncard" data-tag="${esc(n.tag)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<div><span class="tag">${esc(n.tag)}</span><h3>${esc(n.title)}</h3><small>${esc(n.source)}${n.lang === "en" ? " (EN)" : ""} · ${esc(fdate(n.date))}</small></div></a>`).join("");
+  // Orden: lo más útil para un piloto primero (FPV y normativa, en español), sin que una sola web llene la lista
+  const score = (n) => ({ FPV: 3, Normativa: 3, Lanzamientos: 1.5, DJI: 1, Drones: 0 }[n.tag] || 0) + (n.lang === "es" ? 2 : 0) - (Date.now() - new Date(n.date)) / 864e5 * 0.8;
+  const perDay = {};
+  const pool = NEWS_AUTO.filter((n) => { const k = `${n.source}|${n.date.slice(0, 10)}`; perDay[k] = (perDay[k] || 0) + 1; return perDay[k] <= 4; });
+  const fresh = pool.filter((n) => Date.now() - new Date(n.date) < 3 * 864e5).sort((a, b) => score(b) - score(a));
+  const feat = fresh.slice(0, NEWS_OWN.length ? 2 : 3);
+  const rest = pool.filter((n) => !feat.includes(n));
+  const dayLabel = (d) => new Date(d).toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Madrid" }).replace(/^./, (c) => c.toUpperCase());
+  const hhmm = (d) => new Date(d).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" });
+  const ownCard = (n) => `<a class="nfeat own" data-tag="RadarFPV ${esc(n.tag)}" data-slug="${esc(n.slug)}" href="${L(`noticias/${n.slug}`)}">${n.image_url ? `<img src="${esc(n.image_url)}" alt="" loading="lazy">` : ""}<div><span class="tag">RadarFPV · ${esc(n.tag)}</span><h3>${esc(n.title)}</h3>${n.summary ? `<p class="sample">${esc(n.summary)}</p>` : ""}<small>${esc(fdate(n.published_at))}</small></div></a>`;
+  const featCard = (n) => `<a class="nfeat" data-tag="${esc(n.tag)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<div><span class="tag">${esc(n.tag)}</span><h3>${esc(n.title)}</h3><small>${esc(n.source)}${n.lang === "en" ? " (EN)" : ""} · ${esc(fdate(n.date))}</small></div></a>`;
+  let lastDay = "", rows = "";
+  rest.forEach((n, k) => {
+    const dl = dayLabel(n.date);
+    if (dl !== lastDay) { rows += `<h3 class="nday"${k >= 25 ? " hidden" : ""}>${esc(dl)}</h3>`; lastDay = dl; }
+    rows += `<a class="nrow" data-tag="${esc(n.tag)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow"${k >= 25 ? " hidden data-more" : ""}>${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<span class="nph"></span>'}<span><b>${esc(n.title)}</b><small><span class="tag">${esc(n.tag)}</span> ${esc(n.source)}${n.lang === "en" ? " (EN)" : ""} · ${esc(hhmm(n.date))}</small></span></a>`;
+  });
   const body = `<section class="band"><div class="wrap">
   ${crumbs([[null, "Noticias"]], L)}
   <h1 class="ph1">Noticias de drones y FPV</h1>
-  <p class="lead">Lo último del mundo de los drones: lanzamientos, FPV, DJI y normativa. Los titulares se actualizan solos varias veces al día desde webs especializadas, y aquí también publicamos las noticias de RadarFPV.</p>
+  <p class="lead">Lo más importante del mundo de los drones, con FPV y normativa primero. Se actualiza solo varias veces al día y las noticias se guardan 30 días.</p>
   <div class="row" id="nf" style="flex-wrap:wrap;gap:8px;margin:12px 0 18px">${["Todas", "RadarFPV", "FPV", "Normativa", "Lanzamientos", "DJI"].map((t, i) => `<button class="chip${i ? "" : " on"}" data-nt="${t}">${t}</button>`).join("")}</div>
   <div id="nreader"></div>
-  <div class="ngrid" id="ngrid">${own}${auto || '<p class="empty">Todavía no hay titulares: se actualizan solos cada 4 horas.</p>'}</div>
+  ${NEWS_OWN.length || feat.length ? `<h2 class="nh">Destacadas</h2><div class="nfeats" id="ngrid">${NEWS_OWN.slice(0, 3).map(ownCard).join("")}${feat.map(featCard).join("")}</div>` : '<div id="ngrid"></div>'}
+  <h2 class="nh">Últimas noticias</h2>
+  <div class="nlist" id="nlist">${rows || '<p class="empty">Todavía no hay titulares: se actualizan solos cada 4 horas.</p>'}</div>
+  ${rest.length > 25 ? '<p style="text-align:center;margin-top:16px"><button class="btn" id="nmore">Ver más noticias</button></p>' : ""}
   <p class="sample" style="margin-top:18px">Los titulares enlazan a la web de cada fuente, que es donde se lee la noticia completa.</p>
 </div></section>`;
   pages.push({ path, title: "Noticias de drones y FPV: lanzamientos, DJI y normativa · RadarFPV", desc: "Últimas noticias de drones y FPV: lanzamientos, novedades de DJI, BetaFPV y otras marcas, y cambios de normativa. Se actualiza varias veces al día.", body, scripts: ["noticias"], ld: [breadcrumbLd([[null, "Noticias"]])] });
