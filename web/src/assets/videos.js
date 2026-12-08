@@ -39,4 +39,5 @@ HOOKS.video=async()=>{RF.need();const url=$('#vu').value.trim();if(!embed(url))t
 document.addEventListener('click',e=>{if(e.target.closest('[data-open="video"]')&&!RF.user){e.stopImmediatePropagation();e.preventDefault();openM('login','registro');toast('Crea una cuenta gratis para subir vídeos.')}},true);
 RF.onUser(async()=>{if(loaded){await loadMine();draw()}});
 load();
+if(/[?&]subir=1/.test(location.search))RF.ready.then(()=>{if(RF.user)openM('video');else{openM('login','registro');toast('Crea una cuenta gratis para subir vídeos.')}});
 }
