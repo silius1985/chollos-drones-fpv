@@ -58,5 +58,23 @@ for (const n of [...all, ...prev].sort((a, b) => b.date.localeCompare(a.date))) 
   if (seen.has(k) || seen.has(kt) || Date.now() - new Date(n.date) > 30 * 864e5) continue;
   seen.add(k); seen.add(kt); items.push(n);
 }
+// Foto de las noticias que llegan sin imagen en el RSS: se toma la imagen de portada (og:image) del artículo
+{
+  const prevImg = new Map(prev.filter((n) => n.image).map((n) => [n.url, n.image]));
+  const need = items.slice(0, 150).filter((n) => !n.image && (n.image = prevImg.get(n.url) || "") === "").slice(0, 45);
+  let k = 0;
+  await Promise.all(Array.from({ length: 6 }, async () => {
+    while (k < need.length) {
+      const n = need[k++];
+      try {
+        const r = await fetch(n.url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; RadarFPVBot/1.0; +https://radarfpv.com)" }, signal: AbortSignal.timeout(12000) });
+        const h = (await r.text()).slice(0, 200000);
+        const m = h.match(/<meta[^>]+property=["']og:image(?::secure_url)?["'][^>]+content=["']([^"']+)["']/i) || h.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i) || h.match(/<meta[^>]+name=["']twitter:image["'][^>]+content=["']([^"']+)["']/i);
+        if (m && /^https:\/\//.test(m[1])) n.image = m[1].replace(/&amp;/g, "&");
+      } catch {}
+    }
+  }));
+  console.log(`Fotos añadidas: ${need.filter((n) => n.image).length}/${need.length}`);
+}
 await writeFile(new URL("../data/noticias.json", import.meta.url), JSON.stringify({ updated: new Date().toISOString(), items: items.slice(0, 150) }, null, 1));
 console.log(log.sort().join("\n"), `\nNoticias guardadas: ${Math.min(items.length, 150)}`);

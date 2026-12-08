@@ -267,6 +267,7 @@ body.vplaying *,body.vplaying *::before,body.vplaying *::after{animation-play-st
 .nfeat{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink)}.nfeat:hover{border-color:var(--or)}
 .nfeat img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#111}.nfeat>div{padding:14px;display:grid;gap:6px}.nfeat h3{font-size:18px;line-height:1.3;margin:0}.nfeat small{color:var(--mut);font-size:12px}.nfeat.own{border-color:#ff4d00}
 .nlist{display:grid;gap:2px}.nday{font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--orD);margin:16px 0 6px}
-.nrow{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;padding:8px;border-radius:12px;text-decoration:none;color:var(--ink)}.nrow:hover{background:var(--card)}
-.nrow img,.nrow .nph{width:96px;height:60px;object-fit:cover;border-radius:8px;background:#1d2128;display:block}.nrow b{display:block;font-weight:600;font-size:15px;line-height:1.35}.nrow small{color:var(--mut);font-size:12px}.nrow .tag{font-size:10px;padding:1px 6px;margin-right:4px}
-@media(max-width:600px){.nrow{grid-template-columns:72px 1fr}.nrow img,.nrow .nph{width:72px;height:48px}}
+.nrow{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:center;padding:10px;border-radius:14px;text-decoration:none;color:var(--ink)}.nrow:hover{background:var(--card)}
+.nrow img,.nrow .nph{width:200px;height:125px;object-fit:cover;border-radius:10px;background:#1d2128 url('../assets/logo-mark.svg') center/60px no-repeat;display:block}.nrow b{display:block;font-weight:600;font-size:18px;line-height:1.35;margin-bottom:6px}.nrow small{color:var(--mut);font-size:13px}.nrow .tag{font-size:10px;padding:1px 6px;margin-right:4px}
+@media(max-width:600px){.nrow{grid-template-columns:120px 1fr;gap:12px}.nrow img,.nrow .nph{width:120px;height:80px}.nrow b{font-size:15px}}
+.nfeat .nph{display:block;width:100%;aspect-ratio:16/9;background:#1d2128 url('../assets/logo-mark.svg') center/90px no-repeat}
