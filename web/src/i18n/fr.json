@@ -682,6 +682,10 @@
   "{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}": "{nuevo:'Nouveauté',top:'Meilleure vente',tendencia:'Tendance'}",
   "'<h3>Últimos ganadores</h3><ul>'": "'<h3>Derniers gagnants</h3><ul>'",
   "{primeros50:'50 primeras',video_mes:'Vídeo del mes',sorteo:'Sorteo mensual'}": "{primeros50:'50 premiers',video_mes:'Vidéo du mois',sorteo:'Tirage mensuel'}",
-  "pilotos ya forman parte de RadarFPV": "pilotes font déjà partie de RadarFPV"
+  "pilotos ya forman parte de RadarFPV": "pilotes font déjà partie de RadarFPV",
+  "Vídeo de presentación (opcional)": "Vidéo de présentation (facultatif)",
+  "Un clip corto que enseñe cómo vuelas, por ejemplo una órbita con el DJI Neo a tu alrededor. Enlace de YouTube (los Shorts valen) o Vimeo.": "Un court clip qui montre comment vous volez, par exemple une orbite du DJI Neo autour de vous. Lien YouTube (les Shorts fonctionnent) ou Vimeo.",
+  "Presentación": "Présentation",
+  "El vídeo tiene que ser un enlace de YouTube o Vimeo": "La vidéo doit être un lien YouTube ou Vimeo"
  }
 }
