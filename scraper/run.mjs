@@ -245,8 +245,10 @@ async function processSource(src) {
       const cls = classify(it);
       if (!cls) continue;
       if (!src.fpv && src.type !== "aliexpress") {
+        // En tiendas generalistas entra todo lo de marcas FPV (potentes, de moda o emergentes) y lo que tenga contexto de dron
         const t = ` ${it.title} ${it.cats} `.toLowerCase();
-        if (cls.sub === "Otros" || !DRONE_CTX.some((w) => t.includes(w))) continue;
+        const fpvBrand = FPV_BRANDS.some((b) => t.includes(b)) || TRENDING.some(([ws]) => ws.some((w) => t.includes(w)));
+        if (!fpvBrand && (cls.sub === "Otros" || !DRONE_CTX.some((w) => t.includes(w)))) continue;
       }
       if (it.price < 3 || it.price > 6000) continue;
       // Fuera lo desfasado y las liquidaciones de restos viejos
@@ -319,7 +321,7 @@ await writeFile(new URL("history.json", DATA), JSON.stringify(history));
     if (!(price >= 1) || !c.title) continue;
     const t = ` ${c.title} ${c.cats} `.toLowerCase();
     if (EXCLUDE.some((w) => t.includes(w)) || OBSOLETE.some((w) => ` ${c.title.toLowerCase()} `.includes(w))) continue;
-    if (!c.src.fpv && !DRONE_CTX.some((w) => t.includes(w))) continue;
+    if (!c.src.fpv && !DRONE_CTX.some((w) => t.includes(w)) && !FPV_BRANDS.some((b) => t.includes(b))) continue;
     if (!storeIdx.has(c.src.id)) { storeIdx.set(c.src.id, storesOut.length); storesOut.push([c.src.name, c.src.shipping, c.src.country]); }
     seenUrl.add(c.url);
     items.push([c.title.slice(0, 140), +price.toFixed(2), storeIdx.get(c.src.id), c.url, was > price ? Math.round((1 - price / was) * 100) : 0]);
