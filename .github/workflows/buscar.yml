@@ -39,6 +39,8 @@ jobs:
           ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
           ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
           ALIEXPRESS_TRACKING_ID: ${{ secrets.ALIEXPRESS_TRACKING_ID }}
+      - name: Noticias de drones
+        run: node scraper/news.mjs || true
       - name: Guardar ofertas
         run: |
           git config user.name "radarfpv-bot"

@@ -10,6 +10,7 @@ const MAX_TOTAL = 520 * 1024 * 1024; // subida por partes: 30 s de DJI O4 Pro en
 const PART = 50 * 1024 * 1024;
 const PER_DAY = 5;
 const TYPES = { "video/mp4": "mp4", "video/quicktime": "mov", "video/webm": "webm" };
+const IMG = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" }; // fotos de noticias (solo administradores)
 
 const cors = (o) => ({
   "Access-Control-Allow-Origin": o,
@@ -81,9 +82,17 @@ export default {
       if (!u.ok) return json({ error: "Tu sesión ha caducado. Vuelve a entrar." }, 401, ao);
       const user = await u.json();
       const ct = (req.headers.get("Content-Type") || "").split(";")[0].trim().toLowerCase();
+      const len = Number(req.headers.get("Content-Length") || 0);
+      if (IMG[ct]) {
+        const pr = await fetch(`${SUPABASE_URL}/rest/v1/profiles?id=eq.${user.id}&select=is_admin`, { headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${tok}` } }).then((r) => r.json()).catch(() => []);
+        if (!pr?.[0]?.is_admin) return json({ error: "Solo administradores" }, 403, ao);
+        if (!len || len > 8 * 1024 * 1024) return json({ error: "La foto puede pesar como máximo 8 MB" }, 413, ao);
+        const key = `u/${user.id}/n-${Date.now()}-${crypto.randomUUID().slice(0, 8)}.${IMG[ct]}`;
+        await env.VIDEOS.put(key, req.body, { httpMetadata: { contentType: ct } });
+        return json({ key, url: `${url.origin}/v/${key}` }, 200, ao);
+      }
       const ext = TYPES[ct];
       if (!ext) return json({ error: "Formato no válido: sube un vídeo MP4, MOV o WebM" }, 415, ao);
-      const len = Number(req.headers.get("Content-Length") || 0);
       if (!len) return json({ error: "No se ha recibido el vídeo" }, 411, ao);
       if (len > MAX) return json({ error: "El vídeo puede pesar como máximo 95 MB" }, 413, ao);
       const day = new Date().toISOString().slice(0, 10);

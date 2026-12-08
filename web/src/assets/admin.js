@@ -13,6 +13,23 @@ async function render(){if(!RF.profile?.is_admin){box.innerHTML='<p class="empty
     if(tab==='miembros'){const {data:st,error}=await RF.sb.rpc('admin_stats');if(error)throw error;
       const k=(n,l)=>`<div><b>${n}</b><span>${l}</span></div>`;
       box.innerHTML=`<div class="hstats admstats">${k(st.total,'registrados')}${k(st.confirmados,'con correo confirmado')}${k(st.hoy,'hoy')}${k(st.semana,'últimos 7 días')}${k(st.mes,'últimos 30 días')}${k(st.videos,'vídeos publicados')}${k(st.spots,'spots publicados')}</div><h3 style="margin:18px 0 8px">Últimos registros</h3>`+(st.ultimos.length?st.ultimos.map(u=>`<div class="admrow"><div><b>${esc(u.username)}</b>${u.confirmado?'':' <small class="sample">· sin confirmar correo</small>'}<br><small class="sample">${esc(RF.when(u.created_at))} · ${esc(u.country||'')} · ${u.points} mAh</small></div></div>`).join(''):'<p class="empty">Todavía no hay registros.</p>')}
+    else if(tab==='noticias'){const {data,error}=await RF.sb.from('news').select('id,slug,title,tag,published_at').order('published_at',{ascending:false}).limit(100);if(error)throw error;
+      box.innerHTML=`<form id="nform" class="card" style="display:grid;gap:10px;margin-bottom:18px"><h3>Publicar noticia</h3>
+        <label>Título<input id="nt" required minlength="5" maxlength="160"></label>
+        <label>Tema<select id="ntag">${['Drones','FPV','Normativa','Lanzamientos','DJI','RadarFPV'].map(t=>`<option>${t}</option>`).join('')}</select></label>
+        <label>Resumen (1–2 frases, sale en la lista y en Google)<input id="ns" maxlength="300"></label>
+        <label>Foto (JPG, PNG o WebP, máx. 8 MB)<input id="nimg" type="file" accept="image/jpeg,image/png,image/webp"></label>
+        <label>Texto (deja una línea en blanco entre párrafos; **negrita**; los enlaces https:// se activan solos)<textarea id="nb" rows="10" required minlength="20" maxlength="20000"></textarea></label>
+        <p class="sample" id="nprog" hidden></p><button class="btn p">Publicar noticia</button></form>
+        <h3 style="margin:8px 0">Noticias publicadas</h3>`+(data.length?data.map(n=>`<div class="admrow"><div><b>${esc(n.title)}</b><br><small class="sample">${esc(n.tag)} · ${esc(RF.when(n.published_at))} · <a href="../noticias/?n=${encodeURIComponent(n.slug)}" target="_blank">ver</a></small></div><div class="row"><button class="btn" data-ndel="${n.id}">Borrar</button></div></div>`).join(''):'<p class="empty">Todavía no has publicado noticias.</p>');
+      $('#nform').onsubmit=async ev=>{ev.preventDefault();const btn=ev.target.querySelector('button');btn.disabled=true;
+        try{let image_url=null;const f=$('#nimg').files[0];
+          if(f){if(f.size>8*1024*1024)throw new Error('La foto pesa más de 8 MB');const {data:{session}}=await RF.sb.auth.getSession();$('#nprog').hidden=false;$('#nprog').textContent='Subiendo foto…';
+            const r=await fetch('https://radarfpv-videos.siliusfpv.workers.dev/upload',{method:'POST',headers:{'Authorization':'Bearer '+session.access_token,'Content-Type':f.type},body:f});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'No se ha podido subir la foto');image_url=j.url}
+          const title=$('#nt').value.trim();const slug=(title.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,70)+'-'+Date.now().toString(36).slice(-4)).replace(/^-/,'');
+          const {error}=await RF.sb.from('news').insert({slug,title,tag:$('#ntag').value,summary:$('#ns').value.trim()||null,body:$('#nb').value.trim(),image_url});if(error)throw error;
+          toast('Noticia publicada. Ya sale en Noticias; su página propia para Google se crea en la próxima actualización de la web.');render()}
+        catch(err){toast(RF.msg(err));btn.disabled=false;$('#nprog').hidden=true}}}
     else if(tab==='pendiente'||tab==='oculto'){const l=await itemsWith(tab);
       box.innerHTML=l.length?l.map(([t,x])=>`<div class="admrow"><span class="tag">${T[t]}</span><div><b>${title(t,x)}</b><br><small class="sample">${esc(RF.name(x))} · ${esc(RF.when(x.created_at))}</small></div><div class="row"><button class="btn p" data-act="${t}|${x.id}|publicado">Aprobar</button><button class="btn" data-act="${t}|${x.id}|rechazado">Rechazar</button><button class="btn" data-ban="${x.user_id}" title="Bloquear usuario">Bloquear</button></div></div>`).join(''):`<p class="empty">${tab==='pendiente'?'No hay nada pendiente de aprobar.':'No hay nada oculto por denuncias.'}</p>`}
     else if(tab==='denuncias'){const {data,error}=await RF.sb.from('reports').select('id,item_type,item_id,reason,created_at').order('created_at',{ascending:false}).limit(200);if(error)throw error;
@@ -29,6 +46,7 @@ $('#admTabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;ta
 box.addEventListener('click',async e=>{try{
   const sh=e.target.closest('[data-ship]');if(sh){const {error}=await RF.sb.from('shirt_winners').update({shipped:sh.dataset.v==='1'}).eq('id',+sh.dataset.ship);if(error)throw error;render();return}
   const a=e.target.closest('[data-act]');if(a){const [t,id,st]=a.dataset.act.split('|');const {error}=await RF.sb.rpc('admin_set_status',{tbl:t,item:+id,new_status:st});if(error)throw error;toast('Hecho');render();return}
+  const nd=e.target.closest('[data-ndel]');if(nd){if(!confirm('¿Borrar esta noticia? No se puede deshacer.'))return;const {error}=await RF.sb.from('news').delete().eq('id',+nd.dataset.ndel);if(error)throw error;toast('Noticia borrada');render();return}
   const b=e.target.closest('[data-ban]');if(b){const un=b.dataset.un==='1';if(!un&&!confirm('¿Bloquear a este usuario? No podrá publicar nada.'))return;const {error}=await RF.sb.rpc('admin_ban',{uid:b.dataset.ban,b:!un});if(error)throw error;toast(un?'Usuario desbloqueado':'Usuario bloqueado');if(tab==='usuarios')$('#ugo').click();else render()}}catch(err){toast(RF.msg(err))}});
 RF.onUser(()=>render());
 }
