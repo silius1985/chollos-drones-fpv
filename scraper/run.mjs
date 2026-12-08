@@ -2,6 +2,7 @@
 // Lee las tiendas de sources.mjs, guarda el histórico de precios y publica data/deals.json.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
+import { gunzipSync } from "node:zlib";
 import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS } from "./sources.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
@@ -162,13 +163,22 @@ async function robots(base) {
   }
   const r = { sitemaps, blockAll }; robotsCache.set(base, r); return r;
 }
+async function getXml(url) {
+  const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/xml,text/xml,*/*" }, signal: AbortSignal.timeout(25000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const buf = Buffer.from(await res.arrayBuffer());
+  const txt = buf[0] === 0x1f && buf[1] === 0x8b ? gunzipSync(buf).toString("utf8") : buf.toString("utf8");
+  if (!/<(urlset|sitemapindex)/i.test(txt)) throw new Error("no es un sitemap");
+  return txt;
+}
 async function productUrls(src) {
   const rb = await robots(src.base);
   if (rb.blockAll) throw new Error("la tienda no permite robots");
-  let queue = rb.sitemaps.length ? rb.sitemaps : [`${src.base}/sitemap.xml`, `${src.base}/sitemap_index.xml`];
+  const guesses = ["/sitemap.xml", "/sitemap_index.xml", "/sitemap-index.xml", "/1_index_sitemap.xml", "/sitemap.xml.gz", "/media/sitemap.xml", "/sitemap/sitemap.xml", "/product-sitemap.xml", "/sitemap_products_1.xml", "/sitemaps/sitemap.xml", "/pub/sitemap.xml"].map((p) => src.base + p);
+  let queue = [...new Set([...rb.sitemaps, ...guesses])];
   const urls = []; const seen = new Set();
-  for (let i = 0; i < queue.length && i < 25 && urls.length < 4000; i++) {
-    let xml; try { xml = await get(queue[i]); } catch { continue; }
+  for (let i = 0; i < queue.length && i < 40 && urls.length < 4000; i++) {
+    let xml; try { xml = await getXml(queue[i]); } catch { continue; }
     const locs = [...xml.matchAll(/<loc>\s*(?:<!\[CDATA\[)?([^<\]]+?)(?:\]\]>)?\s*<\/loc>(?:[\s\S]*?<lastmod>([^<]+)<\/lastmod>)?/gi)];
     if (/<sitemapindex/i.test(xml)) {
       const subs = locs.map((m) => m[1]).filter((u) => !seen.has(u));
@@ -193,7 +203,16 @@ async function schema(src) {
   for (let i = 0; i < urls.length; i += 4) {
     await Promise.all(urls.slice(i, i + 4).map(async (url) => {
       let html; try { html = await get(url); } catch { return; }
-      const p = ldProducts(html)[0]; if (!p) return;
+      let p = ldProducts(html)[0];
+      if (!p) {   // sin JSON-LD: microdatos o metadatos de producto
+        const pr = (html.match(/itemprop="price"[^>]*content="([\d.,]+)"/i) || html.match(/property="(?:product|og):price:amount"[^>]*content="([\d.,]+)"/i) || [])[1];
+        const nm = (html.match(/property="og:title"[^>]*content="([^"]+)"/i) || html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1];
+        if (!pr || !nm) return;
+        const cur = (html.match(/itemprop="priceCurrency"[^>]*content="([A-Z]{3})"/i) || html.match(/property="(?:product|og):price:currency"[^>]*content="([A-Z]{3})"/i) || [, "EUR"])[1];
+        const av = /itemprop="availability"[^>]*(?:content|href)="[^"]*OutOfStock/i.test(html) ? "OutOfStock" : "InStock";
+        const im = (html.match(/property="og:image"[^>]*content="([^"]+)"/i) || [])[1];
+        p = { name: nm, image: im, offers: { price: pr, priceCurrency: cur, availability: av } };
+      }
       parsed++;
       const offers = [].concat(p.offers || (p.hasVariant ? [].concat(p.hasVariant).map((v) => v.offers).flat() : []) || []).flatMap((o) => o?.["@type"] === "AggregateOffer" ? [].concat(o.offers || o) : [o]).filter(Boolean);
       const of = offers.find((o) => /InStock|LimitedAvailability|OnlineOnly|PreSale/i.test(o.availability || "")) || offers[0];
@@ -395,8 +414,9 @@ for (const [k, v] of Object.entries(history)) if (new Date(v.seen).getTime() < c
     let shops = 1;
     if (key.length >= 2) { const s = new Set(); for (const [ct, id] of catalog) if (key.every((k) => ct.includes(` ${k} `))) s.add(id); shops = Math.max(1, s.size); }
     const brand = FPV_BRANDS.some((b) => t.includes(` ${b} `)) || COMMERCIAL_BRANDS.some((b) => t.includes(` ${b} `)) ? 8 : 0;
-    d.score = trend + best + (isNew ? 25 : 0) + Math.min(shops - 1, 6) * 6 + brand + Math.min(d.discount, 50) * 0.4 + (d.lowest ? 4 : 0);
-    if (trend >= 25) d.tag = "tendencia"; if (best >= 20) d.tag = "top"; if (isNew) d.tag = "nuevo";
+    const part = /(ch[aâ]ssis|charni[eè]re|couvercle|hinge|shell|carcasa|cover|replacement|repuesto|recambio|ersatz|ricambio|pi[eè]ce d[eé]tach|spare|screw|tornill|vis |cable flex|flex cable|nappe|gimbal arm|bras |arm )/.test(t) && !trend;
+    d.score = (part ? 0 : 1) * (trend + best * 0.7 + (isNew ? 25 : 0)) + (part ? -20 : 0) + Math.min(shops - 1, 6) * 6 + brand + Math.min(d.discount, 50) * 0.4 + (d.lowest ? 4 : 0);
+    if (!part) { if (trend >= 25) d.tag = "tendencia"; if (best >= 20) d.tag = "top"; if (isNew) d.tag = "nuevo"; }
   }
 }
 deals.sort((a, b) => b.score - a.score || b.discount - a.discount);
