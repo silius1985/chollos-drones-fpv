@@ -223,7 +223,7 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
   <p class="lead">Lo último del mundo de los drones: lanzamientos, FPV, DJI y normativa. Los titulares se actualizan solos varias veces al día desde webs especializadas, y aquí también publicamos las noticias de RadarFPV.</p>
   <div class="row" id="nf" style="flex-wrap:wrap;gap:8px;margin:12px 0 18px">${["Todas", "RadarFPV", "FPV", "Normativa", "Lanzamientos", "DJI"].map((t, i) => `<button class="chip${i ? "" : " on"}" data-nt="${t}">${t}</button>`).join("")}</div>
   <div id="nreader"></div>
-  <div class="ngrid" id="ngrid">${own}${auto || '<p class="empty">Cargando noticias…</p>'}</div>
+  <div class="ngrid" id="ngrid">${own}${auto || '<p class="empty">Todavía no hay titulares: se actualizan solos cada 4 horas.</p>'}</div>
   <p class="sample" style="margin-top:18px">Los titulares enlazan a la web de cada fuente, que es donde se lee la noticia completa.</p>
 </div></section>`;
   pages.push({ path, title: "Noticias de drones y FPV: lanzamientos, DJI y normativa · RadarFPV", desc: "Últimas noticias de drones y FPV: lanzamientos, novedades de DJI, BetaFPV y otras marcas, y cambios de normativa. Se actualiza varias veces al día.", body, scripts: ["noticias"], ld: [breadcrumbLd([[null, "Noticias"]])] });
