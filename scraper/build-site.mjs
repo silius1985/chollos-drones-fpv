@@ -211,6 +211,13 @@ let NEWS_OWN = [];
 try {
   NEWS_OWN = await fetch("https://tazczpgmyztfzwdforah.supabase.co/rest/v1/news?select=slug,title,summary,body,image_url,tag,published_at,updated_at&order=published_at.desc&limit=300", { headers: { apikey: "sb_publishable_vXxmtYhi7p4aLRZN-vl_QA_fv_A98TR" }, signal: AbortSignal.timeout(15000) }).then((r) => (r.ok ? r.json() : []));
 } catch { NEWS_OWN = []; }
+// Artículos que escribe la tarea programada de Claude (data/articulos.json): se publican como noticias de RadarFPV
+{
+  const auto = (await readData("articulos.json", { articulos: [] })).articulos || [];
+  const have = new Set(NEWS_OWN.map((n) => n.slug));
+  for (const a of auto) if (a.slug && a.title && a.body && !have.has(a.slug)) NEWS_OWN.push({ slug: a.slug, title: a.title, summary: a.summary || "", body: a.body + (a.source_url ? `\n\nFuente: ${a.source_name || "artículo original"} — ${a.source_url}` : ""), image_url: a.image_url || null, tag: a.tag || "Drones", published_at: a.published_at, updated_at: null });
+  NEWS_OWN.sort((x, y) => String(y.published_at).localeCompare(String(x.published_at)));
+}
 const mdHtml = (t) => esc(t).split(/\n{2,}/).map((p) => `<p>${p.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(https:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\n/g, "<br>")}</p>`).join("");
 const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Madrid" });
 {

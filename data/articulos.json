@@ -1,0 +1,4 @@
+{
+ "_ayuda": "Artículos escritos por la tarea programada de Claude. Cada uno: slug, title, summary, body (párrafos separados por una línea en blanco), tag (Drones/FPV/Normativa/Lanzamientos/DJI), image_url, source_name, source_url, published_at (ISO).",
+ "articulos": []
+}
