@@ -8,8 +8,8 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const cv=document.createElement('canvas');cv.id='trails';cv.setAttribute('aria-hidden','true');document.body.prepend(cv);
 const cx=cv.getContext('2d');let W,H,dpr;
 const COLS=['255,77,0','200,240,0','0,212,255','255,0,170','255,170,0'];
-function size(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
-size();addEventListener('resize',size);
+function size(){dpr=innerWidth<700?1:Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
+size();addEventListener('resize',()=>{if(innerWidth!==W||Math.abs(innerHeight-H)>150)size()});
 const rnd=(a,b)=>a+Math.random()*(b-a);
 /* Dron visto desde arriba: brazos en X, hélices girando y LEDs encendidos.
    yaw = hacia dónde apunta el morro; sx = "volteo" (1 normal, -1 boca abajo) para flips y loops; k = escala por profundidad */
@@ -57,8 +57,8 @@ function fly(t){
   if(p>=1){if(m.type==='trippy')t.a=t.spinA%(Math.PI*2);t.spinA=null;t.m=newMan(t)}
 }
 function trail(){const c=COLS[Math.floor(Math.random()*COLS.length)];const t={s:rnd(20,29),c,x:rnd(.1,.9)*W,y:rnd(.15,.85)*H,a:rnd(0,Math.PI*2),v:rnd(2,3.2),w:rnd(1.2,2.4),pts:[],life:0,max:rnd(700,1200)};t.m=newMan(t);return t}
-const PASSES=innerWidth<700?[[0,.14,3.2],[0,.85,1]]:[[18,.08,5],[6,.28,2.2],[0,.85,1]];
-const trails=Array.from({length:Math.max(3,Math.min(6,Math.round(innerWidth/260)))},trail);
+const PASSES=innerWidth<700?[[0,.14,3.2],[0,.85,1]]:[[8,.12,3.5],[0,.85,1]];
+const trails=Array.from({length:innerWidth<700?3:Math.min(5,Math.round(innerWidth/300))},trail);
 function step(){
   cx.clearRect(0,0,W,H);cx.globalCompositeOperation='lighter';
   for(let i=0;i<trails.length;i++){

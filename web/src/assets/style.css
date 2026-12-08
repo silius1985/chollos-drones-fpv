@@ -248,3 +248,8 @@ body>*:not(#trails):not(.bglogo):not(.modal):not(.toast){position:relative;z-ind
 body.vplaying .bglogo,body.vplaying #trails{display:none}
 body.vplaying *,body.vplaying *::before,body.vplaying *::after{animation-play-state:paused!important}
 @media(max-width:700px){body{background-attachment:scroll}.bglogo{filter:none;opacity:.06}}
+/* rendimiento general: el logo de fondo sin filtros (el desenfoque se recalculaba en cada fotograma) y sin hélice girando */
+.bglogo{filter:none!important;opacity:.07;will-change:transform}
+.bglogo .lg-prop{animation:none!important}.bglogo .lg-radar{animation-duration:6s!important}
+.shirtban:before{will-change:transform}
+#trails{will-change:transform;pointer-events:none}
