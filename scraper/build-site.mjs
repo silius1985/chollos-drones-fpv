@@ -216,7 +216,7 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
 {
   const path = "noticias", L = linker(path);
   // Orden: lo más útil para un piloto primero (FPV y normativa, en español), sin que una sola web llene la lista
-  const score = (n) => ({ FPV: 3, Normativa: 3, Lanzamientos: 1.5, DJI: 1, Drones: 0 }[n.tag] || 0) + (n.lang === "es" ? 2 : 0) - (Date.now() - new Date(n.date)) / 864e5 * 0.8;
+  const score = (n) => ({ FPV: 3, Normativa: /easa|\beu\b|europe|europa|españa|spain|aesa|enaire/i.test(n.title) ? 3 : 0.3, Lanzamientos: 1.5, DJI: 1, Drones: 0 }[n.tag] || 0) - (/\b(faa|federal|congress|pentagon|military|army|stock|shares|ipo)\b/i.test(n.title) ? 1.5 : 0) + (n.lang === "es" ? 2 : 0) - (Date.now() - new Date(n.date)) / 864e5 * 0.8;
   const perDay = {};
   const pool = NEWS_AUTO.filter((n) => { const k = `${n.source}|${n.date.slice(0, 10)}`; perDay[k] = (perDay[k] || 0) + 1; return perDay[k] <= 4; });
   const fresh = pool.filter((n) => Date.now() - new Date(n.date) < 3 * 864e5).sort((a, b) => score(b) - score(a));
