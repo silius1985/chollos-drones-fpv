@@ -80,6 +80,21 @@ for (const n of [...all, ...prev].sort((a, b) => b.date.localeCompare(a.date))) 
   if (seen.has(k) || seen.has(kt) || Date.now() - new Date(n.date) > 30 * 864e5) continue;
   seen.add(k); seen.add(kt); items.push(n);
 }
+// Titulares en español: traducción automática gratuita (MyMemory, solo se envía el titular) de los titulares en inglés; se guarda para no repetirla
+{
+  const prevEs = new Map(prev.filter((n) => n.title_es).map((n) => [n.url, n.title_es]));
+  const todo = items.slice(0, 150).filter((n) => n.lang !== "es" && !(n.title_es = n.title_es || prevEs.get(n.url) || "")).slice(0, 40);
+  let ok = 0;
+  for (const n of todo) {
+    try {
+      const j = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(n.title)}&langpair=en|es`, { signal: AbortSignal.timeout(12000) }).then((r) => r.json());
+      const t = dec(j?.responseData?.translatedText || "");
+      if (j?.responseStatus == 200 && t && !/MYMEMORY WARNING|QUERY LENGTH/i.test(t)) { n.title_es = t.slice(0, 220); ok++; }
+    } catch {}
+  }
+  for (const n of items) if (!n.title_es) delete n.title_es;
+  console.log(`Titulares traducidos: ${ok}/${todo.length}`);
+}
 // Foto de las noticias que llegan sin imagen en el RSS: se toma la imagen de portada (og:image) del artículo
 {
   const prevImg = new Map(prev.filter((n) => n.image).map((n) => [n.url, n.image]));
