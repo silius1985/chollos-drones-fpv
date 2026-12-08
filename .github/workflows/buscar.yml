@@ -4,9 +4,6 @@ on:
   schedule:
     - cron: "17 */4 * * *"   # cada 4 horas
   workflow_dispatch:          # botón para lanzarlo a mano
-  push:
-    branches: [main]
-    paths: ["web/src/**", "scraper/build-site.mjs"]
 
 permissions:
   contents: write
@@ -37,7 +34,7 @@ jobs:
           key: fichas-${{ github.run_id }}
           restore-keys: fichas-
       - name: Buscar ofertas y catálogo
-        run: node scraper/run.mjs
+        run: node --max-old-space-size=8192 scraper/run.mjs
         env:
           ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
           ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}

@@ -128,7 +128,7 @@ ${scriptTags}
 
 // ---------- Ofertas ----------
 const counts = Object.fromEntries(SECS.map(([k]) => [k, ALL.filter((d) => d.section === k).length]));
-const byDiscount = (a, b) => (b.sec === "fpv") - (a.sec === "fpv") || (b.score || 0) - (a.score || 0) || b.discount - a.discount;
+const byDiscount = (a, b) => (b.section === "fpv") - (a.section === "fpv") || (b.score || 0) - (a.score || 0) || b.discount - a.discount;
 const maxDisc = ALL.length ? Math.max(...ALL.map((d) => d.discount)) : 0;
 const agoTxt = (() => { const m = Math.max(1, Math.round((NOW - new Date(UPDATED)) / 6e4)); return m < 60 ? `${m} min` : m < 1440 ? `${Math.round(m / 60)} h` : `${Math.round(m / 1440)} días`; })();
 const linksFrom = (path) => { const L = linker(path); return Object.fromEntries(SECS.map(([k, , s]) => [k, L(`ofertas/${s}`)])); };
@@ -154,7 +154,7 @@ const pages = [];
 {
   const path = "";
   const L = linker(path);
-  const score = (d) => (d.sec === "fpv" ? 1000 : 0) + (d.score || 0) * 10 + Math.min(d.was - d.price, 150) * Math.sqrt(d.discount) / 10;
+  const score = (d) => (d.section === "fpv" ? 1000 : 0) + (d.score || 0) * 10 + Math.min(d.was - d.price, 150) * Math.sqrt(d.discount) / 10;
   const top = ALL.filter((d) => d.price >= 15).sort((a, b) => score(b) - score(a)).slice(0, 4);
   let hero = P.hero.replace("{{AD_BANNER}}", P.adBanner).replace("{{BUSCAR}}", L("buscar").replace(/index\.html$/, ""))
     .replace('<div class="topdeals" id="topDeals"></div>', `<div class="topdeals" id="topDeals">${top.map(card).join("")}</div>`)
@@ -247,7 +247,16 @@ try {
   await writeFile(new URL("data/catalogo-meta.json", OUT), JSON.stringify({ updated: cat.updated, stores: cat.stores, shards: SH, count: cat.items.length }));
   for (let i = 0; i < SH; i++) await writeFile(new URL(`data/catalogo-${i}.json`, OUT), JSON.stringify(shards[i]));
   console.log(`Comparador: ${cat.items.length} productos`);
-} catch { console.log("Comparador: sin catálogo en esta publicación"); }
+} catch {
+  // Publicación rápida (solo cambios de la web): se reutiliza el catálogo que ya está publicado
+  try {
+    const meta = await fetch(`${SITE_URL}/data/catalogo-meta.json`).then((r) => { if (!r.ok) throw 0; return r.json(); });
+    await mkdir(new URL("data/", OUT), { recursive: true });
+    await writeFile(new URL("data/catalogo-meta.json", OUT), JSON.stringify(meta));
+    for (let i = 0; i < meta.shards; i++) await writeFile(new URL(`data/catalogo-${i}.json`, OUT), await fetch(`${SITE_URL}/data/catalogo-${i}.json`).then((r) => r.text()));
+    console.log(`Comparador: catálogo publicado reutilizado (${meta.count} productos)`);
+  } catch { console.log("Comparador: sin catálogo en esta publicación"); }
+}
 const lastmod = (p) => (p.path === "normativa" ? norma.reviewed || NOW.toISOString().slice(0, 10) : p.path.startsWith("ofertas") || p.path === "" ? UPDATED.slice(0, 10) : NOW.toISOString().slice(0, 10));
 await writeFile(new URL("sitemap.xml", OUT), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => `<url><loc>${SITE_URL}/${p.path ? p.path + "/" : ""}</loc><lastmod>${lastmod(p)}</lastmod><changefreq>${p.path === "" || p.path.startsWith("ofertas") ? "hourly" : "weekly"}</changefreq><priority>${p.path === "" ? "1.0" : p.path.startsWith("ofertas") ? "0.9" : "0.6"}</priority></url>`).join("\n")}\n</urlset>\n`);
 await writeFile(new URL("robots.txt", OUT), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
