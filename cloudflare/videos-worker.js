@@ -1,0 +1,81 @@
+// RadarFPV · Worker de vídeos (Cloudflare). Recibe las subidas directas de los pilotos y sirve los vídeos desde R2.
+// Necesita un binding R2 llamado VIDEOS -> bucket "radarfpv-videos".
+// POST /upload  (cabecera Authorization: Bearer <token de sesión de Supabase>, cuerpo = el archivo de vídeo)
+// GET  /v/<clave>  (reproducción, con soporte de Range para poder avanzar en el vídeo)
+const SUPABASE_URL = "https://tazczpgmyztfzwdforah.supabase.co";
+const SUPABASE_KEY = "sb_publishable_vXxmtYhi7p4aLRZN-vl_QA_fv_A98TR"; // clave pública
+const ORIGINS = ["https://radarfpv.com", "https://www.radarfpv.com"];
+const MAX = 95 * 1024 * 1024; // límite del cuerpo de petición en el plan gratuito de Workers: 100 MB
+const PER_DAY = 5;
+const TYPES = { "video/mp4": "mp4", "video/quicktime": "mov", "video/webm": "webm" };
+
+const cors = (o) => ({
+  "Access-Control-Allow-Origin": o,
+  "Access-Control-Allow-Methods": "GET,HEAD,POST,OPTIONS",
+  "Access-Control-Allow-Headers": "Authorization,Content-Type,Range",
+  "Access-Control-Expose-Headers": "Content-Length,Content-Range,Accept-Ranges,ETag",
+  "Vary": "Origin",
+});
+const json = (o, status, ao) => new Response(JSON.stringify(o), { status, headers: { ...cors(ao), "Content-Type": "application/json; charset=utf-8" } });
+
+export default {
+  async fetch(req, env) {
+    const url = new URL(req.url);
+    const origin = req.headers.get("Origin") || "";
+    const ao = ORIGINS.includes(origin) ? origin : ORIGINS[0];
+    if (req.method === "OPTIONS") return new Response(null, { headers: cors(url.pathname.startsWith("/v/") ? "*" : ao) });
+
+    // ---- Subida ----
+    if (url.pathname === "/upload" && req.method === "POST") {
+      if (!ORIGINS.includes(origin)) return json({ error: "Origen no permitido" }, 403, ao);
+      const tok = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
+      if (!tok) return json({ error: "Inicia sesión para subir vídeos" }, 401, ao);
+      const u = await fetch(`${SUPABASE_URL}/auth/v1/user`, { headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${tok}` } });
+      if (!u.ok) return json({ error: "Tu sesión ha caducado. Vuelve a entrar." }, 401, ao);
+      const user = await u.json();
+      const ct = (req.headers.get("Content-Type") || "").split(";")[0].trim().toLowerCase();
+      const ext = TYPES[ct];
+      if (!ext) return json({ error: "Formato no válido: sube un vídeo MP4, MOV o WebM" }, 415, ao);
+      const len = Number(req.headers.get("Content-Length") || 0);
+      if (!len) return json({ error: "No se ha recibido el vídeo" }, 411, ao);
+      if (len > MAX) return json({ error: "El vídeo puede pesar como máximo 95 MB" }, 413, ao);
+      const day = new Date().toISOString().slice(0, 10);
+      const prev = await env.VIDEOS.list({ prefix: `u/${user.id}/${day}` });
+      if (prev.objects.length >= PER_DAY) return json({ error: `Máximo ${PER_DAY} subidas al día` }, 429, ao);
+      const key = `u/${user.id}/${day}-${crypto.randomUUID().slice(0, 12)}.${ext}`;
+      await env.VIDEOS.put(key, req.body, { httpMetadata: { contentType: ct }, customMetadata: { user: user.id } });
+      return json({ key, url: `${url.origin}/v/${key}` }, 200, ao);
+    }
+
+    // ---- Reproducción ----
+    if (url.pathname.startsWith("/v/") && (req.method === "GET" || req.method === "HEAD")) {
+      const key = decodeURIComponent(url.pathname.slice(3));
+      if (!/^u\/[0-9a-f-]{36}\/[\w.-]+$/.test(key)) return new Response("No encontrado", { status: 404, headers: cors("*") });
+      const opts = {};
+      const range = req.headers.get("Range");
+      const m = range && range.match(/bytes=(\d*)-(\d*)/);
+      if (m && (m[1] || m[2])) {
+        if (m[1]) opts.range = m[2] ? { offset: +m[1], length: +m[2] - +m[1] + 1 } : { offset: +m[1] };
+        else opts.range = { suffix: +m[2] };
+      }
+      const obj = req.method === "HEAD" ? await env.VIDEOS.head(key) : await env.VIDEOS.get(key, opts);
+      if (!obj) return new Response("No encontrado", { status: 404, headers: cors("*") });
+      const h = new Headers(cors("*"));
+      obj.writeHttpMetadata(h);
+      h.set("Accept-Ranges", "bytes");
+      h.set("Cache-Control", "public, max-age=86400");
+      h.set("ETag", obj.httpEtag);
+      if (opts.range && obj.range && req.method !== "HEAD") {
+        const off = obj.range.offset ?? obj.size - obj.range.suffix;
+        const ln = obj.range.length ?? obj.size - off;
+        h.set("Content-Range", `bytes ${off}-${off + ln - 1}/${obj.size}`);
+        h.set("Content-Length", String(ln));
+        return new Response(obj.body, { status: 206, headers: h });
+      }
+      h.set("Content-Length", String(obj.size));
+      return new Response(req.method === "HEAD" ? null : obj.body, { headers: h });
+    }
+
+    return new Response("RadarFPV · vídeos", { headers: cors("*") });
+  },
+};
