@@ -100,7 +100,7 @@ HOOKS.spot=async c=>{RF.need();const country=$('#nc').value;let info=null;
     const bad=z.filter(blocking);if(bad.length)throw new Error('Ese punto está dentro de '+label(bad[0])+'. No publicamos spots en CTR ni cerca de aeródromos o helipuertos.');
     info=[...new Set(z.map(label))].slice(0,4).join(' · ')||null}
   const {data,error}=await RF.sb.from('spots').insert({name:$('#nn').value.trim(),place:$('#np').value.trim(),country,lat:c.lat,lon:c.lon,type:$('#nt').value,state:$('#ne').value,notes:$('#nd').value.trim()||null,zone_info:info}).select('id,status').single();
-  if(error)throw error;toast(data.status==='publicado'?'Spot publicado: ganarás 50 puntos cuando lo confirmen 3 pilotos':'Spot recibido: lo revisaremos antes de publicarlo');
+  if(error)throw error;toast(data.status==='publicado'?'Spot publicado: ganarás 50 mAh cuando lo confirmen 3 pilotos':'Spot recibido: lo revisaremos antes de publicarlo');
   await loadDb();const i=spots.findIndex(s=>s.id===data.id);if(i>=0){sel=i;draw();if(map)map.setView([c.lat,c.lon],11)}};
 $('#det').addEventListener('click',async e=>{try{
   const cb=e.target.closest('[data-conf]');if(cb){RF.need();const {error}=await RF.sb.from('spot_confirmations').insert({spot_id:+cb.dataset.conf});if(error)throw error;toast('¡Gracias por confirmarlo!');await loadDb();return}

@@ -22,7 +22,7 @@ RF.loadProfile=async()=>{if(!RF.user){RF.profile=null;return}
   const {data}=await RF.sb.from('profiles').select('*').eq('id',RF.user.id).maybeSingle();RF.profile=data};
 RF.setUser=async u=>{RF.user=u;await RF.loadProfile().catch(()=>{});
   const b=document.querySelector('#authBtn');
-  if(b){if(RF.profile){b.textContent=RF.profile.username+' · '+RF.profile.points+' pts';b.dataset.open='cuenta'}else{b.textContent='Entrar';b.dataset.open='login'}}
+  if(b){if(RF.profile){b.textContent=RF.profile.username+' · '+RF.profile.points+' mAh';b.dataset.open='cuenta'}else{b.textContent='Entrar';b.dataset.open='login'}}
   RF.cbs.forEach(f=>{try{f(RF.user,RF.profile)}catch(e){console.error(e)}})};
 RF.ready=new Promise(res=>{const s=document.createElement('script');
   s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';
@@ -45,7 +45,7 @@ RF.message=async(to,body,listing)=>{RF.need();if(to===RF.user.id)throw new Error
 const IN=(id,a='')=>`<input id="${id}" ${a}>`;
 M.login=(mode='entrar')=>{const reg=mode==='registro',forgot=mode==='olvido';
   return `<h3 style="font-size:26px">${reg?'Únete a RadarFPV':forgot?'Recuperar contraseña':'Entrar en RadarFPV'}</h3>
-  ${reg?'<p class="sample">Gratis. Sube vídeos, añade spots, anúnciate como piloto y vende material. Cada aportación suma puntos.</p>':''}
+  ${reg?'<p class="sample">Gratis. Sube vídeos, añade spots, anúnciate como piloto y vende material. Cada aportación suma mAh.</p>':''}
   ${reg?F('Nombre de piloto',IN('au','required minlength="2" maxlength="40" autocomplete="nickname"')):''}
   ${F('Correo',IN('ae','type="email" required autocomplete="email"'))}
   ${forgot?'':F('Contraseña',IN('ap',`type="password" required minlength="8" autocomplete="${reg?'new-password':'current-password'}"`))}
@@ -62,7 +62,7 @@ HOOKS.login=async()=>{await RF.ready;const mode=$('#am').value,email=$('#ae').va
 M.newpass=()=>`<h3 style="font-size:26px">Nueva contraseña</h3>${F('Contraseña nueva',IN('np1','type="password" required minlength="8" autocomplete="new-password"'))}<button class="btn p">Guardar</button>`;
 HOOKS.newpass=async()=>{const {error}=await RF.sb.auth.updateUser({password:$('#np1').value});if(error)throw error;toast('Contraseña cambiada.')};
 M.cuenta=()=>{const p=RF.profile||{};return `<h3 style="font-size:26px">${esc(p.username||'Mi cuenta')}</h3>
-  <p class="sample">${esc(p.points||0)} puntos · nivel ${esc(level(p.points||0))}</p>
+  <p class="sample">${esc(p.points||0)} mAh · nivel ${esc(level(p.points||0))}</p>
   ${F('Nombre de piloto',IN('cu',`value="${esc(p.username||'')}" required minlength="2" maxlength="40"`))}
   ${F('Provincia o región',IN('cr',`value="${esc(p.region||'')}" maxlength="60"`))}
   <button class="btn p">Guardar cambios</button>

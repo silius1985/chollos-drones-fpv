@@ -9,6 +9,6 @@ const drawF=()=>{$('#feed').innerHTML=!posts.length?'<p class="empty">Todavía n
 $('#feed').addEventListener('click',async e=>{const r=e.target.closest('[data-prep]');if(r)try{await RF.report('posts',+r.dataset.prep)}catch(err){toast(RF.msg(err))}});
 $('#compose').onsubmit=async e=>{e.preventDefault();const t=$('#ct').value.trim();if(!t)return;
   try{RF.need();const {data,error}=await RF.sb.from('posts').insert({body:t}).select('status').single();if(error)throw error;
-    $('#ct').value='';toast(data.status==='publicado'?'Publicado: +5 puntos':'Recibido: lo revisaremos antes de publicarlo');load();RF.setUser(RF.user)}catch(err){toast(RF.msg(err))}};
+    $('#ct').value='';toast(data.status==='publicado'?'Publicado: +5 mAh':'Recibido: lo revisaremos antes de publicarlo');load();RF.setUser(RF.user)}catch(err){toast(RF.msg(err))}};
 load();
 }
