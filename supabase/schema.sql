@@ -92,6 +92,10 @@ begin
     end if;
     new.status := case when public.has_blocked_word(new.title || ' ' || coalesce(new.spot,'')) then 'pendiente' else 'publicado' end;
   else
+    if new.file_key is null or new.file_key not like 'u/' || new.user_id::text || '/%'
+       or new.url is distinct from 'https://radarfpv-videos.siliusfpv.workers.dev/v/' || new.file_key then
+      raise exception 'Subida de vídeo no válida';
+    end if;
     new.status := 'pendiente';   -- subidas directas: siempre con aprobación del admin
   end if;
   new.published_at := case when new.status = 'publicado' then now() end;
