@@ -1,0 +1,57 @@
+name: Noticias (cada 30 minutos)
+
+# Titulares de drones y FPV casi al momento, sobre todo los temas del momento (data/tendencias.json)
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: noticias
+  cancel-in-progress: false
+
+env:
+  SITE_URL: ${{ vars.SITE_URL || 'https://radarfpv.com' }}
+
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Leer titulares
+        id: leer
+        run: |
+          node scraper/news.mjs
+          if git diff --quiet data/noticias.json; then echo "cambios=no" >> $GITHUB_OUTPUT; else echo "cambios=si" >> $GITHUB_OUTPUT; fi
+      - name: Guardar
+        if: steps.leer.outputs.cambios == 'si'
+        run: |
+          git config user.name "radarfpv-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/noticias.json
+          git commit -m "Noticias $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && break; sleep 5; done
+      - name: Generar la web
+        if: steps.leer.outputs.cambios == 'si'
+        run: node scraper/build-site.mjs
+      - if: steps.leer.outputs.cambios == 'si'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: deploy
+        if: steps.leer.outputs.cambios == 'si'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.leer.outputs.cambios == 'si' && steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - if: steps.leer.outputs.cambios == 'si' && steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,12 @@
+{
+ "_ayuda": "Temas del momento. Cada tema: nombre visible y palabras que lo detectan en el titular. 'mayusculas': true para que solo cuente con la mayúscula (evita confundir 'Visor' con la palabra visor).",
+ "temas": [
+  {
+   "nombre": "Visor",
+   "palabras": [
+    "Visor"
+   ],
+   "mayusculas": true
+  }
+ ]
+}

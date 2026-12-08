@@ -217,29 +217,31 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
   const path = "noticias", L = linker(path);
   // Orden: lo más útil para un piloto primero (FPV y normativa, en español), sin que una sola web llene la lista
   const WAR = /\b(military|army|russia|russian|ukrain\w*|war|bomber|weapon|defen[cs]e|counter-drone|kamikaze|munition|pentagon|strike|fbi|police|ipo|stock|shares|equity|debut|jobs)\b/i;
-  const score = (n) => ({ FPV: 3, Normativa: /easa|\beu\b|europe|europa|españa|spain|aesa|enaire/i.test(n.title) ? 3 : 0.3, Lanzamientos: 1.5, DJI: 1.2, Drones: 0 }[n.tag] || 0) + (n.source === "Oscar Liang" ? 2.5 : 0) + (n.lang === "es" ? 2 : 0) - (WAR.test(n.title) ? 4 : 0) - (/\b(faa|federal|congress|white house|part 108)\b/i.test(n.title) ? 1.5 : 0) - (Date.now() - new Date(n.date)) / 864e5 * 0.4;
+  const score = (n) => (n.hot ? 8 : 0) + ({ FPV: 3, Normativa: /easa|\beu\b|europe|europa|españa|spain|aesa|enaire/i.test(n.title) ? 3 : 0.3, Lanzamientos: 1.5, DJI: 1.2, Drones: 0 }[n.tag] || 0) + (n.source === "Oscar Liang" ? 2.5 : 0) + (n.lang === "es" ? 2 : 0) - (WAR.test(n.title) ? 4 : 0) - (/\b(faa|federal|congress|white house|part 108)\b/i.test(n.title) ? 1.5 : 0) - (Date.now() - new Date(n.date)) / 864e5 * 0.4;
   const perDay = {};
   const MIL = /\b(military|army|russia|russian|ukrain\w*|war|bomber|weapon|kamikaze|munition|pentagon|battlefield)\b/i; // noticias bélicas fuera: es una web de hobby
-  const pool = NEWS_AUTO.filter((n) => !MIL.test(n.title)).filter((n) => { const k = `${n.source}|${n.date.slice(0, 10)}`; perDay[k] = (perDay[k] || 0) + 1; return perDay[k] <= 4; });
+  const pool = NEWS_AUTO.filter((n) => !MIL.test(n.title)).filter((n) => { const k = `${n.source}|${n.date.slice(0, 10)}`; perDay[k] = (perDay[k] || 0) + 1; return n.hot || perDay[k] <= 4; });
   const fresh = pool.filter((n) => Date.now() - new Date(n.date) < 7 * 864e5 && !WAR.test(n.title)).sort((a, b) => score(b) - score(a));
   const DEAL = /\$\d|€\d|\bamazon\b|\bdeals?\b|black friday|cyber monday|discount|coupon|% off|\bsale\b|price|cheaper|bundle/i; // ofertas de tiendas de EE. UU.: nunca destacadas
-  const feat = fresh.filter((n) => !DEAL.test(n.title)).slice(0, NEWS_OWN.length ? 2 : 3);
+  const feat = fresh.filter((n) => !DEAL.test(n.title)).slice(0, NEWS_OWN.length ? 2 : 3); // los temas del momento (🔥) ya puntúan más y salen primero
   const rest = pool.filter((n) => !feat.includes(n));
+  const tagTxt = (n) => `${n.hot ? `🔥 ${esc(n.hot)} · ` : ""}${n.video ? "▶ Vídeo · " : ""}${esc(n.tag)}`;
+  const dataTag = (n) => `${esc(n.tag)}${n.hot ? ` ${esc(n.hot)}` : ""}`;
   const dayLabel = (d) => new Date(d).toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Madrid" }).replace(/^./, (c) => c.toUpperCase());
   const hhmm = (d) => new Date(d).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" });
   const ownCard = (n) => `<a class="nfeat own" data-tag="RadarFPV ${esc(n.tag)}" data-slug="${esc(n.slug)}" href="${L(`noticias/${n.slug}`)}">${n.image_url ? `<img src="${esc(n.image_url)}" alt="" loading="lazy">` : ""}<div><span class="tag">RadarFPV · ${esc(n.tag)}</span><h3>${esc(n.title)}</h3>${n.summary ? `<p class="sample">${esc(n.summary)}</p>` : ""}<small>${esc(fdate(n.published_at))}</small></div></a>`;
-  const featCard = (n) => `<a class="nfeat" data-tag="${esc(n.tag)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` :'<span class="nph"></span>'}<div><span class="tag">${esc(n.tag)}</span><h3>${esc(n.title)}</h3><small>${esc(n.source)}${n.lang === "en" ? " (EN)" : ""} · ${esc(fdate(n.date))}</small></div></a>`;
+  const featCard = (n) => `<a class="nfeat${n.hot ? " hot" : ""}" data-tag="${dataTag(n)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` :'<span class="nph"></span>'}<div><span class="tag">${tagTxt(n)}</span><h3>${esc(n.title)}</h3><small>${esc(n.source)}${n.lang === "en" ? " (EN)" : ""} · ${esc(fdate(n.date))}</small></div></a>`;
   let lastDay = "", rows = "";
   rest.forEach((n, k) => {
     const dl = dayLabel(n.date);
     if (dl !== lastDay) { rows += `<h3 class="nday"${k >= 25 ? " hidden" : ""}>${esc(dl)}</h3>`; lastDay = dl; }
-    rows += `<a class="nrow" data-tag="${esc(n.tag)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow"${k >= 25 ? " hidden data-more" : ""}>${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<span class="nph"></span>'}<span><b>${esc(n.title)}</b><small><span class="tag">${esc(n.tag)}</span> ${esc(n.source)}${n.lang === "en" ? " (EN)" : ""} · ${esc(hhmm(n.date))}</small></span></a>`;
+    rows += `<a class="nrow${n.hot ? " hot" : ""}" data-tag="${dataTag(n)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow"${k >= 25 ? " hidden data-more" : ""}>${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<span class="nph"></span>'}<span><b>${esc(n.title)}</b><small><span class="tag">${tagTxt(n)}</span> ${esc(n.source)}${n.lang === "en" ? " (EN)" : ""} · ${esc(hhmm(n.date))}</small></span></a>`;
   });
   const body = `<section class="band"><div class="wrap">
   ${crumbs([[null, "Noticias"]], L)}
   <h1 class="ph1">Noticias de drones y FPV</h1>
   <p class="lead">Lo más importante del mundo de los drones, con FPV y normativa primero. Se actualiza solo varias veces al día y las noticias se guardan 30 días.</p>
-  <div class="row" id="nf" style="flex-wrap:wrap;gap:8px;margin:12px 0 18px">${["Todas", "RadarFPV", "FPV", "Normativa", "Lanzamientos", "DJI"].map((t, i) => `<button class="chip${i ? "" : " on"}" data-nt="${t}">${t}</button>`).join("")}</div>
+  <div class="row" id="nf" style="flex-wrap:wrap;gap:8px;margin:12px 0 18px">${["Todas", ...[...new Set(NEWS_AUTO.filter((n) => n.hot).map((n) => n.hot))].map((h) => "🔥 " + h), "RadarFPV", "FPV", "Normativa", "Lanzamientos", "DJI"].map((t, i) => `<button class="chip${i ? "" : " on"}${t.startsWith("🔥") ? " hotchip" : ""}" data-nt="${esc(t.replace(/^🔥 /, ""))}">${esc(t)}</button>`).join("")}</div>
   <div id="nreader"></div>
   ${NEWS_OWN.length || feat.length ? `<h2 class="nh">Destacadas</h2><div class="nfeats" id="ngrid">${NEWS_OWN.slice(0, 3).map(ownCard).join("")}${feat.map(featCard).join("")}</div>` : '<div id="ngrid"></div>'}
   <h2 class="nh">Últimas noticias</h2>
