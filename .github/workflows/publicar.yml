@@ -4,7 +4,7 @@ name: Publicar la web (rápido)
 on:
   push:
     branches: [main]
-    paths: ["web/src/**", "scraper/build-site.mjs", "scraper/i18n.mjs"]
+    paths: ["web/src/**", "scraper/build-site.mjs", "scraper/i18n.mjs", "data/articulos.json"]
   workflow_dispatch:
 
 permissions:
