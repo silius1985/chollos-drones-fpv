@@ -226,3 +226,4 @@ body>*:not(#trails):not(.bglogo):not(.modal):not(.toast){position:relative;z-ind
 .card.sold{opacity:.6}
 @media(max-width:700px){.admrow{grid-template-columns:1fr}}
 .newpin span{display:block;width:26px;height:26px;border-radius:50% 50% 50% 0;background:#ff4d00;border:3px solid #fff;transform:rotate(-45deg);box-shadow:0 0 0 6px rgba(255,77,0,.35);animation:pinpulse 1.2s infinite}@keyframes pinpulse{50%{box-shadow:0 0 0 12px rgba(255,77,0,.1)}}
+.deal .ph .hot{position:absolute;left:8px;bottom:8px;background:linear-gradient(90deg,#ff4d00,#ffb000);color:#111;font:700 11px/1 'Chakra Petch',sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:5px 8px;border-radius:6px}

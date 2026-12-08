@@ -260,7 +260,11 @@
   "Los puntos se activarán cuando abramos las cuentas de usuario.": "Les points seront activés à l’ouverture des comptes utilisateurs.",
   "Camiseta RadarFPV de regalo": "T-shirt RadarFPV offert",
   "para los 50 primeros pilotos que suban un vídeo FPV. Una por piloto, con vídeo propio y volado cumpliendo la normativa.": "pour les 50 premiers pilotes qui publient une vidéo FPV. Un par pilote, avec une vidéo personnelle tournée dans le respect de la réglementation.",
-  "Camiseta gratis a los 50 primeros": "T-shirt offert aux 50 premiers"
+  "Camiseta gratis a los 50 primeros": "T-shirt offert aux 50 premiers",
+  "Destacados": "En vedette",
+  "Novedad": "Nouveauté",
+  "Top ventas": "Meilleure vente",
+  "Tendencia": "Tendance"
  },
  "patterns": [
   [
@@ -654,6 +658,7 @@
   "Todavía no hay pilotos en el directorio. ": "Aucun pilote dans l’annuaire pour l’instant. ",
   "Todavía no hay eventos publicados. ": "Aucun événement publié pour l’instant. ",
   "Todavía no hay publicaciones. ": "Aucune publication pour l’instant. ",
-  "Todavía no hay vídeos. ": "Aucune vidéo pour l’instant. "
+  "Todavía no hay vídeos. ": "Aucune vidéo pour l’instant. ",
+  "{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}": "{nuevo:'Nouveauté',top:'Meilleure vente',tendencia:'Tendance'}"
  }
 }
