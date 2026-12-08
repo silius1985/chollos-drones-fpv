@@ -11,7 +11,7 @@ function draw(){$('#evList').innerHTML=!ev.length?'<p class="empty">Todavía no 
 $('#evList').addEventListener('click',async e=>{const r=e.target.closest('[data-erep]');if(r)try{await RF.report('events',+r.dataset.erep)}catch(err){toast(RF.msg(err))}});
 M.evento=()=>`<h3 style="font-size:26px">Publicar evento</h3>${F('Nombre del evento','<input id="en" required minlength="3" maxlength="120">')}${F('Fecha','<input id="ed" type="date" required>')}${F('Lugar','<input id="el" required maxlength="120" placeholder="Ciudad · circuito o sitio">')}${F('Tipo','<select id="et"><option>Carrera</option><option>Quedada</option><option>Curso</option><option>Otro</option></select>')}${F('Precio','<input id="ep" maxlength="40" placeholder="Gratis, 20 €…">')}${F('Enlace con más información (opcional)','<input id="eu" type="url" placeholder="https://…">')}<button class="btn p">Publicar evento</button>`;
 HOOKS.evento=async()=>{RF.need();const {data,error}=await RF.sb.from('events').insert({title:$('#en').value.trim(),starts_on:$('#ed').value,place:$('#el').value.trim(),type:$('#et').value,price:$('#ep').value.trim()||null,url:$('#eu').value.trim()||null}).select('status').single();
-  if(error)throw error;toast(data.status==='publicado'?'Evento publicado: +30 puntos':'Evento recibido: lo revisaremos antes de publicarlo');load();RF.setUser(RF.user)};
+  if(error)throw error;toast(data.status==='publicado'?'Evento publicado: +30 mAh':'Evento recibido: lo revisaremos antes de publicarlo');load();RF.setUser(RF.user)};
 document.addEventListener('click',e=>{if(e.target.closest('[data-open="evento"]')&&!RF.user){e.stopImmediatePropagation();e.preventDefault();openM('login','registro');toast('Crea una cuenta gratis para publicar eventos.')}},true);
 load();
 }

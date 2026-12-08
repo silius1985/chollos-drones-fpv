@@ -205,7 +205,7 @@ create trigger posts_bi before insert on public.posts for each row execute funct
 -- ───────────── Puntos al publicar ─────────────
 create or replace function public.award_on_publish() returns trigger
 language plpgsql security definer set search_path = public as $$
-declare pts int := case TG_TABLE_NAME when 'videos' then 10 when 'events' then 30 when 'posts' then 5 else 0 end;
+declare pts int := case TG_TABLE_NAME when 'videos' then 50 when 'events' then 30 when 'posts' then 5 else 0 end;
 begin
   if pts > 0 and new.status = 'publicado' and (TG_OP = 'INSERT' or old.status <> 'publicado') then
     perform public.add_points(new.user_id, pts);
