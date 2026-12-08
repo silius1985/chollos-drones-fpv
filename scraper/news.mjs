@@ -13,7 +13,22 @@ const FEEDS = [
   { name: "Hipertextual", url: "https://hipertextual.com/tag/drones/feed", lang: "es" },
   { name: "Todrone", url: "https://www.todrone.com/feed/", lang: "es" },
   { name: "Drones.es", url: "https://www.drones.es/feed/", lang: "es" },
+  // Gente influyente del FPV (blogs y canales de YouTube: el canal se busca por su @)
+  { name: "Unmanned Tech", url: "https://blog.unmanned.tech/rss/", fpv: true, lang: "en" },
+  { name: "Joshua Bardwell", yt: "JoshuaBardwell", fpv: true, lang: "en" },
+  { name: "Oscar Liang (YouTube)", yt: "OscarLiang", fpv: true, lang: "en" },
+  { name: "Mads Tech", yt: "MadsTech", fpv: true, lang: "en" },
+  { name: "Rotor Riot", yt: "RotorRiot", fpv: true, lang: "en" },
+  { name: "Mr Steele", yt: "MrSteeleFPV", fpv: true, lang: "en" },
+  { name: "Botgrinder", yt: "Botgrinder", fpv: true, lang: "en" },
+  { name: "Le Drib", yt: "LeDrib", fpv: true, lang: "en" },
+  { name: "r/fpv (lo más votado del día)", url: "https://www.reddit.com/r/fpv/top/.rss?t=day", fpv: true, lang: "en", max: 4 },
 ];
+// Temas del momento: se marcan como "Tendencia", salen arriba del todo y se comprueban cada 30 minutos.
+// Se editan en data/tendencias.json
+let HOT = [];
+try { HOT = JSON.parse(await readFile(new URL("../data/tendencias.json", import.meta.url), "utf8")).temas || []; } catch {}
+const hotOf = (t) => (HOT.find((h) => h.palabras.some((w) => new RegExp(`\\b${w}\\b`, h.mayusculas ? "" : "i").test(t))) || {}).nombre || "";
 const DRONE = /\b(drone|drones|dron|droni|drohne|fpv|uav|uas|dji|betafpv|quad|quadcopter|whoop|goggles|avata|mavic|aesa|easa|remote id|elrs|expresslrs|walksnail|hdzero|radiomaster|tbs)\b/i;
 const TAGS = [
   ["Normativa", /\b(faa|easa|aesa|regulat|rule|rules|law|ley|normativa|ban|prohib|remote id|licen|permit|registro|certific|airspace|espacio a[eé]reo|zona|u-space)\b/i],
@@ -26,10 +41,16 @@ const dec = (s) => String(s || "").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").
 const tag = (s, re) => { const m = s.match(re); return m ? m[1] : ""; };
 
 async function readFeed(f) {
+  if (f.yt && !f.url) {
+    const page = await fetch(`https://www.youtube.com/@${f.yt}`, { headers: { "User-Agent": "Mozilla/5.0", "Accept-Language": "en" }, signal: AbortSignal.timeout(20000) }).then((r) => r.text());
+    const id = (page.match(/"(?:externalId|channelId)":"(UC[\w-]{22})"/) || page.match(/channel\/(UC[\w-]{22})/) || [])[1];
+    if (!id) throw new Error("canal no encontrado");
+    f.url = `https://www.youtube.com/feeds/videos.xml?channel_id=${id}`;
+  }
   const r = await fetch(f.url, { headers: { "User-Agent": "RadarFPVBot/1.0 (+https://radarfpv.com)", Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml" }, signal: AbortSignal.timeout(20000) });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   const xml = await r.text();
-  const blocks = [...xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/g)].map((m) => m[0]).slice(0, 30);
+  const blocks = [...xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/g)].map((m) => m[0]).slice(0, f.max || 30);
   const out = [];
   for (const b of blocks) {
     const title = dec(tag(b, /<title[^>]*>([\s\S]*?)<\/title>/));
@@ -39,10 +60,10 @@ async function readFeed(f) {
     const cats = [...b.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/g)].map((m) => dec(m[1])).join(" ");
     if (!title || !/^https:\/\//.test(link)) continue;
     const t = `${title} ${cats}`;
-    if (!f.fpv && !DRONE.test(t)) continue;
+    if (!f.fpv && !DRONE.test(t) && !hotOf(t)) continue;
     const d = new Date(date);
     if (isNaN(d) || Date.now() - d > 21 * 864e5) continue;
-    out.push({ title: title.slice(0, 200), url: link, source: f.name, lang: f.lang, date: d.toISOString(), image: /^https:\/\//.test(img) ? img : "", tag: (TAGS.find(([, re]) => re.test(title)) || [f.fpv ? "FPV" : "Drones"])[0], fpv: !!f.fpv });
+    out.push({ title: title.slice(0, 200), url: link, source: f.name, lang: f.lang, date: d.toISOString(), image: /^https:\/\//.test(img) ? img : "", tag: (TAGS.find(([, re]) => re.test(title)) || [f.fpv ? "FPV" : "Drones"])[0], fpv: !!f.fpv, ...(hotOf(t) ? { hot: hotOf(t) } : {}), ...(f.yt ? { video: true } : {}) });
   }
   return out;
 }
@@ -52,6 +73,7 @@ try { prev = JSON.parse(await readFile(new URL("../data/noticias.json", import.m
 const all = [], log = [];
 await Promise.all(FEEDS.map(async (f) => { try { const r = await readFeed(f); all.push(...r); log.push(`OK  ${f.name}: ${r.length}`); } catch (e) { log.push(`ERR ${f.name}: ${e.message}`); } }));
 // mezcla con lo anterior (por si una fuente falla un día) y quita duplicados
+for (const n of prev) { const h = hotOf(n.title); if (h) n.hot = h; else delete n.hot; }
 const seen = new Set(), items = [];
 for (const n of [...all, ...prev].sort((a, b) => b.date.localeCompare(a.date))) {
   const k = n.url.replace(/[?#].*$/, ""); const kt = n.title.toLowerCase().replace(/\W+/g, " ").trim();

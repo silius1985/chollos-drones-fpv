@@ -271,3 +271,4 @@ body.vplaying *,body.vplaying *::before,body.vplaying *::after{animation-play-st
 .nrow img,.nrow .nph{width:200px;height:125px;object-fit:cover;border-radius:10px;background:#1d2128 url('../assets/logo-mark.svg') center/60px no-repeat;display:block}.nrow b{display:block;font-weight:600;font-size:18px;line-height:1.35;margin-bottom:6px}.nrow small{color:var(--mut);font-size:13px}.nrow .tag{font-size:10px;padding:1px 6px;margin-right:4px}
 @media(max-width:600px){.nrow{grid-template-columns:120px 1fr;gap:12px}.nrow img,.nrow .nph{width:120px;height:80px}.nrow b{font-size:15px}}
 .nfeat .nph{display:block;width:100%;aspect-ratio:16/9;background:#1d2128 url('../assets/logo-mark.svg') center/90px no-repeat}
+.nfeat.hot,.nrow.hot{box-shadow:0 0 0 2px #ff4d00 inset}.nfeat.hot .tag,.nrow.hot .tag{background:#ff4d00;color:#fff}.chip.hotchip{border-color:#ff4d00;color:#ffb000}
