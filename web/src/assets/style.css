@@ -239,3 +239,4 @@ body>*:not(#trails):not(.bglogo):not(.modal):not(.toast){position:relative;z-ind
 .shirtban:hover .sb-cta{filter:brightness(1.1)}
 @keyframes sbspin{to{transform:rotate(360deg)}}@keyframes sbfloat{50%{transform:translateY(-6px) rotate(-3deg)}}
 @media(max-width:760px){.shirtban{grid-template-columns:1fr;text-align:center;justify-items:center;padding:20px}.sb-shirt svg{width:90px;height:82px}}
+@media(max-width:640px){.tools{grid-template-columns:1fr!important}.tools .btn{width:100%}#authBtn{font-size:13px;padding:8px 12px;min-height:0;max-width:52vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
