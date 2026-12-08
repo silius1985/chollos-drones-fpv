@@ -681,6 +681,7 @@
   "Todavía no hay vídeos. ": "Noch keine Videos. ",
   "{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}": "{nuevo:'Neuheit',top:'Bestseller',tendencia:'Im Trend'}",
   "'<h3>Últimos ganadores</h3><ul>'": "'<h3>Letzte Gewinner</h3><ul>'",
-  "{primeros50:'50 primeras',video_mes:'Vídeo del mes',sorteo:'Sorteo mensual'}": "{primeros50:'Erste 50',video_mes:'Video des Monats',sorteo:'Monatliche Verlosung'}"
+  "{primeros50:'50 primeras',video_mes:'Vídeo del mes',sorteo:'Sorteo mensual'}": "{primeros50:'Erste 50',video_mes:'Video des Monats',sorteo:'Monatliche Verlosung'}",
+  "pilotos ya forman parte de RadarFPV": "Piloten sind schon bei RadarFPV"
  }
 }

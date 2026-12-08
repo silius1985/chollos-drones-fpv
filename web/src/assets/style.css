@@ -253,3 +253,5 @@ body.vplaying *,body.vplaying *::before,body.vplaying *::after{animation-play-st
 .bglogo .lg-prop{animation:none!important}.bglogo .lg-radar{animation-duration:6s!important}
 .shirtban:before{will-change:transform}
 #trails{will-change:transform;pointer-events:none}
+.memcount{margin:6px 0 14px;font-size:17px;color:#ffb000}.memcount b{font:700 26px 'Chakra Petch',sans-serif;color:#fff;margin-right:6px}
+.admstats{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}

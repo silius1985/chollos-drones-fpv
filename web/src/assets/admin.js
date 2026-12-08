@@ -2,7 +2,7 @@
 {
 const T={videos:'Vídeos',spots:'Spots',listings:'Segunda mano',events:'Eventos',posts:'Comunidad'};
 const SEL={videos:'id,title,kind,url,source,status,created_at,user_id,profiles!videos_user_id_fkey(username)',spots:'id,name,place,country,lat,lon,notes,zone_info,status,created_at,user_id,profiles!spots_user_id_fkey(username)',listings:'id,title,price,city,description,status,created_at,user_id,profiles!listings_user_id_fkey(username)',events:'id,title,starts_on,place,url,status,created_at,user_id,profiles!events_user_id_fkey(username)',posts:'id,body,status,created_at,user_id,profiles!posts_user_id_fkey(username)'};
-const box=$('#adm');let tab='pendiente';
+const box=$('#adm');let tab='miembros';
 const title=(t,x)=>t==='videos'?`${x.title} · <a href="${esc(x.url)}" target="_blank" rel="noopener">ver vídeo</a>`:t==='spots'?`${esc(x.name)} (${esc(x.place||'')}, ${esc(x.country)}) · <a href="https://drones.enaire.es/?lat=${x.lat}&lon=${x.lon}" target="_blank" rel="noopener">${x.lat.toFixed(4)}, ${x.lon.toFixed(4)}</a>${x.zone_info?'<br><small>'+esc(x.zone_info)+'</small>':''}`:t==='listings'?`${esc(x.title)} · ${esc(x.price)} € · ${esc(x.city||'')}`:t==='events'?`${esc(x.title)} · ${esc(x.starts_on)} · ${esc(x.place)}`:esc((x.body||'').slice(0,240));
 async function itemsWith(status){const sb=RF.sb;const out=[];
   for(const t of Object.keys(T)){const {data,error}=await sb.from(t).select(SEL[t]).eq('status',status).order('created_at',{ascending:false}).limit(100);if(error)throw error;(data||[]).forEach(x=>out.push([t,x]))}
@@ -10,7 +10,10 @@ async function itemsWith(status){const sb=RF.sb;const out=[];
 async function render(){if(!RF.profile?.is_admin){box.innerHTML='<p class="empty">Esta página es solo para administradores. Entra con tu cuenta de administrador.</p>';return}
   box.innerHTML='<p class="sample">Cargando…</p>';
   try{
-    if(tab==='pendiente'||tab==='oculto'){const l=await itemsWith(tab);
+    if(tab==='miembros'){const {data:st,error}=await RF.sb.rpc('admin_stats');if(error)throw error;
+      const k=(n,l)=>`<div><b>${n}</b><span>${l}</span></div>`;
+      box.innerHTML=`<div class="hstats admstats">${k(st.total,'registrados')}${k(st.confirmados,'con correo confirmado')}${k(st.hoy,'hoy')}${k(st.semana,'últimos 7 días')}${k(st.mes,'últimos 30 días')}${k(st.videos,'vídeos publicados')}${k(st.spots,'spots publicados')}</div><h3 style="margin:18px 0 8px">Últimos registros</h3>`+(st.ultimos.length?st.ultimos.map(u=>`<div class="admrow"><div><b>${esc(u.username)}</b>${u.confirmado?'':' <small class="sample">· sin confirmar correo</small>'}<br><small class="sample">${esc(RF.when(u.created_at))} · ${esc(u.country||'')} · ${u.points} mAh</small></div></div>`).join(''):'<p class="empty">Todavía no hay registros.</p>')}
+    else if(tab==='pendiente'||tab==='oculto'){const l=await itemsWith(tab);
       box.innerHTML=l.length?l.map(([t,x])=>`<div class="admrow"><span class="tag">${T[t]}</span><div><b>${title(t,x)}</b><br><small class="sample">${esc(RF.name(x))} · ${esc(RF.when(x.created_at))}</small></div><div class="row"><button class="btn p" data-act="${t}|${x.id}|publicado">Aprobar</button><button class="btn" data-act="${t}|${x.id}|rechazado">Rechazar</button><button class="btn" data-ban="${x.user_id}" title="Bloquear usuario">Bloquear</button></div></div>`).join(''):`<p class="empty">${tab==='pendiente'?'No hay nada pendiente de aprobar.':'No hay nada oculto por denuncias.'}</p>`}
     else if(tab==='denuncias'){const {data,error}=await RF.sb.from('reports').select('id,item_type,item_id,reason,created_at').order('created_at',{ascending:false}).limit(200);if(error)throw error;
       box.innerHTML=data.length?data.map(r=>`<div class="admrow"><span class="tag">${T[r.item_type]}</span><div><b>#${r.item_id}</b> ${esc(r.reason||'(sin motivo)')}<br><small class="sample">${esc(RF.when(r.created_at))}</small></div><div class="row"><button class="btn" data-act="${r.item_type}|${r.item_id}|oculto">Ocultar</button><button class="btn" data-act="${r.item_type}|${r.item_id}|publicado">Mantener</button></div></div>`).join(''):'<p class="empty">No hay denuncias.</p>'}
