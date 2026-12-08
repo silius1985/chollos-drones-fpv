@@ -228,3 +228,14 @@ body>*:not(#trails):not(.bglogo):not(.modal):not(.toast){position:relative;z-ind
 .newpin span{display:block;width:26px;height:26px;border-radius:50% 50% 50% 0;background:#ff4d00;border:3px solid #fff;transform:rotate(-45deg);box-shadow:0 0 0 6px rgba(255,77,0,.35);animation:pinpulse 1.2s infinite}@keyframes pinpulse{50%{box-shadow:0 0 0 12px rgba(255,77,0,.1)}}
 .deal .ph .hot{position:absolute;left:8px;bottom:8px;background:linear-gradient(90deg,#ff4d00,#ffb000);color:#111;font:700 11px/1 'Chakra Petch',sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:5px 8px;border-radius:6px}
 .shirts{display:grid;gap:8px;padding-left:20px;margin:8px 0 10px}
+.shirtban{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;margin:18px 0 26px;padding:20px 26px;border-radius:18px;text-decoration:none;color:#fff;overflow:hidden;background:linear-gradient(110deg,#1a0c05 0%,#3a1608 45%,#5a1d05 100%);border:2px solid #ff4d00;box-shadow:0 0 0 1px rgba(255,176,0,.25),0 18px 50px rgba(255,77,0,.25)}
+.shirtban:before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent 0 70%,rgba(255,122,51,.35) 80%,transparent 90%);animation:sbspin 6s linear infinite;pointer-events:none}
+.shirtban>*{position:relative}
+.sb-shirt svg{width:110px;height:100px;display:block;filter:drop-shadow(0 6px 18px rgba(255,77,0,.5));animation:sbfloat 3s ease-in-out infinite}
+.sb-kicker{display:inline-block;background:#ffb000;color:#111;font:700 12px/1 'Chakra Petch',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:5px;margin-bottom:8px}
+.sb-txt strong{display:block;font:700 clamp(24px,3.4vw,40px)/1.05 'Chakra Petch',sans-serif;letter-spacing:.01em;text-transform:uppercase;background:linear-gradient(90deg,#fff,#ffd27a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sb-sub{display:block;margin-top:8px;color:#f4d9c8;font-size:15px;max-width:640px}.sb-sub b{color:#fff}
+.sb-cta{background:linear-gradient(90deg,#ff4d00,#ffb000);color:#111;font:700 16px/1 'Chakra Petch',sans-serif;text-transform:uppercase;padding:16px 22px;border-radius:12px;white-space:nowrap;transform:skewX(-8deg);box-shadow:0 8px 24px rgba(255,77,0,.45)}
+.shirtban:hover .sb-cta{filter:brightness(1.1)}
+@keyframes sbspin{to{transform:rotate(360deg)}}@keyframes sbfloat{50%{transform:translateY(-6px) rotate(-3deg)}}
+@media(max-width:760px){.shirtban{grid-template-columns:1fr;text-align:center;justify-items:center;padding:20px}.sb-shirt svg{width:90px;height:82px}}

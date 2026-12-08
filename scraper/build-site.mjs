@@ -50,6 +50,7 @@ const footerRaw = await read("footer.html");
 const P = {};
 P.ad = await read("ad.html");
 P.adBanner = await read("ad-banner.html");
+P.shirt = await read("shirt-banner.html");
 for (const f of ["hero", "ofertas", "cintro", "buscar", "videos", "spots", "pilotos", "mercado", "eventos", "comunidad", "normativa", "recompensas", "anunciate", "admin"]) P[f] = await read(`pages/${f}.html`);
 
 const NAV = [["", "Ofertas", "ofertas"], ["buscar", "Comparador"], ["spots", "Spots"], ["videos", "Vídeos"], ["pilotos", "Pilotos"], ["segunda-mano", "Segunda mano"], ["eventos", "Eventos"], ["comunidad", "Comunidad"], ["normativa", "Normativa"], ["recompensas", "Recompensas"], ["anunciate", "Anúnciate"]];
@@ -163,7 +164,8 @@ const pages = [];
     .replace(/href="#eventos"/g, `href="${L("eventos")}"`).replace(/href="#comunidad"/g, `href="${L("comunidad")}"`).replace(/href="#videos"/g, `href="${L("videos")}"`).replace(/href="#normativa"/g, `href="${L("normativa")}"`);
   const tk = ALL.filter((d) => d.price >= 15).sort((a, b) => score(b) - score(a)).slice(0, 20).map((d) => `<a href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><b>-${d.discount}%</b>${esc(d.title.slice(0, 48))}<i>${eur(d.price)}</i></a>`).join("");
   const ticker = tk ? `<div class="ticker" aria-label="Últimos chollos"><div class="tk">${tk}${tk}</div></div>` : "";
-  const body = ticker + hero + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + cintro;
+  const shirt = `<div class="wrap" style="margin-top:-8px">${P.shirt.replace("{{VIDEOS}}", L("videos").replace(/index\.html$/, ""))}</div>`;
+  const body = ticker + hero + shirt + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + cintro;
   pages.push({ path, title: "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas", desc: `Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 120 tiendas de España y Europa. Precio final con IVA y sin aduanas. ${ALL.length} ofertas activas ahora.`, body, scripts: ["ofertas"],
     ld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "RadarFPV", url: `${SITE_URL}/`, inLanguage: "es-ES", description: "Buscador de ofertas de drones y material FPV en tiendas europeas." }, { "@context": "https://schema.org", "@type": "Organization", name: "RadarFPV", url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/og.png` }, itemListLd(top.length ? [...ALL].sort(byDiscount) : [], "Mejores ofertas de drones y FPV")] });
 }
@@ -191,7 +193,7 @@ function section(path, raw, label) {
 }
 const COMMUNITY = [
   ["spots", "Spots", P.spots, ["https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js", "spots"], "Spots para volar drones FPV en España y Europa · RadarFPV", "Mapa de spots para volar FPV en España y toda Europa, compartidos y confirmados por la comunidad: bandos, campos de club, long range, costa y racing. Añade el tuyo y gana puntos."],
-  ["videos", "Vídeos", P.videos.replace('<div class="vgrid" id="vidGrid"></div>', '<div class="vgrid" id="vidGrid"></div>' + P.adBanner), ["videos"], "Vídeos FPV de pilotos de España y Europa · RadarFPV", "Los mejores vídeos FPV de la comunidad: freestyle, cinematic, racing, long range y tiny whoop. Sube el tuyo desde YouTube o Vimeo y gana puntos."],
+  ["videos", "Vídeos", P.videos.replace('<div class="vgrid" id="vidGrid"></div>', '<div class="vgrid" id="vidGrid"></div>' + P.adBanner).replace(/<div class="promo">[\s\S]*?<\/div>/, P.shirt.replace("{{VIDEOS}}", "").replace('href="?subir=1"', 'href="#" data-open="video"')), ["videos"], "Vídeos FPV de pilotos de España y Europa · RadarFPV", "Los mejores vídeos FPV de la comunidad: freestyle, cinematic, racing, long range y tiny whoop. Sube el tuyo desde YouTube o Vimeo y gana puntos."],
   ["pilotos", "Pilotos", P.pilotos.replace('<div class="grid" id="pilotGrid"></div>', '<div class="grid" id="pilotGrid"></div>' + P.ad), ["pilotos"], "Pilotos de drones FPV para contratar · RadarFPV", "Directorio gratuito de pilotos de dron FPV para inmobiliarias, eventos, deportes y publicidad en toda España. Pide presupuesto directamente al piloto."],
   ["segunda-mano", "Segunda mano", P.mercado, ["mercado"], "Drones y material FPV de segunda mano · RadarFPV", "Compra y vende drones FPV, gafas, radios, motores y baterías de segunda mano entre pilotos. Publicar anuncios es gratis."],
   ["eventos", "Eventos", P.eventos, ["eventos"], "Carreras y quedadas de drones FPV · RadarFPV", "Calendario de carreras de drones, quedadas de freestyle y cursos de FPV en España, publicados por clubes y pilotos."],
