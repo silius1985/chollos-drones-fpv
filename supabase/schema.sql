@@ -370,3 +370,11 @@ begin
 end $$;
 grant execute on function public.admin_set_status(text,bigint,text), public.admin_ban(uuid,boolean), public.admin_shirt_winners() to authenticated;
 grant usage on all sequences in schema public to authenticated;
+
+-- ───────────── Cambios posteriores ─────────────
+alter table public.spots add column if not exists state text not null default 'libre';
+do $$ begin
+  if not exists (select 1 from pg_constraint where conname = 'spots_state_check') then
+    alter table public.spots add constraint spots_state_check check (state in ('libre','permiso','club'));
+  end if;
+end $$;

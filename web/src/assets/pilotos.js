@@ -1,10 +1,21 @@
+/* Directorio de pilotos para contratar: perfiles que se anuncian gratis, ordenados por puntos */
 {
-/* PILOTOS */
-const pil=[];
-const drawP=()=>{const q=$('#pq').value.toLowerCase(),s=$('#ps').value;
-  const l=pil.filter(x=>(!s||x.s===s)&&(x.n+x.p).toLowerCase().includes(q)).sort((a,b)=>b.pro-a.pro);
-  $('#pilotGrid').innerHTML=!pil.length?'<p class="empty">Todavía no hay pilotos en el directorio. Esta sección abre muy pronto, cuando activemos las cuentas de usuario.</p>':l.map(x=>`<div class="card${x.pro?' pro':''}"><div class="row" style="gap:12px;flex-wrap:nowrap"><div class="av" style="background:${x.c}">${esc(x.n.split(' ').map(w=>w[0]).join(''))}</div><div><h3>${esc(x.n)}</h3><span class="sample">${esc(x.p)}</span></div></div><div class="row">${x.pro?'<span class="tag pro">Destacado</span>':''}<span class="tag">${esc(x.s)}</span><span class="tag">Operador registrado</span></div><div>${esc(x.r)} · ${(x.v*35).toLocaleString("es-ES")} pts</div><button class="btn" data-open="contact" data-who="${esc(x.n)}">Pedir presupuesto</button></div>`).join('')||'<p class="sample">Ningún piloto coincide con la búsqueda.</p>'};
+let pil=[],loaded=false;
+const COLS=['#7a3cff','#ff4d00','#0a8f7a','#1240e0','#c2185b','#5d7a12'];
+async function load(){const sb=await RF.ready;if(!sb)return;
+  const {data}=await sb.from('profiles').select('id,username,region,country,specialty,rates,operator_no,bio,points').eq('pilot_listed',true).eq('banned',false).order('points',{ascending:false}).limit(300);
+  pil=data||[];loaded=true;drawP()}
+const drawP=()=>{if(!loaded)return;const q=$('#pq').value.toLowerCase(),s=$('#ps').value;
+  const l=pil.filter(x=>(!s||x.specialty===s)&&((x.username||'')+' '+(x.region||'')).toLowerCase().includes(q));
+  $('#pilotGrid').innerHTML=!pil.length?'<p class="empty">Todavía no hay pilotos en el directorio. ¡Anúnciate gratis y sé el primero!</p>':!l.length?'<p class="empty">Ningún piloto coincide con tu búsqueda.</p>':l.map((x,i)=>`<div class="card${x.points>=1000?' pro':''}"><div class="row" style="gap:12px;flex-wrap:nowrap"><div class="av" style="background:${COLS[i%COLS.length]}">${esc((x.username||'?').slice(0,2).toUpperCase())}</div><div><h3>${esc(x.username)}</h3><span class="sample">${esc(x.region||'')}</span></div></div><div class="row">${x.specialty?`<span class="tag">${esc(x.specialty)}</span>`:''}${x.operator_no?'<span class="tag">Operador registrado</span>':''}<span class="tag">${esc(x.points)} pts</span></div>${x.bio?`<p class="sample">${esc(x.bio)}</p>`:''}${x.rates?`<b>${esc(x.rates)}</b>`:''}${RF.user&&RF.user.id===x.id?'<button class="btn" data-open="pro">Editar mi perfil</button>':`<button class="btn p" data-hire="${x.id}">Pedir presupuesto</button>`}</div>`).join('')};
 $('#pq').oninput=drawP;$('#ps').onchange=drawP;
-
-drawP();
+$('#pilotGrid').addEventListener('click',e=>{const b=e.target.closest('[data-hire]');if(!b)return;try{RF.need();openM('contact',pil.find(p=>p.id===b.dataset.hire))}catch(err){toast(RF.msg(err))}});
+M.contact=x=>`<h3 style="font-size:26px">Presupuesto a ${esc(x.username)}</h3>${F('Tipo de trabajo','<select id="ct1"><option>Inmobiliaria</option><option>Evento</option><option>Publicidad</option><option>Deportes</option><option>Otro</option></select>')}${F('Fecha aproximada','<input id="ct2" type="date">')}${F('Descripción','<textarea id="ct3" rows="4" required maxlength="1800"></textarea>')}<button class="btn p">Enviar solicitud</button>`;
+HOOKS.contact=x=>RF.message(x.id,`[Presupuesto · ${$('#ct1').value}${$('#ct2').value?' · '+$('#ct2').value:''}]\n${$('#ct3').value.trim()}`);
+M.pro=()=>{const p=RF.profile||{};const sp=['Inmobiliaria','Eventos','Deportes','Publicidad'];return `<h3 style="font-size:26px">Anúnciate como piloto</h3><p class="sample">Gratis. Cuantos más puntos ganes participando, más arriba saldrás en el directorio.</p>${F('Nombre profesional',`<input id="pn" required minlength="2" maxlength="40" value="${esc(p.username||'')}">`)}${F('Provincia',`<input id="pr" required maxlength="60" value="${esc(p.region||'')}">`)}${F('Especialidad',`<select id="pe">${sp.map(s=>`<option${p.specialty===s?' selected':''}>${s}</option>`).join('')}</select>`)}${F('Tarifa orientativa',`<input id="pt" maxlength="60" placeholder="desde 200 €/día" value="${esc(p.rates||'')}">`)}${F('Número de operador AESA',`<input id="po" maxlength="40" placeholder="ESP…" value="${esc(p.operator_no||'')}">`)}${F('Sobre ti',`<textarea id="pb" rows="3" maxlength="500">${esc(p.bio||'')}</textarea>`)}<label style="flex-direction:row;align-items:center;gap:8px"><input type="checkbox" id="pl" style="width:auto;min-height:0" ${p.pilot_listed===false&&p.specialty?'':'checked'}> Mostrarme en el directorio</label><button class="btn p">Guardar mi perfil de piloto</button>`};
+HOOKS.pro=async()=>{RF.need();const {error}=await RF.sb.from('profiles').update({username:$('#pn').value.trim(),region:$('#pr').value.trim(),specialty:$('#pe').value,rates:$('#pt').value.trim()||null,operator_no:$('#po').value.trim()||null,bio:$('#pb').value.trim()||null,pilot_listed:$('#pl').checked}).eq('id',RF.user.id);
+  if(error)throw error;toast('Perfil de piloto guardado');await RF.setUser(RF.user);load()};
+document.addEventListener('click',e=>{if(e.target.closest('[data-open="pro"]')&&!RF.user){e.stopImmediatePropagation();e.preventDefault();openM('login','registro');toast('Crea una cuenta gratis para anunciarte como piloto.')}},true);
+RF.onUser(()=>drawP());
+load();
 }
