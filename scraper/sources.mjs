@@ -208,3 +208,26 @@ export const OBSOLETE = ["phantom 2","phantom 3","phantom 4","inspire 1","mavic 
 // Si es el dron, pasa a "Drones con cámara"; si es un accesorio suyo, se descarta.
 export const STABILIZED = ["mavic","dji mini","mini 2","mini 3","mini 4","mini 5","dji air","air 2s","air 3","phantom","inspire","matrice","agras","dji neo","dji flip","lito ","autel","evo lite","evo nano","evo ii","evo 2","potensic atom","atom se","hubsan zino","zino mini","fimi x8","fimi mini","holy stone hs","gimbal drone","drone con gimbal","dron con gimbal","4k gps","gps drone","drone gps","hoverair","antigravity","insta360 a1"];
 export const ACCESSORY = ["battery","batería","bateria","batterie","akku","accu","propeller","hélice","helice","propeller guard","protector","filter","filtro","nd ","case","funda","maleta","bag","bolsa","tas ","charger","cargador","chargeur","charging hub","hub","cable","strap","landing pad","sticker","skin","mount","soporte","spare","repuesto","replacement","for dji","para dji","pour dji","compatible"];
+
+// Secciones de outlet, liquidación y fin de serie: suelen ser restos desfasados, no se usan para ofertas
+export const OUTLET = ["outlet","liquidaci","clearance","restposten","abverkauf","fin de serie","fin de série","end of line","discontinued","descatalogad","fuori produzione","b-stock","bstock","b stock","open box","openbox","caja abierta","ex demo","demo unit","renewed","reconditionn","ricondizionat","generalüberholt","seconda scelta","2. wahl","embalaje dañado","caja dañada","damaged box","verpackung beschädigt","last chance","ultima oportunidad","última oportunidad","derniere chance","dernière chance","fondo de armario","oportunidad-","/outlet","/liquidacion","/clearance","/restposten","/sale-outlet"];
+
+// Lo que más se vende y está de moda ahora en FPV y drones (peso = cuánto sube en la lista).
+// Se combina con las listas de "más vendidos" y las novedades que publican las propias tiendas.
+export const TRENDING = [
+  [["meteor75 pro","meteor 75 pro"],40],[["meteor65 pro","meteor 65 pro"],35],[["meteor85"],25],
+  [["air75 ii","air75 2","air 75 ii","air65 ii","air65 2","air 65 ii"],40],[["aquila20"],20],[["pavo20 pro","pavo 20 pro"],25],[["pavo pico"],20],[["pavo35"],15],
+  [["chupito"],40],[["mojito"],40],[["tango 2","tango2"],20],[["crossfire nano","tracer nano"],15],
+  [["radiomaster pocket"],35],[["radiomaster boxer"],30],[["tx16s mkii","tx16s mk ii"],25],[["radiomaster gx12","gx12"],30],[["zorro"],15],[["tx15"],25],
+  [["elrs","expresslrs"],15],[["gemini"],10],
+  [["o4 pro"],40],[["o4 air unit","o4 lite"],35],[["goggles n3"],35],[["goggles 3"],35],[["goggles integra"],20],[["goggles 2"],15],
+  [["avata 2"],30],[["dji neo 2","neo 2"],25],[["dji flip"],25],[["mini 5 pro"],35],[["mini 4 pro"],25],[["air 3s"],30],[["mavic 4"],35],[["osmo 360"],20],[["osmo action 5","osmo action 6"],20],[["insta360 x5"],25],[["antigravity a1"],25],
+  [["walksnail avatar","moonlight"],20],[["hdzero"],15],[["caddx ascent","caddx walnut"],15],[["runcam thumb"],15],[["gopro hero 13","gopro hero13"],15],
+  [["nazgul evoque","nazgul eco","nazgul xl"],20],[["mark5","mark 5"],20],[["cinelog"],20],[["source one"],15],[["chimera"],15],[["cetus x","cetus pro"],20],[["mobula"],20],[["pyrodrone"],10],
+  [["speedybee f405","speedybee f7","speedybee master"],20],[["f722"],10],[["aio"],5],
+  [["xing2","xing 2"],15],[["velox"],10],[["ecii","eco ii"],10],
+  [["gemfan 51466","gemfan 51477","hq 5.1x3","hqprop 5.1"],15],
+  [["tattu r-line","r-line v5"],15],[["cnhl"],10],[["gnb"],10],
+];
+// Marcas FPV de referencia (también se usan para destacar)
+export const FPV_BRANDS = ["betafpv","iflight","geprc","tbs","team blacksheep","radiomaster","foxeer","speedybee","t-motor","tmotor","emax","happymodel","flywoo","diatone","gemfan","hqprop","tattu","caddx","runcam","walksnail","hdzero","dji","axisflying","holybro","rushfpv","rush fpv","brotherhobby","lumenier","jumper"];

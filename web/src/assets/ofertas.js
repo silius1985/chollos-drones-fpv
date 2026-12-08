@@ -11,7 +11,7 @@ const q$=s=>document.querySelector(s);
 const eur=n=>Number(n).toLocaleString("es-ES",{style:"currency",currency:"EUR"});
 const ago=iso=>{const m=Math.max(1,Math.round((Date.now()-new Date(iso))/6e4));return m<60?`hace ${m} min`:m<1440?`hace ${Math.round(m/60)} h`:`hace ${Math.round(m/1440)} días`};
 let all=[],sec=CFG.sec||"fpv",sub=CFG.sub||"",meta={};
-const card=d=>`<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><div class="ph${d.image?'':' no'}">${d.image?`<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" style="width:100%;height:100%;object-fit:contain">`:DRONE}<span class="off">-${esc(d.discount)}%</span>${d.lowest?'<span class="low">Mínimo</span>':''}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(tShip(d.shipping))}</div></div></a>`;
+const card=d=>`<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><div class="ph${d.image?'':' no'}">${d.image?`<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" style="width:100%;height:100%;object-fit:contain">`:DRONE}<span class="off">-${esc(d.discount)}%</span>${d.lowest?'<span class="low">Mínimo</span>':''}${d.tag?`<span class="hot">${{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}[d.tag]}</span>`:''}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(tShip(d.shipping))}</div></div></a>`;
 function draw(){
   if(!q$('#ofGrid'))return;
   const fixed=!!CFG.sec,cnt=k=>{const n=all.filter(d=>d.section===k).length;return n||(CFG.counts||{})[k]||0};
@@ -20,7 +20,7 @@ function draw(){
   q$('#ofSubs').innerHTML=subs.length>1?[`<button class="chip${!sub?' on':''}" data-sub="">Todo</button>`,...subs.map(s=>`<button class="chip${s===sub?' on':''}" data-sub="${esc(s)}">${esc(tSub(s))}</button>`)].join(''):'';
   const q=q$('#ofQ').value.trim().toLowerCase(),st=q$('#ofStore').value,so=q$('#ofSort').value;
   const l=inS.filter(d=>(!sub||d.sub===sub)&&(!st||d.store===st)&&(!q||d.title.toLowerCase().includes(q)));
-  l.sort(so==='asc'?(a,b)=>a.price-b.price:so==='desc'?(a,b)=>b.price-a.price:so==='new'?(a,b)=>String(b.firstSeen).localeCompare(a.firstSeen):(a,b)=>b.discount-a.discount);
+  l.sort(so==='asc'?(a,b)=>a.price-b.price:so==='desc'?(a,b)=>b.price-a.price:so==='new'?(a,b)=>String(b.firstSeen).localeCompare(a.firstSeen):so==='discount'?(a,b)=>b.discount-a.discount:(a,b)=>(b.score||0)-(a.score||0)||b.discount-a.discount);
   q$('#ofGrid').innerHTML=l.map(card).join('')||`<div class="of-empty">${EMPTY[sec]}</div>`;
 }
 function apply(j,c){
@@ -32,7 +32,7 @@ function apply(j,c){
   set('stDeals',all.length);set('stStores',ok||new Set(all.map(d=>d.store)).size);set('stTop',all.length?'-'+Math.max(...all.map(d=>d.discount))+'%':'—');set('stUpd',ago(upd).replace('hace ',''));
   if(q$('#ofStore')){const v=q$('#ofStore').value;q$('#ofStore').innerHTML='<option value="">Todas las tiendas</option>'+[...new Set(all.filter(d=>d.section===sec).map(d=>d.store))].sort().map(s=>`<option${s===v?' selected':''}>${esc(s)}</option>`).join('')}
   const td=document.getElementById('topDeals');
-  if(td){const sc=d=>(d.was-d.price)*Math.sqrt(d.discount)*(d.lowest?1.2:1);const top=all.filter(d=>d.price>=15).sort((a,b)=>sc(b)-sc(a)).slice(0,4);td.innerHTML=top.map(card).join('')}
+  if(td){const sc=d=>(d.score||0)*10+(d.was-d.price)*Math.sqrt(d.discount)*(d.lowest?1.2:1)/10;const top=all.filter(d=>d.price>=15).sort((a,b)=>sc(b)-sc(a)).slice(0,4);td.innerHTML=top.map(card).join('')}
   draw();
 }
 document.addEventListener('click',e=>{const t=e.target.closest('[data-sec]');if(t){sec=t.dataset.sec;sub='';apply(meta.j,meta.c)}const c=e.target.closest('[data-sub]');if(c&&c.closest('#ofSubs')){sub=c.dataset.sub;draw()}});

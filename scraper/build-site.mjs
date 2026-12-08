@@ -73,7 +73,7 @@ function breadcrumbLd(trail) {
 }
 
 function card(d) {
-  return `<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><div class="ph${d.image ? "" : " no"}">${d.image ? `<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" style="width:100%;height:100%;object-fit:contain">` : ""}<span class="off">-${esc(d.discount)}%</span>${d.lowest ? '<span class="low">Mínimo</span>' : ""}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(d.shipping)}</div></div></a>`;
+  return `<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><div class="ph${d.image ? "" : " no"}">${d.image ? `<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" style="width:100%;height:100%;object-fit:contain">` : ""}<span class="off">-${esc(d.discount)}%</span>${d.lowest ? '<span class="low">Mínimo</span>' : ""}${d.tag ? `<span class="hot">${{ nuevo: "Novedad", top: "Top ventas", tendencia: "Tendencia" }[d.tag]}</span>` : ""}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(d.shipping)}</div></div></a>`;
 }
 function itemListLd(list, name) {
   return {
@@ -127,7 +127,7 @@ ${scriptTags}
 
 // ---------- Ofertas ----------
 const counts = Object.fromEntries(SECS.map(([k]) => [k, ALL.filter((d) => d.section === k).length]));
-const byDiscount = (a, b) => b.discount - a.discount;
+const byDiscount = (a, b) => (b.score || 0) - (a.score || 0) || b.discount - a.discount;
 const maxDisc = ALL.length ? Math.max(...ALL.map((d) => d.discount)) : 0;
 const agoTxt = (() => { const m = Math.max(1, Math.round((NOW - new Date(UPDATED)) / 6e4)); return m < 60 ? `${m} min` : m < 1440 ? `${Math.round(m / 60)} h` : `${Math.round(m / 1440)} días`; })();
 const linksFrom = (path) => { const L = linker(path); return Object.fromEntries(SECS.map(([k, , s]) => [k, L(`ofertas/${s}`)])); };
@@ -153,7 +153,7 @@ const pages = [];
 {
   const path = "";
   const L = linker(path);
-  const score = (d) => (d.was - d.price) * Math.sqrt(d.discount) * (d.lowest ? 1.2 : 1);
+  const score = (d) => (d.score || 0) * 10 + (d.was - d.price) * Math.sqrt(d.discount) * (d.lowest ? 1.2 : 1) / 10;
   const top = ALL.filter((d) => d.price >= 15).sort((a, b) => score(b) - score(a)).slice(0, 4);
   let hero = P.hero.replace("{{AD_BANNER}}", P.adBanner).replace("{{BUSCAR}}", L("buscar").replace(/index\.html$/, ""))
     .replace('<div class="topdeals" id="topDeals"></div>', `<div class="topdeals" id="topDeals">${top.map(card).join("")}</div>`)

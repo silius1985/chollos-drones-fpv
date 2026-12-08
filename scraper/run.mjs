@@ -2,7 +2,7 @@
 // Lee las tiendas de sources.mjs, guarda el histórico de precios y publica data/deals.json.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
-import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY } from "./sources.mjs";
+import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS } from "./sources.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
@@ -28,11 +28,15 @@ const decode = (s) => s.replace(/&amp;/g, "&").replace(/&#0?39;|&apos;/g, "'").r
 
 // Catálogo completo (todos los productos, en oferta o no) para el comparador de precios
 const CATALOG = [];
+const BEST = new Map();   // url -> puesto en la lista de más vendidos de su tienda
+const NEWP = new Set();   // url de productos publicados hace menos de 45 días
+const cleanUrl = (u) => String(u || "").replace(/[?#].*$/, "").replace(/\/$/, "");
 const MAX_CATALOG_PER_STORE = 5000;
 
 // ---------- Adaptadores por tipo de tienda ----------
 async function woo(src) {
   const out = [];
+  await wooBest(src);
   for (let page = 1; page <= 10; page++) {
     const list = await get(`${src.base}/wp-json/wc/store/v1/products?on_sale=true&per_page=100&page=${page}`, true);
     if (!Array.isArray(list) || !list.length) break;
@@ -47,6 +51,13 @@ async function woo(src) {
     if (list.length < 100) break;
   }
   return out;
+}
+
+async function wooBest(src) {
+  try {
+    const list = await get(`${src.base}/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=60`, true);
+    if (Array.isArray(list)) list.forEach((p, i) => { const u = cleanUrl(p.permalink); if (!BEST.has(u)) BEST.set(u, i + 1); });
+  } catch {}
 }
 
 async function wooCatalog(src) {
@@ -69,11 +80,18 @@ async function shopify(src) {
   // Si no se puede saber la moneda de una tienda de fuera del euro, sus precios se descartan
   let currency = ["CZ", "PL", "HU", "RO", "SE", "DK"].includes(src.country) ? "DESCONOCIDA" : "EUR";
   try { currency = (await get(`${src.base}/cart.js`, true)).currency || currency; } catch {}
+  for (const h of ["best-sellers", "bestsellers", "best-seller", "bestseller", "best-selling", "top-sellers", "mas-vendidos", "los-mas-vendidos", "meilleures-ventes", "bestseller-1", "topseller"]) {
+    try {
+      const { products } = await get(`${src.base}/collections/${h}/products.json?limit=60`, true);
+      if (products?.length) { products.forEach((p, i) => { const u = cleanUrl(`${src.base}/products/${p.handle}`); if (!BEST.has(u)) BEST.set(u, i + 1); }); break; }
+    } catch {}
+  }
   for (let page = 1; page <= 20; page++) {
     const { products } = await get(`${src.base}/products.json?limit=250&page=${page}`, true);
     if (!products?.length) break;
     for (const p of products) {
       const avail = (p.variants || []).filter((x) => x.available && +x.price > 0).sort((a, b) => +a.price - +b.price)[0];
+      if (Date.now() - new Date(p.published_at || p.created_at || 0).getTime() < 45 * 864e5) NEWP.add(cleanUrl(`${src.base}/products/${p.handle}`));
       if (avail) CATALOG.push({ src, title: decode(p.title), url: `${src.base}/products/${p.handle}`, price: +avail.price, was: +avail.compare_at_price || 0, currency, cats: `${p.product_type || ""} ${(p.tags || []).join(" ")} ${p.vendor || ""}` });
       const v = p.variants?.find((x) => x.available && +x.compare_at_price > +x.price) || null;
       if (!v) continue;
@@ -222,6 +240,8 @@ async function processSource(src) {
       }
       const discount = Math.round((1 - it.price / it.was) * 100);
       if (discount < MIN_DISCOUNT || discount > 85) continue;
+      // Nada de secciones de outlet, liquidación o fin de serie: suelen ser productos desfasados
+      if (OUTLET.some((w) => ` ${it.title} ${it.cats} ${it.url} `.toLowerCase().includes(w))) continue;
       const cls = classify(it);
       if (!cls) continue;
       if (!src.fpv && src.type !== "aliexpress") {
@@ -261,7 +281,30 @@ await Promise.all(Array.from({ length: 10 }, async () => { while (queue.length) 
 const cutoff = Date.now() - HISTORY_DAYS * 864e5;
 for (const [k, v] of Object.entries(history)) if (new Date(v.seen).getTime() < cutoff) delete history[k];
 
-deals.sort((a, b) => b.discount - a.discount);
+// ---------- Lo más vendido, novedades y lo que está de moda, primero ----------
+{
+  const norm = (t) => ` ${String(t).toLowerCase().replace(/[^a-z0-9áéíóúüñ.]+/g, " ")} `;
+  const STOP = new Set(["fpv","drone","dron","kit","pack","set","new","nuevo","pcs","pc","with","con","for","para","and","the","de","la","el","version","edition","black","white","red","blue","negro","blanco","rojo","azul","mm","inch","pulgadas"]);
+  // En cuántas tiendas distintas está el mismo modelo (si lo venden muchas, es que se vende)
+  const catalog = CATALOG.map((c) => [norm(c.title), c.src.id]);
+  const keyOf = (t) => norm(t).trim().split(" ").filter((w) => w.length > 2 && !STOP.has(w)).slice(0, 3);
+  for (const d of deals) {
+    const t = norm(`${d.title}`);
+    let trend = 0;
+    for (const [words, w] of TRENDING) if (words.some((x) => t.includes(` ${x} `))) trend = Math.max(trend, w);
+    const u = cleanUrl(d.url);
+    const rank = BEST.get(u);
+    const best = rank ? Math.round(40 * (1 - (rank - 1) / 60)) : 0;
+    const isNew = NEWP.has(u);
+    const key = keyOf(d.title);
+    let shops = 1;
+    if (key.length >= 2) { const s = new Set(); for (const [ct, id] of catalog) if (key.every((k) => ct.includes(` ${k} `))) s.add(id); shops = Math.max(1, s.size); }
+    const brand = FPV_BRANDS.some((b) => t.includes(` ${b} `)) || COMMERCIAL_BRANDS.some((b) => t.includes(` ${b} `)) ? 8 : 0;
+    d.score = trend + best + (isNew ? 25 : 0) + Math.min(shops - 1, 6) * 6 + brand + Math.min(d.discount, 50) * 0.4 + (d.lowest ? 4 : 0);
+    if (trend >= 25) d.tag = "tendencia"; if (best >= 20) d.tag = "top"; if (isNew) d.tag = "nuevo";
+  }
+}
+deals.sort((a, b) => b.score - a.score || b.discount - a.discount);
 await mkdir(DATA, { recursive: true });
 await writeFile(new URL("deals.json", DATA), JSON.stringify({ updated: now.toISOString(), stores, deals }, null, 1));
 await writeFile(new URL("history.json", DATA), JSON.stringify(history));
