@@ -20,7 +20,7 @@ function draw(){
   q$('#ofSubs').innerHTML=subs.length>1?[`<button class="chip${!sub?' on':''}" data-sub="">Todo</button>`,...subs.map(s=>`<button class="chip${s===sub?' on':''}" data-sub="${esc(s)}">${esc(tSub(s))}</button>`)].join(''):'';
   const q=q$('#ofQ').value.trim().toLowerCase(),st=q$('#ofStore').value,so=q$('#ofSort').value;
   const l=inS.filter(d=>(!sub||d.sub===sub)&&(!st||d.store===st)&&(!q||d.title.toLowerCase().includes(q)));
-  l.sort(so==='asc'?(a,b)=>a.price-b.price:so==='desc'?(a,b)=>b.price-a.price:so==='new'?(a,b)=>String(b.firstSeen).localeCompare(a.firstSeen):so==='discount'?(a,b)=>b.discount-a.discount:(a,b)=>(b.score||0)-(a.score||0)||b.discount-a.discount);
+  l.sort(so==='asc'?(a,b)=>a.price-b.price:so==='desc'?(a,b)=>b.price-a.price:so==='new'?(a,b)=>String(b.firstSeen).localeCompare(a.firstSeen):so==='discount'?(a,b)=>b.discount-a.discount:(a,b)=>(b.sec==='fpv')-(a.sec==='fpv')||(b.score||0)-(a.score||0)||b.discount-a.discount);
   q$('#ofGrid').innerHTML=l.map(card).join('')||`<div class="of-empty">${EMPTY[sec]}</div>`;
 }
 function apply(j,c){
@@ -32,7 +32,7 @@ function apply(j,c){
   set('stDeals',all.length);set('stStores',ok||new Set(all.map(d=>d.store)).size);set('stTop',all.length?'-'+Math.max(...all.map(d=>d.discount))+'%':'—');set('stUpd',ago(upd).replace('hace ',''));
   if(q$('#ofStore')){const v=q$('#ofStore').value;q$('#ofStore').innerHTML='<option value="">Todas las tiendas</option>'+[...new Set(all.filter(d=>d.section===sec).map(d=>d.store))].sort().map(s=>`<option${s===v?' selected':''}>${esc(s)}</option>`).join('')}
   const td=document.getElementById('topDeals');
-  if(td){const sc=d=>(d.score||0)*10+(d.was-d.price)*Math.sqrt(d.discount)*(d.lowest?1.2:1)/10;const top=all.filter(d=>d.price>=15).sort((a,b)=>sc(b)-sc(a)).slice(0,4);td.innerHTML=top.map(card).join('')}
+  if(td){const sc=d=>(d.sec==='fpv'?1000:0)+(d.score||0)*10+Math.min(d.was-d.price,150)*Math.sqrt(d.discount)/10;const top=all.filter(d=>d.price>=15).sort((a,b)=>sc(b)-sc(a)).slice(0,4);td.innerHTML=top.map(card).join('')}
   draw();
 }
 document.addEventListener('click',e=>{const t=e.target.closest('[data-sec]');if(t){sec=t.dataset.sec;sub='';apply(meta.j,meta.c)}const c=e.target.closest('[data-sub]');if(c&&c.closest('#ofSubs')){sub=c.dataset.sub;draw()}});

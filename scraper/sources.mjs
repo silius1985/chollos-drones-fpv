@@ -206,7 +206,7 @@ export const OBSOLETE = ["phantom 2","phantom 3","phantom 4","inspire 1","mavic 
 
 // Drones estabilizados (con GPS y gimbal): nunca van a la sección FPV.
 // Si es el dron, pasa a "Drones con cámara"; si es un accesorio suyo, se descarta.
-export const STABILIZED = ["mavic","dji mini","mini 2","mini 3","mini 4","mini 5","dji air","air 2s","air 3","phantom","inspire","matrice","agras","dji neo","dji flip","lito ","autel","evo lite","evo nano","evo ii","evo 2","potensic atom","atom se","hubsan zino","zino mini","fimi x8","fimi mini","holy stone hs","gimbal drone","drone con gimbal","dron con gimbal","4k gps","gps drone","drone gps","hoverair","antigravity","insta360 a1"];
+export const STABILIZED = ["antigravity","insta360 x5","insta360 x4","mavic","dji mini","mini 2","mini 3","mini 4","mini 5","dji air","air 2s","air 3","phantom","inspire","matrice","agras","dji neo","dji flip","lito ","autel","evo lite","evo nano","evo ii","evo 2","potensic atom","atom se","hubsan zino","zino mini","fimi x8","fimi mini","holy stone hs","gimbal drone","drone con gimbal","dron con gimbal","4k gps","gps drone","drone gps","hoverair","antigravity","insta360 a1"];
 export const ACCESSORY = ["battery","batería","bateria","batterie","akku","accu","propeller","hélice","helice","propeller guard","protector","filter","filtro","nd ","case","funda","maleta","bag","bolsa","tas ","charger","cargador","chargeur","charging hub","hub","cable","strap","landing pad","sticker","skin","mount","soporte","spare","repuesto","replacement","for dji","para dji","pour dji","compatible"];
 
 // Secciones de outlet, liquidación y fin de serie: suelen ser restos desfasados, no se usan para ofertas
@@ -217,7 +217,7 @@ export const OUTLET = ["outlet","liquidaci","clearance","restposten","abverkauf"
 export const TRENDING = [
   [["meteor75 pro","meteor 75 pro"],40],[["meteor65 pro","meteor 65 pro"],35],[["meteor85"],25],
   [["air75 ii","air75 2","air 75 ii","air65 ii","air65 2","air 65 ii"],40],[["aquila20"],20],[["pavo20 pro","pavo 20 pro"],25],[["pavo pico"],20],[["pavo35"],15],
-  [["chupito"],40],[["mojito"],40],[["tango 2","tango2"],20],[["crossfire nano","tracer nano"],15],
+  [["chupito"],40],[["mojito gt","mojito"],45],[["tango 2","tango2"],20],[["crossfire nano","tracer nano"],15],
   [["radiomaster pocket"],35],[["radiomaster boxer"],30],[["tx16s mkii","tx16s mk ii"],25],[["radiomaster gx12","gx12"],30],[["zorro"],15],[["tx15"],25],
   [["elrs","expresslrs"],15],[["gemini"],10],
   [["o4 pro"],40],[["o4 air unit","o4 lite"],35],[["goggles n3"],35],[["goggles 3"],35],[["goggles integra"],20],[["goggles 2"],15],

@@ -127,6 +127,38 @@ async function prestashop(src) {
       if (!/rel="next"/i.test(html)) break;
     }
   }
+  // Catálogo completo: todas las categorías de la tienda, para el comparador y para encontrar más rebajas
+  const seen = new Set(out.map((o) => o.url));
+  try {
+    const home = await get(src.base + "/");
+    const esc = src.base.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const cats = [...new Set([...home.matchAll(new RegExp(`href="(${esc}/(?:[a-z]{2}/)?\\d+-[a-z0-9-]+)"`, "gi"))].map((m) => m[1]))].slice(0, 80);
+    let pages = 0;
+    for (let i = 0; i < cats.length && pages < 600; i += 4) {
+      await Promise.all(cats.slice(i, i + 4).map(async (cat) => {
+        for (let page = 1; page <= 30 && pages < 600; page++) {
+          let html; try { html = await get(`${cat}${page > 1 ? `?page=${page}` : ""}`); } catch { break; }
+          pages++;
+          const blocks = html.split(/<article[^>]*product-miniature/i).slice(1);
+          if (!blocks.length) break;
+          for (const b of blocks) {
+            const link = b.match(/class="[^"]*product-title[^"]*"[^>]*>\s*<a[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
+            const price = b.match(/class="(?:[^"]*\s)?price(?:\s[^"]*)?"[^>]*>([^<]+)</i);
+            if (!link || !price || seen.has(link[1])) continue;
+            seen.add(link[1]);
+            const was = b.match(/class="[^"]*regular-price[^"]*"[^>]*>([^<]+)</i);
+            const img = b.match(/<img[^>]*(?:data-src|src)="([^"]+)"/i);
+            const title = decode(link[2]); const p = num(price[1]); const inStock = !/out-of-stock|agotado|rupture|epuise|épuisé/i.test(b);
+            if (!(p > 0) || !title) continue;
+            if (inStock) CATALOG.push({ src, title, url: link[1], price: p, currency: "EUR", cats: "" });
+            if (was && num(was[1]) > p) out.push({ title, url: link[1], image: img ? img[1] : "", price: p, was: num(was[1]), currency: "EUR", inStock, cats: "" });
+          }
+          if (!/rel="next"/i.test(html)) break;
+        }
+      }));
+    }
+    log.push(`    ${src.name}: catálogo de ${cats.length} categorías, ${pages} páginas`);
+  } catch (e) { log.push(`    ${src.name}: sin catálogo completo (${e.message})`); }
   return out;
 }
 
@@ -413,9 +445,11 @@ for (const [k, v] of Object.entries(history)) if (new Date(v.seen).getTime() < c
     const key = keyOf(d.title);
     let shops = 1;
     if (key.length >= 2) { const s = new Set(); for (const [ct, id] of catalog) if (key.every((k) => ct.includes(` ${k} `))) s.add(id); shops = Math.max(1, s.size); }
-    const brand = FPV_BRANDS.some((b) => t.includes(` ${b} `)) || COMMERCIAL_BRANDS.some((b) => t.includes(` ${b} `)) ? 8 : 0;
+    const fpvB = FPV_BRANDS.some((b) => t.includes(` ${b.trim()} `));
+    const brand = fpvB ? 15 : COMMERCIAL_BRANDS.some((b) => t.includes(` ${b} `)) ? 4 : 0;
     const part = /(chassis|charniere|couvercle|hinge|shell|carcasa|cover|replacement|repuesto|recambio|ersatz|ricambio|piece detach|spare|screw|tornill| vis |cable flex|flex cable|nappe|gimbal arm| bras | arm |housing|frame plate|bottom plate|top plate)/.test(t) && !trend;
-    d.score = (part ? 0 : 1) * (trend + best * 0.7 + (isNew ? 25 : 0)) + (part ? -20 : 0) + Math.min(shops - 1, 6) * 6 + brand + Math.min(d.discount, 50) * 0.4 + (d.lowest ? 4 : 0);
+    const ent = /(zenmuse|matrice|agras|enterprise|thermal|dock 2|dock 3|mavic 3e|mavic 3t)/.test(t);
+    d.score = (ent ? -30 : 0) + (part ? 0 : 1) * (trend + best * 0.7 + (isNew ? (fpvB || trend ? 25 : 6) : 0)) + (part ? -20 : 0) + Math.min(shops - 1, 6) * 6 + brand + Math.min(d.discount, 50) * 0.4 + (d.lowest ? 4 : 0);
     if (!part) { if (trend >= 25) d.tag = "tendencia"; if (best >= 20) d.tag = "top"; if (isNew) d.tag = "nuevo"; }
   }
 }
