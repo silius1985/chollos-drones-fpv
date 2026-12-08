@@ -243,3 +243,8 @@ body>*:not(#trails):not(.bglogo):not(.modal):not(.toast){position:relative;z-ind
 .winners ul{display:grid;gap:6px;padding-left:20px}
 .shipsel{background:#15181e;color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:8px 10px;font:600 13px/1 Inter,sans-serif;max-width:150px;cursor:pointer;flex:none}
 @media(max-width:640px){.shipsel{max-width:120px;padding:7px 8px;font-size:12px}}
+
+/* rendimiento: con un vídeo en reproducción se paran animaciones y fondos caros */
+body.vplaying .bglogo,body.vplaying #trails{display:none}
+body.vplaying *,body.vplaying *::before,body.vplaying *::after{animation-play-state:paused!important}
+@media(max-width:700px){body{background-attachment:scroll}.bglogo{filter:none;opacity:.06}}

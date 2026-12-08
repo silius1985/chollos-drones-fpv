@@ -28,7 +28,7 @@ $('#vidGrid').addEventListener('click',async e=>{
       draw();return}
     const rb=e.target.closest('[data-rep]');if(rb){await RF.report('videos',+rb.dataset.rep);return}
     const p=e.target.closest('[data-play]');if(!p)return;const v=vids.find(x=>x.id==p.dataset.play),em=v&&embed(v.url);
-    if(em)p.outerHTML=`<iframe class="vframe" src="${esc(em.src)}" title="${esc(v.title)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+    if(em)p.outerHTML=`<iframe class="vframe" src="${esc(em.src)}" title="${esc(v.title)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;document.body.classList.add('vplaying');
   }catch(err){toast(RF.msg(err))}
 });
 M.video=()=>`<h3 style="font-size:26px">Subir vídeo FPV</h3><p class="sample">Pega el enlace de tu vídeo de YouTube o Vimeo: se publica al momento si pasa el filtro. +10 puntos. La subida directa de archivos llega muy pronto.</p>${F('Enlace del vídeo','<input id="vu" type="url" placeholder="https://youtu.be/…" required>')}${F('Título','<input id="vt" required minlength="3" maxlength="120">')}${F('Tipo',`<select id="vk">${TYPES.map(t=>`<option>${t}</option>`).join('')}</select>`)}${F('Spot o lugar (opcional)','<input id="vs" maxlength="80">')}<label style="flex-direction:row;align-items:flex-start;gap:8px;font-size:13px"><input type="checkbox" required style="width:auto;min-height:0;margin-top:3px"> El vídeo es mío y lo he volado cumpliendo la normativa.</label><button class="btn p">Publicar vídeo</button>`;
