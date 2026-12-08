@@ -51,7 +51,7 @@
   "Comparador de precios FPV": "Comparatore di prezzi FPV",
   "Comparador de precios FPV: encuentra la tienda más barata · RadarFPV": "Comparatore di prezzi FPV: trova il negozio più economico · RadarFPV",
   "Comparamos las tiendas que podemos leer automáticamente; el catálogo se actualiza cada 4 horas y el precio final puede variar en la tienda. Los gastos de envío se ven al pagar.": "Confrontiamo i negozi che riusciamo a leggere automaticamente; il catalogo si aggiorna ogni 4 ore e il prezzo finale può variare nel negozio. Le spese di spedizione si vedono al pagamento.",
-  "Comparar precios": "Confronta i prezzi",
+  "Comparar precios": "Confronta prezzi",
   "Comparte tus vuelos: pega el enlace de tu vídeo de YouTube o Vimeo y se verá aquí. Cada vídeo suma 50 mAh, y los que más gustan salen arriba.": "Condividi i tuoi voli: incolla il link del tuo video YouTube o Vimeo e apparirà qui. Ogni video vale 50 mAh premio e i più apprezzati salgono in cima.",
   "Comparte vuelos, configuraciones y dudas con otros pilotos de drones FPV de España.": "Condividi voli, configurazioni e dubbi con altri piloti di droni FPV.",
   "Comparte vuelos, configuraciones y dudas. Sigue a otros pilotos y descubre spots nuevos.": "Condividi voli, configurazioni e dubbi. Segui altri piloti e scopri nuovi spot.",
@@ -284,7 +284,18 @@
   "entre todos los que participan.": "tra tutti quelli che partecipano.",
   "Subir mi vídeo →": "Carica il mio video →",
   "Si ganas, te llegará un mensaje a tu buzón de RadarFPV. Ojo con los correos que digan ser de RadarFPV desde otras direcciones.": "Se vinci, riceverai un messaggio nella tua casella di RadarFPV. Attenzione alle e-mail che dicono di essere RadarFPV da altri indirizzi.",
-  "La moneda de RadarFPV son los mAh: como en tus baterías, cuantos más acumules, más lejos llegas.": "La moneta di RadarFPV sono i mAh: come per le tue batterie, più ne accumuli, più lontano arrivi."
+  "La moneda de RadarFPV son los mAh: como en tus baterías, cuantos más acumules, más lejos llegas.": "La moneta di RadarFPV sono i mAh: come per le tue batterie, più ne accumuli, più lontano arrivi.",
+  "Buscar más variantes en el comparador": "Cerca altre varianti nel comparatore",
+  "Otros precios que te pueden interesar": "Altri prezzi che potrebbero interessarti",
+  "Más barato →": "Il più economico →",
+  "Ver →": "Vedi →",
+  "Precios": "Prezzi",
+  "Comparar precios de drones y material FPV": "Confronta i prezzi di droni e materiale FPV",
+  "Los productos FPV más buscados, con el precio más barato de cada uno en tiendas europeas. Se actualiza varias veces al día.": "I prodotti FPV più cercati, con il prezzo più basso di ognuno nei negozi europei. Aggiornato più volte al giorno.",
+  "Comparar precios de drones FPV: los más buscados · RadarFPV": "Confronta i prezzi dei droni FPV: i più cercati · RadarFPV",
+  "Precio más barato de los drones, radios, gafas y componentes FPV más buscados en tiendas europeas, actualizado varias veces al día.": "Il prezzo più basso dei droni, radio, visori e componenti FPV più cercati nei negozi europei, aggiornato più volte al giorno.",
+  "Comparativas de precio más buscadas": "Confronti di prezzo più cercati",
+  "Ver todas →": "Vedi tutti →"
  },
  "patterns": [
   [
@@ -342,6 +353,38 @@
   [
    "^Envío desde (.+), sin aduanas$",
    "Spedito da: {1|t}, senza dogana"
+  ],
+  [
+   "^(.+): precio desde (.+) en (\\d+) tiendas? · RadarFPV$",
+   "{1}: prezzo da {2} in {3} negozi · RadarFPV"
+  ],
+  [
+   "^Compara el precio del (.+) en (\\d+) tiendas? europeas\\. El más barato hoy: (.+) en (.+)\\. Envío desde la UE, sin aduanas\\.$",
+   "Confronta il prezzo di {1} in {2} negozi europei. Il più economico oggi: {3} da {4}. Spedizione dall’UE, senza dogana."
+  ],
+  [
+   "^(.+): precio más barato en Europa$",
+   "{1}: il prezzo più basso in Europa"
+  ],
+  [
+   "^Comparamos (\\d+) ofertas del (.+) en (\\d+) tiendas? europeas\\. Ahora mismo el precio más bajo es (.+?) en (.+) y el más alto (.+)\\. Todas envían desde la UE: sin aduanas ni sorpresas\\.$",
+   "Confrontiamo {1} offerte di {2} in {3} negozi europei. In questo momento il prezzo più basso è {4} da {5} e il più alto {6}. Tutti spediscono dall’UE: niente dogana né sorprese."
+  ],
+  [
+   "^Precios actualizados el (\\d+) de (\\w+)(?:,| a las) (\\d+:\\d+)\\. Antes de comprar, comprueba en la tienda el precio final y los gastos de envío a tu país\\.$",
+   "Prezzi aggiornati il {1} {2|m}, {3}. Prima di comprare, controlla nel negozio il prezzo finale e le spese di spedizione verso il tuo paese."
+  ],
+  [
+   "^¿Dónde comprar el (.+) más barato\\?$",
+   "Dove comprare {1} al prezzo più basso?"
+  ],
+  [
+   "^Hoy la oferta más barata del (.+) está en (.+) por (.+)\\. RadarFPV revisa cada pocas horas el catálogo completo de más de 100 tiendas de drones y FPV de toda Europa \\(sin las secciones de outlet\\) y ordena los resultados de más barato a más caro\\.$",
+   "Oggi l’offerta più economica di {1} è da {2} a {3}. Ogni poche ore RadarFPV controlla il catalogo completo di oltre 100 negozi di droni e FPV in tutta Europa (escluse le sezioni outlet) e ordina i risultati dal più economico al più caro."
+  ],
+  [
+   "^(.+) · desde (\\d[\\d.,]*\\s€)$",
+   "{1} · da {2}"
   ]
  ],
  "months": [
