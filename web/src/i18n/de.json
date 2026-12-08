@@ -304,7 +304,9 @@
   "Los titulares enlazan a la web de cada fuente, que es donde se lee la noticia completa.": "Die Schlagzeilen verlinken auf die Seite der jeweiligen Quelle, wo du den ganzen Artikel liest.",
   "← Todas las noticias": "← Alle News",
   "Noticias de drones y FPV: lanzamientos, DJI y normativa · RadarFPV": "Drohnen- und FPV-News: Neuheiten, DJI und Vorschriften · RadarFPV",
-  "Cargando noticias…": "News werden geladen…"
+  "Cargando noticias…": "News werden geladen…",
+  "Cada 4 días revisamos las páginas de AESA, el Real Decreto en el BOE y la normativa europea (EASA y el Diario Oficial de la UE); cuando cambian, lo verás aquí y se revisa la guía.": "Alle 4 Tage prüfen wir die Seiten der AESA, das Königliche Dekret im BOE und die EU-Vorschriften (EASA und EU-Amtsblatt); ändern sie sich, siehst du es hier und der Leitfaden wird überarbeitet.",
+  "Comprobando AESA, BOE y EASA…": "AESA, BOE und EASA werden geprüft…"
  },
  "patterns": [
   [

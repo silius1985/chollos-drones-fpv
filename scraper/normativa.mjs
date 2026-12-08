@@ -1,4 +1,4 @@
-// Vigila la normativa de drones: páginas de AESA y el texto consolidado del RD 517/2024 en el BOE.
+// Vigila la normativa de drones: páginas de AESA, el RD 517/2024 en el BOE y la normativa europea (EASA y EUR-Lex).
 // Si algo cambia, lo apunta en data/normativa.json (historial + needsReview) para que la guía se revise.
 import { readFile, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
@@ -61,6 +61,34 @@ try {
 } catch (e) {
   data.sources.boe = { ...(data.sources.boe || {}), name: "BOE · Real Decreto 517/2024", checked: now, ok: false, error: String(e.message) };
   console.log(`ERR BOE: ${e.message}`);
+}
+
+// ---------- Normativa europea ----------
+// EUR-Lex: lista de actos que modifican los Reglamentos 2019/947 (operación) y 2019/945 (drones y clases C0–C6)
+for (const [celex, name] of [["32019R0947", "UE · Reglamento de Ejecución 2019/947 (cómo se vuela)"], ["32019R0945", "UE · Reglamento Delegado 2019/945 (drones y clases C0–C6)"]]) {
+  const url = `https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX:${celex}`;
+  try {
+    const html = await get(url);
+    const amend = [...new Set([...html.matchAll(/CELEX[:%3A]+(3\d{4}[RLD]\d{4})/g)].map((m) => m[1]).filter((c) => c !== celex && c > celex))].sort();
+    if (!html.includes(celex.slice(1))) throw new Error("página sin datos");
+    note(`eurlex-${celex}`, name, url, amend.join(",") || "sin modificaciones", `nueva modificación publicada en el Diario Oficial de la UE (${amend.at(-1) || "?"})`);
+  } catch (e) { data.sources[`eurlex-${celex}`] = { ...(data.sources[`eurlex-${celex}`] || {}), name, url, checked: now, ok: false, error: String(e.message) }; console.log(`ERR ${name}: ${e.message}`); }
+}
+// EASA: página de UAS (reglamentos, AMC/GM con sus fechas), opiniones y consultas (NPA)
+const EASA = [
+  ["EASA · Normativa de drones (UAS)", "https://www.easa.europa.eu/en/regulations/unmanned-aircraft-systems-uas", /\b\d{2}\/\d{2}\/\d{4}\b[^<]{0,200}/g],
+  ["EASA · Opinión 06/2026 (registro y Remote ID desde 100 g)", "https://www.easa.europa.eu/en/document-library/opinions/opinion-no-062026", /(Official publication|Publication)[^<]{0,120}|Status[^<]{0,80}/gi],
+  ["EASA · Consultas abiertas (NPA)", "https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment", /NPA\s?20\d{2}-\d{2,3}[^<]{0,160}/g],
+];
+for (const [name, url, re] of EASA) {
+  try {
+    const html = (await get(url)).replace(/<script[\s\S]*?<\/script>/gi, "");
+    const bits = [...html.matchAll(re)].map((m) => m[0].replace(/\s+/g, " ").trim());
+    const relevant = name.includes("NPA") ? bits.filter((b) => /UAS|drone|unmanned|U-space|2019\/94[57]/i.test(b)) : bits;
+    if (!relevant.length && !name.includes("NPA")) throw new Error("sin datos legibles");
+    const hash = createHash("sha256").update(relevant.join("|")).digest("hex").slice(0, 16);
+    note(url, name, url, hash, "EASA ha publicado novedades");
+  } catch (e) { data.sources[url] = { ...(data.sources[url] || {}), name, url, checked: now, ok: false, error: String(e.message) }; console.log(`ERR ${name}: ${e.message}`); }
 }
 
 data.checked = now;

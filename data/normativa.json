@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-07T18:00:00Z",
- "reviewed": "2026-12-07",
+ "reviewed": "2026-12-08",
  "needsReview": false,
  "sources": {},
  "guia": [
@@ -43,13 +43,38 @@
    "q": "Dónde se puede volar",
    "a": "Además de las reglas generales, hay zonas geográficas de UAS con limitaciones: cerca de aeródromos, zonas militares, infraestructuras críticas, núcleos urbanos y espacios naturales protegidos. Consúltalas en el mapa de abajo o en ENAIRE Drones antes de cada vuelo.",
    "url": "https://drones.enaire.es/"
+  },
+  {
+   "q": "Cambios que vienen en la UE",
+   "a": "EASA ha propuesto a la Comisión Europea (Opinión 06/2026, septiembre de 2026) que el registro como operador y el Remote ID sean obligatorios desde 100 g en lugar de 250 g, y que se verifique la identidad al registrarse. De momento es solo una propuesta: no se aplica hasta que la Comisión la apruebe y se publique en el Diario Oficial de la UE. Desde el 30 de noviembre de 2026 rigen además nuevos medios de cumplimiento de EASA para la categoría específica (SORA 2.5) y para las zonas geográficas.",
+   "url": "https://www.easa.europa.eu/en/document-library/opinions/opinion-no-062026"
   }
  ],
  "historial": [
   {
+   "fecha": "2026-11-20",
+   "titulo": "EASA aprueba la Decisión 2026/010/R: actualiza los medios aceptables de cumplimiento (AMC/GM) del Reglamento 2019/947, con SORA 2.5 en la categoría específica y un formato digital común para las zonas geográficas (aplicable desde el 30 de noviembre de 2026)",
+   "url": "https://www.easa.europa.eu/en/regulations/unmanned-aircraft-systems-uas"
+  },
+  {
+   "fecha": "2026-09-18",
+   "titulo": "EASA publica la Opinión 06/2026: propone bajar de 250 g a 100 g el registro obligatorio y el Remote ID y verificar la identidad de los operadores. Todavía es una propuesta: la Comisión Europea tiene que aprobarla",
+   "url": "https://www.easa.europa.eu/en/document-library/opinions/opinion-no-062026"
+  },
+  {
+   "fecha": "2026-06-23",
+   "titulo": "EASA abre la consulta NPA 2026-103 con cambios a los Reglamentos 2019/947 y 2019/945 (seguridad, umbral de 100 g y U-space)",
+   "url": "https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/focused-consultations/npa-2026-103"
+  },
+  {
    "fecha": "2026-04-14",
    "titulo": "AESA actualiza su página de normativa de UAS/drones",
    "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/normativa-de-uas-drones"
+  },
+  {
+   "fecha": "2026-02-11",
+   "titulo": "La Comisión Europea presenta el Plan de Acción sobre seguridad de drones y antidrones, origen de los cambios que prepara EASA",
+   "url": "https://digital-strategy.ec.europa.eu/es/node/15988"
   },
   {
    "fecha": "2026-01-28",

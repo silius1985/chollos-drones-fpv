@@ -304,7 +304,9 @@
   "Los titulares enlazan a la web de cada fuente, que es donde se lee la noticia completa.": "Headlines link to each source's website, where you can read the full story.",
   "← Todas las noticias": "← All news",
   "Noticias de drones y FPV: lanzamientos, DJI y normativa · RadarFPV": "Drone and FPV news: launches, DJI and regulations · RadarFPV",
-  "Cargando noticias…": "Loading news…"
+  "Cargando noticias…": "Loading news…",
+  "Cada 4 días revisamos las páginas de AESA, el Real Decreto en el BOE y la normativa europea (EASA y el Diario Oficial de la UE); cuando cambian, lo verás aquí y se revisa la guía.": "Every 4 days we check AESA's pages, the Royal Decree in the BOE and EU rules (EASA and the EU Official Journal); when they change, you'll see it here and the guide is reviewed.",
+  "Comprobando AESA, BOE y EASA…": "Checking AESA, BOE and EASA…"
  },
  "patterns": [
   [
