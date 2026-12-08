@@ -53,6 +53,7 @@ export const SOURCES = [
   // Si una tienda no se puede leer, se salta y queda apuntada en el registro.
   // CNHL: solo lo que sale de su almacén de la UE (el resto viene de China)
   { id: "cnhl_eu", fpv: true, name: "CNHL (almacén UE)", country: "EU", type: "shopify", base: "https://chinahobbyline.com", collection: "eu-warehouse", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "hobbydrone_cz", fpv: true, name: "HobbyDrone", country: "CZ", type: "auto", base: "https://www.hobbydrone.cz", shipping: "Envío desde Chequia a toda la UE" },
   { id: "itsfpv", fpv: true, name: "ITSFPV", country: "DE", type: "shopify", base: "https://itsfpv.de", shipping: "Envío desde Alemania" },
   { id: "fpvcapital",
     fpv: true, name: "FPV Capital", country: "ES", type: "woo", base: "https://fpvcapital.store", shipping: "Envío desde España" },
