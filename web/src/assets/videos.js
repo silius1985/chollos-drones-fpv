@@ -6,7 +6,7 @@ let vids=[],votes={},mine=new Set(),vf='Todos',loaded=false;
 const embed=u=>{let m=String(u||'').match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);if(m)return{src:`https://www.youtube-nocookie.com/embed/${m[1]}?autoplay=1`,thumb:`https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg`};m=String(u||'').match(/vimeo\.com\/(?:video\/)?(\d+)/);if(m)return{src:`https://player.vimeo.com/video/${m[1]}?autoplay=1`};return null};
 async function load(){const sb=await RF.ready;if(!sb){$('#vidGrid').innerHTML='<p class="empty">No se han podido cargar los vídeos. Recarga la página.</p>';return}
   const [v,r]=await Promise.all([
-    sb.from('videos').select('id,title,kind,spot,url,published_at,user_id,profiles(username)').eq('status','publicado').order('published_at',{ascending:false}).limit(300),
+    sb.from('videos').select('id,title,kind,spot,url,published_at,user_id,profiles!videos_user_id_fkey(username)').eq('status','publicado').order('published_at',{ascending:false}).limit(300),
     sb.from('video_ranking_month').select('id,votes')]);
   vids=v.data||[];votes={};(r.data||[]).forEach(x=>votes[x.id]=x.votes);loaded=true;await loadMine();draw()}
 async function loadMine(){mine=new Set();if(!RF.user)return;const {data}=await RF.sb.from('video_votes').select('video_id').eq('user_id',RF.user.id);(data||[]).forEach(x=>mine.add(x.video_id))}
@@ -34,7 +34,7 @@ $('#vidGrid').addEventListener('click',async e=>{
 M.video=()=>`<h3 style="font-size:26px">Subir vídeo FPV</h3><p class="sample">Pega el enlace de tu vídeo de YouTube o Vimeo: se publica al momento si pasa el filtro. +10 puntos. La subida directa de archivos llega muy pronto.</p>${F('Enlace del vídeo','<input id="vu" type="url" placeholder="https://youtu.be/…" required>')}${F('Título','<input id="vt" required minlength="3" maxlength="120">')}${F('Tipo',`<select id="vk">${TYPES.map(t=>`<option>${t}</option>`).join('')}</select>`)}${F('Spot o lugar (opcional)','<input id="vs" maxlength="80">')}<label style="flex-direction:row;align-items:flex-start;gap:8px;font-size:13px"><input type="checkbox" required style="width:auto;min-height:0;margin-top:3px"> El vídeo es mío y lo he volado cumpliendo la normativa.</label><button class="btn p">Publicar vídeo</button>`;
 HOOKS.video=async()=>{RF.need();const url=$('#vu').value.trim();if(!embed(url))throw new Error('Pega un enlace de YouTube o Vimeo');
   const {data,error}=await RF.sb.from('videos').insert({title:$('#vt').value.trim(),kind:$('#vk').value,spot:$('#vs').value.trim()||null,url,source:'link'}).select('status').single();
-  if(error)throw error;toast(data.status==='publicado'?'Vídeo publicado: +10 puntos':'Vídeo recibido: lo revisaremos antes de publicarlo');
+  if(error)throw error;toast(data.status==='publicado'?'¡Vídeo publicado! Ya lo puedes ver en la lista. +10 puntos':'Vídeo recibido: lo revisaremos antes de publicarlo y te avisaremos');
   $('#vsort').value='new';await load();RF.setUser(RF.user)};
 document.addEventListener('click',e=>{if(e.target.closest('[data-open="video"]')&&!RF.user){e.stopImmediatePropagation();e.preventDefault();openM('login','registro');toast('Crea una cuenta gratis para subir vídeos.')}},true);
 RF.onUser(async()=>{if(loaded){await loadMine();draw()}});

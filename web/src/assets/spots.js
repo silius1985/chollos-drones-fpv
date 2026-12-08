@@ -79,7 +79,7 @@ $('#spotList').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;sel
 $('#addSpot').onclick=()=>{if(!RF.user){openM('login','registro');toast('Crea una cuenta gratis para añadir spots.');return}adding=!adding;$('#map').classList.toggle('adding',adding);$('#addSpot').textContent=adding?'Toca el mapa donde está el spot…':'+ Añadir spot'};
 function setCountries(){const cs=[...new Set(spots.map(s=>s.c))];$('#countryF').innerHTML=['Todos',...cs].map(c=>`<button class="chip${c===cf?' on':''}" data-c="${c}">${c==='Todos'?'Toda Europa':esc(FLAG[c]||c)}</button>`).join('')}
 async function loadDb(){const sb=await RF.ready;if(!sb)return;
-  const {data}=await sb.from('spots').select('id,name,place,country,lat,lon,type,state,notes,zone_info,confirmations,profiles(username)').eq('status','publicado').order('created_at',{ascending:false}).limit(1000);
+  const {data}=await sb.from('spots').select('id,name,place,country,lat,lon,type,state,notes,zone_info,confirmations,profiles!spots_user_id_fkey(username)').eq('status','publicado').order('created_at',{ascending:false}).limit(1000);
   for(let i=spots.length-1;i>=0;i--)if(spots[i].id)spots.splice(i,1);
   (data||[]).forEach(r=>spots.push({id:r.id,n:r.name,p:r.place||'',c:r.country,lat:r.lat,lon:r.lon,t:r.type,e:r.state||'libre',d:r.notes||'',z:r.zone_info||'',k:r.confirmations,f:'@'+(r.profiles?.username||'piloto')}));
   setCountries();draw()}
