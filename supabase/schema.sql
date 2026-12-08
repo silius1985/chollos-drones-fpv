@@ -1,0 +1,372 @@
+-- RadarFPV · base de datos (Supabase / Postgres)
+-- Cuentas de pilotos, vídeos, spots, segunda mano, eventos, comunidad, votos, denuncias y puntos.
+-- Moderación: los enlaces de YouTube/Vimeo se publican solos si pasan el filtro;
+-- los vídeos subidos a la web quedan pendientes hasta que un admin los apruebe.
+
+-- ───────────── Perfiles ─────────────
+create table if not exists public.profiles (
+  id uuid primary key references auth.users(id) on delete cascade,
+  username text unique check (char_length(username) between 2 and 40),
+  country text default 'ES',
+  region text,
+  bio text check (char_length(bio) <= 500),
+  pilot_listed boolean default false,          -- aparece en "Pilotos para contratar"
+  specialty text,
+  rates text,
+  operator_no text,
+  points int not null default 0,
+  is_admin boolean not null default false,
+  banned boolean not null default false,
+  created_at timestamptz not null default now()
+);
+
+-- Crear perfil automáticamente al registrarse
+create or replace function public.handle_new_user() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  insert into public.profiles (id, username)
+  values (new.id, coalesce(nullif(new.raw_user_meta_data->>'username',''), split_part(new.email,'@',1) || '_' || substr(new.id::text,1,4)))
+  on conflict (id) do nothing;
+  return new;
+end $$;
+drop trigger if exists on_auth_user_created on auth.users;
+create trigger on_auth_user_created after insert on auth.users
+  for each row execute function public.handle_new_user();
+
+create or replace function public.is_admin() returns boolean
+language sql stable security definer set search_path = public as $$
+  select coalesce((select is_admin from public.profiles where id = auth.uid()), false)
+$$;
+
+create or replace function public.add_points(uid uuid, n int) returns void
+language sql security definer set search_path = public as $$
+  update public.profiles set points = greatest(0, points + n) where id = uid
+$$;
+revoke execute on function public.add_points(uuid,int) from public, anon, authenticated;
+
+-- Filtro de palabras (insultos, spam, enlaces raros). Ampliable desde el panel.
+create table if not exists public.blocked_words (word text primary key);
+insert into public.blocked_words(word) values
+ ('puta'),('puto'),('gilipollas'),('maricon'),('mierda'),('cabron'),('zorra'),('nazi'),
+ ('porn'),('xxx'),('casino'),('apuestas'),('bitcoin'),('crypto'),('viagra'),('onlyfans'),('telegram.me'),('t.me/'),('bit.ly')
+on conflict do nothing;
+
+create or replace function public.has_blocked_word(t text) returns boolean
+language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.blocked_words w where lower(coalesce(t,'')) like '%' || w.word || '%')
+$$;
+
+-- Límite antispam: máximo n publicaciones por día en una tabla
+create or replace function public.check_rate(tbl text, uid uuid, n int) returns void
+language plpgsql security definer set search_path = public as $$
+declare c int;
+begin
+  if (select banned from public.profiles where id = uid) then raise exception 'Cuenta bloqueada'; end if;
+  execute format('select count(*) from public.%I where user_id = $1 and created_at > now() - interval ''1 day''', tbl) into c using uid;
+  if c >= n then raise exception 'Has llegado al límite de % publicaciones al día', n; end if;
+end $$;
+
+-- ───────────── Vídeos ─────────────
+create table if not exists public.videos (
+  id bigint generated always as identity primary key,
+  user_id uuid not null default auth.uid() references public.profiles(id) on delete cascade,
+  title text not null check (char_length(title) between 3 and 120),
+  kind text not null default 'Freestyle',
+  spot text,
+  source text not null default 'link' check (source in ('link','upload')),
+  url text,                 -- YouTube / Vimeo
+  file_key text,            -- vídeo subido (Cloudflare R2)
+  status text not null default 'pendiente' check (status in ('publicado','pendiente','rechazado','oculto')),
+  created_at timestamptz not null default now(),
+  published_at timestamptz
+);
+
+create or replace function public.videos_before_insert() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  new.user_id := auth.uid();
+  perform public.check_rate('videos', new.user_id, 3);
+  if new.source = 'link' then
+    if new.url !~* '^https://(www\.|m\.)?(youtube\.com/(watch\?v=|shorts/)|youtu\.be/|vimeo\.com/)' then
+      raise exception 'El enlace debe ser de YouTube o Vimeo';
+    end if;
+    new.status := case when public.has_blocked_word(new.title || ' ' || coalesce(new.spot,'')) then 'pendiente' else 'publicado' end;
+  else
+    new.status := 'pendiente';   -- subidas directas: siempre con aprobación del admin
+  end if;
+  new.published_at := case when new.status = 'publicado' then now() end;
+  return new;
+end $$;
+drop trigger if exists videos_bi on public.videos;
+create trigger videos_bi before insert on public.videos for each row execute function public.videos_before_insert();
+
+-- ───────────── Spots ─────────────
+create table if not exists public.spots (
+  id bigint generated always as identity primary key,
+  user_id uuid not null default auth.uid() references public.profiles(id) on delete cascade,
+  name text not null check (char_length(name) between 2 and 80),
+  place text,
+  country text not null default 'ES',
+  lat double precision not null check (lat between -90 and 90),
+  lon double precision not null check (lon between -180 and 180),
+  type text not null default 'Campo abierto',
+  notes text check (char_length(notes) <= 600),
+  zone_info text,           -- resumen informativo de zonas (ZEPA, parque natural...) para mostrarlo
+  status text not null default 'publicado' check (status in ('publicado','pendiente','rechazado','oculto')),
+  confirmations int not null default 0,
+  created_at timestamptz not null default now()
+);
+
+create or replace function public.spots_before_insert() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  new.user_id := auth.uid();
+  new.confirmations := 0;
+  perform public.check_rate('spots', new.user_id, 5);
+  -- Duplicado: otro spot a menos de ~150 m
+  if exists (select 1 from public.spots s where s.status <> 'rechazado'
+             and abs(s.lat - new.lat) < 0.00135 and abs(s.lon - new.lon) < 0.0019) then
+    raise exception 'Ya hay un spot en ese mismo sitio';
+  end if;
+  new.status := case when public.has_blocked_word(new.name || ' ' || coalesce(new.notes,'')) then 'pendiente' else 'publicado' end;
+  return new;
+end $$;
+drop trigger if exists spots_bi on public.spots;
+create trigger spots_bi before insert on public.spots for each row execute function public.spots_before_insert();
+
+create table if not exists public.spot_confirmations (
+  spot_id bigint references public.spots(id) on delete cascade,
+  user_id uuid default auth.uid() references public.profiles(id) on delete cascade,
+  created_at timestamptz not null default now(),
+  primary key (spot_id, user_id)
+);
+create or replace function public.spot_confirm_after() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare owner uuid; c int;
+begin
+  update public.spots set confirmations = confirmations + 1 where id = new.spot_id returning user_id, confirmations into owner, c;
+  if c = 3 then perform public.add_points(owner, 50); end if;   -- +50 al confirmarlo 3 pilotos
+  return new;
+end $$;
+drop trigger if exists spot_confirm_ai on public.spot_confirmations;
+create trigger spot_confirm_ai after insert on public.spot_confirmations for each row execute function public.spot_confirm_after();
+
+-- ───────────── Segunda mano, eventos y comunidad ─────────────
+create table if not exists public.listings (
+  id bigint generated always as identity primary key,
+  user_id uuid not null default auth.uid() references public.profiles(id) on delete cascade,
+  title text not null check (char_length(title) between 3 and 100),
+  category text not null default 'Drones',
+  price numeric(10,2) not null check (price >= 0 and price < 100000),
+  city text,
+  condition text,
+  description text check (char_length(description) <= 1500),
+  featured_until timestamptz,
+  status text not null default 'publicado' check (status in ('publicado','pendiente','rechazado','oculto','vendido')),
+  created_at timestamptz not null default now()
+);
+create table if not exists public.events (
+  id bigint generated always as identity primary key,
+  user_id uuid not null default auth.uid() references public.profiles(id) on delete cascade,
+  title text not null check (char_length(title) between 3 and 120),
+  starts_on date not null,
+  place text not null,
+  type text not null default 'Quedada',
+  price text,
+  url text,
+  status text not null default 'publicado' check (status in ('publicado','pendiente','rechazado','oculto')),
+  created_at timestamptz not null default now()
+);
+create table if not exists public.posts (
+  id bigint generated always as identity primary key,
+  user_id uuid not null default auth.uid() references public.profiles(id) on delete cascade,
+  body text not null check (char_length(body) between 2 and 2000),
+  status text not null default 'publicado' check (status in ('publicado','pendiente','rechazado','oculto')),
+  created_at timestamptz not null default now()
+);
+
+create or replace function public.generic_before_insert() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare txt text;
+begin
+  new.user_id := auth.uid();
+  perform public.check_rate(TG_TABLE_NAME, new.user_id, case TG_TABLE_NAME when 'posts' then 10 else 5 end);
+  txt := coalesce(to_jsonb(new)->>'title','') || ' ' || coalesce(to_jsonb(new)->>'description','') || ' ' || coalesce(to_jsonb(new)->>'body','');
+  new.status := case when public.has_blocked_word(txt) then 'pendiente' else 'publicado' end;
+  return new;
+end $$;
+drop trigger if exists listings_bi on public.listings;
+create trigger listings_bi before insert on public.listings for each row execute function public.generic_before_insert();
+drop trigger if exists events_bi on public.events;
+create trigger events_bi before insert on public.events for each row execute function public.generic_before_insert();
+drop trigger if exists posts_bi on public.posts;
+create trigger posts_bi before insert on public.posts for each row execute function public.generic_before_insert();
+
+-- ───────────── Puntos al publicar ─────────────
+create or replace function public.award_on_publish() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare pts int := case TG_TABLE_NAME when 'videos' then 10 when 'events' then 30 when 'posts' then 5 else 0 end;
+begin
+  if pts > 0 and new.status = 'publicado' and (TG_OP = 'INSERT' or old.status <> 'publicado') then
+    perform public.add_points(new.user_id, pts);
+    if TG_TABLE_NAME = 'videos' and TG_OP = 'UPDATE' then
+      update public.videos set published_at = now() where id = new.id and published_at is null;
+    end if;
+  end if;
+  return new;
+end $$;
+drop trigger if exists videos_pts on public.videos;
+create trigger videos_pts after insert or update of status on public.videos for each row execute function public.award_on_publish();
+drop trigger if exists events_pts on public.events;
+create trigger events_pts after insert or update of status on public.events for each row execute function public.award_on_publish();
+drop trigger if exists posts_pts on public.posts;
+create trigger posts_pts after insert or update of status on public.posts for each row execute function public.award_on_publish();
+
+-- ───────────── Votos (vídeo del mes) y denuncias ─────────────
+create table if not exists public.video_votes (
+  video_id bigint references public.videos(id) on delete cascade,
+  user_id uuid default auth.uid() references public.profiles(id) on delete cascade,
+  created_at timestamptz not null default now(),
+  primary key (video_id, user_id)
+);
+create table if not exists public.reports (
+  id bigint generated always as identity primary key,
+  item_type text not null check (item_type in ('videos','spots','listings','events','posts')),
+  item_id bigint not null,
+  user_id uuid default auth.uid() references public.profiles(id) on delete cascade,
+  reason text check (char_length(reason) <= 300),
+  created_at timestamptz not null default now(),
+  unique (item_type, item_id, user_id)
+);
+-- 3 denuncias de usuarios distintos → se oculta solo hasta que lo revise el admin
+create or replace function public.report_after() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  if (select count(*) from public.reports where item_type = new.item_type and item_id = new.item_id) >= 3 then
+    execute format('update public.%I set status = ''oculto'' where id = $1 and status = ''publicado''', new.item_type) using new.item_id;
+  end if;
+  return new;
+end $$;
+drop trigger if exists reports_ai on public.reports;
+create trigger reports_ai after insert on public.reports for each row execute function public.report_after();
+
+-- ───────────── Mensajes (contactar con vendedor o piloto) ─────────────
+create table if not exists public.messages (
+  id bigint generated always as identity primary key,
+  from_user uuid not null default auth.uid() references public.profiles(id) on delete cascade,
+  to_user uuid not null references public.profiles(id) on delete cascade,
+  listing_id bigint references public.listings(id) on delete set null,
+  body text not null check (char_length(body) between 1 and 2000),
+  read boolean not null default false,
+  created_at timestamptz not null default now()
+);
+
+-- ───────────── Vistas: ranking mensual y camisetas ─────────────
+create or replace view public.video_ranking_month with (security_invoker = true) as
+  select v.id, v.title, v.user_id, p.username, count(vv.*) as votes
+  from public.videos v
+  join public.profiles p on p.id = v.user_id
+  left join public.video_votes vv on vv.video_id = v.id and vv.created_at >= date_trunc('month', now())
+  where v.status = 'publicado'
+  group by v.id, p.username;
+
+-- Camisetas: los 50 primeros pilotos con un vídeo publicado que lleve 7 días sin ser ocultado (solo admin)
+create or replace function public.admin_shirt_winners()
+returns table (user_id uuid, username text, email text, video_id bigint, title text, published_at timestamptz)
+language plpgsql stable security definer set search_path = public as $$
+begin
+  if not public.is_admin() then raise exception 'Solo administradores'; end if;
+  return query
+    select * from (
+      select distinct on (v.user_id) v.user_id, p.username, u.email::text, v.id, v.title, v.published_at
+      from public.videos v join public.profiles p on p.id = v.user_id join auth.users u on u.id = v.user_id
+      where v.status = 'publicado' and v.published_at < now() - interval '7 days'
+      order by v.user_id, v.published_at
+    ) t order by t.published_at limit 50;
+end $$;
+
+-- ───────────── Seguridad (RLS) ─────────────
+alter table public.profiles enable row level security;
+alter table public.videos enable row level security;
+alter table public.spots enable row level security;
+alter table public.spot_confirmations enable row level security;
+alter table public.listings enable row level security;
+alter table public.events enable row level security;
+alter table public.posts enable row level security;
+alter table public.video_votes enable row level security;
+alter table public.reports enable row level security;
+alter table public.messages enable row level security;
+alter table public.blocked_words enable row level security;
+
+-- Perfiles: públicos; cada uno edita el suyo (sin poder tocar puntos, admin ni bloqueo)
+drop policy if exists p_sel on public.profiles; create policy p_sel on public.profiles for select using (true);
+drop policy if exists p_upd on public.profiles; create policy p_upd on public.profiles for update using (id = auth.uid() or public.is_admin());
+
+-- Contenido: se ve lo publicado, lo propio y todo si eres admin
+do $$ declare t text; begin
+  foreach t in array array['videos','spots','listings','events','posts'] loop
+    execute format('drop policy if exists sel on public.%I', t);
+    execute format('create policy sel on public.%I for select using (status in (''publicado'',''vendido'') or user_id = auth.uid() or public.is_admin())', t);
+    execute format('drop policy if exists ins on public.%I', t);
+    execute format('create policy ins on public.%I for insert to authenticated with check (auth.uid() is not null and not coalesce((select banned from public.profiles where id = auth.uid()), false))', t);
+    execute format('drop policy if exists del on public.%I', t);
+    execute format('create policy del on public.%I for delete using (user_id = auth.uid() or public.is_admin())', t);
+    execute format('drop policy if exists upd on public.%I', t);
+    execute format('create policy upd on public.%I for update using (public.is_admin())', t);
+  end loop;
+end $$;
+-- El dueño de un anuncio puede marcarlo como vendido
+drop policy if exists upd_own on public.listings;
+create policy upd_own on public.listings for update using (user_id = auth.uid()) with check (user_id = auth.uid() and status in ('publicado','vendido'));
+
+-- Votos: uno por vídeo, no a tu propio vídeo, cuenta con más de 24 h
+drop policy if exists v_sel on public.video_votes; create policy v_sel on public.video_votes for select using (true);
+drop policy if exists v_ins on public.video_votes; create policy v_ins on public.video_votes for insert to authenticated with check (
+  user_id = auth.uid()
+  and not exists (select 1 from public.videos v where v.id = video_id and v.user_id = auth.uid())
+  and exists (select 1 from public.profiles p where p.id = auth.uid() and p.created_at < now() - interval '1 day' and not p.banned));
+drop policy if exists v_del on public.video_votes; create policy v_del on public.video_votes for delete using (user_id = auth.uid());
+
+drop policy if exists sc_sel on public.spot_confirmations; create policy sc_sel on public.spot_confirmations for select using (true);
+drop policy if exists sc_ins on public.spot_confirmations; create policy sc_ins on public.spot_confirmations for insert to authenticated with check (
+  user_id = auth.uid() and not exists (select 1 from public.spots s where s.id = spot_id and s.user_id = auth.uid()));
+
+drop policy if exists r_ins on public.reports; create policy r_ins on public.reports for insert to authenticated with check (user_id = auth.uid());
+drop policy if exists r_sel on public.reports; create policy r_sel on public.reports for select using (public.is_admin());
+
+drop policy if exists m_sel on public.messages; create policy m_sel on public.messages for select using (from_user = auth.uid() or to_user = auth.uid());
+drop policy if exists m_ins on public.messages; create policy m_ins on public.messages for insert to authenticated with check (from_user = auth.uid() and to_user <> auth.uid());
+drop policy if exists m_upd on public.messages; create policy m_upd on public.messages for update using (to_user = auth.uid());
+
+drop policy if exists bw_all on public.blocked_words; create policy bw_all on public.blocked_words for all using (public.is_admin()) with check (public.is_admin());
+
+-- ───────────── Permisos de la API ─────────────
+grant usage on schema public to anon, authenticated;
+grant select on public.profiles, public.videos, public.spots, public.listings, public.events, public.posts,
+  public.video_votes, public.spot_confirmations, public.video_ranking_month to anon, authenticated;
+grant insert, delete on public.videos, public.spots, public.listings, public.events, public.posts,
+  public.video_votes, public.spot_confirmations to authenticated;
+grant update on public.videos, public.spots, public.listings, public.events, public.posts to authenticated;
+grant insert on public.reports to authenticated;
+grant select on public.reports to authenticated;
+grant select, insert, update on public.messages to authenticated;
+grant select, insert, delete on public.blocked_words to authenticated;
+-- Perfiles: solo estas columnas se pueden editar desde la web
+revoke update on public.profiles from anon, authenticated;
+grant update (username, country, region, bio, pilot_listed, specialty, rates, operator_no) on public.profiles to authenticated;
+-- Los admins cambian estados y bloqueos con estas funciones
+create or replace function public.admin_set_status(tbl text, item bigint, new_status text) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  if not public.is_admin() then raise exception 'Solo administradores'; end if;
+  if tbl not in ('videos','spots','listings','events','posts') then raise exception 'Tabla no válida'; end if;
+  execute format('update public.%I set status = $1 where id = $2', tbl) using new_status, item;
+end $$;
+create or replace function public.admin_ban(uid uuid, b boolean) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  if not public.is_admin() then raise exception 'Solo administradores'; end if;
+  update public.profiles set banned = b where id = uid;
+end $$;
+grant execute on function public.admin_set_status(text,bigint,text), public.admin_ban(uuid,boolean), public.admin_shirt_winners() to authenticated;
+grant usage on all sequences in schema public to authenticated;
