@@ -85,3 +85,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-reply]');i
 /* Anunciantes: el formulario prepara un correo a info@radarfpv.com */
 HOOKS.ads=()=>{const v=[...$('#mf').querySelectorAll('input,select,textarea')].map(i=>i.value);
   location.href='mailto:info@radarfpv.com?subject='+encodeURIComponent('Publicidad en RadarFPV · '+v[0])+'&body='+encodeURIComponent(`Empresa: ${v[0]}\nCorreo: ${v[1]}\nInterés: ${v[2]}\n\n${v[3]}`)};
+
+/* Contador público de pilotos registrados (se muestra a partir de 20 para no quedar pobre al principio) */
+{const el=document.getElementById('memCount');let n=0;const go=()=>{if(!RF.sb){if(++n<40)setTimeout(go,300);return}RF.sb.rpc('member_count').then(({data})=>{if(data>=20){el.innerHTML=`<b>${data.toLocaleString('es-ES')}</b> pilotos ya forman parte de RadarFPV`;el.hidden=false}},()=>{})};if(el)go()}
