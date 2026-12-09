@@ -319,7 +319,17 @@
   "Descuentos del 10% o más sobre el precio habitual de cada tienda. ¿Has visto un chollo que no está? Súbelo y ganas 20 mAh.": "Sconti del 10% o più sul prezzo abituale di ogni negozio. Hai visto un’offerta che manca? Pubblicala e guadagni 20 mAh.",
   "Chollos de la comunidad": "Offerte della community",
   "+ Subir un chollo": "+ Pubblica un’offerta",
-  "Ofertas que han encontrado los pilotos de RadarFPV. Las revisamos antes de publicarlas, y caducan a los 30 días. Cada chollo aprobado suma 20 mAh.": "Offerte trovate dai piloti di RadarFPV. Le controlliamo prima di pubblicarle e scadono dopo 30 giorni. Ogni offerta approvata vale 20 mAh."
+  "Ofertas que han encontrado los pilotos de RadarFPV. Las revisamos antes de publicarlas, y caducan a los 30 días. Cada chollo aprobado suma 20 mAh.": "Offerte trovate dai piloti di RadarFPV. Le controlliamo prima di pubblicarle e scadono dopo 30 giorni. Ogni offerta approvata vale 20 mAh.",
+  "¿Tienes una tienda de drones o FPV?": "Hai un negozio di droni o FPV?",
+  "Aparecer en RadarFPV es gratis. Mostramos tus productos con el precio final y enlazamos directamente a tu web, sin intermediarios.": "Essere su RadarFPV è gratis. Mostriamo i tuoi prodotti con il prezzo finale e rimandiamo direttamente al tuo sito, senza intermediari.",
+  "Feed de productos": "Feed prodotti",
+  "La forma más fiable: el enlace a tu feed de Google Shopping (XML o CSV) o similar, con título, precio con IVA, precio rebajado, stock, enlace, imagen, marca y EAN o referencia.": "Il modo più affidabile: il link al tuo feed di Google Shopping (XML o CSV) o simile, con titolo, prezzo IVA inclusa, prezzo scontato, disponibilità, link, immagine, marca ed EAN o codice.",
+  "Nuestro robot": "Il nostro bot",
+  "Si no tienes feed, leemos tu catálogo público con el robot RadarFPVBot, con pocas visitas cada 4 horas. Si usas Cloudflare u otro cortafuegos, deja pasar a RadarFPVBot.": "Se non hai un feed, leggiamo il tuo catalogo pubblico con il nostro RadarFPVBot, con poche visite ogni 4 ore. Se usi Cloudflare o un altro firewall, lascia passare RadarFPVBot.",
+  "Afiliados y promociones": "Affiliazione e promozioni",
+  "Si tienes programa de afiliados o quieres dar un código de descuento a la comunidad, lo destacamos en la web.": "Se hai un programma di affiliazione o vuoi offrire un codice sconto alla community, lo mettiamo in evidenza.",
+  "Escríbenos a": "Scrivici a",
+  "y te añadimos.": "e ti aggiungiamo."
  },
  "patterns": [
   [
