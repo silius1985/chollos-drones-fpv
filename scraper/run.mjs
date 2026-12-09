@@ -31,6 +31,7 @@ const decode = (s) => s.replace(/&amp;/g, "&").replace(/&#0?39;|&apos;/g, "'").r
 const CATALOG = [];
 const BEST = new Map();   // url -> puesto en la lista de más vendidos de su tienda
 const NEWP = new Set();   // url de productos publicados hace menos de 45 días
+const OLDP = new Set();   // url de productos publicados hace más de 2 años (suelen ser modelos superados)
 const cleanUrl = (u) => String(u || "").replace(/[?#].*$/, "").replace(/\/$/, "");
 const MAX_CATALOG_PER_STORE = 5000;
 
@@ -93,6 +94,7 @@ async function shopify(src) {
     for (const p of products) {
       const avail = (p.variants || []).filter((x) => x.available && +x.price > 0).sort((a, b) => +a.price - +b.price)[0];
       if (Date.now() - new Date(p.published_at || p.created_at || 0).getTime() < 45 * 864e5) NEWP.add(cleanUrl(`${src.base}/products/${p.handle}`));
+      else if (p.published_at && Date.now() - new Date(p.published_at).getTime() > 730 * 864e5) OLDP.add(cleanUrl(`${src.base}/products/${p.handle}`));
       if (avail) CATALOG.push({ src, title: decode(p.title), url: `${src.base}/products/${p.handle}`, price: +avail.price, was: +avail.compare_at_price || 0, currency, cats: `${p.product_type || ""} ${(p.tags || []).join(" ")} ${p.vendor || ""}` });
       const v = p.variants?.find((x) => x.available && +x.compare_at_price > +x.price) || null;
       if (!v) continue;
@@ -414,7 +416,9 @@ async function processSource(src) {
         it.price = it.price / rate; it.was = it.was / rate;
       }
       const discount = Math.round((1 - it.price / it.was) * 100);
-      if (discount < MIN_DISCOUNT || discount > 85) continue;
+      // Lo que está de moda entra aunque el descuento sea pequeño: es lo que la gente busca
+      const hotNow = TRENDING.some(([ws, w]) => w >= 25 && ws.some((x) => ` ${it.title.toLowerCase()} `.includes(` ${x} `)));
+      if (discount < (hotNow ? 3 : MIN_DISCOUNT) || discount > 85) continue;
       // Nada de secciones de outlet, liquidación o fin de serie: suelen ser productos desfasados
       if (OUTLET.some((w) => ` ${it.title} ${it.cats} ${it.url} `.toLowerCase().includes(w))) continue;
       const cls = classify(it);
@@ -467,6 +471,13 @@ for (const [k, v] of Object.entries(history)) if (new Date(v.seen).getTime() < c
   // En cuántas tiendas distintas está el mismo modelo (si lo venden muchas, es que se vende)
   const catalog = CATALOG.map((c) => [norm(c.title), c.src.id]);
   const keyOf = (t) => norm(t).trim().split(" ").filter((w) => w.length > 2 && !STOP.has(w)).slice(0, 3);
+  // Lo que sale en las noticias de FPV de las últimas 2 semanas (Oscar Liang, Bardwell…) también es tendencia
+  const NEWSW = new Map();
+  try {
+    const nj = JSON.parse(await readFile(new URL("noticias.json", DATA), "utf8"));
+    for (const n of nj.items || []) if (Date.now() - new Date(n.date) < 14 * 864e5 && (n.fpv || n.tag === "FPV" || n.hot))
+      for (const w of new Set(norm(n.title).trim().split(" "))) if (/[a-z]/.test(w) && /\d/.test(w) && w.length >= 3) NEWSW.set(w, (NEWSW.get(w) || 0) + (n.hot ? 3 : 1));
+  } catch {}
   for (const d of deals) {
     const t = norm(`${d.title}`);
     let trend = 0;
@@ -482,8 +493,11 @@ for (const [k, v] of Object.entries(history)) if (new Date(v.seen).getTime() < c
     const brand = fpvB ? 15 : COMMERCIAL_BRANDS.some((b) => t.includes(` ${b} `)) ? 4 : 0;
     const part = /(chassis|charniere|couvercle|hinge|shell|carcasa|cover|replacement|repuesto|recambio|ersatz|ricambio|piece detach|spare|screw|tornill| vis |cable flex|flex cable|nappe|gimbal arm| bras | arm |housing|frame plate|bottom plate|top plate)/.test(t) && !trend;
     const ent = /(zenmuse|matrice|agras|enterprise|thermal|dock 2|dock 3|mavic 3e|mavic 3t)/.test(t);
-    d.score = (ent ? -30 : 0) + (part ? 0 : 1) * (trend + best * 0.7 + (isNew ? (fpvB || trend ? 25 : 6) : 0)) + (part ? -20 : 0) + Math.min(shops - 1, 6) * 6 + brand + Math.min(d.discount, 50) * 0.4 + (d.lowest ? 4 : 0);
-    if (!part) { if (trend >= 25) d.tag = "tendencia"; if (best >= 20) d.tag = "top"; if (isNew) d.tag = "nuevo"; }
+    const news = Math.min(25, t.trim().split(" ").filter((w) => /\d/.test(w) && NEWSW.has(w)).reduce((a, w) => a + NEWSW.get(w) * 6, 0));
+    const old = OLDP.has(u) && !trend && best < 20;
+    // Manda lo que está de moda (tendencias, más vendidos, novedades, noticias, muchas tiendas); el descuento solo desempata
+    d.score = (ent ? -30 : 0) + (part ? 0 : 1) * (trend * 1.6 + best * 0.8 + news + (isNew ? (fpvB || trend ? 25 : 6) : 0)) + (part ? -20 : 0) + (old ? -25 : 0) + Math.min(shops - 1, 6) * 6 + brand + Math.min(d.discount, 40) * 0.15 + (d.lowest ? 2 : 0);
+    if (!part) { if (trend >= 25 || news >= 12) d.tag = "tendencia"; if (best >= 20) d.tag = "top"; if (isNew) d.tag = "nuevo"; }
   }
 }
 deals.sort((a, b) => b.score - a.score || b.discount - a.discount);
