@@ -22,16 +22,16 @@ const SLOTS=[
 ];
 const BRAND=/\b(gemfan|hqprop|hq|iflight|xing|emax|t-motor|tmotor|brotherhobby|axisflying|speedybee|geprc|foxeer|caddx|runcam|dji|walksnail|hdzero|betafpv|happymodel|radiomaster|tbs|flywoo|diatone|hglrc|flyfishrc|cnhl|tattu|gnb|gaoneng|lava|ethix|dalprop|jhemcu|aikon|holybro|matek|rush|skystars|flywoo|lumenier|impulserc|apex|source one|chimera|nazgul|mark4|vapor|marmotte|nameless)\b/;
 let CAT=[],STORES=[],picks={},size='s5',active='frame',ready=false;
-const parseInch=t=>{let m=t.match(/(\d(?:\.\d)?)\s?(?:"|inch|in\b|pulgadas|zoll|pouces|pollici)/);if(m)return +m[1];m=t.match(/\b(\d)(\d)(\d{2})\b(?=.*(prop|helice|gemfan|hq|dal|ethix))/);if(m)return +(m[1]+'.'+m[2]);m=t.match(/\b(\d{2,3})\s?mm\b/);if(m){const mm=+m[1];if(mm<=90)return 1.6;}return null};
+const parseInch=t=>{let m=t.match(/(\d(?:\.\d)?)\s?(?:"|inch|in\b|pulgadas|zoll|pouces|pollici)/);if(m)return +m[1];m=t.match(/\b(\d)(\d)(\d{2})\b(?=.*(prop|helice|gemfan|hq|dal|ethix))/);if(m)return +(m[1]+'.'+m[2]);m=t.match(/\b(\d{2,3})\s?mm\b/);if(m){const mm=+m[1];if(mm<=90)return 1.6;if(mm>=100&&mm<=165)return 3;if(mm>=180&&mm<=260)return 5;if(mm>=270&&mm<=340)return 7;}return null};
 const stator=t=>{const m=t.match(/\b(0\d{3}|1\d{3}|2\d{3}|3\d{3})\b/);return m?+m[1]:null};
 const kv=t=>{const m=t.match(/\b(\d{3,5})\s?kv\b/);return m?+m[1]:null};
 const cells=t=>{const m=t.match(/\b([1-8])\s?s\b/);return m?+m[1]:null};
 function fitsSize(slot,t){
-  const S=SIZES[size];if(!S)return true;
-  if(slot==='props'||slot==='frame'){const i=parseInch(t);if(i==null)return slot==='frame'&&size==='whoop'&&/\b(whoop|65mm|75mm|85mm)\b/.test(t);return i>=S.inch[0]&&i<=S.inch[1]}
-  if(slot==='motor'){const s=stator(t);return s!=null&&s>=S.stator[0]&&s<=S.stator[1]}
-  if(slot==='bat'){const c=cells(t);return c!=null&&c>=S.cells[0]&&c<=S.cells[1]}
-  return true;
+  const S=SIZES[size];if(!S)return 2;
+  if(slot==='props'||slot==='frame'){const i=parseInch(t);if(i==null)return slot==='frame'&&size==='whoop'&&/\b(whoop|65mm|75mm|85mm)\b/.test(t)?2:1;return i>=S.inch[0]&&i<=S.inch[1]?2:0}
+  if(slot==='motor'){const s=stator(t);if(s==null)return 1;return s>=S.stator[0]&&s<=S.stator[1]?2:0}
+  if(slot==='bat'){const c=cells(t);if(c==null)return 1;return c>=S.cells[0]&&c<=S.cells[1]?2:0}
+  return 2;
 }
 function candidates(slot,q){
   const S=SLOTS.find(s=>s.k===slot);const qs=nrm(q).trim().split(' ').filter(Boolean);
@@ -40,12 +40,12 @@ function candidates(slot,q){
     const t=it.n;
     if(qs.length){if(!qs.every(w=>t.includes(w)))continue}
     if(it.p<(S.min||0)||!S.inc.test(t)||S.exc.test(t)||NOT.test(t)||(S.need&&!S.need.test(t)))continue;
-    if(!qs.length&&!fitsSize(slot,t))continue;
-    out.push(it);if(out.length>4000)break;
+    const f=qs.length?2:fitsSize(slot,t);if(!f)continue;it._f=f;
+    out.push(it);if(out.length>8000)break;
   }
-  out.sort((a,b)=>(BRAND.test(b.n)-BRAND.test(a.n))||a.p-b.p);
+  out.sort((a,b)=>(b._f-a._f)||(BRAND.test(b.n)-BRAND.test(a.n))||a.p-b.p);
   // un resultado por producto y tienda (el más barato)
-  const seen=new Set(),res=[];for(const it of out){const k=it.s+'|'+it.n;if(seen.has(k))continue;seen.add(k);res.push(it);if(res.length>=40)break}
+  const seen=new Set(),res=[];for(const it of out){const k=it.s+'|'+it.n;if(seen.has(k))continue;seen.add(k);res.push(it);if(res.length>=150)break}
   return res;
 }
 function warnings(){
@@ -69,7 +69,7 @@ function warnings(){
   if(get('stack')&&/\baio\b/.test(get('stack'))&&size!=='whoop'&&size!=='s3')w.push('Una AIO suele ser para drones pequeños: para 5" o 7" mejor un stack 30x30.');
   return {w,ok};
 }
-function drawSlots(){const S0=SLOTS.find(s=>s.k===active),p0=picks[active];$c('#cfgQn').textContent=p0?p0.q:S0.q;
+function drawSlots(){drawDrone();const S0=SLOTS.find(s=>s.k===active),p0=picks[active];$c('#cfgQn').textContent=p0?p0.q:S0.q;
   $c('#cfgSlots').innerHTML=SLOTS.map(s=>{const p=picks[s.k];return `<button class="cslot${active===s.k?' on':''}${p?' done':''}" data-slot="${s.k}"><span class="cs-l">${s.l}${s.q>1?` <small>×${p&&p.q||s.q}</small>`:''}</span><span class="cs-v">${p?`${esc(p.t)}<b>${eur(p.p*(p.q||s.q))}</b>`:'Elegir…'}</span></button>`}).join('')}
 function drawList(){
   const S=SLOTS.find(s=>s.k===active);$c('#cfgTitle').textContent=S.l;
@@ -78,7 +78,20 @@ function drawList(){
   $c('#cfgList').innerHTML=l.length?l.map((it,i)=>`<div class="crow"><div><b>${esc(it.t)}</b><small>${esc(STORES[it.s][0])}${it.d?` · <em>-${it.d}%</em>`:''}</small></div><span class="cr-p">${eur(it.p)}</span><a class="chip" href="${esc(it.u)}" target="_blank" rel="noopener nofollow sponsored">Ver</a><button class="btn p" data-pick="${i}">Elegir</button></div>`).join(''):'<p class="empty">No hay resultados con ese tamaño. Prueba a escribir el modelo que buscas.</p>';
   $c('#cfgList')._l=l;
 }
-function drawSum(){
+
+function drone(){const has=k=>!!picks[k],g=(k,inner)=>`<g class="dp${has(k)?' on':''}${active===k?' act':''}" data-slot="${k}">${inner}</g>`;
+  const M=[[60,60],[240,60],[60,240],[240,240]];
+  return `<svg viewBox="0 0 300 300" class="drone" role="img" aria-label="Tu dron">
+  ${g('props',M.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="54" class="pr"/>`).join(''))}
+  ${g('frame',`<path d="M60 60L240 240M240 60L60 240" class="fr"/><rect x="105" y="95" width="90" height="110" rx="14" class="frb"/>`)}
+  ${g('motor',M.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="17" class="mo"/><circle cx="${x}" cy="${y}" r="5" class="mo2"/>`).join(''))}
+  ${g('stack',`<rect x="127" y="112" width="46" height="40" rx="6" class="st"/><circle cx="150" cy="132" r="6" class="st2"/>`)}
+  ${g('bat',`<rect x="118" y="158" width="64" height="38" rx="6" class="ba"/><text x="150" y="182" class="dt">LiPo</text>`)}
+  ${g('video',`<rect x="133" y="72" width="34" height="28" rx="6" class="vi"/><circle cx="150" cy="86" r="8" class="vi2"/>`)}
+  ${g('rx',`<path d="M150 205L135 240M150 205L165 240" class="rx"/><circle cx="150" cy="205" r="5" class="rx2"/>`)}
+</svg>`}
+function drawDrone(){const d=document.getElementById('cfgDrone');if(d)d.innerHTML=drone()+`<p class="dn">${Object.keys(picks).length} / ${SLOTS.length}</p>`}
+function drawSum(){drawDrone();
   let tot=0;const stores=new Set();
   for(const s of SLOTS){const p=picks[s.k];if(p){tot+=p.p*(p.q||s.q);stores.add(STORES[p.s][0])}}
   const n=Object.keys(picks).length;

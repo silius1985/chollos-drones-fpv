@@ -401,3 +401,23 @@ nav .ngl{display:flex;gap:4px;overflow-x:auto;min-width:0;flex:1 1 0;scrollbar-w
 nav .ngl[hidden]{display:none}
 nav .ngl a{white-space:nowrap}
 @media (max-width:700px){nav .ngs{flex-basis:100%}nav .ngl{flex-basis:100%}}
+
+/* dron del configurador */
+.cdrone{position:relative;display:flex;justify-content:center;margin:0 0 12px;background:radial-gradient(circle at 50% 50%,#ff4d0014,transparent 70%);border:1px solid #2a2e35;border-radius:14px;padding:8px}
+.drone{width:100%;max-width:260px;height:auto}
+.drone .dp{cursor:pointer;opacity:.28;transition:opacity .35s,transform .35s;transform-origin:150px 150px}
+.drone .dp.on{opacity:1;animation:dpop .45s ease}
+.drone .dp.act{opacity:.75}.drone .dp.act.on{opacity:1}
+@keyframes dpop{0%{transform:scale(.85)}60%{transform:scale(1.04)}100%{transform:scale(1)}}
+.drone .pr{fill:#7fd3ff22;stroke:#7fd3ff;stroke-width:2;stroke-dasharray:6 5}
+.drone .dp.on .pr{animation:spin 1.2s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.drone .fr{stroke:#9aa1ab;stroke-width:16;stroke-linecap:round}.drone .frb{fill:#2b3038;stroke:#9aa1ab;stroke-width:2}
+.drone .mo{fill:#1d2026;stroke:#ff4d00;stroke-width:4}.drone .mo2{fill:#ff4d00}
+.drone .st{fill:#1b6b3a;stroke:#3ddc84;stroke-width:2}.drone .st2{fill:#3ddc84}
+.drone .ba{fill:#ffb000;stroke:#fff3;stroke-width:2}.drone .dt{font:700 14px system-ui;fill:#111;text-anchor:middle}
+.drone .vi{fill:#111;stroke:#fff;stroke-width:2}.drone .vi2{fill:#3aa0ff}
+.drone .rx{stroke:#c58bff;stroke-width:4;stroke-linecap:round}.drone .rx2{fill:#c58bff}
+.drone .dp:not(.on) *{fill:transparent;stroke:#9aa1ab;stroke-dasharray:5 5}
+.drone .dp:not(.on) .dt{fill:#9aa1ab;stroke:none}
+.cdrone .dn{position:absolute;right:12px;bottom:6px;margin:0;font-size:13px;color:#9aa1ab}
