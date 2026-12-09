@@ -65,7 +65,7 @@ async function readFeed(f) {
     const img = tag(b, /<media:content[^>]*url="([^"]+)"/) || tag(b, /<media:thumbnail[^>]*url="([^"]+)"/) || tag(b, /<enclosure[^>]*url="([^"]+\.(?:jpe?g|png|webp)[^"]*)"/i) || tag(b, /<img[^>]*src="(https:[^"]+)"/);
     const cats = [...b.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/g)].map((m) => dec(m[1])).join(" ");
     if (!title || !/^https:\/\//.test(link)) continue;
-    if (f.rel) { if (/\b(rc|beta|alpha|nightly|dev)\b/i.test(title)) continue; title = `Nueva versión de ${f.rel}: ${title.replace(new RegExp(f.rel.split(" ")[0], "i"), "").trim() || title}`; }
+    if (f.rel) { if (/\b(rc\d*|beta\d*|alpha\d*|nightly|dev)\b/i.test(title)) continue; title = `Nueva versión de ${f.rel}: ${title.replace(new RegExp(f.rel.split(" ")[0], "i"), "").trim() || title}`; }
     const t = `${title} ${cats}`;
     if (!f.fpv && !DRONE.test(t) && !hotOf(t)) continue;
     const d = new Date(date);
@@ -80,6 +80,7 @@ try { prev = JSON.parse(await readFile(new URL("../data/noticias.json", import.m
 const all = [], log = [];
 await Promise.all(FEEDS.map(async (f) => { try { const r = await readFeed(f); all.push(...r); log.push(`OK  ${f.name}: ${r.length}`); } catch (e) { log.push(`ERR ${f.name}: ${e.message}`); } }));
 // mezcla con lo anterior (por si una fuente falla un día) y quita duplicados
+prev = prev.filter((n) => !(/^Nueva versión de /.test(n.title) && /\b(rc\d*|beta\d*|alpha\d*)\b/i.test(n.title)));
 for (const n of prev) { const h = hotOf(n.title); if (h) n.hot = h; else delete n.hot; }
 const seen = new Set(), items = [];
 for (const n of [...all, ...prev].sort((a, b) => b.date.localeCompare(a.date))) {
