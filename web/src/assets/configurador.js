@@ -12,14 +12,15 @@ const SIZES={
 };
 const NOT=/\b(replacement|repuesto|recambio|ersatz|spare|screw|tornillo|schraube|vis|bolt|sticker|strap|correa|bag|bolsa|case|funda|cover|tapa|cable|wire|cavo|adapter|adaptador|mount|soporte|halterung|tool|herramienta|holder|protector|guard|filter|lens|lente)\b/;
 const SLOTS=[
-  {k:'frame',l:'Chasis',q:1,inc:/\b(frame|chasis|chassis|rahmen|telaio|rama|frame kit|kit chasis)\b/,exc:/\b(arm|arms|brazo|brazos|bras|braccio|canopy|bumper|camera plate|top plate|bottom plate|side plate|antenna|motor|propell|helice|bnf|rtf|pnp|goggles)\b/},
-  {k:'motor',l:'Motores',q:4,inc:/\b\d{4}\b.*\bkv\b|\bkv\b.*\b\d{4}\b|\bmotor\b.*\b\d{3,4}kv\b|\b\d{4}\s?[-_ ]?\s?\d{3,5}\s?kv\b/,exc:/\b(bell|campana|shaft|eje|bearing|rodamiento|esc|stack|frame|chasis|gimbal|servo|brushed)\b/},
-  {k:'stack',l:'Controladora + variador (stack o AIO)',q:1,inc:/\b(stack|aio|flight controller|controladora|flugcontroller|controleur de vol|f405|f722|f7|h743|at32|g473)\b/,exc:/\b(goggles|vtx only|camera|antenna|gps|buzzer|frame|motor\b(?!.*stack))\b/},
-  {k:'video',l:'Vídeo: cámara + transmisor',q:1,inc:/\b(o4|o3|air unit|walksnail|avatar|hdzero|vtx|camera|camara|kamera|caddx|runcam|foxeer)\b/,exc:/\b(goggles|gafas|brille|lunettes|antenna|antena|mount|soporte|cable|lens|nd ?filter|gopro|action|osmo|insta360|gimbal|drone|bnf|rtf|monitor|receiver|vrx)\b/},
-  {k:'rx',l:'Receptor de radio',q:1,inc:/\b(receiver|receptor|empfanger|recepteur|ricevente|\brx\b|nano rx|ep1|ep2|rp1|rp2|rp3|tracer nano|crossfire nano)\b/,exc:/\b(transmitter|emisora|radio controller|module|modulo|tx16|tx15|pocket|boxer|zorro|vrx|video|goggles|antenna only)\b/},
-  {k:'props',l:'Hélices (juegos)',q:2,inc:/\b(prop|props|propeller|propellers|helice|helices|helices|eliche|propeller)\b|\b(gemfan|hqprop|hq prop|dalprop|ethix)\b/,exc:/\b(guard|protector|prop guard|adapter|nut|tuerca|tool|balancer|drone|bnf|rtf|motor)\b/},
-  {k:'bat',l:'Batería LiPo',q:2,inc:/\b(lipo|li-po|li ion|li-ion|lihv|battery|bateria|akku|batterie|batteria)\b.*\b\d{3,5}\s?mah\b|\b\d{3,5}\s?mah\b.*\b\d\s?s\b/,exc:/\b(charger|cargador|chargeur|ladegerat|bag|bolsa|checker|tester|strap|correa|cable|lead|adapter|goggles|radio|transmitter|18650|21700 cell|aa|aaa)\b/},
+  {k:'frame',l:'Chasis',q:1,inc:/\b(frame|chasis|chassis|rahmen|telaio|rama|frame kit|kit chasis)\b/,exc:/\b(arm|arms|brazo|brazos|bras|braccio|canopy|bumper|camera plate|top plate|bottom plate|side plate|antenna|motor|propell|helice|bnf|rtf|pnp|goggles|dji|mini \d|mavic|avata|neo|flip|housing|shell|carcasa|avant|principal|brushed|cockroach|fpv250|250 ?class|f450|s500|hexa)\b/},
+  {k:'motor',l:'Motores',q:4,inc:/\b\d{4}\b.*\bkv\b|\bkv\b.*\b\d{4}\b|\b\d{4}\s?[-_ ]?\s?\d{3,5}\s?kv\b/,exc:/\b(bell|campana|shaft|eje|bearing|rodamiento|esc|stack|frame|chasis|gimbal|servo|brushed|cloche|axe|screws?)\b/},
+  {k:'stack',l:'Controladora + variador (stack o AIO)',q:1,inc:/\b(stack|aio|flight controller|controladora|flugcontroller|controleur de vol|f405|f722|h743|at32|g473)\b/,need:/\b(f4|f405|f7|f722|h7|h743|at32|g473|blheli|bluejay|am32)\b/,exc:/\b(holster|mag|magazine|entretoise|standoff|spacer|gummies|grommet|damper|goggles|vtx only|camera|antenna|gps|buzzer|frame|motor|cable|screw)\b/},
+  {k:'video',l:'Vídeo: cámara + transmisor',q:1,inc:/\b(o4|o3|air unit|walksnail|avatar|hdzero|vtx|camera|camara|kamera|caddx|runcam|foxeer)\b/,exc:/\b(goggles|gafas|brille|lunettes|antenna|antena|antenne|mount|soporte|support|halterung|supporto|cable|lens|lentille|lente|nd ?filter|gopro|action|osmo|insta360|gimbal|drone|bnf|rtf|monitor|receiver|vrx|bluetooth|helice|helices|prop|props|module|screw|cover|protector|case|sticker|ribbon|coaxial|extension)\b/},
+  {k:'rx',l:'Receptor de radio',q:1,inc:/\b(receiver|receptor|empfanger|recepteur|ricevente|rx|ep1|ep2|rp1|rp2|rp3|rp4)\b/,need:/\b(elrs|expresslrs|crossfire|tracer|frsky|ghost|ep1|ep2|rp1|rp2|rp3|rp4)\b/,exc:/\b(transmitter|emisora|radio controller|module|modulo|tx16|tx15|tx12|pocket|boxer|zorro|vrx|video|goggles|antenna|antena|antenne|adapter|adaptateur|adaptador|retrofit|tx|spi)\b/},
+  {k:'props',l:'Hélices (juegos)',q:2,inc:/\b(prop|props|propeller|propellers|helice|helices|eliche)\b|\b(gemfan|hqprop|hq prop|dalprop|ethix)\b/,exc:/\b(guard|protector|prop guard|adapter|nut|tuerca|tool|balancer|drone|bnf|rtf|motor|o3|o4|air unit)\b/},
+  {k:'bat',l:'Batería LiPo',q:2,inc:/\b(lipo|li-po|li ion|li-ion|lihv|battery|bateria|akku|batterie|batteria)\b.*\b\d{3,5}\s?mah\b|\b\d{3,5}\s?mah\b.*\b\d\s?s\b/,exc:/\b(charger|cargador|chargeur|ladegerat|bag|bolsa|checker|tester|strap|correa|cable|lead|adapter|goggles|radio|transmitter|18650|21700 cell|aa|aaa|dji|mavic|mini|avata|neo)\b/},
 ];
+const BRAND=/\b(gemfan|hqprop|hq|iflight|xing|emax|t-motor|tmotor|brotherhobby|axisflying|speedybee|geprc|foxeer|caddx|runcam|dji|walksnail|hdzero|betafpv|happymodel|radiomaster|tbs|flywoo|diatone|hglrc|flyfishrc|cnhl|tattu|gnb|gaoneng|lava|ethix|dalprop|jhemcu|aikon|holybro|matek|rush|skystars|flywoo|lumenier|impulserc|apex|source one|chimera|nazgul|mark4|vapor|marmotte|nameless)\b/;
 let CAT=[],STORES=[],picks={},size='s5',active='frame',ready=false;
 const parseInch=t=>{let m=t.match(/(\d(?:\.\d)?)\s?(?:"|inch|in\b|pulgadas|zoll|pouces|pollici)/);if(m)return +m[1];m=t.match(/\b(\d)(\d)(\d{2})\b(?=.*(prop|helice|gemfan|hq|dal|ethix))/);if(m)return +(m[1]+'.'+m[2]);m=t.match(/\b(\d{2,3})\s?mm\b/);if(m){const mm=+m[1];if(mm<=90)return 1.6;}return null};
 const stator=t=>{const m=t.match(/\b(0\d{3}|1\d{3}|2\d{3}|3\d{3})\b/);return m?+m[1]:null};
@@ -27,7 +28,7 @@ const kv=t=>{const m=t.match(/\b(\d{3,5})\s?kv\b/);return m?+m[1]:null};
 const cells=t=>{const m=t.match(/\b([1-8])\s?s\b/);return m?+m[1]:null};
 function fitsSize(slot,t){
   const S=SIZES[size];if(!S)return true;
-  if(slot==='props'||slot==='frame'){const i=parseInch(t);if(i==null)return slot==='frame'?/\b(whoop|65mm|75mm|85mm)\b/.test(t)===(size==='whoop'):false;return i>=S.inch[0]&&i<=S.inch[1]}
+  if(slot==='props'||slot==='frame'){const i=parseInch(t);if(i==null)return slot==='frame'&&size==='whoop'&&/\b(whoop|65mm|75mm|85mm)\b/.test(t);return i>=S.inch[0]&&i<=S.inch[1]}
   if(slot==='motor'){const s=stator(t);return s!=null&&s>=S.stator[0]&&s<=S.stator[1]}
   if(slot==='bat'){const c=cells(t);return c!=null&&c>=S.cells[0]&&c<=S.cells[1]}
   return true;
@@ -38,11 +39,11 @@ function candidates(slot,q){
   for(const it of CAT){
     const t=it.n;
     if(qs.length){if(!qs.every(w=>t.includes(w)))continue}
-    if(!S.inc.test(t)||S.exc.test(t)||NOT.test(t))continue;
+    if(!S.inc.test(t)||S.exc.test(t)||NOT.test(t)||(S.need&&!S.need.test(t)))continue;
     if(!qs.length&&!fitsSize(slot,t))continue;
     out.push(it);if(out.length>4000)break;
   }
-  out.sort((a,b)=>(b.d>0)-(a.d>0)||a.p-b.p);
+  out.sort((a,b)=>(BRAND.test(b.n)-BRAND.test(a.n))||a.p-b.p);
   // un resultado por producto y tienda (el más barato)
   const seen=new Set(),res=[];for(const it of out){const k=it.s+'|'+it.n;if(seen.has(k))continue;seen.add(k);res.push(it);if(res.length>=40)break}
   return res;
