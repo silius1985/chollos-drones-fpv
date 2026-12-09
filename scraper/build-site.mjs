@@ -59,7 +59,7 @@ const NAV = [["", "Ofertas", "ofertas"], ["buscar", "Comparador"], ["spots", "Sp
 function nav(path, L) {
   const cur = path.startsWith("ofertas") || path === "" ? "" : path.split("/")[0];
   const links = NAV.map(([p, label]) => `<a href="${L(p)}"${p === cur ? ' aria-current="page"' : ""}>${label}</a>`).join("");
-  return navRaw.replace('href="#top"', `href="${L("")}" aria-label="RadarFPV, inicio"`).replace(/<div class="scroll">[\s\S]*?<\/div>/, `<div class="scroll">${links}</div>`);
+  return navRaw.replace('href="#favoritos"', `href="${L("favoritos")}"`).replace('href="#top"', `href="${L("")}" aria-label="RadarFPV, inicio"`).replace(/<div class="scroll">[\s\S]*?<\/div>/, `<div class="scroll">${links}</div>`);
 }
 function footer(L) {
   const links = NAV.map(([p, label]) => `<a href="${L(p)}" style="color:#aab0b9">${label}</a>`).join(" · ");
@@ -75,7 +75,7 @@ function breadcrumbLd(trail) {
 }
 
 function card(d) {
-  return `<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><div class="ph${d.image ? "" : " no"}">${d.image ? `<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" style="width:100%;height:100%;object-fit:contain">` : ""}<span class="off">-${esc(d.discount)}%</span>${d.lowest ? '<span class="low">Mínimo</span>' : ""}${d.tag ? `<span class="hot">${{ nuevo: "Novedad", top: "Top ventas", tendencia: "Tendencia" }[d.tag]}</span>` : ""}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(d.shipping)}</div></div></a>`;
+  return `<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow" data-fk="oferta:${esc(d.url)}" data-fkind="oferta" data-ft="${esc(d.title)}" data-fp="${d.price}" data-fu="${esc(d.url)}" data-fi="${esc(d.image || "")}" data-fs="${esc(d.store)}"><div class="ph${d.image ? "" : " no"}">${d.image ? `<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" style="width:100%;height:100%;object-fit:contain">` : ""}<button class="fav" type="button" aria-label="Guardar en favoritos">♡</button><span class="off">-${esc(d.discount)}%</span>${d.lowest ? '<span class="low">Mínimo</span>' : ""}${d.tag ? `<span class="hot">${{ nuevo: "Novedad", top: "Top ventas", tendencia: "Tendencia" }[d.tag]}</span>` : ""}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(d.shipping)}</div></div></a>`;
 }
 function itemListLd(list, name) {
   return {
@@ -305,6 +305,13 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
     ld: [breadcrumbLd([[null, "Normativa"]]), { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: (norma.guia || []).map((g) => ({ "@type": "Question", name: g.q, acceptedAnswer: { "@type": "Answer", text: g.a } })) }] });
 }
 
+
+// ---------- Mis favoritos ----------
+{
+  const path = "favoritos", L = linker(path);
+  pages.push({ path, title: "Mis favoritos · RadarFPV", desc: "Tus ofertas, productos del comparador y anuncios de segunda mano guardados en RadarFPV.", scripts: ["favoritos"], ld: [],
+    body: `<section class="band"><div class="wrap">${crumbs([[null, "Favoritos"]], L)}<h1 class="ph1">Mis favoritos</h1><p class="lead">Lo que has guardado con el ♡ en ofertas, el comparador y segunda mano. Sin cuenta se guarda en este navegador; con tu cuenta lo tienes en todos tus dispositivos.</p><div id="favBox"><p class="sample">Cargando…</p></div></div></section>` });
+}
 
 // ---------- Páginas de precio por producto (para salir en Google al buscar un modelo) ----------
 async function loadCatalog() {
