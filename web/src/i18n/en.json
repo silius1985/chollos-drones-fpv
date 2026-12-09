@@ -356,7 +356,11 @@
   "Mapa": "Map",
   "Cuando empiezas necesitas ciertas cosas: aquí las tienes": "When you start out you need a few things: here they are",
   "Qué dice la normativa": "What the rules say",
-  "Mira en el mapa dónde puedes volar y repasa lo básico para volar legal en España y en Europa.": "Check on the map where you can fly and go over the basics for flying legally in Spain and Europe."
+  "Mira en el mapa dónde puedes volar y repasa lo básico para volar legal en España y en Europa.": "Check on the map where you can fly and go over the basics for flying legally in Spain and Europe.",
+  "Top del mes:": "Top of the month:",
+  "los 5 pilotos que más aportan cada mes ganan una camiseta. Cuenta así: vídeo 5 puntos, spot 5, evento 3, chollo 2, anuncio 1 y publicación 1. Sin sorteos ni azar.": "each month the 5 pilots who contribute the most win a T-shirt. Scoring: video 5 points, spot 5, event 3, deal 2, listing 1 and post 1. No draws, no luck.",
+  "Bases de las camisetas": "T-shirt rules",
+  "de los pilotos que más aportan.": "of the pilots who contribute the most."
  },
  "patterns": [
   [
@@ -785,7 +789,6 @@
   "Todavía no hay vídeos. ": "No videos yet. ",
   "{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}": "{nuevo:'New',top:'Best seller',tendencia:'Trending'}",
   "'<h3>Últimos ganadores</h3><ul>'": "'<h3>Latest winners</h3><ul>'",
-  "{primeros50:'50 primeras',video_mes:'Vídeo del mes',sorteo:'Sorteo mensual'}": "{primeros50:'First 50',video_mes:'Video of the month',sorteo:'Monthly draw'}",
   "pilotos ya forman parte de RadarFPV": "pilots are already part of RadarFPV",
   "Vídeo de presentación (opcional)": "Intro video (optional)",
   "Un clip corto que enseñe cómo vuelas, por ejemplo una órbita con el DJI Neo a tu alrededor. Enlace de YouTube (los Shorts valen) o Vimeo.": "A short clip that shows how you fly, for example a DJI Neo orbit around you. YouTube link (Shorts work) or Vimeo.",
@@ -838,6 +841,8 @@
   "El mapa lo sirven OpenStreetMap y, en normativa, ENAIRE. Al mostrarlo, tu navegador se conecta a sus servidores.": "The map is served by OpenStreetMap and, in the regulations section, ENAIRE. When you show it, your browser connects to their servers.",
   ">Mostrar mapa<": ">Show map<",
   "<b>Mapa</b>": "<b>Map</b>",
-  " Tengo al menos 14 años y acepto el <a href=\"/aviso-legal/\" target=\"_blank\">aviso legal</a> y la <a href=\"/privacidad/\" target=\"_blank\">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>": " I am at least 14 and accept the <a href=\"/en/aviso-legal/\" target=\"_blank\">legal notice</a> and the <a href=\"/en/privacidad/\" target=\"_blank\">privacy policy</a>: respectful content, flown within the rules and without other people’s data.</label>"
+  " Tengo al menos 14 años y acepto el <a href=\"/aviso-legal/\" target=\"_blank\">aviso legal</a> y la <a href=\"/privacidad/\" target=\"_blank\">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>": " I am at least 14 and accept the <a href=\"/en/aviso-legal/\" target=\"_blank\">legal notice</a> and the <a href=\"/en/privacidad/\" target=\"_blank\">privacy policy</a>: respectful content, flown within the rules and without other people’s data.</label>",
+  "{primeros50:'50 primeras',video_mes:'Vídeo del mes',sorteo:'Top del mes'}": "{primeros50:'First 50',video_mes:'Video of the month',sorteo:'Top of the month'}",
+  "sorteo:'Top del mes'": "sorteo:'Top of the month'"
  }
 }

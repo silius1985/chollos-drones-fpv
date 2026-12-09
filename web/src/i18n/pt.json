@@ -356,7 +356,11 @@
   "Mapa": "Mapa",
   "Cuando empiezas necesitas ciertas cosas: aquí las tienes": "Quando começas precisas de algumas coisas: aqui estão",
   "Qué dice la normativa": "O que diz a regulamentação",
-  "Mira en el mapa dónde puedes volar y repasa lo básico para volar legal en España y en Europa.": "Vê no mapa onde podes voar e revê o básico para voar legalmente em Espanha e na Europa."
+  "Mira en el mapa dónde puedes volar y repasa lo básico para volar legal en España y en Europa.": "Vê no mapa onde podes voar e revê o básico para voar legalmente em Espanha e na Europa.",
+  "Top del mes:": "Top do mês:",
+  "los 5 pilotos que más aportan cada mes ganan una camiseta. Cuenta así: vídeo 5 puntos, spot 5, evento 3, chollo 2, anuncio 1 y publicación 1. Sin sorteos ni azar.": "todos os meses os 5 pilotos que mais contribuem ganham uma t-shirt. Pontuação: vídeo 5 pontos, spot 5, evento 3, pechincha 2, anúncio 1 e publicação 1. Sem sorteios.",
+  "Bases de las camisetas": "Regras das t-shirts",
+  "de los pilotos que más aportan.": "dos pilotos que mais contribuem."
  },
  "patterns": [
   [
@@ -785,7 +789,6 @@
   "Todavía no hay vídeos. ": "Ainda não há vídeos. ",
   "{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}": "{nuevo:'Novidade',top:'Mais vendido',tendencia:'Tendência'}",
   "'<h3>Últimos ganadores</h3><ul>'": "'<h3>Últimos vencedores</h3><ul>'",
-  "{primeros50:'50 primeras',video_mes:'Vídeo del mes',sorteo:'Sorteo mensual'}": "{primeros50:'Primeiras 50',video_mes:'Vídeo do mês',sorteo:'Sorteio mensal'}",
   "pilotos ya forman parte de RadarFPV": "pilotos já fazem parte do RadarFPV",
   "Vídeo de presentación (opcional)": "Vídeo de apresentação (opcional)",
   "Un clip corto que enseñe cómo vuelas, por ejemplo una órbita con el DJI Neo a tu alrededor. Enlace de YouTube (los Shorts valen) o Vimeo.": "Um clip curto que mostre como voas, por exemplo uma órbita com o DJI Neo à tua volta. Link do YouTube (os Shorts servem) ou Vimeo.",
@@ -838,6 +841,8 @@
   "El mapa lo sirven OpenStreetMap y, en normativa, ENAIRE. Al mostrarlo, tu navegador se conecta a sus servidores.": "O mapa é fornecido pelo OpenStreetMap e, na secção de regulamentação, pela ENAIRE. Ao mostrá-lo, o teu navegador liga-se aos servidores deles.",
   ">Mostrar mapa<": ">Mostrar mapa<",
   "<b>Mapa</b>": "<b>Mapa</b>",
-  " Tengo al menos 14 años y acepto el <a href=\"/aviso-legal/\" target=\"_blank\">aviso legal</a> y la <a href=\"/privacidad/\" target=\"_blank\">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>": " Tenho pelo menos 14 anos e aceito o <a href=\"/pt/aviso-legal/\" target=\"_blank\">aviso legal</a> e a <a href=\"/pt/privacidad/\" target=\"_blank\">política de privacidade</a>: conteúdo respeitoso, voos dentro das regras e sem dados de outras pessoas.</label>"
+  " Tengo al menos 14 años y acepto el <a href=\"/aviso-legal/\" target=\"_blank\">aviso legal</a> y la <a href=\"/privacidad/\" target=\"_blank\">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>": " Tenho pelo menos 14 anos e aceito o <a href=\"/pt/aviso-legal/\" target=\"_blank\">aviso legal</a> e a <a href=\"/pt/privacidad/\" target=\"_blank\">política de privacidade</a>: conteúdo respeitoso, voos dentro das regras e sem dados de outras pessoas.</label>",
+  "{primeros50:'50 primeras',video_mes:'Vídeo del mes',sorteo:'Top del mes'}": "{primeros50:'Primeiros 50',video_mes:'Vídeo do mês',sorteo:'Top do mês'}",
+  "sorteo:'Top del mes'": "sorteo:'Top do mês'"
  }
 }
