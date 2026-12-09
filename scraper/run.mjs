@@ -3,7 +3,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
 import { gunzipSync } from "node:zlib";
-import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD } from "./sources.mjs";
+import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD, MODERN, OUTDATED } from "./sources.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
@@ -429,10 +429,16 @@ async function processSource(src) {
         const fpvBrand = FPV_BRANDS.some((b) => t.includes(b)) || TRENDING.some(([ws]) => ws.some((w) => t.includes(w)));
         if (!fpvBrand && (cls.sub === "Otros" || !DRONE_CTX.some((w) => t.includes(w)))) continue;
       }
-      if (it.price < 3 || it.price > 6000) continue;
+      if (it.price < 1 || it.price > 6000) continue;
+      // Piezas baratas: solo si son actuales (tecnología de hoy, de moda, más vendidas o recién salidas)
+      const tl = ` ${it.title.toLowerCase()} `, cu = cleanUrl(it.url);
+      const modern = MODERN.some((w) => tl.includes(` ${w.trim()}`) || tl.includes(w.trim() + " ") );
+      const outdated = OUTDATED.some((w) => tl.includes(w));
+      if (outdated && !hotNow) continue;
+      if (it.price < 5 && !(hotNow || modern || BEST.has(cu) || NEWP.has(cu))) continue;
       // Fuera lo desfasado y las liquidaciones de restos viejos
       if (OBSOLETE.some((w) => ` ${it.title.toLowerCase()} `.includes(w))) continue;
-      if (discount >= 70 && it.price < 10) continue;
+      if (discount >= 70 && it.price < 10 && !(hotNow || BEST.has(cu) || NEWP.has(cu))) continue;
       const h = (history[id] ||= { first: now.toISOString(), prices: [] });
       const last = h.prices.at(-1);
       if (!last || last.p !== +it.price.toFixed(2)) h.prices.push({ d: now.toISOString().slice(0, 10), p: +it.price.toFixed(2) });
@@ -495,8 +501,9 @@ for (const [k, v] of Object.entries(history)) if (new Date(v.seen).getTime() < c
     const ent = /(zenmuse|matrice|agras|enterprise|thermal|dock 2|dock 3|mavic 3e|mavic 3t)/.test(t);
     const news = Math.min(25, t.trim().split(" ").filter((w) => /\d/.test(w) && NEWSW.has(w)).reduce((a, w) => a + NEWSW.get(w) * 6, 0));
     const old = OLDP.has(u) && !trend && best < 20;
+    const modern = MODERN.some((w) => t.includes(` ${w.trim()} `)) ? 8 : 0;
     // Manda lo que está de moda (tendencias, más vendidos, novedades, noticias, muchas tiendas); el descuento solo desempata
-    d.score = (ent ? -30 : 0) + (part ? 0 : 1) * (trend * 1.6 + best * 0.8 + news + (isNew ? (fpvB || trend ? 25 : 6) : 0)) + (part ? -20 : 0) + (old ? -25 : 0) + Math.min(shops - 1, 6) * 6 + brand + Math.min(d.discount, 40) * 0.15 + (d.lowest ? 2 : 0);
+    d.score = (ent ? -30 : 0) + (part ? 0 : 1) * (trend * 1.6 + best * 0.8 + news + (isNew ? (fpvB || trend ? 25 : 6) : 0)) + (part ? -20 : 0) + (old ? -25 : 0) + modern + Math.min(shops - 1, 6) * 6 + brand + Math.min(d.discount, 40) * 0.15 + (d.lowest ? 2 : 0);
     if (!part) { if (trend >= 25 || news >= 12) d.tag = "tendencia"; if (best >= 20) d.tag = "top"; if (isNew) d.tag = "nuevo"; }
   }
 }
