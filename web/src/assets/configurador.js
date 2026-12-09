@@ -1,0 +1,121 @@
+/* Configurador de drones: eliges piezas de las tiendas, se suma el precio y avisa de incompatibilidades */
+{
+const $c=s=>document.querySelector(s);
+const nrm=t=>(' '+String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[“”″'']/g,'"').replace(/[^a-z0-9."]+/g,' ')+' ');
+const eur=n=>Number(n).toLocaleString('es-ES',{style:'currency',currency:'EUR'});
+// Tamaños: pulgadas de hélice y motores típicos
+const SIZES={
+  whoop:{l:'Tiny whoop (65–75 mm)',inch:[1.2,1.9],stator:[702,1103],cells:[1,2]},
+  s3:{l:'2,5–3,5 pulgadas',inch:[2.4,3.6],stator:[1303,2004],cells:[3,6]},
+  s5:{l:'5 pulgadas',inch:[4.8,5.2],stator:[2204,2507],cells:[4,6]},
+  s7:{l:'7 pulgadas (largo alcance)',inch:[6.8,7.5],stator:[2507,3115],cells:[4,6]},
+};
+const NOT=/\b(replacement|repuesto|recambio|ersatz|spare|screw|tornillo|schraube|vis|bolt|sticker|strap|correa|bag|bolsa|case|funda|cover|tapa|cable|wire|cavo|adapter|adaptador|mount|soporte|halterung|tool|herramienta|holder|protector|guard|filter|lens|lente)\b/;
+const SLOTS=[
+  {k:'frame',l:'Chasis',q:1,inc:/\b(frame|chasis|chassis|rahmen|telaio|rama|frame kit|kit chasis)\b/,exc:/\b(arm|arms|brazo|brazos|bras|braccio|canopy|bumper|camera plate|top plate|bottom plate|side plate|antenna|motor|propell|helice|bnf|rtf|pnp|goggles)\b/},
+  {k:'motor',l:'Motores',q:4,inc:/\b\d{4}\b.*\bkv\b|\bkv\b.*\b\d{4}\b|\bmotor\b.*\b\d{3,4}kv\b|\b\d{4}\s?[-_ ]?\s?\d{3,5}\s?kv\b/,exc:/\b(bell|campana|shaft|eje|bearing|rodamiento|esc|stack|frame|chasis|gimbal|servo|brushed)\b/},
+  {k:'stack',l:'Controladora + variador (stack o AIO)',q:1,inc:/\b(stack|aio|flight controller|controladora|flugcontroller|controleur de vol|f405|f722|f7|h743|at32|g473)\b/,exc:/\b(goggles|vtx only|camera|antenna|gps|buzzer|frame|motor\b(?!.*stack))\b/},
+  {k:'video',l:'Vídeo: cámara + transmisor',q:1,inc:/\b(o4|o3|air unit|walksnail|avatar|hdzero|vtx|camera|camara|kamera|caddx|runcam|foxeer)\b/,exc:/\b(goggles|gafas|brille|lunettes|antenna|antena|mount|soporte|cable|lens|nd ?filter|gopro|action|osmo|insta360|gimbal|drone|bnf|rtf|monitor|receiver|vrx)\b/},
+  {k:'rx',l:'Receptor de radio',q:1,inc:/\b(receiver|receptor|empfanger|recepteur|ricevente|\brx\b|nano rx|ep1|ep2|rp1|rp2|rp3|tracer nano|crossfire nano)\b/,exc:/\b(transmitter|emisora|radio controller|module|modulo|tx16|tx15|pocket|boxer|zorro|vrx|video|goggles|antenna only)\b/},
+  {k:'props',l:'Hélices (juegos)',q:2,inc:/\b(prop|props|propeller|propellers|helice|helices|helices|eliche|propeller)\b|\b(gemfan|hqprop|hq prop|dalprop|ethix)\b/,exc:/\b(guard|protector|prop guard|adapter|nut|tuerca|tool|balancer|drone|bnf|rtf|motor)\b/},
+  {k:'bat',l:'Batería LiPo',q:2,inc:/\b(lipo|li-po|li ion|li-ion|lihv|battery|bateria|akku|batterie|batteria)\b.*\b\d{3,5}\s?mah\b|\b\d{3,5}\s?mah\b.*\b\d\s?s\b/,exc:/\b(charger|cargador|chargeur|ladegerat|bag|bolsa|checker|tester|strap|correa|cable|lead|adapter|goggles|radio|transmitter|18650|21700 cell|aa|aaa)\b/},
+];
+let CAT=[],STORES=[],picks={},size='s5',active='frame',ready=false;
+const parseInch=t=>{let m=t.match(/(\d(?:\.\d)?)\s?(?:"|inch|in\b|pulgadas|zoll|pouces|pollici)/);if(m)return +m[1];m=t.match(/\b(\d)(\d)(\d{2})\b(?=.*(prop|helice|gemfan|hq|dal|ethix))/);if(m)return +(m[1]+'.'+m[2]);m=t.match(/\b(\d{2,3})\s?mm\b/);if(m){const mm=+m[1];if(mm<=90)return 1.6;}return null};
+const stator=t=>{const m=t.match(/\b(0\d{3}|1\d{3}|2\d{3}|3\d{3})\b/);return m?+m[1]:null};
+const kv=t=>{const m=t.match(/\b(\d{3,5})\s?kv\b/);return m?+m[1]:null};
+const cells=t=>{const m=t.match(/\b([1-8])\s?s\b/);return m?+m[1]:null};
+function fitsSize(slot,t){
+  const S=SIZES[size];if(!S)return true;
+  if(slot==='props'||slot==='frame'){const i=parseInch(t);if(i==null)return slot==='frame'?/\b(whoop|65mm|75mm|85mm)\b/.test(t)===(size==='whoop'):false;return i>=S.inch[0]&&i<=S.inch[1]}
+  if(slot==='motor'){const s=stator(t);return s!=null&&s>=S.stator[0]&&s<=S.stator[1]}
+  if(slot==='bat'){const c=cells(t);return c!=null&&c>=S.cells[0]&&c<=S.cells[1]}
+  return true;
+}
+function candidates(slot,q){
+  const S=SLOTS.find(s=>s.k===slot);const qs=nrm(q).trim().split(' ').filter(Boolean);
+  const out=[];
+  for(const it of CAT){
+    const t=it.n;
+    if(qs.length){if(!qs.every(w=>t.includes(w)))continue}
+    if(!S.inc.test(t)||S.exc.test(t)||NOT.test(t))continue;
+    if(!qs.length&&!fitsSize(slot,t))continue;
+    out.push(it);if(out.length>4000)break;
+  }
+  out.sort((a,b)=>(b.d>0)-(a.d>0)||a.p-b.p);
+  // un resultado por producto y tienda (el más barato)
+  const seen=new Set(),res=[];for(const it of out){const k=it.s+'|'+it.n;if(seen.has(k))continue;seen.add(k);res.push(it);if(res.length>=40)break}
+  return res;
+}
+function warnings(){
+  const w=[],ok=[],get=k=>picks[k]&&picks[k].n;
+  const fi=get('frame')&&parseInch(get('frame')),pi=get('props')&&parseInch(get('props'));
+  if(fi&&pi&&pi>fi+0.3)w.push(`Las hélices (${pi}") son más grandes que el chasis (${fi}"): no caben.`);
+  else if(fi&&pi&&pi<fi-1)w.push(`Las hélices (${pi}") son pequeñas para un chasis de ${fi}".`);
+  else if(fi&&pi)ok.push('Hélices y chasis encajan de tamaño.');
+  const st=get('motor')&&stator(get('motor')),S=SIZES[size];
+  if(st&&S&&(st<S.stator[0]||st>S.stator[1]))w.push(`Motores ${st}: para ${S.l} se suelen usar entre ${S.stator[0]} y ${S.stator[1]}.`);
+  const k=get('motor')&&kv(get('motor')),c=get('bat')&&cells(get('bat'));
+  if(k&&c&&size==='s5'){if(c>=6&&k>2150)w.push(`Motores de ${k} KV con batería de ${c}S: demasiadas vueltas, para 6S en 5" busca 1700–2000 KV.`);if(c<=4&&k<1600)w.push(`Motores de ${k} KV con batería de ${c}S: irá flojo, para 4S en 5" busca 2300–2700 KV.`);if(!w.length)ok.push(`${k} KV con ${c}S: buena combinación.`)}
+  const v=get('video')||'';
+  if(/\bo4|o3|air unit\b/.test(v))ok.push('Vídeo DJI: necesitarás gafas DJI (Goggles 3, N3 o 2).');
+  else if(/walksnail|avatar/.test(v))ok.push('Vídeo Walksnail: necesitarás gafas Walksnail (o DJI compatibles).');
+  else if(/hdzero/.test(v))ok.push('Vídeo HDZero: necesitarás gafas HDZero.');
+  else if(v)ok.push('Vídeo analógico: valen casi todas las gafas analógicas.');
+  const r=get('rx')||'';
+  if(/elrs|expresslrs|\bep\d|\brp\d/.test(r))ok.push('Receptor ELRS: tu emisora tiene que ser ELRS.');
+  else if(/crossfire|tracer/.test(r))ok.push('Receptor TBS: tu emisora necesita módulo Crossfire o Tracer.');
+  if(get('stack')&&/\baio\b/.test(get('stack'))&&size!=='whoop'&&size!=='s3')w.push('Una AIO suele ser para drones pequeños: para 5" o 7" mejor un stack 30x30.');
+  return {w,ok};
+}
+function drawSlots(){const S0=SLOTS.find(s=>s.k===active),p0=picks[active];$c('#cfgQn').textContent=p0?p0.q:S0.q;
+  $c('#cfgSlots').innerHTML=SLOTS.map(s=>{const p=picks[s.k];return `<button class="cslot${active===s.k?' on':''}${p?' done':''}" data-slot="${s.k}"><span class="cs-l">${s.l}${s.q>1?` <small>×${p&&p.q||s.q}</small>`:''}</span><span class="cs-v">${p?`${esc(p.t)}<b>${eur(p.p*(p.q||s.q))}</b>`:'Elegir…'}</span></button>`}).join('')}
+function drawList(){
+  const S=SLOTS.find(s=>s.k===active);$c('#cfgTitle').textContent=S.l;
+  if(!ready){$c('#cfgList').innerHTML='<p class="empty">Cargando el catálogo de las tiendas…</p>';return}
+  const l=candidates(active,$c('#cfgQ').value);
+  $c('#cfgList').innerHTML=l.length?l.map((it,i)=>`<div class="crow"><div><b>${esc(it.t)}</b><small>${esc(STORES[it.s][0])}${it.d?` · <em>-${it.d}%</em>`:''}</small></div><span class="cr-p">${eur(it.p)}</span><a class="chip" href="${esc(it.u)}" target="_blank" rel="noopener nofollow sponsored">Ver</a><button class="btn p" data-pick="${i}">Elegir</button></div>`).join(''):'<p class="empty">No hay resultados con ese tamaño. Prueba a escribir el modelo que buscas.</p>';
+  $c('#cfgList')._l=l;
+}
+function drawSum(){
+  let tot=0;const stores=new Set();
+  for(const s of SLOTS){const p=picks[s.k];if(p){tot+=p.p*(p.q||s.q);stores.add(STORES[p.s][0])}}
+  const n=Object.keys(picks).length;
+  $c('#cfgTotal').textContent=eur(tot);
+  $c('#cfgInfo').textContent=`${n} de ${SLOTS.length} piezas · ${stores.size} ${stores.size===1?'tienda':'tiendas'} · más envío de cada tienda`;
+  const {w,ok}=warnings();
+  $c('#cfgWarn').innerHTML=w.map(x=>`<li class="bad">⚠️ ${esc(x)}</li>`).join('')+ok.map(x=>`<li class="good">✓ ${esc(x)}</li>`).join('');
+  try{localStorage.setItem('rfCfg',JSON.stringify({size,picks}))}catch{}
+  const enc=SLOTS.filter(s=>picks[s.k]).map(s=>s.k+'~'+encodeURIComponent(picks[s.k].u)+'~'+(picks[s.k].q||s.q)).join('|');
+  history.replaceState(null,'',enc?'#'+size+'|'+enc:location.pathname);
+}
+function pick(it){const S=SLOTS.find(s=>s.k===active);picks[active]={t:it.t,n:it.n,p:it.p,u:it.u,s:it.s,q:S.q};
+  const i=SLOTS.findIndex(s=>s.k===active);const next=SLOTS.slice(i+1).find(s=>!picks[s.k])||SLOTS.find(s=>!picks[s.k]);
+  if(next)active=next.k;drawSlots();$c('#cfgQ').value='';drawList();drawSum()}
+document.addEventListener('click',e=>{
+  const sl=e.target.closest('[data-slot]');if(sl){active=sl.dataset.slot;$c('#cfgQ').value='';drawSlots();drawList();$c('#cfgPanel').scrollIntoView({behavior:'smooth',block:'start'});return}
+  const pk=e.target.closest('[data-pick]');if(pk){pick($c('#cfgList')._l[+pk.dataset.pick]);return}
+  const sz=e.target.closest('[data-size]');if(sz){size=sz.dataset.size;document.querySelectorAll('[data-size]').forEach(b=>b.classList.toggle('on',b===sz));drawList();drawSum();return}
+  if(e.target.closest('#cfgClear')){picks={};active='frame';drawSlots();drawList();drawSum();return}
+  const pm=e.target.closest('#cfgMinus,#cfgPlus');if(pm){const p=picks[active];if(p){p.q=Math.max(1,(p.q||1)+(pm.id==='cfgPlus'?1:-1));drawSlots();drawSum()}return}
+  if(e.target.closest('#cfgRm')){delete picks[active];drawSlots();drawSum();return}
+  if(e.target.closest('#cfgShare')){const u=location.href;(navigator.share?navigator.share({title:'Mi dron en RadarFPV',url:u}):navigator.clipboard.writeText(u).then(()=>toast('Enlace copiado'))).catch(()=>{});return}
+});
+let tq;$c('#cfgQ').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(drawList,180)});
+(async()=>{
+  drawSlots();drawList();
+  try{
+    const m=await fetch('/data/catalogo-meta.json').then(r=>r.json());STORES=m.stores;
+    const parts=await Promise.all(Array.from({length:m.shards},(_,i)=>fetch(`/data/catalogo-${i}.json`).then(r=>r.json())));
+    CAT=parts.flat().filter(it=>it&&it[1]>0&&STORES[it[2]]&&!STORES[it[2]][4]).map(it=>({t:it[0],n:nrm(it[0]),p:it[1],s:it[2],u:it[3],d:it[4]||0}));
+    ready=true;
+    // recuperar el montaje (del enlace o del navegador)
+    const h=decodeURIComponent(location.hash.slice(1));let saved=null;
+    if(h){const [sz,...rest]=h.split('|');saved={size:sz,picks:{}};for(const r of rest){const [k,u,q]=r.split('~');const it=CAT.find(x=>x.u===decodeURIComponent(u));if(it)saved.picks[k]={t:it.t,n:it.n,p:it.p,u:it.u,s:it.s,q:+q||1}}}
+    else{try{saved=JSON.parse(localStorage.getItem('rfCfg')||'null')}catch{}
+      if(saved)for(const k in saved.picks){const it=CAT.find(x=>x.u===saved.picks[k].u);if(it)saved.picks[k]={...saved.picks[k],p:it.p};else delete saved.picks[k]}}
+    if(saved&&SIZES[saved.size]){size=saved.size;picks=saved.picks||{};document.querySelectorAll('[data-size]').forEach(b=>b.classList.toggle('on',b.dataset.size===size))}
+  }catch(e){$c('#cfgList').innerHTML='<p class="empty">No se ha podido cargar el catálogo. Recarga la página.</p>';return}
+  drawSlots();drawList();drawSum();
+})();
+}
