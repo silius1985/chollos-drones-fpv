@@ -335,3 +335,6 @@ html{scrollbar-width:auto;scrollbar-color:#ff4d00 #14171c}
 .chh{font-size:12px;color:var(--mut,#aab0b9);display:flex;gap:6px;align-items:center}.chh b{color:inherit;font-weight:600}.chh button{margin-left:auto;background:none;border:0;color:inherit;cursor:pointer;opacity:.6;padding:0 2px}
 .chb{white-space:pre-wrap;word-break:break-word;font-size:15px;margin-top:2px}
 .chform{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:8px}.chform input{min-height:46px}
+.startfpv{display:grid;gap:6px;padding:18px 20px;margin:0 0 22px;border-radius:16px;text-decoration:none;color:#fff;background:linear-gradient(120deg,#ff4d00,#c63a00 60%,#1b1e24)}
+.startfpv .sf-k{font:600 12px Inter;letter-spacing:.08em;text-transform:uppercase;opacity:.85}.startfpv b{font:700 24px "Chakra Petch";line-height:1.1}.startfpv .sf-go{font-weight:600;margin-top:4px}
+.startfpv:hover{filter:brightness(1.06)}
