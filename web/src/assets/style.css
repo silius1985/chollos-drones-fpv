@@ -424,3 +424,4 @@ nav .ngl a{white-space:nowrap}
 .cdrone .dtot{position:absolute;left:12px;bottom:6px;margin:0;font-weight:800;font-size:18px;color:var(--or)}
 .cdrone{position:sticky;top:0;z-index:2;background:#0d0f12f2}
 @media (max-width:900px){.csum{position:static}.drone{max-width:190px}}
+.drone .vt{fill:#111;stroke:#ff8a3d;stroke-width:2}.drone .vt2{stroke:#ff8a3d;stroke-width:3}.drone .vt3{fill:#ff8a3d}

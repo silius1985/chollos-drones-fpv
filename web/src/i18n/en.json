@@ -385,7 +385,10 @@
   "Básicos": "Essentials",
   "Más de 150 tiendas leídas cada 4 horas. Precio final con IVA, y te avisamos si hay aduanas.": "Over 150 shops checked every 4 hours. Final price with VAT, and we warn you about customs.",
   "🛒 Chollos": "🛒 Deals",
-  "👥 Comunidad": "👥 Community"
+  "👥 Comunidad": "👥 Community",
+  "Vídeo:": "Video:",
+  "Digital (DJI, Walksnail, HDZero)": "Digital (DJI, Walksnail, HDZero)",
+  "Analógico": "Analog"
  },
  "patterns": [
   [
@@ -904,6 +907,14 @@
   " de ${SLOTS.length} piezas · ": " of ${SLOTS.length} parts · ",
   "'tienda':'tiendas'": "'shop':'shops'",
   " · más envío de cada tienda": " · plus each shop’s shipping",
-  "'Enlace copiado'": "'Link copied'"
+  "'Enlace copiado'": "'Link copied'",
+  "l:'Vídeo digital (cámara + transmisor)'": "l:'Digital video (camera + transmitter)'",
+  "l:'Cámara analógica'": "l:'Analog camera'",
+  "l:'Transmisor de vídeo analógico (VTX)'": "l:'Analog video transmitter (VTX)'",
+  "l:'Cámara con VTX (todo en uno, whoop)'": "l:'Camera with VTX (all-in-one, whoop)'",
+  "'Tienes la cámara pero te falta el transmisor de vídeo (VTX).'": "'You have the camera but you still need the video transmitter (VTX).'",
+  "'Tienes el transmisor de vídeo pero te falta la cámara.'": "'You have the video transmitter but you still need the camera.'",
+  "'Cámara y transmisor analógicos: tienes las dos piezas. Valen casi todas las gafas analógicas.'": "'Analog camera and transmitter: you have both parts. Almost any analog goggles will work.'",
+  "'Cámara con VTX integrado: valen casi todas las gafas analógicas.'": "'Camera with built-in VTX: almost any analog goggles will work.'"
  }
 }
