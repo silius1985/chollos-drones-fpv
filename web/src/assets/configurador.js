@@ -24,7 +24,7 @@ const ALL=[
   {k:'bat',min:8,l:'Batería LiPo',q:2,inc:/\b(lipo|li-po|li ion|li-ion|lihv|battery|bateria|akku|batterie|batteria)\b.*\b\d{3,5}\s?mah\b|\b\d{3,5}\s?mah\b.*\b\d\s?s\b/,exc:/\b(charger|cargador|chargeur|ladegerat|bag|bolsa|checker|tester|strap|correa|cable|lead|adapter|goggles|radio|transmitter|18650|21700 cell|aa|aaa|dji|mavic|mini|avata|neo)\b/},
 ];
 let vmode='dig',SLOTS=[];
-function setSlots(){const keep=vmode==='dig'?['video']:size==='whoop'?['aio']:['cam','vtx'];SLOTS=ALL.filter(x=>!['video','cam','vtx','aio'].includes(x.k)||keep.includes(x.k));const order=['frame','motor','stack','video','cam','vtx','aio','rx','props','bat'];SLOTS.sort((a,b)=>order.indexOf(a.k)-order.indexOf(b.k));for(const k in picks)if(!SLOTS.some(x=>x.k===k))delete picks[k];if(!SLOTS.some(x=>x.k===active))active=SLOTS[0].k}
+function setSlots(){const keep=vmode==='dig'?['video']:size==='whoop'?['aio']:['cam','vtx'];SLOTS=ALL.filter(x=>!['video','cam','vtx','aio'].includes(x.k)||keep.includes(x.k));const order=['frame','motor','stack','video','cam','vtx','aio','rx','props','bat'];SLOTS.sort((a,b)=>order.indexOf(a.k)-order.indexOf(b.k));for(const k in picks)if(!SLOTS.some(x=>x.k===k)||!valid(k,picks[k]))delete picks[k];if(!SLOTS.some(x=>x.k===active))active=SLOTS[0].k}
 const BRAND=/\b(gemfan|hqprop|hq|iflight|xing|emax|t-motor|tmotor|brotherhobby|axisflying|speedybee|geprc|foxeer|caddx|runcam|dji|walksnail|hdzero|betafpv|happymodel|radiomaster|tbs|flywoo|diatone|hglrc|flyfishrc|cnhl|tattu|gnb|gaoneng|lava|ethix|dalprop|jhemcu|aikon|holybro|matek|rush|skystars|flywoo|lumenier|impulserc|apex|source one|chimera|nazgul|mark4|vapor|marmotte|nameless)\b/;
 let CAT=[],STORES=[],picks={},size='s5',active='frame',ready=false;
 setSlots();
@@ -39,6 +39,7 @@ function fitsSize(slot,t){
   if(slot==='bat'){const c=cells(t);if(c==null)return 1;return c>=S.cells[0]&&c<=S.cells[1]?2:0}
   return 2;
 }
+function valid(k,it){const S=ALL.find(s=>s.k===k);if(!S||!it)return false;const t=it.n||nrm(it.t);return it.p>=(S.min||0)&&S.inc.test(t)&&!S.exc.test(t)&&!(S.exc2&&S.exc2.test(t))&&!NOT.test(t)&&!(S.need&&!S.need.test(t))}
 function candidates(slot,q){
   const S=SLOTS.find(s=>s.k===slot);const qs=nrm(q).trim().split(' ').filter(Boolean);
   const out=[];
@@ -67,6 +68,7 @@ function warnings(){
   if(vmode==='ana'&&size!=='whoop'){if(get('cam')&&!get('vtx'))w.push('Tienes la cámara pero te falta el transmisor de vídeo (VTX).');else if(get('vtx')&&!get('cam'))w.push('Tienes el transmisor de vídeo pero te falta la cámara.');else if(get('cam')&&get('vtx'))ok.push('Cámara y transmisor analógicos: tienes las dos piezas. Valen casi todas las gafas analógicas.')}
   if(vmode==='ana'&&size==='whoop'&&get('aio'))ok.push('Cámara con VTX integrado: valen casi todas las gafas analógicas.');
   const v=get('video')||'';
+  if(vmode==='dig'&&v&&!/\b(o4|o3|air unit|walksnail|avatar|hdzero|vista|moonlight)\b/.test(v))w.push('Has elegido vídeo digital, pero esa pieza no es un sistema digital.');
   if(/\bo4|o3|air unit\b/.test(v))ok.push('Vídeo DJI: necesitarás gafas DJI (Goggles 3, N3 o 2).');
   else if(/walksnail|avatar/.test(v))ok.push('Vídeo Walksnail: necesitarás gafas Walksnail (o DJI compatibles).');
   else if(/hdzero/.test(v))ok.push('Vídeo HDZero: necesitarás gafas HDZero.');
@@ -138,6 +140,7 @@ let tq;$c('#cfgQ').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(
     else{try{saved=JSON.parse(localStorage.getItem('rfCfg')||'null')}catch{}
       if(saved)for(const k in saved.picks){const it=CAT.find(x=>x.u===saved.picks[k].u);if(it)saved.picks[k]={...saved.picks[k],p:it.p};else delete saved.picks[k]}}
     if(saved&&SIZES[saved.size]){size=saved.size;picks=saved.picks||{};vmode=saved.vmode==='ana'?'ana':'dig';document.querySelectorAll('[data-vmode]').forEach(b=>b.classList.toggle('on',b.dataset.vmode===vmode));setSlots();document.querySelectorAll('[data-size]').forEach(b=>b.classList.toggle('on',b.dataset.size===size))}
+    setSlots();
   }catch(e){$c('#cfgList').innerHTML='<p class="empty">No se ha podido cargar el catálogo. Recarga la página.</p>';return}
   drawSlots();drawList();drawSum();
 })();
