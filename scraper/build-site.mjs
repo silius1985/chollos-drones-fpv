@@ -528,10 +528,12 @@ for (const p of pages) {
 const notFound = page({ path: "404", title: "Página no encontrada · RadarFPV", desc: "Esta página no existe.", body: `<section class="band"><div class="wrap"><h1 class="ph1">Esta página no existe</h1><p class="lead">Puede que la oferta ya haya caducado. <a href="../" style="color:var(--orD)">Vuelve a las ofertas de hoy</a>.</p></div></section>` });
 await writeFile(new URL("404.html", OUT), notFound.replace(/(href|src)="\.\.\//g, `$1="${SITE_URL}/`));
 // Catálogo del comparador, repartido en trozos para que cargue rápido
+const ENTS = {amp:"&",quot:'"',apos:"'",nbsp:" ",lt:"<",gt:">",ndash:"–",mdash:"—",hellip:"…",rsquo:"’",lsquo:"‘",rdquo:"”",ldquo:"“",deg:"°",times:"×",euro:"€",reg:"®",trade:"™",copy:"©",aacute:"á",eacute:"é",iacute:"í",oacute:"ó",uacute:"ú",ntilde:"ñ",Aacute:"Á",Eacute:"É",Iacute:"Í",Oacute:"Ó",Uacute:"Ú",Ntilde:"Ñ",uuml:"ü",ouml:"ö",auml:"ä",Uuml:"Ü",Ouml:"Ö",Auml:"Ä",szlig:"ß",ccedil:"ç",egrave:"è",agrave:"à",ecirc:"ê",ocirc:"ô",acirc:"â",icirc:"î",ucirc:"û",euml:"ë",iuml:"ï",ograve:"ò",ugrave:"ù",igrave:"ì",Egrave:"È"};
+const unent = (s) => { s = String(s ?? ""); for (let i = 0; i < 3 && /&(#x?[0-9a-f]+|[a-z]+);/i.test(s); i++) s = s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&([a-z]+);/gi, (m, n) => ENTS[n] ?? m); return s.replace(/\s+/g, " ").trim(); };
 try {
   const cat = JSON.parse(await readFile(new URL("build/catalog.json", ROOT), "utf8"));
   const SH = 4, shards = Array.from({ length: SH }, () => []);
-  cat.items.forEach((it, i) => shards[i % SH].push(it));
+  cat.items.forEach((it, i) => { it[0] = unent(it[0]); shards[i % SH].push(it); });
   await mkdir(new URL("data/", OUT), { recursive: true });
   await writeFile(new URL("data/catalogo-meta.json", OUT), JSON.stringify({ updated: cat.updated, stores: cat.stores, shards: SH, count: cat.items.length }));
   for (let i = 0; i < SH; i++) await writeFile(new URL(`data/catalogo-${i}.json`, OUT), JSON.stringify(shards[i]));
@@ -541,7 +543,7 @@ try {
   try {
     if (!CAT?.meta) throw 0;
     const meta = CAT.meta, SH = meta.shards, shards = Array.from({ length: SH }, () => []);
-    CAT.items.forEach((it, i) => shards[i % SH].push(it));
+    CAT.items.forEach((it, i) => { it[0] = unent(it[0]); shards[i % SH].push(it); });
     await mkdir(new URL("data/", OUT), { recursive: true });
     await writeFile(new URL("data/catalogo-meta.json", OUT), JSON.stringify(meta));
     for (let i = 0; i < SH; i++) await writeFile(new URL(`data/catalogo-${i}.json`, OUT), JSON.stringify(shards[i]));
