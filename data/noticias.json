@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:49:05.478Z",
+ "updated": "2026-12-09T15:17:39.053Z",
  "items": [
   {
    "title": "Amazon Holds Drones for Idaho Balloons Booked a Day Ahead, Pilot Says",
@@ -9,7 +9,8 @@
    "date": "2026-12-09T13:58:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drone-over-suburban-homes-dolton.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Amazon retiene drones para los globos de Idaho reservados con un día de antelación, según el piloto"
   },
   {
    "title": "China Pitches Strike Drones Built Like Cars, Up to 100,000 a Year",
@@ -19,7 +20,8 @@
    "date": "2026-12-09T13:34:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "China presenta drones de ataque fabricados como coches, hasta 100 000 al año"
   },
   {
    "title": "BAE and L3Harris Race to Make 70mm Drone Killers Fire-and-Forget",
@@ -29,7 +31,8 @@
    "date": "2026-12-09T13:17:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/bae-apkws-dual-mode-counter-uas-rocket.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "BAE y L3Harris compiten por fabricar misiles «dispara y olvida» de 70 mm para derribar drones"
   },
   {
    "title": "xCraft gets FCC clearance for two very different drones",
@@ -50,7 +53,8 @@
    "date": "2026-12-09T12:43:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/elbit-hermes-450-farnborough.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Elbit vende la planta de motores de drones del Reino Unido, objeto de protestas; el comprador promete la salida de Israel"
   },
   {
    "title": "Denmark fields BLAZE autonomous interceptor on mobile counter-drone vehicles",
@@ -93,7 +97,8 @@
    "date": "2026-12-09T12:22:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-x10-dock-rooftop-launch.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Bryan, Texas, aprueba el uso de drones para el 911 que no pueden patrullar ni usar la fuerza"
   },
   {
    "title": "Remote ID Let a Developer Count 248 Delivery Drone Passes in One Day",
@@ -103,7 +108,8 @@
    "date": "2026-12-09T11:57:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/remote-id-station-daily-delivery-drone-passes-chart.webp",
    "tag": "Normativa",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El identificador remoto permitió a un desarrollador contar 248 pasadas de drones de reparto en un día"
   },
   {
    "title": "Insitu lands $80 million deal to upgrade ScanEagle drones for Middle East defense customer",
@@ -124,7 +130,8 @@
    "date": "2026-12-09T11:37:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-operator-radio-drone-feed.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El condado de San Mateo pone sobre la mesa un acuerdo de 44 millones de dólares con Axon por drones, en función de quién vea los datos"
   },
   {
    "title": "AeroVironment Books $1.2B in a Quarter as Red Cat Faces Investor Suit",
@@ -134,7 +141,8 @@
    "date": "2026-12-09T11:18:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/aerovironment-switchblade-600-loitering-munition-flight.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "AeroVironment registra 1200 millones de dólares en un trimestre mientras Red Cat se enfrenta a una demanda de inversores"
   },
   {
    "title": "Wing and DoorDash are bringing drone delivery to 7 more US cities",
