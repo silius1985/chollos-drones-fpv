@@ -175,6 +175,28 @@ const pages = [];
     .replace(/href="#eventos"/g, `href="${L("eventos")}"`).replace(/href="#comunidad"/g, `href="${L("comunidad")}"`).replace(/href="#videos"/g, `href="${L("videos")}"`).replace(/href="#normativa"/g, `href="${L("normativa")}"`);
   const tk = ALL.filter((d) => d.price >= 15).sort((a, b) => score(b) - score(a)).slice(0, 20).map((d) => `<a href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><b>-${d.discount}%</b>${esc(d.title.slice(0, 48))}<i>${eur(d.price)}</i></a>`).join("");
   const ticker = tk ? `<div class="ticker" aria-label="Últimos chollos"><div class="tk">${tk}${tk}</div></div>` : "";
+  // Cinta «Básicos para pilotos»: impresoras 3D, cargadores, emisoras, gafas y mochilas, con foto pequeña
+  const isB = (d) => d.sub === "Básicos para pilotos" || (d.also || []).includes("Básicos para pilotos");
+  const BGROUPS = [
+    /impresora|printer|drucker|imprimante|stampante|neptune|kobra|centauri|ender|bambu lab|prusa|sparkx|\b(k1|k2|p1s|p2s|a1|x1c|h2d|h2s|core one|mk4s?)\b/i,
+    /charger|cargador|chargeur|ladeger|caricator/i,
+    /radio|emisora|transmitter|tx1[256]|pocket|boxer|zorro|tango|mambo|literadio|commando/i,
+    /goggle|gafas|brille|lunettes/i,
+    /backpack|mochila|rucksack|sac à dos|zaino|plecak|batoh/i,
+    /\btpu\b/i,
+  ];
+  const bpool = ALL.filter((d) => isB(d) && d.image && d.price >= 10).sort((a, b) => score(b) - score(a));
+  const bcols = BGROUPS.map((re) => bpool.filter((d) => re.test(d.title)).slice(0, 7));
+  const bseen = new Set(), bitems = [];
+  for (let i = 0; i < 7; i++) for (const col of bcols) { const d = col[i]; if (d && !bseen.has(d.url)) { bseen.add(d.url); bitems.push(d); } }
+  const bname = (d) => {
+    let x = String(d.title).split(/\s[|–-]\s|\s\(/)[0].trim();
+    const brand = /\((tienda|oficial)/i.test(d.store) ? d.store.split(" (")[0] : "";
+    if (brand && !x.toLowerCase().includes(brand.toLowerCase().split(" ")[0])) x = `${brand} ${x}`;
+    return x.length > 40 ? x.slice(0, 38).trim() + "…" : x;
+  };
+  const bt = bitems.map((d) => `<a class="bt-it" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><img src="${esc(d.image)}" alt="" width="44" height="44" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="bt-n">${esc(bname(d))}</span><span class="bt-p">${eur(d.price)}</span>${d.discount ? `<em>-${d.discount}%</em>` : ""}</a>`).join("");
+  const bticker = bitems.length >= 6 ? `<div class="bticker" aria-label="Básicos para pilotos"><a class="bt-lab" href="${L("ofertas/fpv/basicos-para-pilotos")}"><b>Básicos para pilotos</b><span>Cuando empiezas necesitas ciertas cosas: aquí las tienes</span></a><div class="bt-run"><div class="bt-tk" style="animation-duration:${Math.max(40, bitems.length * 3.6).toFixed(0)}s">${bt}${bt}</div></div></div>` : "";
   const shirt = `<div class="wrap" style="margin-top:-8px">${P.shirt.replace("{{VIDEOS}}", L("videos").replace(/index\.html$/, ""))}</div>`;
   // Banner animado del tema del momento (data/tendencias.json): lleva a Noticias filtradas por ese tema
   let hotBan = "";
@@ -194,7 +216,7 @@ const pages = [];
 </div></div>`;
     }
   }
-  const body = ticker + hero + hotBan + shirt + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + cintro;
+  const body = ticker + bticker + hero + hotBan + shirt + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + cintro;
   pages.push({ path, title: "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas", desc: `Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 150 tiendas. Ofertas de tiendas de la UE con IVA y sin aduanas, y comparador con tiendas de todo el mundo. ${ALL.length} ofertas activas ahora.`, body, scripts: ["ofertas", "chollos"],
     ld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "RadarFPV", url: `${SITE_URL}/`, inLanguage: "es-ES", description: "Buscador de ofertas de drones y material FPV en tiendas europeas." }, { "@context": "https://schema.org", "@type": "Organization", name: "RadarFPV", url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/og.png` }, itemListLd(top.length ? [...ALL].sort(byDiscount) : [], "Mejores ofertas de drones y FPV")] });
 }
