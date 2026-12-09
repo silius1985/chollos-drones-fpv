@@ -3,7 +3,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
 import { gunzipSync } from "node:zlib";
-import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD, MODERN, OUTDATED } from "./sources.mjs";
+import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD, MODERN, OUTDATED, TOOLS_KEEP, TOOLS_DROP } from "./sources.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
@@ -458,8 +458,9 @@ async function processSource(src) {
       if (discount < (hotNow ? 3 : MIN_DISCOUNT) || discount > 85) continue;
       // Nada de secciones de outlet, liquidación o fin de serie: suelen ser productos desfasados
       if (OUTLET.some((w) => ` ${it.title} ${it.cats} ${it.url} `.toLowerCase().includes(w))) continue;
-      const cls = classify(it);
+      let cls = classify(it);
       if (!cls) continue;
+      if (src.tools) { if (!TOOLS_KEEP.test(it.title) || TOOLS_DROP.test(it.title)) continue; cls = { section: "fpv", sub: "Básicos para pilotos" }; }
       if (!src.fpv && src.type !== "aliexpress") {
         // En tiendas generalistas entra todo lo de marcas FPV (potentes, de moda o emergentes) y lo que tenga contexto de dron
         const t = ` ${it.title} ${it.cats} `.toLowerCase();

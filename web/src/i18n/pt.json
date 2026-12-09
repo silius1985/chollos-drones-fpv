@@ -331,7 +331,8 @@
   "Escríbenos a": "Escreve-nos para",
   "y te añadimos.": "e adicionamos-te.",
   "Escribe para comparar": "Escreve para comparar",
-  "Comparar": "Comparar"
+  "Comparar": "Comparar",
+  "Básicos para pilotos": "Básicos para pilotos"
  },
  "patterns": [
   [
@@ -804,6 +805,7 @@
   "Todavía no hay chollos de la comunidad aquí. ¿Has visto uno? Súbelo y gana 20 mAh.": "Ainda não há pechinchas da comunidade aqui. Viste uma? Publica-a e ganhas 20 mAh.",
   "'Código copiado'": "'Código copiado'",
   "No puedes votar tu propio chollo": "Não podes votar na tua própria pechincha",
-  "Marcado como agotado. ¡Gracias!": "Marcado como esgotado. Obrigado!"
+  "Marcado como agotado. ¡Gracias!": "Marcado como esgotado. Obrigado!",
+  ":'Básicos para pilotos'": ":'Básicos para pilotos'"
  }
 }

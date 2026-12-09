@@ -331,7 +331,8 @@
   "Escríbenos a": "Schreib uns an",
   "y te añadimos.": "und wir nehmen dich auf.",
   "Escribe para comparar": "Tippen zum Vergleichen",
-  "Comparar": "Vergleichen"
+  "Comparar": "Vergleichen",
+  "Básicos para pilotos": "Grundausstattung für Piloten"
  },
  "patterns": [
   [
@@ -804,6 +805,7 @@
   "Todavía no hay chollos de la comunidad aquí. ¿Has visto uno? Súbelo y gana 20 mAh.": "Hier gibt es noch keine Community-Angebote. Eins gesehen? Teile es und erhalte 20 mAh.",
   "'Código copiado'": "'Code kopiert'",
   "No puedes votar tu propio chollo": "Du kannst dein eigenes Angebot nicht bewerten",
-  "Marcado como agotado. ¡Gracias!": "Als ausverkauft markiert. Danke!"
+  "Marcado como agotado. ¡Gracias!": "Als ausverkauft markiert. Danke!",
+  ":'Básicos para pilotos'": ":'Grundausstattung für Piloten'"
  }
 }
