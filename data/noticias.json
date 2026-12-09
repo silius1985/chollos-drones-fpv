@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:55:29.071Z",
+ "updated": "2026-12-09T00:43:05.886Z",
  "items": [
   {
    "title": "DJI Mini 3 Combo Is $609 Again, but Two Batteries Push It Past 250 g",
@@ -905,7 +905,8 @@
    "lang": "en",
    "date": "2026-11-21T00:00:36.000Z",
    "image": "https://oscarliang.com/wp-content/uploads/2026/11/banggood-banner-261122.jpg",
-   "tag": "FPV"
+   "tag": "FPV",
+   "title_es": "Rebajas del Black Friday 2026: los mejores productos FPV con descuento en Banggood"
   },
   {
    "title": "DJI Osmo Pocket 3 drops to $373 in early Black Friday deal",
@@ -915,7 +916,8 @@
    "date": "2026-11-20T07:59:43.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/02/dji-pocket-3-vlogging-camera-firmware-update.jpg?quality=82&#038;strip=all&#038;w=1200",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El DJI Osmo Pocket 3 baja a 373 $ en una oferta anticipada del Black Friday"
   },
   {
    "title": "Don’t wait for Black Friday to grab this DJI drone deal",
@@ -925,7 +927,8 @@
    "date": "2026-11-20T07:58:50.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/07/dji-mini-3-dji-rc-deal-price-2024-sale-1.jpg?quality=82&#038;strip=all&#038;w=1200",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "No esperes al Black Friday para hacerte con esta oferta de drones DJI"
   },
   {
    "title": "DJI Osmo Action 4 hits record-low price of just $179",
@@ -935,7 +938,8 @@
    "date": "2026-11-20T07:38:40.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/07/Osmo-action-4-camera-dji-mimo-app-update.jpg?quality=82&#038;strip=all&#038;w=1200",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "La DJI Osmo Action 4 alcanza un precio récord, de solo 179 $"
   }
  ]
 }
