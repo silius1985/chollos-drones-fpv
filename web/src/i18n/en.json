@@ -319,7 +319,17 @@
   "Descuentos del 10% o más sobre el precio habitual de cada tienda. ¿Has visto un chollo que no está? Súbelo y ganas 20 mAh.": "Discounts of 10% or more on each shop's usual price. Spotted a deal we're missing? Post it and earn 20 mAh.",
   "Chollos de la comunidad": "Community deals",
   "+ Subir un chollo": "+ Post a deal",
-  "Ofertas que han encontrado los pilotos de RadarFPV. Las revisamos antes de publicarlas, y caducan a los 30 días. Cada chollo aprobado suma 20 mAh.": "Deals found by RadarFPV pilots. We review them before they go live, and they expire after 30 days. Each approved deal earns 20 mAh."
+  "Ofertas que han encontrado los pilotos de RadarFPV. Las revisamos antes de publicarlas, y caducan a los 30 días. Cada chollo aprobado suma 20 mAh.": "Deals found by RadarFPV pilots. We review them before they go live, and they expire after 30 days. Each approved deal earns 20 mAh.",
+  "¿Tienes una tienda de drones o FPV?": "Do you run a drone or FPV shop?",
+  "Aparecer en RadarFPV es gratis. Mostramos tus productos con el precio final y enlazamos directamente a tu web, sin intermediarios.": "Being listed on RadarFPV is free. We show your products with the final price and link straight to your site, with no middleman.",
+  "Feed de productos": "Product feed",
+  "La forma más fiable: el enlace a tu feed de Google Shopping (XML o CSV) o similar, con título, precio con IVA, precio rebajado, stock, enlace, imagen, marca y EAN o referencia.": "The most reliable way: a link to your Google Shopping feed (XML or CSV) or similar, with title, price incl. VAT, sale price, stock, link, image, brand and EAN or SKU.",
+  "Nuestro robot": "Our bot",
+  "Si no tienes feed, leemos tu catálogo público con el robot RadarFPVBot, con pocas visitas cada 4 horas. Si usas Cloudflare u otro cortafuegos, deja pasar a RadarFPVBot.": "If you have no feed, we read your public catalogue with our RadarFPVBot, with just a few visits every 4 hours. If you use Cloudflare or another firewall, please allow RadarFPVBot.",
+  "Afiliados y promociones": "Affiliates and promotions",
+  "Si tienes programa de afiliados o quieres dar un código de descuento a la comunidad, lo destacamos en la web.": "If you have an affiliate programme or want to give the community a discount code, we feature it on the site.",
+  "Escríbenos a": "Email us at",
+  "y te añadimos.": "and we will add you."
  },
  "patterns": [
   [

@@ -8,7 +8,7 @@ import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
 const HISTORY_DAYS = 60;
-const UA = "Mozilla/5.0 (compatible; ChollosDronesBot/1.0; +https://github.com/silius1985/chollos-drones-fpv)";
+const UA = "Mozilla/5.0 (compatible; RadarFPVBot/1.0; +https://radarfpv.com/anunciate/#tiendas)";
 const now = new Date();
 const log = [];
 
