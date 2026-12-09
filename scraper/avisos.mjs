@@ -3,6 +3,7 @@
 // Secretos de GitHub (opcionales, cada canal funciona si están sus datos):
 //   WHATSAPP_PHONE (con prefijo, p. ej. +34600111222) y CALLMEBOT_KEY  → WhatsApp
 //   SMTP_PASS (contraseña de info@radarfpv.com)                          → correo a siliusfpv@gmail.com
+//   TELEGRAM_TOKEN (de @BotFather; basta con escribirle /start al bot)    → Telegram
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 
 const SB = "https://tazczpgmyztfzwdforah.supabase.co", KEY = "sb_publishable_vXxmtYhi7p4aLRZN-vl_QA_fv_A98TR";
@@ -29,7 +30,16 @@ if (!L.length) { console.log("Nada nuevo desde", since); }
 else {
   const text = `🛰️ RadarFPV: novedades en el panel\n${L.join("\n")}\n\nRevísalo en https://radarfpv.com/admin/`;
   console.log(text);
-  const { WHATSAPP_PHONE: phone, CALLMEBOT_KEY: wkey, SMTP_PASS: pass } = process.env;
+  const { WHATSAPP_PHONE: phone, CALLMEBOT_KEY: wkey, SMTP_PASS: pass, TELEGRAM_TOKEN: tg } = process.env;
+  if (tg) {
+    try {
+      // El chat se detecta solo: es quien le haya escrito al bot (tú, con /start)
+      let chat = process.env.TELEGRAM_CHAT;
+      if (!chat) { const u = await fetch(`https://api.telegram.org/bot${tg}/getUpdates`).then((x) => x.json()); chat = u.result?.map((m) => (m.message || m.my_chat_member)?.chat?.id).filter(Boolean).pop(); }
+      if (chat) { const t = await fetch(`https://api.telegram.org/bot${tg}/sendMessage`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }) }); console.log("Telegram:", t.status); }
+      else console.log("Telegram: escribe /start a tu bot para activarlo");
+    } catch (e) { console.log("Telegram falló:", e.message); }
+  }
   if (phone && wkey) {
     try {
       const w = await fetch(`https://api.callmebot.com/whatsapp.php?phone=${encodeURIComponent(phone)}&text=${encodeURIComponent(text)}&apikey=${encodeURIComponent(wkey)}`, { signal: AbortSignal.timeout(20000) });
