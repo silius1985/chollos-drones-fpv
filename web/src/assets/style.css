@@ -391,3 +391,13 @@ html{scrollbar-width:auto;scrollbar-color:#ff4d00 #14171c}
 .door .dl a:hover{border-color:var(--or);color:#fff}
 .nsep{display:inline-block;width:1px;height:18px;background:#ffffff33;margin:0 6px;vertical-align:middle;flex:none}
 @media (max-width:640px){.doors{grid-template-columns:1fr}.door .dh b{font-size:18px}}
+
+/* menú en dos bloques */
+nav .scroll{flex-wrap:wrap;overflow:visible;align-items:center;row-gap:4px}
+nav .ngs{display:flex;gap:6px;flex:none}
+nav .ngb{background:transparent;border:1px solid #3a3f47;color:#cfd3da;border-radius:999px;padding:7px 12px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+nav .ngb.on{background:var(--or);border-color:var(--or);color:#fff}
+nav .ngl{display:flex;gap:4px;overflow-x:auto;min-width:0;flex:1 1 0;scrollbar-width:none}
+nav .ngl[hidden]{display:none}
+nav .ngl a{white-space:nowrap}
+@media (max-width:700px){nav .ngs{flex-basis:100%}nav .ngl{flex-basis:100%}}

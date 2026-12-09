@@ -62,7 +62,11 @@ const NAV = [["", "Ofertas", "ofertas"], ["buscar", "Comparador"], ["configurado
 
 function nav(path, L) {
   const cur = path.startsWith("ofertas") || path === "" ? "" : path.split("/")[0];
-  const links = NAV.map(([p, label]) => `<a href="${L(p)}"${p === cur ? ' aria-current="page"' : ""}>${label}</a>${p === "configurador" ? '<span class="nsep" aria-hidden="true"></span>' : ""}`).join("");
+  const SHOP = ["", "buscar", "configurador", "anunciate"];
+  const a = ([p, label]) => `<a href="${L(p)}"${p === cur ? ' aria-current="page"' : ""}>${label}</a>`;
+  const g = SHOP.includes(cur) ? "s" : "c";
+  const tg = (k, t) => `<button type="button" class="ngb${g === k ? " on" : ""}" data-ng="${k}" onclick="var n=this.closest('nav');n.querySelectorAll('[data-g]').forEach(function(e){e.hidden=e.dataset.g!=='${k}'});n.querySelectorAll('[data-ng]').forEach(function(b){b.classList.toggle('on',b.dataset.ng==='${k}')})">${t}</button>`;
+  const links = `<span class="ngs">${tg("s", "🛒 Chollos")}${tg("c", "👥 Comunidad")}</span><span class="ngl" data-g="s"${g === "s" ? "" : " hidden"}>${NAV.filter(([p]) => SHOP.includes(p)).map(a).join("")}</span><span class="ngl" data-g="c"${g === "c" ? "" : " hidden"}>${NAV.filter(([p]) => !SHOP.includes(p)).map(a).join("")}</span>`;
   return navRaw.replace('href="#favoritos"', `href="${L("favoritos")}"`).replace('href="#top"', `href="${L("")}" aria-label="RadarFPV, inicio"`).replace(/<div class="scroll">[\s\S]*?<\/div>/, `<div class="scroll">${links}</div>`);
 }
 function footer(L) {
