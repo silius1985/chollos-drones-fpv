@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:59:31.234Z",
+ "updated": "2026-12-09T13:23:37.738Z",
  "items": [
   {
    "title": "xCraft gets FCC clearance for two very different drones",
@@ -11,6 +11,39 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "xCraft obtiene la autorización de la FCC para dos drones muy diferentes"
+  },
+  {
+   "title": "Denmark fields BLAZE autonomous interceptor on mobile counter-drone vehicles",
+   "url": "https://www.suasnews.com/2026/12/denmark-fields-blaze-autonomous-interceptor-on-mobile-counter-drone-vehicles/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-09T12:35:27.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Dinamarca despliega el interceptor autónomo BLAZE en vehículos antidrones móviles"
+  },
+  {
+   "title": "Pixels on Target, Not resolution: Sizing a Thermal Payload for small UAVs",
+   "url": "https://www.suasnews.com/2026/12/pixels-on-target-not-resolution-sizing-a-thermal-payload-for-small-uavs/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-09T12:31:23.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Píxeles en el objetivo, no resolución: cómo dimensionar una carga útil térmica para pequeños UAV"
+  },
+  {
+   "title": "Advanced Navigation opens UK PNT centre and targets European tech to speed up counter-drone and armour navigation",
+   "url": "https://www.suasnews.com/2026/12/advanced-navigation-opens-uk-pnt-centre-and-targets-european-tech-to-speed-up-counter-drone-and-armour-navigation/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-09T12:25:25.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Advanced Navigation inaugura un centro de PNT en el Reino Unido y se centra en la tecnología europea para acelerar la lucha antidrones y la navegación de vehículos blindados"
   },
   {
    "title": "Insitu lands $80 million deal to upgrade ScanEagle drones for Middle East defense customer",
@@ -73,7 +106,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-09T06:00:11.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/Surveillance-Data-Service-Approvals-scaled-1.webp?fit=600%2C403&#038;ssl=1",
    "tag": "Normativa",
    "fpv": false,
    "title_es": "ResilienX, responsable de 2 de las 3 aprobaciones de servicios de datos de vigilancia de la FAA, explica lo que se necesita para llevar las operaciones rutinarias de drones a cualquier ciudad o región"
@@ -84,7 +117,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-09T05:50:46.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/01/banned-dji-drone-over-fcc-logo.webp?fit=901%2C471&#038;ssl=1",
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "Los drones de xCraft y los robots de Avridh y Fabmatics obtienen exenciones de la Lista Cubierta de la FCC tras la revisión del Departamento de Comercio"
@@ -194,7 +227,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-08T14:15:50.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/epropelled-4-in-1-.webp?fit=600%2C422&#038;ssl=1",
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "ePropelled amplía su cartera de componentes electrónicos para UAV con nuevos controladores de motor y un ESC 4 en 1"
