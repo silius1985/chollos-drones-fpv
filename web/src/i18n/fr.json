@@ -344,7 +344,16 @@
   "Guía para principiantes": "Guide du débutant",
   "¿Quieres empezar en el FPV?": "Vous voulez débuter en FPV ?",
   "Qué comprar, cuánto cuesta, qué dron elegir y qué papeles necesitas en España, paso a paso.": "Quoi acheter, combien ça coûte, quel drone choisir et les démarches en Espagne, étape par étape (en espagnol).",
-  "Leer la guía →": "Lire le guide →"
+  "Leer la guía →": "Lire le guide →",
+  "Aviso legal": "Mentions légales",
+  "Privacidad": "Confidentialité",
+  "Cookies": "Cookies",
+  "Política de privacidad": "Politique de confidentialité",
+  "Política de cookies": "Politique de cookies",
+  "Aviso legal · RadarFPV": "Mentions légales · RadarFPV",
+  "Política de privacidad · RadarFPV": "Politique de confidentialité · RadarFPV",
+  "Política de cookies · RadarFPV": "Politique de cookies · RadarFPV",
+  "Mapa": "Carte"
  },
  "patterns": [
   [
@@ -822,6 +831,10 @@
   "Todavía no hay mensajes en este chat. ¡Saluda!": "Pas encore de messages ici. Dites bonjour !",
   "Tu mensaje se revisará antes de mostrarse": "Votre message sera vérifié avant d’être affiché",
   "title=\"Borrar\"": "title=\"Supprimer\"",
-  "title=\"Denunciar\"": "title=\"Signaler\""
+  "title=\"Denunciar\"": "title=\"Signaler\"",
+  "El mapa lo sirven OpenStreetMap y, en normativa, ENAIRE. Al mostrarlo, tu navegador se conecta a sus servidores.": "La carte est fournie par OpenStreetMap et, dans la section réglementation, par ENAIRE. En l’affichant, votre navigateur se connecte à leurs serveurs.",
+  ">Mostrar mapa<": ">Afficher la carte<",
+  "<b>Mapa</b>": "<b>Carte</b>",
+  " Tengo al menos 14 años y acepto el <a href=\"/aviso-legal/\" target=\"_blank\">aviso legal</a> y la <a href=\"/privacidad/\" target=\"_blank\">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>": " J’ai au moins 14 ans et j’accepte les <a href=\"/fr/aviso-legal/\" target=\"_blank\">mentions légales</a> et la <a href=\"/fr/privacidad/\" target=\"_blank\">politique de confidentialité</a> : contenu respectueux, vols conformes à la réglementation et sans données d’autres personnes.</label>"
  }
 }

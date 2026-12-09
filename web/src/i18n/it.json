@@ -344,7 +344,16 @@
   "Guía para principiantes": "Guida per principianti",
   "¿Quieres empezar en el FPV?": "Vuoi iniziare con l’FPV?",
   "Qué comprar, cuánto cuesta, qué dron elegir y qué papeles necesitas en España, paso a paso.": "Cosa comprare, quanto costa, quale drone scegliere e i documenti necessari in Spagna, passo dopo passo (in spagnolo).",
-  "Leer la guía →": "Leggi la guida →"
+  "Leer la guía →": "Leggi la guida →",
+  "Aviso legal": "Note legali",
+  "Privacidad": "Privacy",
+  "Cookies": "Cookie",
+  "Política de privacidad": "Informativa sulla privacy",
+  "Política de cookies": "Cookie policy",
+  "Aviso legal · RadarFPV": "Note legali · RadarFPV",
+  "Política de privacidad · RadarFPV": "Informativa sulla privacy · RadarFPV",
+  "Política de cookies · RadarFPV": "Cookie policy · RadarFPV",
+  "Mapa": "Mappa"
  },
  "patterns": [
   [
@@ -822,6 +831,10 @@
   "Todavía no hay mensajes en este chat. ¡Saluda!": "Ancora nessun messaggio in questa chat. Saluta!",
   "Tu mensaje se revisará antes de mostrarse": "Il tuo messaggio verrà controllato prima di essere mostrato",
   "title=\"Borrar\"": "title=\"Elimina\"",
-  "title=\"Denunciar\"": "title=\"Segnala\""
+  "title=\"Denunciar\"": "title=\"Segnala\"",
+  "El mapa lo sirven OpenStreetMap y, en normativa, ENAIRE. Al mostrarlo, tu navegador se conecta a sus servidores.": "La mappa è fornita da OpenStreetMap e, nella sezione normativa, da ENAIRE. Mostrandola, il tuo browser si collega ai loro server.",
+  ">Mostrar mapa<": ">Mostra mappa<",
+  "<b>Mapa</b>": "<b>Mappa</b>",
+  " Tengo al menos 14 años y acepto el <a href=\"/aviso-legal/\" target=\"_blank\">aviso legal</a> y la <a href=\"/privacidad/\" target=\"_blank\">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>": " Ho almeno 14 anni e accetto le <a href=\"/it/aviso-legal/\" target=\"_blank\">note legali</a> e l’<a href=\"/it/privacidad/\" target=\"_blank\">informativa sulla privacy</a>: contenuti rispettosi, voli nel rispetto delle norme e senza dati di altre persone.</label>"
  }
 }

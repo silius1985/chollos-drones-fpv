@@ -344,7 +344,16 @@
   "Guía para principiantes": "Guia para principiantes",
   "¿Quieres empezar en el FPV?": "Queres começar no FPV?",
   "Qué comprar, cuánto cuesta, qué dron elegir y qué papeles necesitas en España, paso a paso.": "O que comprar, quanto custa, que drone escolher e que papéis precisas em Espanha, passo a passo (em espanhol).",
-  "Leer la guía →": "Ler o guia →"
+  "Leer la guía →": "Ler o guia →",
+  "Aviso legal": "Aviso legal",
+  "Privacidad": "Privacidade",
+  "Cookies": "Cookies",
+  "Política de privacidad": "Política de privacidade",
+  "Política de cookies": "Política de cookies",
+  "Aviso legal · RadarFPV": "Aviso legal · RadarFPV",
+  "Política de privacidad · RadarFPV": "Política de privacidade · RadarFPV",
+  "Política de cookies · RadarFPV": "Política de cookies · RadarFPV",
+  "Mapa": "Mapa"
  },
  "patterns": [
   [
@@ -822,6 +831,10 @@
   "Todavía no hay mensajes en este chat. ¡Saluda!": "Ainda não há mensagens neste chat. Diz olá!",
   "Tu mensaje se revisará antes de mostrarse": "A tua mensagem será revista antes de ser mostrada",
   "title=\"Borrar\"": "title=\"Apagar\"",
-  "title=\"Denunciar\"": "title=\"Denunciar\""
+  "title=\"Denunciar\"": "title=\"Denunciar\"",
+  "El mapa lo sirven OpenStreetMap y, en normativa, ENAIRE. Al mostrarlo, tu navegador se conecta a sus servidores.": "O mapa é fornecido pelo OpenStreetMap e, na secção de regulamentação, pela ENAIRE. Ao mostrá-lo, o teu navegador liga-se aos servidores deles.",
+  ">Mostrar mapa<": ">Mostrar mapa<",
+  "<b>Mapa</b>": "<b>Mapa</b>",
+  " Tengo al menos 14 años y acepto el <a href=\"/aviso-legal/\" target=\"_blank\">aviso legal</a> y la <a href=\"/privacidad/\" target=\"_blank\">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>": " Tenho pelo menos 14 anos e aceito o <a href=\"/pt/aviso-legal/\" target=\"_blank\">aviso legal</a> e a <a href=\"/pt/privacidad/\" target=\"_blank\">política de privacidade</a>: conteúdo respeitoso, voos dentro das regras e sem dados de outras pessoas.</label>"
  }
 }

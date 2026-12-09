@@ -344,7 +344,16 @@
   "Guía para principiantes": "Einsteiger-Guide",
   "¿Quieres empezar en el FPV?": "Du willst mit FPV anfangen?",
   "Qué comprar, cuánto cuesta, qué dron elegir y qué papeles necesitas en España, paso a paso.": "Was du kaufen musst, was es kostet, welche Drohne passt und welche Papiere du in Spanien brauchst, Schritt für Schritt (auf Spanisch).",
-  "Leer la guía →": "Guide lesen →"
+  "Leer la guía →": "Guide lesen →",
+  "Aviso legal": "Impressum",
+  "Privacidad": "Datenschutz",
+  "Cookies": "Cookies",
+  "Política de privacidad": "Datenschutzerklärung",
+  "Política de cookies": "Cookie-Richtlinie",
+  "Aviso legal · RadarFPV": "Impressum · RadarFPV",
+  "Política de privacidad · RadarFPV": "Datenschutzerklärung · RadarFPV",
+  "Política de cookies · RadarFPV": "Cookie-Richtlinie · RadarFPV",
+  "Mapa": "Karte"
  },
  "patterns": [
   [
@@ -822,6 +831,10 @@
   "Todavía no hay mensajes en este chat. ¡Saluda!": "Noch keine Nachrichten in diesem Chat. Sag Hallo!",
   "Tu mensaje se revisará antes de mostrarse": "Deine Nachricht wird vor der Anzeige geprüft",
   "title=\"Borrar\"": "title=\"Löschen\"",
-  "title=\"Denunciar\"": "title=\"Melden\""
+  "title=\"Denunciar\"": "title=\"Melden\"",
+  "El mapa lo sirven OpenStreetMap y, en normativa, ENAIRE. Al mostrarlo, tu navegador se conecta a sus servidores.": "Die Karte kommt von OpenStreetMap und im Bereich Vorschriften von ENAIRE. Wenn du sie anzeigst, verbindet sich dein Browser mit deren Servern.",
+  ">Mostrar mapa<": ">Karte anzeigen<",
+  "<b>Mapa</b>": "<b>Karte</b>",
+  " Tengo al menos 14 años y acepto el <a href=\"/aviso-legal/\" target=\"_blank\">aviso legal</a> y la <a href=\"/privacidad/\" target=\"_blank\">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>": " Ich bin mindestens 14 Jahre alt und akzeptiere das <a href=\"/de/aviso-legal/\" target=\"_blank\">Impressum</a> und die <a href=\"/de/privacidad/\" target=\"_blank\">Datenschutzerklärung</a>: respektvolle Inhalte, regelkonform geflogen und ohne Daten anderer Personen.</label>"
  }
 }
