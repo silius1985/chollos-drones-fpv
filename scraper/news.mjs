@@ -22,6 +22,12 @@ const FEEDS = [
   { name: "Mr Steele", yt: "MrSteeleFPV", fpv: true, lang: "en" },
   { name: "Botgrinder", yt: "Botgrinder", fpv: true, lang: "en" },
   { name: "Le Drib", yt: "LeDrib", fpv: true, lang: "en" },
+  // Código abierto del FPV: nuevas versiones de Betaflight, ExpressLRS y EdgeTX (y el blog de Betaflight)
+  { name: "Betaflight", url: "https://github.com/betaflight/betaflight/releases.atom", fpv: true, lang: "en", rel: "Betaflight" },
+  { name: "Betaflight App", url: "https://github.com/betaflight/betaflight-configurator/releases.atom", fpv: true, lang: "en", rel: "Betaflight App" },
+  { name: "Betaflight (blog)", url: "https://betaflight.com/blog/rss.xml", fpv: true, lang: "en" },
+  { name: "ExpressLRS", url: "https://github.com/ExpressLRS/ExpressLRS/releases.atom", fpv: true, lang: "en", rel: "ExpressLRS" },
+  { name: "EdgeTX", url: "https://github.com/EdgeTX/edgetx/releases.atom", fpv: true, lang: "en", rel: "EdgeTX" },
   { name: "r/fpv (lo más votado del día)", url: "https://www.reddit.com/r/fpv/top/.rss?t=day", fpv: true, lang: "en", max: 4 },
 ];
 // Temas del momento: se marcan como "Tendencia", salen arriba del todo y se comprueban cada 30 minutos.
@@ -53,17 +59,18 @@ async function readFeed(f) {
   const blocks = [...xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/g)].map((m) => m[0]).slice(0, f.max || 30);
   const out = [];
   for (const b of blocks) {
-    const title = dec(tag(b, /<title[^>]*>([\s\S]*?)<\/title>/));
+    let title = dec(tag(b, /<title[^>]*>([\s\S]*?)<\/title>/));
     let link = dec(tag(b, /<link>([\s\S]*?)<\/link>/)) || tag(b, /<link[^>]*rel="alternate"[^>]*href="([^"]+)"/) || tag(b, /<link[^>]*href="([^"]+)"/);
     const date = dec(tag(b, /<(?:pubDate|published|updated|dc:date)>([\s\S]*?)<\/(?:pubDate|published|updated|dc:date)>/));
     const img = tag(b, /<media:content[^>]*url="([^"]+)"/) || tag(b, /<media:thumbnail[^>]*url="([^"]+)"/) || tag(b, /<enclosure[^>]*url="([^"]+\.(?:jpe?g|png|webp)[^"]*)"/i) || tag(b, /<img[^>]*src="(https:[^"]+)"/);
     const cats = [...b.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/g)].map((m) => dec(m[1])).join(" ");
     if (!title || !/^https:\/\//.test(link)) continue;
+    if (f.rel) { if (/\b(rc|beta|alpha|nightly|dev)\b/i.test(title)) continue; title = `Nueva versión de ${f.rel}: ${title.replace(new RegExp(f.rel.split(" ")[0], "i"), "").trim() || title}`; }
     const t = `${title} ${cats}`;
     if (!f.fpv && !DRONE.test(t) && !hotOf(t)) continue;
     const d = new Date(date);
     if (isNaN(d) || Date.now() - d > 21 * 864e5) continue;
-    out.push({ title: title.slice(0, 200), url: link, source: f.name, lang: f.lang, date: d.toISOString(), image: /^https:\/\//.test(img) ? img : "", tag: (TAGS.find(([, re]) => re.test(title)) || [f.fpv ? "FPV" : "Drones"])[0], fpv: !!f.fpv, ...(hotOf(t) ? { hot: hotOf(t) } : {}), ...(f.yt ? { video: true } : {}) });
+    out.push({ title: title.slice(0, 200), url: link, source: f.name, lang: f.rel ? "es" : f.lang, date: d.toISOString(), image: /^https:\/\//.test(img) ? img : "", tag: (TAGS.find(([, re]) => re.test(title)) || [f.fpv ? "FPV" : "Drones"])[0], fpv: !!f.fpv, ...(hotOf(t) ? { hot: hotOf(t) } : {}), ...(f.yt ? { video: true } : {}) });
   }
   return out;
 }

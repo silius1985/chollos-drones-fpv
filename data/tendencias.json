@@ -1,12 +1,22 @@
 {
- "_ayuda": "Temas del momento. Cada tema: nombre visible y palabras que lo detectan en el titular. 'mayusculas': true para que solo cuente con la mayúscula (evita confundir 'Visor' con la palabra visor).",
+ "_ayuda": "Temas del momento. Cada tema: nombre visible y palabras que lo detectan en el titular. 'mayusculas': true para que solo cuente con la mayúscula (evita confundir 'Visor' con la palabra visor). El primer tema sale en el banner animado de la portada (titulo, subtitulo y boton).",
  "temas": [
   {
    "nombre": "Visor",
    "palabras": [
     "Visor"
    ],
-   "mayusculas": true
+   "mayusculas": true,
+   "titulo": "Visor revoluciona las DJI Goggles 3",
+   "subtitulo": "Analógico, OSD propio y más: todas las novedades de Visor, al minuto y en español.",
+   "boton": "Sigue Visor →"
+  },
+  {
+   "nombre": "Betaflight",
+   "palabras": [
+    "Betaflight"
+   ],
+   "mayusculas": false
   }
  ]
 }
