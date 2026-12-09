@@ -3,6 +3,8 @@
 // Uso: SITE_URL=https://radarfpv.com node scraper/build-site.mjs   (PREVIEW=1 enlaza a index.html)
 import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
 import { createHash } from "node:crypto";
+import * as __fs from "node:fs";
+const require_fs = () => __fs;
 import { buildLanguages } from "./i18n.mjs";
 import { MODELS } from "./models.mjs";
 import { FPV_BRANDS, COMMERCIAL_BRANDS, isEssential, TOOLS_DROP } from "./sources.mjs";
@@ -45,7 +47,7 @@ const linker = (from) => (to) => {
 
 // ---------- Plantillas ----------
 const css = await read("assets/style.css");
-const cssV = createHash("md5").update(css).digest("hex").slice(0, 8);
+const cssV = (() => { const h = createHash("md5").update(css); const fsx = require_fs(); for (const d of ["web/src/assets", "web/src/i18n"]) for (const f of fsx.readdirSync(d).sort()) if (/\.(js|json)$/.test(f)) h.update(f).update(fsx.readFileSync(d + "/" + f)); return h.digest("hex").slice(0, 8); })();
 const logo = await read("assets/logo-mark.svg");
 const favicon = "data:image/svg+xml," + encodeURIComponent(logo);
 const navRaw = await read("nav.html");
