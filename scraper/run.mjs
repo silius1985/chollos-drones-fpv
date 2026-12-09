@@ -168,6 +168,7 @@ async function prestashop(src) {
 // Lee el mapa de productos (sitemap) y los datos de producto que las tiendas publican para Google (schema.org).
 const MAX_PAGES_PER_STORE = 8000;
 const PRICE_OLD_RE = [
+  /class="price-original"[^>]*>\s*([\d\s.,]+)\s*</i,
   /data-price-type="oldPrice"[^>]*data-price-amount="([\d.]+)"/i,
   /data-price-amount="([\d.]+)"[^>]*data-price-type="oldPrice"/i,
   /class="[^"]*(?:list-price|old-price|price-old|regular-price|was-price|price--compare|compare-at|strike|crossed|uvp|product-price-old|price-before|precio-anterior|prix-barre|streichpreis)[^"]*"[^>]*>\s*(?:<[^>]+>\s*)*([^<]*\d[^<]*)</i,
@@ -238,6 +239,7 @@ async function productUrls(src) {
 // Catálogo completo de estas tiendas sin cargarlas de golpe: en cada búsqueda se leen como mucho
 // SCHEMA_PER_RUN fichas por tienda (primero las nuevas y las más antiguas en caché) y el resto sale de la caché.
 const SCHEMA_PER_RUN = 450, SCHEMA_TTL = 3 * 864e5, SCHEMA_MAX_AGE = 9 * 864e5;
+const SCHEMA_VER = 2; // al mejorar el lector, las fichas leídas con la versión anterior se vuelven a leer
 const CACHE_FILE = new URL("../.cache/schema.json", import.meta.url);
 let SC = {};
 try { SC = JSON.parse(await readFile(CACHE_FILE, "utf8")); } catch {}
@@ -273,14 +275,14 @@ function parseProduct(html) {
 async function schema(src) {
   const urls = await productUrls(src);
   const now = Date.now();
-  const todo = urls.filter((u) => !SC[u] || now - SC[u].t > SCHEMA_TTL).sort((x, y) => (SC[x]?.t || 0) - (SC[y]?.t || 0)).slice(0, SCHEMA_PER_RUN);
+  const todo = urls.filter((u) => !SC[u] || SC[u].v !== SCHEMA_VER || now - SC[u].t > SCHEMA_TTL).sort((x, y) => (SC[x]?.t || 0) - (SC[y]?.t || 0)).slice(0, SCHEMA_PER_RUN);
   let fetched = 0;
   for (let i = 0; i < todo.length; i += 5) {
     await Promise.all(todo.slice(i, i + 5).map(async (url) => {
       let html; try { html = await get(url); } catch { return; }
       fetched++;
       const r = parseProduct(html);
-      SC[url] = { t: now, r };
+      SC[url] = { t: now, r, v: SCHEMA_VER };
     }));
   }
   const out = []; let known = 0;
