@@ -385,7 +385,10 @@
   "Básicos": "Grundausstattung",
   "Más de 150 tiendas leídas cada 4 horas. Precio final con IVA, y te avisamos si hay aduanas.": "Über 150 Shops alle 4 Stunden geprüft. Endpreis inkl. MwSt., und wir warnen vor Zoll.",
   "🛒 Chollos": "🛒 Angebote",
-  "👥 Comunidad": "👥 Community"
+  "👥 Comunidad": "👥 Community",
+  "Vídeo:": "Video:",
+  "Digital (DJI, Walksnail, HDZero)": "Digital (DJI, Walksnail, HDZero)",
+  "Analógico": "Analog"
  },
  "patterns": [
   [
@@ -904,6 +907,14 @@
   " de ${SLOTS.length} piezas · ": " von ${SLOTS.length} Teilen · ",
   "'tienda':'tiendas'": "'Shop':'Shops'",
   " · más envío de cada tienda": " · zzgl. Versand je Shop",
-  "'Enlace copiado'": "'Link kopiert'"
+  "'Enlace copiado'": "'Link kopiert'",
+  "l:'Vídeo digital (cámara + transmisor)'": "l:'Digitales Video (Kamera + Sender)'",
+  "l:'Cámara analógica'": "l:'Analoge Kamera'",
+  "l:'Transmisor de vídeo analógico (VTX)'": "l:'Analoger Videosender (VTX)'",
+  "l:'Cámara con VTX (todo en uno, whoop)'": "l:'Kamera mit VTX (All-in-One, Whoop)'",
+  "'Tienes la cámara pero te falta el transmisor de vídeo (VTX).'": "'Du hast die Kamera, aber es fehlt der Videosender (VTX).'",
+  "'Tienes el transmisor de vídeo pero te falta la cámara.'": "'Du hast den Videosender, aber es fehlt die Kamera.'",
+  "'Cámara y transmisor analógicos: tienes las dos piezas. Valen casi todas las gafas analógicas.'": "'Analoge Kamera und Sender: du hast beide Teile. Fast jede analoge Brille passt.'",
+  "'Cámara con VTX integrado: valen casi todas las gafas analógicas.'": "'Kamera mit integriertem VTX: fast jede analoge Brille passt.'"
  }
 }
