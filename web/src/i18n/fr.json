@@ -360,7 +360,12 @@
   "Top del mes:": "Top du mois :",
   "los 5 pilotos que más aportan cada mes ganan una camiseta. Cuenta así: vídeo 5 puntos, spot 5, evento 3, chollo 2, anuncio 1 y publicación 1. Sin sorteos ni azar.": "chaque mois, les 5 pilotes qui contribuent le plus gagnent un t-shirt. Barème : vidéo 5 points, spot 5, événement 3, bon plan 2, annonce 1 et publication 1. Sans tirage au sort.",
   "Bases de las camisetas": "Règlement des t-shirts",
-  "de los pilotos que más aportan.": "des pilotes qui contribuent le plus."
+  "de los pilotos que más aportan.": "des pilotes qui contribuent le plus.",
+  "Marcas": "Marques",
+  "Ofertas por marca": "Offres par marque",
+  "Impresoras 3D": "Imprimantes 3D",
+  "Las marcas de FPV y de impresoras 3D que más buscan los pilotos, con sus ofertas de hoy en tiendas de España y Europa.": "Les marques FPV et d’imprimantes 3D les plus recherchées par les pilotes, avec les offres du jour en Espagne et en Europe.",
+  "Marcas de drones FPV e impresoras 3D: ofertas por marca · RadarFPV": "Marques de drones FPV et d’imprimantes 3D : offres par marque · RadarFPV"
  },
  "patterns": [
   [
@@ -450,6 +455,26 @@
   [
    "^Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 150 tiendas\\. Ofertas de tiendas de la UE con IVA y sin aduanas, y comparador con tiendas de todo el mundo\\. (\\d+) ofertas activas ahora\\.$",
    "Les meilleures offres de drones FPV, pièces, drones caméra et drones jouets dans plus de 150 boutiques. Offres de boutiques de l’UE avec TVA et sans douane, et comparateur avec des boutiques du monde entier. {1} offres actives en ce moment."
+  ],
+  [
+   "^(.+): ofertas y precios hoy en tiendas de la UE · RadarFPV$",
+   "{1|t} : offres et prix du jour dans les boutiques de l’UE · RadarFPV"
+  ],
+  [
+   "^Ofertas de (.+)$",
+   "Offres {1|t}"
+  ],
+  [
+   "^(\\d+) ofertas de (.+) ahora mismo en tiendas de España y Europa, con precio final \\(IVA incluido\\) y sin aduanas\\. Revisamos los precios cada 4 horas\\.$",
+   "{1} offres {2|t} en ce moment dans des boutiques d’Espagne et d’Europe, prix final (TVA incluse) et sans douane. Prix vérifiés toutes les 4 heures."
+  ],
+  [
+   "^Comparar precios de (.+)$",
+   "Comparer les prix {1|t}"
+  ],
+  [
+   "^Buscar más (.+) en el comparador$",
+   "Trouver plus de {1|t} dans le comparateur"
   ]
  ],
  "months": [

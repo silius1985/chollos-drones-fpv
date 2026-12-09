@@ -360,7 +360,12 @@
   "Top del mes:": "Top of the month:",
   "los 5 pilotos que más aportan cada mes ganan una camiseta. Cuenta así: vídeo 5 puntos, spot 5, evento 3, chollo 2, anuncio 1 y publicación 1. Sin sorteos ni azar.": "each month the 5 pilots who contribute the most win a T-shirt. Scoring: video 5 points, spot 5, event 3, deal 2, listing 1 and post 1. No draws, no luck.",
   "Bases de las camisetas": "T-shirt rules",
-  "de los pilotos que más aportan.": "of the pilots who contribute the most."
+  "de los pilotos que más aportan.": "of the pilots who contribute the most.",
+  "Marcas": "Brands",
+  "Ofertas por marca": "Deals by brand",
+  "Impresoras 3D": "3D printers",
+  "Las marcas de FPV y de impresoras 3D que más buscan los pilotos, con sus ofertas de hoy en tiendas de España y Europa.": "The FPV and 3D printer brands pilots search for most, with today’s deals in shops across Spain and Europe.",
+  "Marcas de drones FPV e impresoras 3D: ofertas por marca · RadarFPV": "FPV drone and 3D printer brands: deals by brand · RadarFPV"
  },
  "patterns": [
   [
@@ -450,6 +455,26 @@
   [
    "^Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 150 tiendas\\. Ofertas de tiendas de la UE con IVA y sin aduanas, y comparador con tiendas de todo el mundo\\. (\\d+) ofertas activas ahora\\.$",
    "The best deals on FPV drones, parts, camera drones and toy drones in more than 150 shops. Deals from EU shops with VAT and no customs, and a price comparison with shops worldwide. {1} active deals now."
+  ],
+  [
+   "^(.+): ofertas y precios hoy en tiendas de la UE · RadarFPV$",
+   "{1|t}: deals and prices today in EU shops · RadarFPV"
+  ],
+  [
+   "^Ofertas de (.+)$",
+   "{1|t} deals"
+  ],
+  [
+   "^(\\d+) ofertas de (.+) ahora mismo en tiendas de España y Europa, con precio final \\(IVA incluido\\) y sin aduanas\\. Revisamos los precios cada 4 horas\\.$",
+   "{1} deals on {2|t} right now in shops across Spain and Europe, final price (VAT included) and no customs. We check prices every 4 hours."
+  ],
+  [
+   "^Comparar precios de (.+)$",
+   "Compare {1|t} prices"
+  ],
+  [
+   "^Buscar más (.+) en el comparador$",
+   "Find more {1|t} in the price comparison"
   ]
  ],
  "months": [
