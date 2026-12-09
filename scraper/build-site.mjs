@@ -5,7 +5,7 @@ import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { buildLanguages } from "./i18n.mjs";
 import { MODELS } from "./models.mjs";
-import { FPV_BRANDS, COMMERCIAL_BRANDS, isEssential } from "./sources.mjs";
+import { FPV_BRANDS, COMMERCIAL_BRANDS, isEssential, TOOLS_DROP } from "./sources.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const SRC = new URL("web/src/", ROOT);
@@ -66,7 +66,7 @@ function nav(path, L) {
 function footer(L) {
   const links = NAV.map(([p, label]) => `<a href="${L(p)}" style="color:#aab0b9">${label}</a>`).join(" · ");
   const cats = SECS.map(([, label, s]) => `<a href="${L(`ofertas/${s}`)}" style="color:#aab0b9">${label}</a>`).join(" · ");
-  return footerRaw.replace(/<div>Ofertas · Spots[^<]*<\/div>/, `<div>${links}<br>Ofertas: ${cats} · <a href="${L("precio")}" style="color:#aab0b9">Comparar precios</a></div>`).replace(/<div>Algunos enlaces de ofertas pueden ser de afiliado · 2026<\/div>/, `<div>Algunos enlaces de ofertas pueden ser de afiliado · 2026<br><a href="${L("aviso-legal")}" style="color:#aab0b9">Aviso legal</a> · <a href="${L("privacidad")}" style="color:#aab0b9">Privacidad</a> · <a href="${L("cookies")}" style="color:#aab0b9">Cookies</a> · <a href="mailto:info@radarfpv.com" style="color:#aab0b9">info@radarfpv.com</a></div>`);
+  return footerRaw.replace(/<div>Ofertas · Spots[^<]*<\/div>/, `<div>${links}<br>Ofertas: ${cats} · <a href="${L("precio")}" style="color:#aab0b9">Comparar precios</a> · <a href="${L("marcas")}" style="color:#aab0b9">Marcas</a></div>`).replace(/<div>Algunos enlaces de ofertas pueden ser de afiliado · 2026<\/div>/, `<div>Algunos enlaces de ofertas pueden ser de afiliado · 2026<br><a href="${L("aviso-legal")}" style="color:#aab0b9">Aviso legal</a> · <a href="${L("privacidad")}" style="color:#aab0b9">Privacidad</a> · <a href="${L("cookies")}" style="color:#aab0b9">Cookies</a> · <a href="mailto:info@radarfpv.com" style="color:#aab0b9">info@radarfpv.com</a></div>`);
 }
 function crumbs(trail, L) {
   return `<nav class="crumbs" aria-label="Migas de pan"><a href="${L("")}">Inicio</a>${trail.map(([p, t]) => ` › ${p == null ? esc(t) : `<a href="${L(p)}">${esc(t)}</a>`}`).join("")}</nav>`;
@@ -381,6 +381,7 @@ const PRICE_PAGES = [];
       const t = idx[i];
       const q = qs.find((q) => q.split(" ").every((w) => t.includes(` ${w} `)));
       if (!q || xs.some((x) => t.includes(x)) || PARTE.test(t)) return;
+      if (m.p && (TOOLS_DROP.test(it[0]) || /\b(nozzle|hotend|extruder|plate|bed|belt|fan|motor|board|screen|kit|upgrade|enclosure|filament|spool)\b/.test(t) && !/\b(printer|impresora|drucker|imprimante|combo)\b/.test(t))) return;
       if ((CAT.stores[it[2]] || [])[4]) return; // páginas de precio: solo tiendas de la UE
       // accesorio "para X" (for/pour/für/pro/per/voor/do…) delante del nombre del modelo
       const pos = t.indexOf(` ${q.split(" ")[0]} `), before = t.slice(0, pos);
@@ -389,13 +390,13 @@ const PRICE_PAGES = [];
       if (m.d && FRAME.test(t) && !/\b(bnf|rtf|pnp|combo)\b/.test(t)) return;
       hits.push(it);
     });
-    if (hits.length < 2) continue;
+    if (hits.length < (m.min || 2)) continue;
     const med = median(hits.map((h) => h[1]));
     hits = hits.filter((h) => h[1] >= med * 0.45 && h[1] <= med * 4);
     const uniq = new Map(); for (const h of hits) { const k = `${h[2]}|${h[1]}|${h[0].toLowerCase()}`; if (!uniq.has(k)) uniq.set(k, h); }
     hits = [...uniq.values()].sort((a, b) => a[1] - b[1]);
     const shops = new Set(hits.map((h) => h[2]));
-    if (hits.length < 2) continue;
+    if (hits.length < (m.min || 2)) continue;
     const sl = slug(m.n); if (seen.has(sl)) continue; seen.add(sl);
     PRICE_PAGES.push({ m, sl, hits, shops: shops.size });
   }
@@ -437,6 +438,62 @@ const PRICE_PAGES = [];
   const bp = pages.find((p) => p.path === "buscar");
   if (bp && PRICE_PAGES.length) { const L = linker("buscar"); bp.body = bp.body.replace(/<\/div><\/section>\s*$/, `<h2 style="margin-top:30px">Comparativas de precio más buscadas</h2><div class="row" style="flex-wrap:wrap;gap:8px">${PRICE_PAGES.slice(0, 40).map((o) => `<a class="chip" href="${L(`precio/${o.sl}`)}">${esc(o.m.n)}</a>`).join("")}<a class="chip" href="${L("precio")}">Ver todas →</a></div></div></section>`); }
   console.log(`Páginas de precio: ${PRICE_PAGES.length}`);
+}
+
+// ---------- Páginas de marca y de impresoras 3D (para salir en Google al buscar "ofertas RadioMaster", "impresora 3D barata"…) ----------
+{
+  const BRANDS = [
+    ["impresoras-3d", "Impresoras 3D", /impresora 3d|3d printer|3d-drucker|imprimante 3d|stampante 3d|neptune|kobra|centauri|ender|bambu lab|prusa|sparkx|\b(k1 max|k1c|k2|p1s|p2s|a1 mini|x1c|h2d|h2s|core one|mk4s|q1 pro|plus4|ad5m|ad5x|sv06|sv08)\b/i, /^(Bambu|Creality|ELEGOO|Anycubic|Prusa|QIDI|Flashforge|Snapmaker|Artillery|Sovol)/, "Casi todos los pilotos acabamos con una impresora 3D para hacernos soportes de cámara, protectores, antenas y piezas en TPU. Aquí tienes las ofertas de impresoras 3D de Bambu Lab, Creality, ELEGOO, Anycubic, Prusa, QIDI, Flashforge y más, en sus tiendas oficiales con almacén en la UE."],
+    ["radiomaster", "RadioMaster", /radiomaster/i, /^RadioMaster/i, "RadioMaster fabrica algunas de las emisoras más usadas en FPV, como la Pocket, la Boxer, la TX15, la TX16S o la Zorro, casi todas con ExpressLRS y EdgeTX, además de receptores y módulos."],
+    ["betafpv", "BetaFPV", /betafpv/i, /^BetaFPV/i, "BetaFPV es la marca de los tiny whoops Air65 y Meteor, de los kits Aquila y Cetus para empezar y de las emisoras LiteRadio, además de baterías LAVA y receptores ELRS."],
+    ["expresslrs", "ExpressLRS (ELRS)", /\b(elrs|expresslrs|express lrs)\b/i, /ELRS|ExpressLRS/i, "ExpressLRS (ELRS) es el enlace de radio de código abierto que se ha convertido en el estándar del FPV: largo alcance, latencia mínima y receptores diminutos. Aquí tienes emisoras, receptores y módulos ELRS en oferta."],
+    ["tbs", "TBS (Team BlackSheep)", /\btbs\b|team blacksheep|crossfire|tracer|tango 2|mambo|chupito|mojito/i, /^TBS/i, "Team BlackSheep (TBS) está detrás de Crossfire, Tracer, las emisoras Tango 2 y Mambo, los VTX Unify y drones como el Chupito y el Mojito."],
+    ["dji", "DJI FPV", /\bdji\b.*(goggles|o4|o3|avata|neo|air unit|fpv|rc motion|motion 3)|(goggles|o4|o3|avata).*\bdji\b/i, /^DJI/i, "DJI domina el vídeo digital FPV con las Goggles 3 y N3, las cámaras O4 Air Unit y O4 Pro, el Avata 2 y el Neo."],
+    ["geprc", "GEPRC", /geprc/i, /^GEPRC/i, "GEPRC fabrica drones BNF muy populares como los Cinelog, los Vapor y los Mark, además de electrónica y motores."],
+    ["iflight", "iFlight", /iflight/i, /^iFlight/i, "iFlight es conocida por los Nazgul, los Chimera de largo alcance, los Defender y los motores XING."],
+    ["speedybee", "SpeedyBee", /speedybee/i, /^SpeedyBee/i, "SpeedyBee hace controladoras y stacks F405 muy populares, con configuración por Bluetooth desde el móvil, y drones como el Bee35 y el Mario."],
+    ["walksnail", "Walksnail", /walksnail|avatar hd/i, /^Walksnail/i, "Walksnail (Avatar HD) es uno de los sistemas de vídeo digital FPV: gafas, cámaras y VTX con muy buena imagen."],
+    ["hdzero", "HDZero", /hdzero/i, /^HDZero/i, "HDZero es el sistema de vídeo digital de latencia mínima favorito de las carreras: gafas, VTX y cámaras."],
+    ["flywoo", "Flywoo", /flywoo/i, /^Flywoo/i, "Flywoo fabrica micro drones ligeros como los Flytimes y los Explorer de largo alcance, además de electrónica."],
+    ["foxeer", "Foxeer", /foxeer/i, /^Foxeer/i, "Foxeer es una referencia en cámaras analógicas, antenas Lollipop, GPS y controladoras."],
+    ["bambu-lab", "Bambu Lab", /bambu ?lab/i, /^Bambu Lab/i, "Bambu Lab fabrica algunas de las impresoras 3D más vendidas, como la A1 mini, la P1S, la P2S o la H2D, con impresión multicolor y TPU."],
+    ["creality", "Creality", /creality|ender|sparkx|\bk1 max\b|\bk2\b/i, /^Creality/i, "Creality es la marca de las Ender y de las K1 y K2 de alta velocidad, unas de las impresoras 3D más populares para hacerte tus piezas FPV."],
+    ["elegoo", "ELEGOO", /elegoo|neptune|centauri/i, /^ELEGOO/i, "ELEGOO fabrica las impresoras Neptune y la Centauri Carbon, con muy buena relación calidad-precio."],
+    ["anycubic", "Anycubic", /anycubic|kobra/i, /^Anycubic/i, "Anycubic es la marca de las impresoras Kobra, fáciles de usar y con buen precio, y del filamento TPU que usamos para piezas FPV."],
+    ["prusa", "Prusa", /prusa|core one|mk4s/i, /^Prusa/i, "Prusa Research fabrica en Chequia las Core One y MK4S, impresoras 3D muy fiables y de código abierto."],
+  ];
+  const made = [];
+  for (const [sl, name, re, priceRe, intro] of BRANDS) {
+    const path = `marcas/${sl}`, L = linker(path);
+    const list = ALL.filter((d) => re.test(d.title)).sort(byDiscount);
+    const prices = PRICE_PAGES.filter((o) => priceRe.test(o.m.n) || (sl === "expresslrs" && /ELRS/i.test(o.m.n)));
+    if (list.length + prices.length < 2) continue;
+    made.push([sl, name, list.length, prices.length]);
+    const body = `<section class="band"><div class="wrap">
+  ${crumbs([["marcas", "Marcas"], [null, name]], L)}
+  <h1 class="ph1">Ofertas de ${esc(name)}</h1>
+  <p class="lead">${esc(intro)}</p>
+  <p class="sample">${list.length} ofertas de ${esc(name)} ahora mismo en tiendas de España y Europa, con precio final (IVA incluido) y sin aduanas. Revisamos los precios cada 4 horas.</p>
+  ${list.length ? `<div class="grid" style="margin-top:16px">${list.slice(0, 48).map(card).join("")}</div>` : ""}
+  ${prices.length ? `<h2 style="margin-top:30px">Comparar precios de ${esc(name)}</h2><div class="row" style="flex-wrap:wrap;gap:8px">${prices.map((o) => `<a class="chip" href="${L(`precio/${o.sl}`)}">${esc(o.m.n)} · desde ${eur(o.hits[0][1])}</a>`).join("")}</div>` : ""}
+  <p style="margin-top:22px"><a class="btn p" href="${L("buscar")}?q=${encodeURIComponent(name.replace(/ \\(.*\\)$/, ""))}">Buscar más ${esc(name)} en el comparador</a></p>
+</div></section>`;
+    pages.push({
+      path, title: `${name}: ofertas y precios hoy en tiendas de la UE · RadarFPV`,
+      desc: `${list.length} ofertas de ${name} con precio final y sin aduanas en tiendas de España y Europa. ${intro}`.slice(0, 300),
+      body, scripts: [], ld: [breadcrumbLd([["marcas", "Marcas"], [null, name]]), itemListLd(list, `Ofertas de ${name}`)],
+    });
+  }
+  if (made.length) {
+    const path = "marcas", L = linker(path);
+    pages.push({
+      path, title: "Marcas de drones FPV e impresoras 3D: ofertas por marca · RadarFPV",
+      desc: "Ofertas y precios de RadioMaster, BetaFPV, ExpressLRS, TBS, DJI, GEPRC, iFlight, SpeedyBee y de impresoras 3D Bambu Lab, Creality, ELEGOO, Anycubic y Prusa en tiendas de la UE.",
+      body: `<section class="band"><div class="wrap">${crumbs([[null, "Marcas"]], L)}<h1 class="ph1">Ofertas por marca</h1><p class="lead">Las marcas de FPV y de impresoras 3D que más buscan los pilotos, con sus ofertas de hoy en tiendas de España y Europa.</p><div class="row" style="flex-wrap:wrap;gap:8px;margin-top:14px">${made.map(([sl, n, k]) => `<a class="chip" href="${L(`marcas/${sl}`)}">${esc(n)} · ${k} ofertas</a>`).join("")}</div></div></section>`,
+      scripts: [], ld: [breadcrumbLd([[null, "Marcas"]])],
+    });
+  }
+  console.log(`Páginas de marca: ${made.length}`);
 }
 
 // ---------- Escribir ----------
