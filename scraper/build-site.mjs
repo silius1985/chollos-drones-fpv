@@ -186,16 +186,18 @@ const pages = [];
     /\btpu\b/i,
   ];
   const bpool = ALL.filter((d) => isB(d) && d.image && d.price >= 10).sort((a, b) => score(b) - score(a));
-  const bcols = BGROUPS.map((re) => bpool.filter((d) => re.test(d.title)).slice(0, 7));
+  const bcols = BGROUPS.map((re) => bpool.filter((d) => re.test(d.title)).slice(0, 5));
   const bseen = new Set(), bitems = [];
-  for (let i = 0; i < 7; i++) for (const col of bcols) { const d = col[i]; if (d && !bseen.has(d.url)) { bseen.add(d.url); bitems.push(d); } }
+  for (let i = 0; i < 5; i++) for (const col of bcols) { const d = col[i]; if (d && !bseen.has(d.url)) { bseen.add(d.url); bitems.push(d); } }
+  // Miniatura pequeña: el CDN de Shopify la sirve ya reducida (las demás tiendas, tal cual)
+  const thumb = (u) => (/cdn\.shopify\.com|\/cdn\/shop\//.test(u) ? u + (u.includes("?") ? "&" : "?") + "width=120" : u);
   const bname = (d) => {
     let x = String(d.title).split(/\s[|–-]\s|\s\(/)[0].trim();
     const brand = /\((tienda|oficial)/i.test(d.store) ? d.store.split(" (")[0] : "";
     if (brand && !x.toLowerCase().includes(brand.toLowerCase().split(" ")[0])) x = `${brand} ${x}`;
     return x.length > 40 ? x.slice(0, 38).trim() + "…" : x;
   };
-  const bt = bitems.map((d) => `<a class="bt-it" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><img src="${esc(d.image)}" alt="" width="44" height="44" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="bt-n">${esc(bname(d))}</span><span class="bt-p">${eur(d.price)}</span>${d.discount ? `<em>-${d.discount}%</em>` : ""}</a>`).join("");
+  const bt = bitems.map((d) => `<a class="bt-it" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><img src="${esc(thumb(d.image))}" alt="" width="44" height="44" decoding="async" fetchpriority="low" referrerpolicy="no-referrer"><span class="bt-n">${esc(bname(d))}</span><span class="bt-p">${eur(d.price)}</span>${d.discount ? `<em>-${d.discount}%</em>` : ""}</a>`).join("");
   const bticker = bitems.length >= 6 ? `<div class="bticker" aria-label="Básicos para pilotos"><a class="bt-lab" href="${L("ofertas/fpv/basicos-para-pilotos")}"><b>Básicos para pilotos</b><span>Cuando empiezas necesitas ciertas cosas: aquí las tienes</span></a><div class="bt-run"><div class="bt-tk" style="animation-duration:${Math.max(40, bitems.length * 3.6).toFixed(0)}s">${bt}${bt}</div></div></div>` : "";
   const shirt = `<div class="wrap" style="margin-top:-8px">${P.shirt.replace("{{VIDEOS}}", L("videos").replace(/index\.html$/, ""))}</div>`;
   // Banner animado del tema del momento (data/tendencias.json): lleva a Noticias filtradas por ese tema
