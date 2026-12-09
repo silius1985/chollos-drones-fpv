@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:52:56.638Z",
+ "updated": "2026-12-09T01:05:13.381Z",
  "items": [
   {
    "title": "The Best 5-inch FPV Drones and Parts",
@@ -969,7 +969,7 @@
    "date": "2026-11-21T00:00:36.000Z",
    "image": "https://oscarliang.com/wp-content/uploads/2026/11/banggood-banner-261122.jpg",
    "tag": "FPV",
-   "title_es": "Rebajas del Black Friday 2026: los mejores productos FPV con descuento en Banggood"
+   "fpv": true
   },
   {
    "title": "DJI Osmo Pocket 3 drops to $373 in early Black Friday deal",
