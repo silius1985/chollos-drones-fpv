@@ -292,12 +292,15 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
   const dayLabel = (d) => new Date(d).toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Madrid" }).replace(/^./, (c) => c.toUpperCase());
   const hhmm = (d) => new Date(d).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" });
   const ownCard = (n) => `<a class="nfeat own" data-tag="RadarFPV ${esc(n.tag)}" data-slug="${esc(n.slug)}" href="${L(`noticias/${n.slug}`)}">${n.image_url ? `<img src="${esc(n.image_url)}" alt="" loading="lazy">` : ""}<div><span class="tag">RadarFPV · ${esc(n.tag)}</span><h3>${esc(n.title)}</h3>${n.summary ? `<p class="sample">${esc(n.summary)}</p>` : ""}<small>${esc(fdate(n.published_at))}</small></div></a>`;
-  const featCard = (n) => `<a class="nfeat${n.hot ? " hot" : ""}" data-tag="${dataTag(n)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` :'<span class="nph"></span>'}<div><span class="tag">${tagTxt(n)}</span><h3>${esc(n.title_es || n.title)}</h3><small>${esc(n.source)}${n.lang === "en" ? (n.title_es ? " (traducido)" : " (EN)") : ""} · ${esc(fdate(n.date))}</small></div></a>`;
+  // Derechos de autor: no mostramos fotos de prensa ajena. Solo miniaturas de YouTube (servidas por nuestro servidor) o una tarjeta propia con la fuente.
+  const ytId = (u) => (String(u || "").match(/(?:i\.ytimg\.com\/vi\/|youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/shorts\/)([\w-]{11})/) || [])[1];
+  const nImg = (n) => { const id = ytId(n.image) || ytId(n.url); return id ? `<img src="https://radarfpv-videos.siliusfpv.workers.dev/yt/${id}" alt="" loading="lazy">` : `<span class="nph"><b>${esc(n.source || "FPV")}</b></span>`; };
+  const featCard = (n) => `<a class="nfeat${n.hot ? " hot" : ""}" data-tag="${dataTag(n)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${nImg(n)}<div><span class="tag">${tagTxt(n)}</span><h3>${esc(n.title_es || n.title)}</h3><small>${esc(n.source)}${n.lang === "en" ? (n.title_es ? " (traducido)" : " (EN)") : ""} · ${esc(fdate(n.date))}</small></div></a>`;
   let lastDay = "", rows = "";
   rest.forEach((n, k) => {
     const dl = dayLabel(n.date);
     if (dl !== lastDay) { rows += `<h3 class="nday"${k >= 25 ? " hidden" : ""}>${esc(dl)}</h3>`; lastDay = dl; }
-    rows += `<a class="nrow${n.hot ? " hot" : ""}" data-tag="${dataTag(n)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow"${k >= 25 ? " hidden data-more" : ""}>${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<span class="nph"></span>'}<span><b>${esc(n.title_es || n.title)}</b><small><span class="tag">${tagTxt(n)}</span> ${esc(n.source)}${n.lang === "en" ? (n.title_es ? " (traducido)" : " (EN)") : ""} · ${esc(hhmm(n.date))}</small></span></a>`;
+    rows += `<a class="nrow${n.hot ? " hot" : ""}" data-tag="${dataTag(n)}" href="${esc(n.url)}" target="_blank" rel="noopener nofollow"${k >= 25 ? " hidden data-more" : ""}>${nImg(n)}<span><b>${esc(n.title_es || n.title)}</b><small><span class="tag">${tagTxt(n)}</span> ${esc(n.source)}${n.lang === "en" ? (n.title_es ? " (traducido)" : " (EN)") : ""} · ${esc(hhmm(n.date))}</small></span></a>`;
   });
   const body = `<section class="band"><div class="wrap">
   ${crumbs([[null, "Noticias"]], L)}
