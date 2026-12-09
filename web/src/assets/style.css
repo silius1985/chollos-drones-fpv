@@ -359,3 +359,4 @@ html{scrollbar-width:auto;scrollbar-color:#ff4d00 #14171c}
 .nrow .nph::after,.nfeat .nph::after{content:"";position:absolute;inset:0;background:url('../assets/logo-mark.svg') right 8px bottom 8px/28px no-repeat;opacity:.55}
 .nph b{font:700 18px/1.1 "Chakra Petch",sans-serif;color:#fff;margin:0;text-shadow:0 2px 8px #0006}.nfeat .nph b{font-size:30px}
 @media(max-width:600px){.nph b{font-size:13px}}
+@media (max-width:480px){.hsearch{gap:6px}.hsearch input{font-size:15px;padding:0 12px;min-width:0}.hsearch .btn{padding:0 14px;font-size:14px}}
