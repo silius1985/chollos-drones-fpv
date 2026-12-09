@@ -28,7 +28,6 @@
   "Banner en ofertas": "Banner entre as promoções",
   "Bélgica": "Bélgica",
   "Busca cualquier producto FPV (motores, gafas, radios, baterías, drones…) y compara su precio en más de 30 tiendas europeas, de más barato a más caro. Precio con IVA y sin aduanas.": "Procura qualquer produto FPV (motores, óculos, rádios, baterias, drones…) e compara o preço em mais de 30 lojas europeias, do mais barato ao mais caro. Preços com IVA, sem alfândega.",
-  "Buscamos en más de 120 tiendas FPV de España y Europa, y en grandes tiendas y jugueterías. Solo salen descuentos reales, con el precio final: IVA incluido y enviado desde la UE, sin aduanas.": "Analisamos mais de 120 lojas FPV de Espanha e da Europa, além de grandes cadeias e lojas de brinquedos. Só chegam aqui descontos reais, com o preço final: IVA incluído e enviado da UE, sem alfândega.",
   "Buscar": "Procurar",
   "Buscar material": "Procurar material",
   "Buscar oferta": "Procurar promoção",
@@ -87,7 +86,6 @@
   "En la categoría abierta el dron tiene que estar siempre a la vista. Si vuelas con gafas no lo ves directamente, así que necesitas un observador a tu lado que lo mantenga a la vista y te avise.": "Na categoria aberta o drone tem de estar sempre à vista. Com óculos não o vês diretamente, por isso precisas de um observador ao teu lado que o mantenha à vista e te avise.",
   "Entra en vigor el Real Decreto 517/2024 de drones": "Entra em vigor o Real Decreto 517/2024 sobre drones",
   "Entrar": "Entrar",
-  "Escribe el producto que buscas y te enseñamos las tiendas europeas que lo tienen disponible, de más barato a más caro. Precios con IVA y enviados desde la UE, sin aduanas.": "Escreve o produto que procuras e mostramos-te as lojas europeias que o têm disponível, do mais barato ao mais caro. Preços com IVA, enviados da UE, sem alfândega.",
   "Escuela de vuelo FPV": "Escola de voo FPV",
   "Eslovaquia": "Eslováquia",
   "Eslovenia": "Eslovénia",
@@ -316,7 +314,9 @@
   "Lo que has guardado con el ♡ en ofertas, el comparador y segunda mano. Sin cuenta se guarda en este navegador; con tu cuenta lo tienes en todos tus dispositivos.": "O que guardaste com ♡ nas ofertas, no comparador e em segunda mão. Sem conta fica neste navegador; com a tua conta tens em todos os dispositivos.",
   "Favoritos": "Favoritos",
   "Mis favoritos · RadarFPV": "Os meus favoritos · RadarFPV",
-  "Web oficial de Visor ↗": "Site oficial do Visor ↗"
+  "Web oficial de Visor ↗": "Site oficial do Visor ↗",
+  "Buscamos en más de 150 tiendas de drones y FPV. En las ofertas, solo tiendas de la UE con descuentos reales y precio final: IVA incluido y sin aduanas. En el comparador sumamos también las tiendas oficiales de las marcas y grandes tiendas de EE. UU., Reino Unido y Asia, avisando de las aduanas y con el IVA ya calculado.": "Procuramos em mais de 150 lojas de drones e FPV. Nas ofertas, só lojas da UE com descontos reais e preço final: IVA incluído e sem alfândega. No comparador juntamos também as lojas oficiais das marcas e grandes lojas dos EUA, Reino Unido e Ásia, avisando da alfândega e com o IVA já calculado.",
+  "Escribe el producto que buscas y te enseñamos las tiendas que lo tienen disponible, de más barato a más caro: tiendas europeas (con IVA y sin aduanas) y también tiendas oficiales y de fuera de la UE, marcadas con 🌍 y con el IVA de importación ya calculado.": "Escreve o produto que procuras e mostramos-te as lojas que o têm disponível, do mais barato ao mais caro: lojas europeias (com IVA e sem alfândega) e também lojas oficiais e de fora da UE, marcadas com 🌍 e com o IVA de importação já calculado."
  },
  "patterns": [
   [
@@ -364,10 +364,6 @@
    "{1} de {2|m} de {3}"
   ],
   [
-   "^Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 120 tiendas de España y Europa\\. Precio final con IVA y sin aduanas\\. (\\d+) ofertas activas ahora\\.$",
-   "As melhores promoções de drones FPV, peças, drones com câmara e drones de brincar em mais de 120 lojas de Espanha e da Europa. Preço final com IVA, sem alfândega. {1} promoções ativas."
-  ],
-  [
    "^› (.+)$",
    "› {1|t}"
   ],
@@ -406,6 +402,10 @@
   [
    "^(.+) · desde (\\d[\\d.,]*\\s€)$",
    "{1} · desde {2}"
+  ],
+  [
+   "^Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 150 tiendas\\. Ofertas de tiendas de la UE con IVA y sin aduanas, y comparador con tiendas de todo el mundo\\. (\\d+) ofertas activas ahora\\.$",
+   "As melhores ofertas de drones FPV, peças, drones com câmara e drones de brincar em mais de 150 lojas. Ofertas de lojas da UE com IVA e sem alfândega, e comparador com lojas de todo o mundo. {1} ofertas ativas agora."
   ]
  ],
  "months": [
