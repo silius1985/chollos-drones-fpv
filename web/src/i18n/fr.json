@@ -66,7 +66,6 @@
   "Configuraciones, dudas y novedades.": "Configurations, questions et nouveautés.",
   "Croacia": "Croatie",
   "Deportes": "Sport",
-  "Descuentos del 10% o más sobre el precio habitual de cada tienda. ¿Has visto un chollo que no está? Avísanos y ganas mAh.": "Réductions de 10 % ou plus sur le prix habituel de chaque boutique. Vous avez vu une bonne affaire qui manque ? Dites-le-nous et gagnez des mAh.",
   "Desde el 31 de diciembre de 2020 se aplica en toda la UE la normativa europea de drones (Reglamentos 2019/947 y 2019/945), sea cual sea el tamaño o el uso del dron. En España la completa el Real Decreto 517/2024, en vigor desde el 25 de junio de 2024.": "Depuis le 31 décembre 2020, la réglementation européenne sur les drones (règlements 2019/947 et 2019/945) s’applique dans toute l’UE, quels que soient la taille ou l’usage du drone. En Espagne, elle est complétée par le décret royal 517/2024, en vigueur depuis le 25 juin 2024.",
   "Destaca con mAh": "Mettez en avant avec des mAh",
   "Destacar un anuncio de segunda mano 7 días": "Mettre en avant une annonce d’occasion 7 jours",
@@ -316,7 +315,11 @@
   "Mis favoritos · RadarFPV": "Mes favoris · RadarFPV",
   "Web oficial de Visor ↗": "Site officiel de Visor ↗",
   "Buscamos en más de 150 tiendas de drones y FPV. En las ofertas, solo tiendas de la UE con descuentos reales y precio final: IVA incluido y sin aduanas. En el comparador sumamos también las tiendas oficiales de las marcas y grandes tiendas de EE. UU., Reino Unido y Asia, avisando de las aduanas y con el IVA ya calculado.": "Nous cherchons dans plus de 150 boutiques de drones et FPV. Dans les offres, uniquement des boutiques de l’UE avec de vraies remises et le prix final : TVA incluse et sans douane. Dans le comparateur, nous ajoutons aussi les boutiques officielles des marques et de grandes boutiques des États-Unis, du Royaume-Uni et d’Asie, en signalant la douane et avec la TVA déjà calculée.",
-  "Escribe el producto que buscas y te enseñamos las tiendas que lo tienen disponible, de más barato a más caro: tiendas europeas (con IVA y sin aduanas) y también tiendas oficiales y de fuera de la UE, marcadas con 🌍 y con el IVA de importación ya calculado.": "Tapez le produit recherché et nous vous montrons les boutiques qui l’ont en stock, du moins cher au plus cher : boutiques européennes (TVA incluse, sans douane) et aussi boutiques officielles et hors UE, marquées 🌍 avec la TVA d’importation déjà calculée."
+  "Escribe el producto que buscas y te enseñamos las tiendas que lo tienen disponible, de más barato a más caro: tiendas europeas (con IVA y sin aduanas) y también tiendas oficiales y de fuera de la UE, marcadas con 🌍 y con el IVA de importación ya calculado.": "Tapez le produit recherché et nous vous montrons les boutiques qui l’ont en stock, du moins cher au plus cher : boutiques européennes (TVA incluse, sans douane) et aussi boutiques officielles et hors UE, marquées 🌍 avec la TVA d’importation déjà calculée.",
+  "Descuentos del 10% o más sobre el precio habitual de cada tienda. ¿Has visto un chollo que no está? Súbelo y ganas 20 mAh.": "Remises de 10 % ou plus sur le prix habituel de chaque boutique. Vous avez vu une bonne affaire qui n’y est pas ? Publiez-la et gagnez 20 mAh.",
+  "Chollos de la comunidad": "Bons plans de la communauté",
+  "+ Subir un chollo": "+ Publier un bon plan",
+  "Ofertas que han encontrado los pilotos de RadarFPV. Las revisamos antes de publicarlas, y caducan a los 30 días. Cada chollo aprobado suma 20 mAh.": "Des bons plans trouvés par les pilotes de RadarFPV. Nous les vérifions avant de les publier, et ils expirent au bout de 30 jours. Chaque bon plan approuvé rapporte 20 mAh."
  },
  "patterns": [
   [
@@ -762,6 +765,33 @@
   "Recomendados por la comunidad": "Recommandées par la communauté",
   "Vídeos de otros creadores que comparten los pilotos de RadarFPV.": "Vidéos d’autres créateurs partagées par les pilotes RadarFPV.",
   "Creador o canal": "Créateur ou chaîne",
-  "Es un vídeo público de otro creador y no lo hago pasar por mío.": "C’est une vidéo publique d’un autre créateur et je ne la fais pas passer pour la mienne."
+  "Es un vídeo público de otro creador y no lo hago pasar por mío.": "C’est une vidéo publique d’un autre créateur et je ne la fais pas passer pour la mienne.",
+  "Subir un chollo</h3>": "Publier un bon plan</h3>",
+  "Pega el enlace directo de la tienda. Lo revisamos y, si está bien, se publica y ganas 20 mAh.": "Collez le lien direct de la boutique. Nous le vérifions et, s’il est correct, il est publié et vous gagnez 20 mAh.",
+  "'Enlace de la oferta'": "'Lien de l’offre'",
+  "Ej.: DJI O4 Air Unit Pro": "Ex. : DJI O4 Air Unit Pro",
+  "'Precio ahora (€)'": "'Prix actuel (€)'",
+  "'Precio antes (€, opcional)'": "'Prix avant (€, facultatif)'",
+  "FPV y piezas</option>": "FPV et pièces</option>",
+  "Drones con cámara</option>": "Drones avec caméra</option>",
+  "Drones de juguete</option>": "Drones jouets</option>",
+  "'Tienda (opcional)'": "'Boutique (facultatif)'",
+  "'Código de descuento (opcional)'": "'Code promo (facultatif)'",
+  "'Comentario (opcional)'": "'Commentaire (facultatif)'",
+  " La tienda envía desde la UE (sin aduanas)": " La boutique expédie depuis l’UE (sans douane)",
+  "Enviar chollo": "Envoyer le bon plan",
+  "El precio de antes tiene que ser mayor que el de ahora": "Le prix avant doit être supérieur au prix actuel",
+  "¡Gracias! Lo revisamos y, en cuanto se publique, te sumamos 20 mAh.": "Merci ! Nous le vérifions et, dès qu’il est publié, vous recevez 20 mAh.",
+  "Pendiente de revisión": "En attente de vérification",
+  "title=\"Copiar código\"": "title=\"Copier le code\"",
+  "Lo ha subido ": "Publié par ",
+  "title=\"Me gusta este chollo\"": "title=\"J’aime ce bon plan\"",
+  ">Ir a la tienda<": ">Voir la boutique<",
+  ">Agotado<": ">Épuisé<",
+  "title=\"Denunciar o avisar de que ya no está\"": "title=\"Signaler ou indiquer qu’elle n’est plus disponible\"",
+  "Todavía no hay chollos de la comunidad aquí. ¿Has visto uno? Súbelo y gana 20 mAh.": "Pas encore de bons plans de la communauté ici. Vous en avez vu un ? Publiez-le et gagnez 20 mAh.",
+  "'Código copiado'": "'Code copié'",
+  "No puedes votar tu propio chollo": "Vous ne pouvez pas voter pour votre propre bon plan",
+  "Marcado como agotado. ¡Gracias!": "Marqué comme épuisé. Merci !"
  }
 }

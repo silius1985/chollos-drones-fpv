@@ -305,3 +305,13 @@ html{scrollbar-width:auto;scrollbar-color:#ff4d00 #14171c}
 .hb-run{width:max-content;flex:none}.hb-run>span{flex:none;white-space:nowrap}
 .hb-cover{position:absolute!important;inset:0;z-index:1}.hotban .hb-live,.hotban .hb-txt,.hotban .hb-tk{pointer-events:none}.hb-btns{position:relative;z-index:2;display:flex;flex-direction:column;gap:8px;align-items:stretch}.hb-cta{text-decoration:none;text-align:center}.hb-web{text-decoration:none;text-align:center;color:#ffd7b8;font-size:13px;font-weight:600;border:1px solid rgba(255,176,0,.5);border-radius:10px;padding:7px 12px}.hb-web:hover{background:rgba(255,176,0,.15);color:#fff}
 @media(max-width:700px){.hb-btns{flex-direction:row;flex-wrap:wrap}}
+/* Chollos de la comunidad */
+.ucho{margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.ucho>.sample{margin:-4px 0 14px}
+.deal.ud .ph{aspect-ratio:auto;height:96px}
+.deal.ud .udst{font:700 17px "Chakra Petch",sans-serif;color:var(--ink);padding:0 14px;text-align:center;word-break:break-word}
+.deal.ud .low{top:auto;bottom:10px;right:10px}
+.deal.ud h3 a{color:inherit;text-decoration:none}.deal.ud h3 a:hover{text-decoration:underline}
+.deal.ud .udbtns{margin-top:auto;gap:6px;flex-wrap:wrap;align-items:center}.deal.ud .udbtns .btn{padding:6px 12px;min-height:0;font-size:14px}
+.deal.ud .udcode{align-self:flex-start;font-family:monospace}
+.deal.ud.pend{opacity:.75;border-style:dashed}

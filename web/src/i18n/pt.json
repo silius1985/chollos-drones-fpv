@@ -66,7 +66,6 @@
   "Configuraciones, dudas y novedades.": "Montagens, dúvidas e novidades.",
   "Croacia": "Croácia",
   "Deportes": "Desporto",
-  "Descuentos del 10% o más sobre el precio habitual de cada tienda. ¿Has visto un chollo que no está? Avísanos y ganas mAh.": "Descontos de 10% ou mais sobre o preço habitual de cada loja. Viste uma pechincha que falta? Diz-nos e ganha mAh.",
   "Desde el 31 de diciembre de 2020 se aplica en toda la UE la normativa europea de drones (Reglamentos 2019/947 y 2019/945), sea cual sea el tamaño o el uso del dron. En España la completa el Real Decreto 517/2024, en vigor desde el 25 de junio de 2024.": "Desde 31 de dezembro de 2020 aplica-se em toda a UE a regulamentação europeia de drones (regulamentos 2019/947 e 2019/945), seja qual for o tamanho ou o uso do drone. Em Espanha é completada pelo Real Decreto 517/2024, em vigor desde 25 de junho de 2024.",
   "Destaca con mAh": "Destaca com mAh",
   "Destacar un anuncio de segunda mano 7 días": "Destacar um anúncio de usados durante 7 dias",
@@ -316,7 +315,11 @@
   "Mis favoritos · RadarFPV": "Os meus favoritos · RadarFPV",
   "Web oficial de Visor ↗": "Site oficial do Visor ↗",
   "Buscamos en más de 150 tiendas de drones y FPV. En las ofertas, solo tiendas de la UE con descuentos reales y precio final: IVA incluido y sin aduanas. En el comparador sumamos también las tiendas oficiales de las marcas y grandes tiendas de EE. UU., Reino Unido y Asia, avisando de las aduanas y con el IVA ya calculado.": "Procuramos em mais de 150 lojas de drones e FPV. Nas ofertas, só lojas da UE com descontos reais e preço final: IVA incluído e sem alfândega. No comparador juntamos também as lojas oficiais das marcas e grandes lojas dos EUA, Reino Unido e Ásia, avisando da alfândega e com o IVA já calculado.",
-  "Escribe el producto que buscas y te enseñamos las tiendas que lo tienen disponible, de más barato a más caro: tiendas europeas (con IVA y sin aduanas) y también tiendas oficiales y de fuera de la UE, marcadas con 🌍 y con el IVA de importación ya calculado.": "Escreve o produto que procuras e mostramos-te as lojas que o têm disponível, do mais barato ao mais caro: lojas europeias (com IVA e sem alfândega) e também lojas oficiais e de fora da UE, marcadas com 🌍 e com o IVA de importação já calculado."
+  "Escribe el producto que buscas y te enseñamos las tiendas que lo tienen disponible, de más barato a más caro: tiendas europeas (con IVA y sin aduanas) y también tiendas oficiales y de fuera de la UE, marcadas con 🌍 y con el IVA de importación ya calculado.": "Escreve o produto que procuras e mostramos-te as lojas que o têm disponível, do mais barato ao mais caro: lojas europeias (com IVA e sem alfândega) e também lojas oficiais e de fora da UE, marcadas com 🌍 e com o IVA de importação já calculado.",
+  "Descuentos del 10% o más sobre el precio habitual de cada tienda. ¿Has visto un chollo que no está? Súbelo y ganas 20 mAh.": "Descontos de 10% ou mais sobre o preço habitual de cada loja. Viste uma pechincha que não está aqui? Publica-a e ganhas 20 mAh.",
+  "Chollos de la comunidad": "Pechinchas da comunidade",
+  "+ Subir un chollo": "+ Publicar uma pechincha",
+  "Ofertas que han encontrado los pilotos de RadarFPV. Las revisamos antes de publicarlas, y caducan a los 30 días. Cada chollo aprobado suma 20 mAh.": "Pechinchas encontradas pelos pilotos da RadarFPV. Revemo-las antes de as publicar e expiram ao fim de 30 dias. Cada pechincha aprovada dá 20 mAh."
  },
  "patterns": [
   [
@@ -762,6 +765,33 @@
   "Recomendados por la comunidad": "Recomendados pela comunidade",
   "Vídeos de otros creadores que comparten los pilotos de RadarFPV.": "Vídeos de outros criadores partilhados pelos pilotos do RadarFPV.",
   "Creador o canal": "Criador ou canal",
-  "Es un vídeo público de otro creador y no lo hago pasar por mío.": "É um vídeo público de outro criador e não o faço passar por meu."
+  "Es un vídeo público de otro creador y no lo hago pasar por mío.": "É um vídeo público de outro criador e não o faço passar por meu.",
+  "Subir un chollo</h3>": "Publicar uma pechincha</h3>",
+  "Pega el enlace directo de la tienda. Lo revisamos y, si está bien, se publica y ganas 20 mAh.": "Cola a ligação direta da loja. Revemo-la e, se estiver bem, é publicada e ganhas 20 mAh.",
+  "'Enlace de la oferta'": "'Ligação da oferta'",
+  "Ej.: DJI O4 Air Unit Pro": "Ex.: DJI O4 Air Unit Pro",
+  "'Precio ahora (€)'": "'Preço agora (€)'",
+  "'Precio antes (€, opcional)'": "'Preço antes (€, opcional)'",
+  "FPV y piezas</option>": "FPV e peças</option>",
+  "Drones con cámara</option>": "Drones com câmara</option>",
+  "Drones de juguete</option>": "Drones de brincar</option>",
+  "'Tienda (opcional)'": "'Loja (opcional)'",
+  "'Código de descuento (opcional)'": "'Código de desconto (opcional)'",
+  "'Comentario (opcional)'": "'Comentário (opcional)'",
+  " La tienda envía desde la UE (sin aduanas)": " A loja envia da UE (sem alfândega)",
+  "Enviar chollo": "Enviar pechincha",
+  "El precio de antes tiene que ser mayor que el de ahora": "O preço antes tem de ser maior do que o atual",
+  "¡Gracias! Lo revisamos y, en cuanto se publique, te sumamos 20 mAh.": "Obrigado! Vamos revê-la e, assim que for publicada, ganhas 20 mAh.",
+  "Pendiente de revisión": "A aguardar revisão",
+  "title=\"Copiar código\"": "title=\"Copiar código\"",
+  "Lo ha subido ": "Publicado por ",
+  "title=\"Me gusta este chollo\"": "title=\"Gosto desta pechincha\"",
+  ">Ir a la tienda<": ">Ir à loja<",
+  ">Agotado<": ">Esgotado<",
+  "title=\"Denunciar o avisar de que ya no está\"": "title=\"Denunciar ou avisar que já não está\"",
+  "Todavía no hay chollos de la comunidad aquí. ¿Has visto uno? Súbelo y gana 20 mAh.": "Ainda não há pechinchas da comunidade aqui. Viste uma? Publica-a e ganhas 20 mAh.",
+  "'Código copiado'": "'Código copiado'",
+  "No puedes votar tu propio chollo": "Não podes votar na tua própria pechincha",
+  "Marcado como agotado. ¡Gracias!": "Marcado como esgotado. Obrigado!"
  }
 }
