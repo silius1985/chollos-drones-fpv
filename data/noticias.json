@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-09T19:06:29.068Z",
+ "updated": "2026-12-09T19:34:52.980Z",
  "items": [
+  {
+   "title": "Helvetis publishes a starting price for the Jabali fixed-wing VTOL drone: from USD 80,000 ready to fly",
+   "url": "https://www.suasnews.com/2026/12/helvetis-publishes-a-starting-price-for-the-jabali-fixed-wing-vtol-drone-from-usd-80000-ready-to-fly/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-09T19:00:44.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Helvetis publica un precio de partida para el dron VTOL de ala fija Jabali: a partir de 80 000 USD listo para volar"
+  },
+  {
+   "title": "GOLDBECK SOLAR secures UK approval for autonomous maintenance drones",
+   "url": "https://www.suasnews.com/2026/12/goldbeck-solar-secures-uk-approval-for-autonomous-maintenance-drones/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-09T18:56:26.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "GOLDBECK SOLAR obtiene la aprobación del Reino Unido para los drones de mantenimiento autónomos"
+  },
+  {
+   "title": "uAvionix Launches pingModule, Its Smallest and Lightest ADS-B Receiver Ever, Built for High-Volume Drone OEMs",
+   "url": "https://www.suasnews.com/2026/12/uavionix-launches-pingmodule-its-smallest-and-lightest-ads-b-receiver-ever-built-for-high-volume-drone-oems/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-09T18:45:14.000Z",
+   "image": "",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "uAvionix lanza pingModule, su receptor ADS-B más pequeño y ligero hasta la fecha, diseñado para fabricantes de equipos originales de drones de gran volumen"
+  },
   {
    "title": "Wing and Walmart Bring Drone Delivery to Tampa Bay",
    "url": "https://dronelife.com/2026/12/09/wing-and-walmart-bring-drone-delivery-to-tampa-bay/",
@@ -216,7 +249,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-09T07:17:34.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/06/redcat-hellcat.webp?fit=600%2C338&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Red Cat Holdings (NASDAQ: RCAT) se enfrenta a una demanda colectiva federal en Utah tras una caída del 32 % en sus acciones"
