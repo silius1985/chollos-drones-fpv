@@ -394,7 +394,43 @@ async function feed(src) {
   return out;
 }
 
-const ADAPTERS = { woo, shopify, prestashop, auto, aliexpress, schema, feed };
+// Tiendas sin catálogo abierto (Shopify "headless", Prusa…): se leen sus fichas una a una desde una página de listado.
+// En sources.mjs: { type: "ldcollection", list: "https://…/collections/3d-printers", links: "regex opcional", max: 40 }
+async function ldcollection(src) {
+  const html = await get(src.list);
+  const origin = new URL(src.list).origin;
+  const re = new RegExp(src.links || `(?:${origin.replace(/[.*+?^${}()|[\]\\/]/g, "\\$&")})?(?:/[a-z]{2}(?:-[a-z]{2})?)?/products/[a-z0-9-]+`, "gi");
+  const urls = [...new Set((html.match(re) || []).map((u) => (u.startsWith("http") ? u : origin + u).replace(/[?#].*$/, "")))].slice(0, src.max || 40);
+  if (!urls.length) throw new Error("no se encuentran fichas de producto");
+  const out = [];
+  for (const url of urls) {
+    let page;
+    try { page = await get(url); } catch { continue; }
+    const lds = [];
+    for (const m of page.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) { try { const j = JSON.parse(m[1].trim()); lds.push(...(Array.isArray(j) ? j : j["@graph"] || [j])); } catch {} }
+    const prod = lds.find((x) => /^(Product|ProductGroup)$/.test(x?.["@type"]));
+    if (!prod) continue;
+    const offers = [prod.offers, ...(prod.hasVariant || []).map((v) => v.offers)].flat(3).filter(Boolean).flatMap((o) => (o.offers ? [o.offers].flat() : [o]));
+    const live = offers.filter((o) => +o.price > 0 && !/OutOfStock|SoldOut|Discontinued/i.test(o.availability || ""));
+    if (!live.length) continue;
+    const best = live.sort((a, b) => +a.price - +b.price)[0];
+    const price = +best.price, currency = best.priceCurrency || "EUR";
+    // Precio tachado: Shopify headless lo trae como "price":X,"compareAtPrice":Y en los datos de la página
+    const flat = page.replace(/\\+"/g, '"');
+    let was = 0;
+    for (const m of flat.matchAll(/"price":"?([\d.]+)"?,"compareAtPrice":"?([\d.]+)/g)) if (Math.abs(+m[1] - price) < 0.01 && +m[2] > price) { was = +m[2]; break; }
+    const ps = [best.priceSpecification].flat().find((x) => x && /Strikethrough|ListPrice/i.test(x.priceType || ""));
+    if (!was && ps && +ps.price > price) was = +ps.price;
+    const title = decode(String(prod.name || ""));
+    const image = [prod.image].flat()[0]?.url || [prod.image].flat()[0] || "";
+    CATALOG.push({ src, title, url, price, was, currency, cats: `${prod.category || ""} ${prod.brand?.name || ""}` });
+    if (was > price) out.push({ title, url, image: typeof image === "string" ? image : "", price, was, currency, inStock: true, cats: prod.brand?.name || "" });
+    await new Promise((r) => setTimeout(r, 400));
+  }
+  return out;
+}
+
+const ADAPTERS = { woo, shopify, prestashop, auto, aliexpress, schema, feed, ldcollection };
 
 // Cambio de divisa (BCE) para tiendas que no cobran en euros
 let FX = { EUR: 1 };
@@ -460,7 +496,7 @@ async function processSource(src) {
       if (OUTLET.some((w) => ` ${it.title} ${it.cats} ${it.url} `.toLowerCase().includes(w))) continue;
       let cls = classify(it);
       if (!cls) continue;
-      if (src.tools) { if (!TOOLS_KEEP.test(it.title) || TOOLS_DROP.test(it.title)) continue; cls = { section: "fpv", sub: "Básicos para pilotos" }; }
+      if (src.tools) { if ((!src.printersOnly && !TOOLS_KEEP.test(it.title)) || TOOLS_DROP.test(it.title)) continue; cls = { section: "fpv", sub: "Básicos para pilotos" }; }
       if (!src.fpv && src.type !== "aliexpress") {
         // En tiendas generalistas entra todo lo de marcas FPV (potentes, de moda o emergentes) y lo que tenga contexto de dron
         const t = ` ${it.title} ${it.cats} `.toLowerCase();
