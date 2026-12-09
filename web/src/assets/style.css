@@ -302,3 +302,4 @@ html{scrollbar-width:auto;scrollbar-color:#ff4d00 #14171c}
 .totop{position:fixed;right:22px;bottom:22px;z-index:50;width:52px;height:52px;border-radius:50%;border:0;background:#ff4d00;color:#fff;font-size:24px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.45);opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .25s,transform .25s}
 .totop.show{opacity:1;transform:none;pointer-events:auto}.totop:hover{background:#ff7a33}
 @media(max-width:600px){.totop{right:14px;bottom:14px;width:46px;height:46px}}
+.hb-run{width:max-content;flex:none}.hb-run>span{flex:none;white-space:nowrap}
