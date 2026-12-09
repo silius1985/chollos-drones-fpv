@@ -254,9 +254,9 @@ export const OUTLET = ["outlet","liquidaci","clearance","restposten","abverkauf"
 export const TRENDING = [
   [["meteor75 pro","meteor 75 pro"],40],[["meteor65 pro","meteor 65 pro"],35],[["meteor85"],25],
   [["air75 ii","air75 2","air 75 ii","air65 ii","air65 2","air 65 ii"],40],[["aquila20"],20],[["pavo20 pro","pavo 20 pro"],25],[["pavo pico"],20],[["pavo35"],15],
-  [["chupito"],40],[["mojito gt","mojito"],45],[["tango 2","tango2"],20],[["crossfire nano","tracer nano"],15],
+  [["chupito"],45],[["mojito gt","mojito"],50],[["itsfpv","its fpv","era 5","era5","era 3.5","era 5.5"],35],[["betafpv air","air65","air75","air 65","air 75"],35],[["meteor65","meteor75","meteor 65","meteor 75"],35],[["tango 2","tango2"],20],[["crossfire nano","tracer nano"],15],
   [["radiomaster pocket"],35],[["radiomaster boxer"],30],[["tx16s mkii","tx16s mk ii"],25],[["radiomaster gx12","gx12"],30],[["zorro"],15],[["tx15"],25],
-  [["elrs","expresslrs"],15],[["gemini"],10],
+  [["elrs","expresslrs"],30],[["gemini"],15],
   [["o4 pro"],40],[["o4 air unit","o4 lite"],35],[["goggles n3"],35],[["goggles 3"],35],[["goggles integra"],20],[["goggles 2"],15],
   [["avata 2"],30],[["dji neo 2","neo 2"],25],[["dji flip"],25],[["mini 5 pro"],35],[["mini 4 pro"],25],[["air 3s"],30],[["mavic 4"],35],[["osmo 360"],20],[["osmo action 5","osmo action 6"],20],[["insta360 x5"],25],[["antigravity a1"],25],
   [["walksnail avatar","moonlight"],20],[["hdzero"],15],[["caddx ascent","caddx walnut"],15],[["runcam thumb"],15],[["gopro hero 13","gopro hero13"],15],

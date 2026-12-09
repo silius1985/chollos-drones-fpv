@@ -156,7 +156,7 @@ const pages = [];
 {
   const path = "";
   const L = linker(path);
-  const score = (d) => (d.section === "fpv" ? 1000 : 0) + (d.score || 0) * 10 + Math.min(d.was - d.price, 150) * Math.sqrt(d.discount) / 10;
+  const score = (d) => (d.section === "fpv" ? 1000 : 0) + (d.score || 0) * 10 + Math.min(d.was - d.price, 150) * Math.sqrt(d.discount) / 60;
   const top = ALL.filter((d) => d.price >= 15).sort((a, b) => score(b) - score(a)).slice(0, 4);
   let hero = P.hero.replace("{{AD_BANNER}}", P.adBanner).replace("{{BUSCAR}}", L("buscar").replace(/index\.html$/, ""))
     .replace('<div class="topdeals" id="topDeals"></div>', `<div class="topdeals" id="topDeals">${top.map(card).join("")}</div>`)
