@@ -42,3 +42,10 @@ const okShip=s=>!s||!s.length||s.includes(SHIPTO);
 const SHIP_CBS=[];
 {const sel=document.getElementById('shipTo');if(sel){sel.innerHTML=Object.entries(SHIP_C).sort((a,b)=>a[1].localeCompare(b[1],'es')).map(([c,n])=>`<option value="${c}"${c===SHIPTO?' selected':''}>📦 ${n}</option>`).join('');
   sel.onchange=()=>{SHIPTO=sel.value;try{localStorage.setItem('rf_ship',SHIPTO)}catch{}SHIP_CBS.forEach(f=>f());toast('Mostrando tiendas que envían a '+SHIP_C[SHIPTO])}}}
+
+/* Mapas: OpenStreetMap (y ENAIRE en normativa) solo se cargan cuando la persona lo pide */
+function mapConsent(el,init){if(!el)return;let ok=false;try{ok=localStorage.getItem('rfMaps')==='1'}catch{}
+  if(ok){init();return}
+  const o=document.createElement('div');o.className='mapgate';
+  o.innerHTML='<div><b>Mapa</b><p>El mapa lo sirven OpenStreetMap y, en normativa, ENAIRE. Al mostrarlo, tu navegador se conecta a sus servidores.</p><button type="button" class="btn p">Mostrar mapa</button></div>';
+  el.appendChild(o);o.querySelector('button').onclick=()=>{try{localStorage.setItem('rfMaps','1')}catch{}o.remove();init()}}

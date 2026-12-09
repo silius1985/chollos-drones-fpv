@@ -99,6 +99,7 @@ function page({ path, title, desc, body, scripts = [], ld = [], head = "" }) {
   const L = linker(path);
   const canon = `${SITE_URL}/${path ? path + "/" : ""}`;
   const r = "../".repeat(depth(path)) || "./";
+  head = head.replaceAll("%%ASSETS%%", `${r}assets/`);
   const scriptTags = scripts.map((s) => (s.startsWith("http") ? `<script src="${s}"></script>` : s.startsWith("<") ? s : `<script src="${r}assets/${s}.js?v=${cssV}"></script>`)).join("\n");
   return `<!DOCTYPE html>
 <html lang="es">
@@ -219,7 +220,7 @@ function section(path, raw, label) {
   return raw.replace(/(<section class="band"[^>]*><div class="wrap">)\s*<h2>([\s\S]*?)<\/h2>/, (m, open, h) => `${open}\n  ${crumbs([[null, label]], L)}<h1 class="ph1">${h}</h1>`);
 }
 const COMMUNITY = [
-  ["spots", "Spots", P.spots, ["https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js", "spots"], "Spots para volar drones FPV en España y Europa · RadarFPV", "Mapa de spots para volar FPV en España y toda Europa, compartidos y confirmados por la comunidad: bandos, campos de club, long range, costa y racing. Añade el tuyo y gana mAh."],
+  ["spots", "Spots", P.spots, ["vendor/leaflet/leaflet", "spots"], "Spots para volar drones FPV en España y Europa · RadarFPV", "Mapa de spots para volar FPV en España y toda Europa, compartidos y confirmados por la comunidad: bandos, campos de club, long range, costa y racing. Añade el tuyo y gana mAh."],
   ["videos", "Vídeos", P.videos.replace('<div class="vgrid" id="vidGrid"></div>', '<div class="vgrid" id="vidGrid"></div>' + P.adBanner).replace(/<div class="promo">[\s\S]*?<\/div>/, P.shirt.replace("{{VIDEOS}}", "").replace('href="?subir=1"', 'href="#" data-open="video"')), ["videos"], "Vídeos FPV de pilotos de España y Europa · RadarFPV", "Los mejores vídeos FPV de la comunidad: freestyle, cinematic, racing, long range y tiny whoop. Sube el tuyo desde YouTube o Vimeo y gana mAh."],
   ["pilotos", "Pilotos", P.pilotos.replace('<div class="grid" id="pilotGrid"></div>', '<div class="grid" id="pilotGrid"></div>' + P.ad), ["pilotos"], "Pilotos de drones FPV para contratar · RadarFPV", "Directorio gratuito de pilotos de dron FPV para inmobiliarias, eventos, deportes y publicidad en toda España. Pide presupuesto directamente al piloto."],
   ["segunda-mano", "Segunda mano", P.mercado, ["mercado"], "Drones y material FPV de segunda mano · RadarFPV", "Compra y vende drones FPV, gafas, radios, motores y baterías de segunda mano entre pilotos. Publicar anuncios es gratis."],
@@ -228,7 +229,7 @@ const COMMUNITY = [
   ["recompensas", "Recompensas", P.recompensas, ["recompensas"], "Recompensas: participa y gana visibilidad · RadarFPV", "Gana mAh añadiendo spots, avisando de ofertas y publicando eventos. Los mAh suben tu perfil de piloto y destacan tus anuncios."],
   ["anunciate", "Anúnciate", P.anunciate, [], "Publicidad para tiendas y marcas de drones · RadarFPV", "Anuncia tu tienda o marca de drones delante de pilotos que buscan comprar: banners en ofertas, tienda destacada y patrocinio de eventos."],
 ];
-for (const [path, label, raw, scripts, title, desc] of COMMUNITY) pages.push({ path, title, desc, body: section(path, raw, label), scripts, ld: [breadcrumbLd([[null, label]])], head: scripts.some((s) => s.includes("leaflet")) ? '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">\n' : "" });
+for (const [path, label, raw, scripts, title, desc] of COMMUNITY) pages.push({ path, title, desc, body: section(path, raw, label), scripts, ld: [breadcrumbLd([[null, label]])], head: scripts.some((s) => s.includes("leaflet")) ? '<link rel="stylesheet" href="%%ASSETS%%vendor/leaflet/leaflet.css">\n' : "" });
 
 // ---------- Noticias: titulares automáticos (data/noticias.json) + noticias propias (Supabase) ----------
 const NEWS_AUTO = (await readData("noticias.json", { items: [] })).items || [];
@@ -309,7 +310,7 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
     .replace('<ul class="hist" id="nHist"></ul>', `<ul class="hist" id="nHist">${(norma.historial || []).slice(0, 6).map((h) => `<li><time datetime="${esc(h.fecha)}">${esc(fdate(h.fecha))}</time><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.titulo)}</a></li>`).join("")}</ul>`);
   body += `\n<script type="application/json" id="nData">${json(norma)}</script>`;
   pages.push({ path, title: "Normativa de drones en España y Europa 2026, con mapa de zonas UAS · RadarFPV", desc: "La normativa de drones explicada claro: registro de operador, formación A1/A3, seguro, edad mínima, Remote ID y volar con gafas FPV. Con el mapa de zonas de ENAIRE, los mapas oficiales de cada país europeo y los últimos cambios de AESA, el BOE y EASA.",
-    body, head: '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">\n', scripts: ["https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js", "normativa"],
+    body, head: '<link rel="stylesheet" href="%%ASSETS%%vendor/leaflet/leaflet.css">\n', scripts: ["vendor/leaflet/leaflet", "normativa"],
     ld: [breadcrumbLd([[null, "Normativa"]]), { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: (norma.guia || []).map((g) => ({ "@type": "Question", name: g.q, acceptedAnswer: { "@type": "Answer", text: g.a } })) }] });
 }
 
@@ -410,6 +411,9 @@ const PRICE_PAGES = [];
 await rm(OUT, { recursive: true, force: true });
 await mkdir(OUT, { recursive: true });
 await cp(new URL("assets/", SRC), new URL("assets/", OUT), { recursive: true });
+// Datos que la web lee en el navegador: se sirven desde radarfpv.com (sin pedir nada a GitHub ni a otros servidores)
+await mkdir(new URL("data/", OUT), { recursive: true });
+for (const f of ["deals.json", "curated.json", "normativa.json"]) { try { await cp(new URL(`data/${f}`, ROOT), new URL(`data/${f}`, OUT)); } catch {} }
 for (const p of pages) {
   const dir = new URL(p.path ? `${p.path}/` : "", OUT);
   await mkdir(dir, { recursive: true });

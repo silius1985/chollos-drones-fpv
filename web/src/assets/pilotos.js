@@ -1,7 +1,7 @@
 /* Directorio de pilotos para contratar: perfiles que se anuncian gratis, ordenados por mAh */
 {
 let pil=[],loaded=false;
-const EMB=u=>{let m=String(u||'').match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);if(m)return{src:`https://www.youtube-nocookie.com/embed/${m[1]}?autoplay=1`,thumb:`https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg`};m=String(u||'').match(/vimeo\.com\/(?:video\/)?(\d+)/);if(m)return{src:`https://player.vimeo.com/video/${m[1]}?autoplay=1`};return null};
+const EMB=u=>{let m=String(u||'').match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);if(m)return{src:`https://www.youtube-nocookie.com/embed/${m[1]}?autoplay=1`,thumb:`https://radarfpv-videos.siliusfpv.workers.dev/yt/${m[1]}`};m=String(u||'').match(/vimeo\.com\/(?:video\/)?(\d+)/);if(m)return{src:`https://player.vimeo.com/video/${m[1]}?autoplay=1`};return null};
 const COLS=['#7a3cff','#ff4d00','#0a8f7a','#1240e0','#c2185b','#5d7a12'];
 async function load(){const sb=await RF.ready;if(!sb)return;
   const {data}=await sb.from('profiles').select('id,username,region,country,specialty,rates,operator_no,bio,points,intro_video').eq('pilot_listed',true).eq('banned',false).order('points',{ascending:false}).limit(300);

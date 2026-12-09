@@ -104,6 +104,13 @@ export default {
     }
 
     // ---- Reproducción ----
+    // Miniaturas de YouTube servidas desde aquí: así YouTube/Google no ve la IP de quien visita RadarFPV
+    const yt = url.pathname.match(/^\/yt\/([\w-]{11})$/);
+    if (yt && req.method === "GET") {
+      const r = await fetch(`https://i.ytimg.com/vi/${yt[1]}/hqdefault.jpg`, { cf: { cacheTtl: 604800, cacheEverything: true } });
+      if (!r.ok) return new Response("No encontrada", { status: 404 });
+      return new Response(r.body, { headers: { "Content-Type": "image/jpeg", "Cache-Control": "public, max-age=604800", "Access-Control-Allow-Origin": "*" } });
+    }
     if (url.pathname.startsWith("/v/") && (req.method === "GET" || req.method === "HEAD")) {
       const key = decodeURIComponent(url.pathname.slice(3));
       if (!/^u\/[0-9a-f-]{36}\/[\w.-]+$/.test(key)) return new Response("No encontrado", { status: 404, headers: cors("*") });

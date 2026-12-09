@@ -4,7 +4,7 @@ const TYPES=['Freestyle','Cinematic','Racing','Long range','Tiny whoop','Bando']
 const GR=['#2b4a7a,#f08a4b','#1b5e4a,#c8f000','#4a2b7a,#ff4d00','#7a2b3d,#ffb347','#123a5a,#5ec8ff','#3a3a3a,#ff4d00'];
 let vids=[],votes={},mine=new Set(),vf='Todos',loaded=false;
 const VW='https://radarfpv-videos.siliusfpv.workers.dev';
-const embed=u=>{if(String(u||'').startsWith(VW+'/v/'))return{video:u};let m=String(u||'').match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);if(m)return{src:`https://www.youtube-nocookie.com/embed/${m[1]}?autoplay=1`,thumb:`https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg`};m=String(u||'').match(/vimeo\.com\/(?:video\/)?(\d+)/);if(m)return{src:`https://player.vimeo.com/video/${m[1]}?autoplay=1`};return null};
+const embed=u=>{if(String(u||'').startsWith(VW+'/v/'))return{video:u};let m=String(u||'').match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);if(m)return{src:`https://www.youtube-nocookie.com/embed/${m[1]}?autoplay=1`,thumb:`https://radarfpv-videos.siliusfpv.workers.dev/yt/${m[1]}`};m=String(u||'').match(/vimeo\.com\/(?:video\/)?(\d+)/);if(m)return{src:`https://player.vimeo.com/video/${m[1]}?autoplay=1`};return null};
 async function load(){const sb=await RF.ready;if(!sb){$('#vidGrid').innerHTML='<p class="empty">No se han podido cargar los vídeos. Recarga la página.</p>';return}
   const [v,r]=await Promise.all([
     sb.from('videos').select('id,title,kind,spot,url,published_at,user_id,profiles!videos_user_id_fkey(username)').eq('status','publicado').order('published_at',{ascending:false}).limit(300),

@@ -1,5 +1,5 @@
 {
-const NORM_URL="https://raw.githubusercontent.com/silius1985/chollos-drones-fpv/main/data/normativa.json";
+const NORM_URL="/data/normativa.json";
 const ZG="https://servais.enaire.es/insigniads/rest/services/NSF_SRV/SRV_UAS_ZG_data_V2/FeatureServer/";
 const ZG_MAP="https://servais.enaire.es/insignia/rest/services/NSF_SRV/SRV_UAS_ZG_V0/MapServer/export";
 const fdate=d=>{try{return new Date(d+'T12:00:00').toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'})}catch{return d}};
@@ -21,7 +21,7 @@ fetch(NORM_URL+'?t='+Math.floor(Date.now()/3e5),{cache:'no-store'}).then(r=>r.js
 const TYPE={PROHIBITED:'Prohibido',REQ_AUTHORIZATION:'Requiere autorización',CONDITIONAL:'Condicionado',NO_RESTRICTION:'Sin restricción'};
 const REASON={AIR_TRAFFIC:'tráfico aéreo',SENSITIVE:'infraestructura sensible',PRIVACY:'privacidad',POPULATION:'zona urbana',NATURE:'medio ambiente',NOISE:'ruido',FOREIGN_TERRITORY:'territorio extranjero',EMERGENCY:'emergencia',OTHER:'otros motivos'};
 const clean=h=>String(h||'').replace(/<(?!\/?(p|b|br)\b)[^>]*>/gi,'').replace(/ on\w+="[^"]*"/gi,'');
-if(window.L&&document.querySelector('#zmap')){
+if(window.L&&document.querySelector('#zmap'))mapConsent(document.querySelector('#zmap'),()=>{
   const map=L.map('zmap',{scrollWheelZoom:false}).setView([40.2,-3.7],6);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap · Zonas UAS © ENAIRE'}).addTo(map);
   const Z=L.GridLayer.extend({createTile(c){const img=document.createElement('img'),b=this._tileCoordsToBounds(c),P=L.CRS.EPSG3857,sw=P.project(b.getSouthWest()),ne=P.project(b.getNorthEast());
@@ -38,5 +38,5 @@ if(window.L&&document.querySelector('#zmap')){
     if(!z.length){document.querySelector('#zinfo').innerHTML=failed?`<b>No se pudo consultar ENAIRE ahora.</b>${head}<div class="sample">Usa ENAIRE Drones directamente.</div>`:`<b>No hay zonas geográficas UAS en este punto.</b>${head}<div class="sample">Siguen aplicando las reglas generales y los NOTAM: revisa ENAIRE Drones antes de volar.</div>`;return}
     document.querySelector('#zinfo').innerHTML=`<b>${z.length} zona${z.length>1?'s':''} en este punto</b>${head}`+z.map(a=>`<div class="zone"><b>${esc(a.name||'Zona sin nombre')}</b><span class="zt ${esc(a.type)}">${esc(TYPE[a.type]||a.type)}</span><span class="tag">${esc(String(a.reasons||'').split(',').map(r=>REASON[r.trim()]||r).join(', '))}</span>${a.upper!=null?`<span class="tag">${esc(a.lower)}–${esc(a.upper)} ${esc(String(a.uom).toLowerCase())}</span>`:''}${a.message?`<div class="msg">${clean(a.message)}</div>`:''}</div>`).join('')+(failed?'<div class="sample">Alguna capa de ENAIRE no respondió: puede faltar alguna zona.</div>':'');
   });
-}
+});
 }
