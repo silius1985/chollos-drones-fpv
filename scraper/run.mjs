@@ -25,7 +25,9 @@ const num = (s) => {
   else t = t.replace(/,/g, "");
   return parseFloat(t);
 };
-const decode = (s) => s.replace(/&amp;/g, "&").replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&nbsp;/g, " ").replace(/&#8211;/g, "–").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n)).replace(/<[^>]+>/g, "").trim();
+const ENTS = {amp:"&",quot:'"',apos:"'",nbsp:" ",lt:"<",gt:">",ndash:"–",mdash:"—",hellip:"…",rsquo:"’",lsquo:"‘",rdquo:"”",ldquo:"“",deg:"°",times:"×",euro:"€",reg:"®",trade:"™",copy:"©",aacute:"á",eacute:"é",iacute:"í",oacute:"ó",uacute:"ú",ntilde:"ñ",Aacute:"Á",Eacute:"É",Iacute:"Í",Oacute:"Ó",Uacute:"Ú",Ntilde:"Ñ",uuml:"ü",ouml:"ö",auml:"ä",Uuml:"Ü",Ouml:"Ö",Auml:"Ä",szlig:"ß",ccedil:"ç",egrave:"è",agrave:"à",ecirc:"ê",ocirc:"ô",acirc:"â",icirc:"î",ucirc:"û",euml:"ë",iuml:"ï",ograve:"ò",ugrave:"ù",igrave:"ì",Egrave:"È"};
+const unent = (s) => { s = String(s ?? ""); for (let i = 0; i < 3 && /&(#x?[0-9a-f]+|[a-z]+);/i.test(s); i++) s = s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&([a-z]+);/gi, (m, n) => ENTS[n] ?? m); return s.replace(/\s+/g, " ").trim(); };
+const decode = (s) => unent(String(s ?? "").replace(/<[^>]+>/g, ""));
 
 // Catálogo completo (todos los productos, en oferta o no) para el comparador de precios
 const CATALOG = [];
