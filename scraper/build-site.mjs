@@ -176,12 +176,13 @@ const pages = [];
     if (t) {
       const its = nws.filter((n) => n.hot === t.nombre).slice(0, 6);
       const heads = its.map((n) => `<span>${esc(n.title_es || n.title)} <em>· ${esc(n.source)}</em></span>`).join("");
-      hotBan = `<div class="wrap"><a class="hotban" href="${L("noticias")}?t=${encodeURIComponent(t.nombre)}">
+      hotBan = `<div class="wrap"><div class="hotban">
+  <a class="hb-cover" href="${L("noticias")}?t=${encodeURIComponent(t.nombre)}" aria-label="Noticias de ${esc(t.nombre)}"></a>
   <span class="hb-live"><i></i>EN DIRECTO</span>
   <span class="hb-txt"><b>🔥 ${esc(t.titulo || `Lo último de ${t.nombre}`)}</b><span>${esc(t.subtitulo || `Todas las novedades de ${t.nombre}, al minuto y en español.`)}</span></span>
-  <span class="hb-cta">${esc(t.boton || `Sigue ${t.nombre} →`)}</span>
+  <span class="hb-btns"><a class="hb-cta" href="${L("noticias")}?t=${encodeURIComponent(t.nombre)}">${esc(t.boton || `Sigue ${t.nombre} →`)}</a>${t.web ? `<a class="hb-web" href="${esc(t.web)}" target="_blank" rel="noopener">Web oficial de ${esc(t.nombre)} ↗</a>` : ""}</span>
   ${heads ? `<span class="hb-tk"><span class="hb-run">${heads}${heads}</span></span>` : ""}
-</a></div>`;
+</div></div>`;
     }
   }
   const body = ticker + hero + hotBan + shirt + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + cintro;
