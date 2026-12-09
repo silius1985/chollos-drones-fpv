@@ -357,7 +357,44 @@ async function aliexpress(src) {
   return out;
 }
 
-const ADAPTERS = { woo, shopify, prestashop, auto, aliexpress, schema };
+// Feed de productos que nos manda una tienda (Google Shopping XML/RSS/Atom, o CSV/TSV con cabeceras).
+// En sources.mjs: { id, name, country, base, type: "feed", feed: "https://…/feed.xml" }
+async function feed(src) {
+  const res = await fetch(src.feed, { headers: { "User-Agent": UA, Accept: "*/*" }, signal: AbortSignal.timeout(90000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status} (feed)`);
+  const buf = Buffer.from(await res.arrayBuffer());
+  const txt = buf[0] === 0x1f && buf[1] === 0x8b ? gunzipSync(buf).toString("utf8") : buf.toString("utf8");
+  const rows = [];
+  if (/^\s*</.test(txt)) {
+    const tag = (blk, n) => { const m = blk.match(new RegExp(`<(?:g:)?${n}(?:\\s[^>]*)?>([\\s\\S]*?)</(?:g:)?${n}>`, "i")); return m ? decode(m[1].replace(/^<!\[CDATA\[|\]\]>$/g, "")) : ""; };
+    for (const m of txt.matchAll(/<(item|entry)[\s>][\s\S]*?<\/\1>/gi)) {
+      const b = m[0];
+      rows.push({ title: tag(b, "title"), link: tag(b, "link") || (b.match(/<link[^>]+href="([^"]+)"/i) || [])[1] || "", image_link: tag(b, "image_link"), price: tag(b, "price"), sale_price: tag(b, "sale_price"), availability: tag(b, "availability"), product_type: tag(b, "product_type"), google_product_category: tag(b, "google_product_category"), brand: tag(b, "brand"), condition: tag(b, "condition") });
+    }
+  } else {
+    const lines = txt.replace(/^\uFEFF/, "").split(/\r?\n/).filter(Boolean);
+    const sep = (lines[0].match(/\t/g) || []).length > (lines[0].match(/;/g) || []).length ? "\t" : (lines[0].match(/;/g) || []).length > (lines[0].match(/,/g) || []).length ? ";" : ",";
+    const split = (l) => { const o = []; let cur = "", q = false; for (const ch of l) { if (ch === '"') q = !q; else if (ch === sep && !q) { o.push(cur); cur = ""; } else cur += ch; } o.push(cur); return o.map((x) => x.trim()); };
+    const head = split(lines[0]).map((h) => h.toLowerCase().replace(/^g:/, "").replace(/\s+/g, "_"));
+    for (const l of lines.slice(1)) { const v = split(l), r = {}; head.forEach((h, i) => (r[h] = v[i] || "")); r.link ||= r.url || r.product_url || ""; r.image_link ||= r.image || r.image_url || ""; rows.push(r); }
+  }
+  const out = [];
+  for (const r of rows) {
+    if (!r.title || !r.link || /out.of.stock|agotado|sin.stock|outofstock/i.test(r.availability || "") || /used|refurb|usado/i.test(r.condition || "")) continue;
+    const cur = (String(r.price).match(/[A-Z]{3}/) || ["EUR"])[0];
+    const base = num(r.price), sale = num(r.sale_price);
+    const price = sale > 0 && sale < base ? sale : base;
+    if (!(price > 0)) continue;
+    const was = sale > 0 && sale < base ? base : 0;
+    const cats = `${r.product_type || ""} ${r.google_product_category || ""} ${r.brand || ""}`;
+    CATALOG.push({ src, title: r.title, url: r.link, price, was, currency: cur, cats });
+    if (was) out.push({ title: r.title, url: r.link, image: r.image_link || "", price, was, currency: cur, inStock: true, cats });
+  }
+  if (!rows.length) throw new Error("el feed no tiene productos legibles");
+  return out;
+}
+
+const ADAPTERS = { woo, shopify, prestashop, auto, aliexpress, schema, feed };
 
 // Cambio de divisa (BCE) para tiendas que no cobran en euros
 let FX = { EUR: 1 };
