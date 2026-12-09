@@ -55,6 +55,15 @@ console.log(`Ofertas: hace ${dealsAge.toFixed(1)} h · Noticias: hace ${newsAge.
 if (!T) { console.log("Sin GITHUB_TOKEN: solo compruebo."); process.exit(problems.length ? 1 : 0); }
 
 const [rb, rn, rp, rr] = await Promise.all([runs("buscar.yml"), runs("noticias.yml"), runs("publicar.yml"), runs("reloj.yml", 5)]);
+// Fotos de segunda mano que ya no usa ningún anuncio: se borran del almacenamiento
+try {
+  const SU = "https://tazczpgmyztfzwdforah.supabase.co", KEY = "sb_publishable_vXxmtYhi7p4aLRZN-vl_QA_fv_A98TR", H = { apikey: KEY };
+  const rows = await fetch(`${SU}/rest/v1/photo_purge?select=path&limit=500`, { headers: H }).then((r) => (r.ok ? r.json() : []));
+  if (rows.length) {
+    const r = await fetch(`${SU}/storage/v1/object/anuncios`, { method: "DELETE", headers: { ...H, "Content-Type": "application/json" }, body: JSON.stringify({ prefixes: rows.map((x) => x.path) }) });
+    console.log(`Fotos borradas: ${rows.length} (${r.status})`);
+  }
+} catch (e) { console.log("Limpieza de fotos:", e.message); }
 if (broken && !busy(rp) && !busy(rb)) await dispatch("publicar.yml", `${broken} página(s) con fallos`);
 if (dealsAge > 6 && !busy(rb)) { await dispatch("buscar.yml", `ofertas de hace ${dealsAge.toFixed(1)} h`); problems.push(`Las ofertas llevan ${dealsAge.toFixed(1)} h sin actualizarse.`); }
 if (newsAge > 2 && !busy(rn)) await dispatch("noticias.yml", `noticias de hace ${newsAge.toFixed(1)} h`);
