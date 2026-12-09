@@ -268,7 +268,7 @@ for (const [path, label, title, desc] of [
   ["aviso-legal", "Aviso legal", "Aviso legal · RadarFPV", "Titular de RadarFPV, condiciones de uso, enlaces de afiliado y responsabilidad."],
   ["privacidad", "Privacidad", "Política de privacidad · RadarFPV", "Qué datos trata RadarFPV, para qué, con qué proveedores y cómo ejercer tus derechos."],
   ["cookies", "Cookies", "Política de cookies · RadarFPV", "RadarFPV no usa cookies de seguimiento: qué guarda en tu navegador y por qué."],
-]) pages.push({ path, title, desc, body: section(path, P[path], label), scripts: [], ld: [breadcrumbLd([[null, label]])] });
+]) pages.push({ path, title, desc, body: section(path, P[path], label), scripts: [], ld: [breadcrumbLd([[null, label]])], noindex: true });
 for (const [path, label, raw, scripts, title, desc] of COMMUNITY) pages.push({ path, title, desc, body: section(path, raw, label), scripts, ld: [breadcrumbLd([[null, label]])], head: scripts.some((s) => s.includes("leaflet")) ? '<link rel="stylesheet" href="%%ASSETS%%vendor/leaflet/leaflet.css">\n' : "" });
 
 // ---------- Noticias: titulares automáticos (data/noticias.json) + noticias propias (Supabase) ----------
@@ -517,7 +517,7 @@ for (const f of ["deals.json", "curated.json", "normativa.json"]) { try { await 
 for (const p of pages) {
   const dir = new URL(p.path ? `${p.path}/` : "", OUT);
   await mkdir(dir, { recursive: true });
-  await writeFile(new URL("index.html", dir), page(p));
+  await writeFile(new URL("index.html", dir), p.noindex ? page(p).replace('content="index,follow,max-image-preview:large"', 'content="noindex,follow"') : page(p));
 }
 // Panel de administración (no se indexa ni sale en el menú)
 {
