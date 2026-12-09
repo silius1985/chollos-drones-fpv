@@ -331,7 +331,8 @@
   "Escríbenos a": "Écrivez-nous à",
   "y te añadimos.": "et nous vous ajoutons.",
   "Escribe para comparar": "Tapez pour comparer",
-  "Comparar": "Comparer"
+  "Comparar": "Comparer",
+  "Básicos para pilotos": "Essentiels du pilote"
  },
  "patterns": [
   [
@@ -804,6 +805,7 @@
   "Todavía no hay chollos de la comunidad aquí. ¿Has visto uno? Súbelo y gana 20 mAh.": "Pas encore de bons plans de la communauté ici. Vous en avez vu un ? Publiez-le et gagnez 20 mAh.",
   "'Código copiado'": "'Code copié'",
   "No puedes votar tu propio chollo": "Vous ne pouvez pas voter pour votre propre bon plan",
-  "Marcado como agotado. ¡Gracias!": "Marqué comme épuisé. Merci !"
+  "Marcado como agotado. ¡Gracias!": "Marqué comme épuisé. Merci !",
+  ":'Básicos para pilotos'": ":'Essentiels du pilote'"
  }
 }

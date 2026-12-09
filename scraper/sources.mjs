@@ -54,6 +54,11 @@ export const SOURCES = [
   // CNHL: solo lo que sale de su almacén de la UE (el resto viene de China)
   { id: "cnhl_eu", fpv: true, name: "CNHL (almacén UE)", country: "EU", type: "shopify", base: "https://chinahobbyline.com", collection: "eu-warehouse", shipping: "Almacén en la UE, sin aduanas" },
   { id: "hobbydrone_cz", fpv: true, name: "HobbyDrone", country: "CZ", type: "auto", base: "https://www.hobbydrone.cz", shipping: "Envío desde Chequia a toda la UE" },
+  // Básicos para pilotos: impresoras 3D (FDM) y filamento TPU de las tiendas oficiales con almacén en la UE
+  { id: "elegoo_eu", fpv: true, tools: true, name: "ELEGOO (tienda UE)", country: "EU", type: "shopify", base: "https://eu.elegoo.com", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "anycubic_eu", fpv: true, tools: true, name: "Anycubic (tienda UE)", country: "EU", type: "shopify", base: "https://eu.anycubic3d.com", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "bambulab_eu", fpv: true, tools: true, name: "Bambu Lab (tienda UE)", country: "EU", type: "auto", base: "https://eu.store.bambulab.com", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "creality_eu", fpv: true, tools: true, name: "Creality (tienda UE)", country: "EU", type: "auto", base: "https://store.creality.com/eu", shipping: "Almacén en la UE, sin aduanas" },
   { id: "itsfpv", fpv: true, name: "ITSFPV", country: "DE", type: "shopify", base: "https://itsfpv.de", shipping: "Envío desde Alemania" },
   { id: "fpvcapital",
     fpv: true, name: "FPV Capital", country: "ES", type: "woo", base: "https://fpvcapital.store", shipping: "Envío desde España" },
@@ -222,7 +227,11 @@ export const EXCLUDE = ["grade a","grade b","grade c","jaar garantie","luxe tas"
 // Drones de juguete
 export const TOY = ["toy", "juguete", "niños", "kids", "holy stone hs2", "hs210", "potensic a2", "mini drone para", "eachine e0"];
 
+// Impresoras 3D y filamento: de las tiendas de impresión 3D solo entran impresoras FDM y TPU (lo que usamos para piezas)
+export const TOOLS_KEEP = /\b(tpu|3d printer|printer|impresora|drucker|imprimante|stampante|kobra|centauri|neptune|ender|k1c?|k1 max|k2|k2 plus|a1|a1 mini|p1s|p1p|p2s|x1c|x1e|h2d|h2s|core one|mk4s?)\b/i;
+export const TOOLS_DROP = /(resin|resina|photon|saturn|mars|halot|refurbished|reacondicionad|nozzle|hotend|hot end|build plate|plate|spare|replacement|ersatz|kit for|accessory|accesorio|enclosure|dryer|scanner|laser|engraver|falcon|sticker|gift card|bundle \d+ ?kg)/i;
 export const FPV_SUB = [
+  ["Básicos para pilotos", ["impresora 3d","impresoras 3d","3d printer","3d-drucker","imprimante 3d","stampante 3d","drukarka 3d","bambu lab","prusa","creality","elegoo","anycubic","qidi","flashforge","filament","filamento","soldering","soldador","soldadura","estaño","lötkolben","fer à souder","saldatore","multimeter","multímetro","smoke stopper","pinecil","ts101","ts80"]],
   ["Aviones y alas", ["flying wing","fixed wing","ala volante","ala fija","avión","avion ","aviones","airplane"," plane","aile volante","flugzeug","nurflügel","glider","planeador","velero rc","warbird","wingspan","envergadura"," wing "]],
   ["Drones", ["bnf", "pnp", "rtf", "drone", "dron ", "whoop", "cinewhoop", "toothpick", "avata", "cuadricóptero"]],
   ["Controladoras de vuelo", ["flight controller", "flightcontroller", "controladora", "contrôleur de vol", "controleur de vol", "flugcontroller", "flugsteuerung", "controllore di volo", "kontroler lotu", "letový kontrolér", " fc ", "stack", " aio", "f405", "f722", "f745", "f7 ", "h743", "h7 ", "g473", "at32f435", "kakute", "matek h7", "matek f4", "matek f7"]],
@@ -233,7 +242,7 @@ export const FPV_SUB = [
   ["Hélices", ["prop", "hélice", "helice"]],
   ["Motores", ["motor", "moteur", "kv"]],
   ["Frames", ["frame", "chasis", "châssis"]],
-  ["Cargadores y taller", ["charger", "chargeur", "cargador", "solder", "soldador", "tool"]],
+  ["Básicos para pilotos", ["charger", "chargeur", "cargador", "ladegerät", "solder", "soldador", "tool", "herramienta", "lipo bag", "bolsa lipo", "lipo safe", "power supply", "fuente de alimentación", "heat shrink", "termorretráctil", "hex driver", "destornillador"]],
 ];
 
 // En tiendas generalistas de radiocontrol solo entran productos con alguna de estas palabras
