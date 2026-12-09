@@ -1,13 +1,57 @@
 {
- "updated": "2026-12-09T01:05:13.381Z",
+ "updated": "2026-12-09T07:39:18.750Z",
  "items": [
+  {
+   "title": "K-State Salina’s partnership with the Kansas Highway Patrol protects crowds at Kansas State Fair",
+   "url": "https://www.suasnews.com/2026/12/k-state-salinas-partnership-with-the-kansas-highway-patrol-protects-crowds-at-kansas-state-fair/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-09T07:01:55.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La colaboración de K-State Salina con la Patrulla de Carreteras de Kansas protege a las multitudes en la Feria Estatal de Kansas"
+  },
+  {
+   "title": "Event 38 Delivers E455 VTOL UAS to U.S. Coast Guard Research and Development Center",
+   "url": "https://www.suasnews.com/2026/12/event-38-delivers-e455-vtol-uas-to-u-s-coast-guard-research-and-development-center/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-09T06:54:46.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Event 38 entrega el UAS VTOL E455 al Centro de Investigación y Desarrollo de la Guardia Costera de los Estados Unidos"
+  },
+  {
+   "title": "ResilienX, Behind 2 of the FAA’s 3 Surveillance Data Service Approvals, Explains What It Takes to Bring Routine Drone Operations to Any City or Region",
+   "url": "https://www.suasnews.com/2026/12/resilienx-behind-2-of-the-faas-3-surveillance-data-service-approvals-explains-what-it-takes-to-bring-routine-drone-operations-to-any-city-or-region/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-09T06:00:11.000Z",
+   "image": "",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "ResilienX, responsable de 2 de las 3 aprobaciones de servicios de datos de vigilancia de la FAA, explica lo que se necesita para llevar las operaciones rutinarias de drones a cualquier ciudad o región"
+  },
+  {
+   "title": "xCraft Drones, Avridh and Fabmatics Robots Win FCC Covered List Exemptions Following DoW Review",
+   "url": "https://www.suasnews.com/2026/12/xcraft-drones-avridh-and-fabmatics-robots-win-fcc-covered-list-exemptions-following-dow-review/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-09T05:50:46.000Z",
+   "image": "",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Los drones de xCraft y los robots de Avridh y Fabmatics obtienen exenciones de la Lista Cubierta de la FCC tras la revisión del Departamento de Comercio"
+  },
   {
    "title": "The Best 5-inch FPV Drones and Parts",
    "url": "https://oscarliang.com/best-5-inch-fpv-drone-parts/",
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-12-09T00:00:08.000Z",
-   "image": "",
+   "image": "https://oscarliang.com/wp-content/uploads/2019/02/STRIX-Screech-Freestyle-Frame-build.jpg",
    "tag": "FPV",
    "fpv": true,
    "title_es": "Los mejores drones FPV de 5 pulgadas y sus piezas"
@@ -150,7 +194,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-08T12:55:50.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/lightware-quantum.jpeg?fit=960%2C1200&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Sistemas Quantum y LiDAR de LightWare: vuelo autónomo, en cualquier lugar"
@@ -161,7 +205,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-08T12:50:51.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2025/07/stark-airframe.jpeg?fit=800%2C533&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Aviso legal sobre STARK Equity"
@@ -227,7 +271,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-08T05:08:53.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2019/09/uav-engines.jpg?fit=1200%2C817&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "La sala de máquinas vuelve a casa"
@@ -742,16 +786,6 @@
    "title_es": "Tu Mile Dil Khile | Kumar Sanu | Alka Yagnik | Nagarjuna | Criminal | Canción romántica hindi de los 90😍🎹🎻"
   },
   {
-   "title": "Nueva versión de EdgeTX: \"Milky Way\" v3.0.0-rc1",
-   "url": "https://github.com/EdgeTX/edgetx/releases/tag/v3.0.0-rc1",
-   "source": "EdgeTX",
-   "lang": "es",
-   "date": "2026-11-29T06:37:24.000Z",
-   "image": "https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4",
-   "tag": "Lanzamientos",
-   "fpv": true
-  },
-  {
    "title": "Nueva versión de EdgeTX: \"Jolly Mon\" v2.11.9",
    "url": "https://github.com/EdgeTX/edgetx/releases/tag/v2.11.9",
    "source": "EdgeTX",
@@ -969,7 +1003,8 @@
    "date": "2026-11-21T00:00:36.000Z",
    "image": "https://oscarliang.com/wp-content/uploads/2026/11/banggood-banner-261122.jpg",
    "tag": "FPV",
-   "fpv": true
+   "fpv": true,
+   "title_es": "Rebajas del Black Friday 2026: los mejores productos FPV con descuento en Banggood"
   },
   {
    "title": "DJI Osmo Pocket 3 drops to $373 in early Black Friday deal",
