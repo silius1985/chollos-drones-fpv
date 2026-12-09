@@ -90,7 +90,7 @@ function drone(){const has=k=>!!picks[k],g=(k,inner)=>`<g class="dp${has(k)?' on
   ${g('video',`<rect x="133" y="72" width="34" height="28" rx="6" class="vi"/><circle cx="150" cy="86" r="8" class="vi2"/>`)}
   ${g('rx',`<path d="M150 205L135 240M150 205L165 240" class="rx"/><circle cx="150" cy="205" r="5" class="rx2"/>`)}
 </svg>`}
-function drawDrone(){const d=document.getElementById('cfgDrone');if(d)d.innerHTML=drone()+`<p class="dn">${Object.keys(picks).length} / ${SLOTS.length}</p>`}
+function drawDrone(){const d=document.getElementById('cfgDrone');if(!d)return;let tot=0;for(const x of SLOTS){const p=picks[x.k];if(p)tot+=p.p*(p.q||x.q)}d.innerHTML=drone()+`<p class="dn">${Object.keys(picks).length} / ${SLOTS.length}</p><p class="dtot">${eur(tot)}</p>`}
 function drawSum(){drawDrone();
   let tot=0;const stores=new Set();
   for(const s of SLOTS){const p=picks[s.k];if(p){tot+=p.p*(p.q||s.q);stores.add(STORES[p.s][0])}}
