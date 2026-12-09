@@ -332,7 +332,15 @@
   "y te añadimos.": "e ti aggiungiamo.",
   "Escribe para comparar": "Scrivi per confrontare",
   "Comparar": "Confronta",
-  "Básicos para pilotos": "Essenziali per piloti"
+  "Básicos para pilotos": "Essenziali per piloti",
+  "Chats": "Chat",
+  "Elige un chat": "Scegli una chat",
+  "🇪🇺 Europa": "🇪🇺 Europa",
+  "🇪🇸 España": "🇪🇸 Spagna",
+  "Escribe un mensaje…": "Scrivi un messaggio…",
+  "Enviar": "Invia",
+  "Sé respetuoso. Los mensajes con insultos o spam se ocultan y la cuenta se puede bloquear.": "Sii rispettoso. I messaggi con insulti o spam vengono nascosti e l’account può essere bloccato.",
+  "Publicaciones": "Post"
  },
  "patterns": [
   [
@@ -806,6 +814,10 @@
   "'Código copiado'": "'Codice copiato'",
   "No puedes votar tu propio chollo": "Non puoi votare la tua offerta",
   "Marcado como agotado. ¡Gracias!": "Segnato come esaurito. Grazie!",
-  ":'Básicos para pilotos'": ":'Essenziali per piloti'"
+  ":'Básicos para pilotos'": ":'Essenziali per piloti'",
+  "Todavía no hay mensajes en este chat. ¡Saluda!": "Ancora nessun messaggio in questa chat. Saluta!",
+  "Tu mensaje se revisará antes de mostrarse": "Il tuo messaggio verrà controllato prima di essere mostrato",
+  "title=\"Borrar\"": "title=\"Elimina\"",
+  "title=\"Denunciar\"": "title=\"Segnala\""
  }
 }

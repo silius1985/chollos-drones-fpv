@@ -332,7 +332,15 @@
   "y te añadimos.": "et nous vous ajoutons.",
   "Escribe para comparar": "Tapez pour comparer",
   "Comparar": "Comparer",
-  "Básicos para pilotos": "Essentiels du pilote"
+  "Básicos para pilotos": "Essentiels du pilote",
+  "Chats": "Discussions",
+  "Elige un chat": "Choisissez une discussion",
+  "🇪🇺 Europa": "🇪🇺 Europe",
+  "🇪🇸 España": "🇪🇸 Espagne",
+  "Escribe un mensaje…": "Écrivez un message…",
+  "Enviar": "Envoyer",
+  "Sé respetuoso. Los mensajes con insultos o spam se ocultan y la cuenta se puede bloquear.": "Soyez respectueux. Les messages insultants ou du spam sont masqués et le compte peut être bloqué.",
+  "Publicaciones": "Publications"
  },
  "patterns": [
   [
@@ -806,6 +814,10 @@
   "'Código copiado'": "'Code copié'",
   "No puedes votar tu propio chollo": "Vous ne pouvez pas voter pour votre propre bon plan",
   "Marcado como agotado. ¡Gracias!": "Marqué comme épuisé. Merci !",
-  ":'Básicos para pilotos'": ":'Essentiels du pilote'"
+  ":'Básicos para pilotos'": ":'Essentiels du pilote'",
+  "Todavía no hay mensajes en este chat. ¡Saluda!": "Pas encore de messages ici. Dites bonjour !",
+  "Tu mensaje se revisará antes de mostrarse": "Votre message sera vérifié avant d’être affiché",
+  "title=\"Borrar\"": "title=\"Supprimer\"",
+  "title=\"Denunciar\"": "title=\"Signaler\""
  }
 }

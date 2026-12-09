@@ -332,7 +332,15 @@
   "y te añadimos.": "and we will add you.",
   "Escribe para comparar": "Type to compare",
   "Comparar": "Compare",
-  "Básicos para pilotos": "Pilot essentials"
+  "Básicos para pilotos": "Pilot essentials",
+  "Chats": "Chats",
+  "Elige un chat": "Choose a chat",
+  "🇪🇺 Europa": "🇪🇺 Europe",
+  "🇪🇸 España": "🇪🇸 Spain",
+  "Escribe un mensaje…": "Write a message…",
+  "Enviar": "Send",
+  "Sé respetuoso. Los mensajes con insultos o spam se ocultan y la cuenta se puede bloquear.": "Be respectful. Messages with insults or spam are hidden and the account may be blocked.",
+  "Publicaciones": "Posts"
  },
  "patterns": [
   [
@@ -806,6 +814,10 @@
   "'Código copiado'": "'Code copied'",
   "No puedes votar tu propio chollo": "You can’t vote for your own deal",
   "Marcado como agotado. ¡Gracias!": "Marked as sold out. Thanks!",
-  ":'Básicos para pilotos'": ":'Pilot essentials'"
+  ":'Básicos para pilotos'": ":'Pilot essentials'",
+  "Todavía no hay mensajes en este chat. ¡Saluda!": "No messages in this chat yet. Say hi!",
+  "Tu mensaje se revisará antes de mostrarse": "Your message will be reviewed before it is shown",
+  "title=\"Borrar\"": "title=\"Delete\"",
+  "title=\"Denunciar\"": "title=\"Report\""
  }
 }
