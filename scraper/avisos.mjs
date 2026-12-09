@@ -18,6 +18,7 @@ const c = await r.json();
 const L = [
   [c.videos, "vídeo", "vídeos", "pendiente de aprobar", "pendientes de aprobar"],
   [c.spots, "spot", "spots", "pendiente", "pendientes"],
+  [c.chollos, "chollo de un usuario", "chollos de usuarios", "pendiente", "pendientes"],
   [c.anuncios, "anuncio de segunda mano", "anuncios de segunda mano", "pendiente", "pendientes"],
   [c.eventos, "evento", "eventos", "pendiente", "pendientes"],
   [c.posts, "publicación de la comunidad", "publicaciones de la comunidad", "pendiente", "pendientes"],

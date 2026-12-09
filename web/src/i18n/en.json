@@ -66,7 +66,6 @@
   "Configuraciones, dudas y novedades.": "Setups, questions and news.",
   "Croacia": "Croatia",
   "Deportes": "Sports",
-  "Descuentos del 10% o más sobre el precio habitual de cada tienda. ¿Has visto un chollo que no está? Avísanos y ganas mAh.": "Discounts of 10% or more on each shop's usual price. Spotted a deal we're missing? Tell us and earn mAh.",
   "Desde el 31 de diciembre de 2020 se aplica en toda la UE la normativa europea de drones (Reglamentos 2019/947 y 2019/945), sea cual sea el tamaño o el uso del dron. En España la completa el Real Decreto 517/2024, en vigor desde el 25 de junio de 2024.": "Since 31 December 2020 the European drone rules (Regulations 2019/947 and 2019/945) apply across the EU, whatever the size or use of the drone. In Spain they are completed by Royal Decree 517/2024, in force since 25 June 2024.",
   "Destaca con mAh": "Feature with mAh",
   "Destacar un anuncio de segunda mano 7 días": "Feature a used-gear listing for 7 days",
@@ -316,7 +315,11 @@
   "Mis favoritos · RadarFPV": "My favourites · RadarFPV",
   "Web oficial de Visor ↗": "Official Visor website ↗",
   "Buscamos en más de 150 tiendas de drones y FPV. En las ofertas, solo tiendas de la UE con descuentos reales y precio final: IVA incluido y sin aduanas. En el comparador sumamos también las tiendas oficiales de las marcas y grandes tiendas de EE. UU., Reino Unido y Asia, avisando de las aduanas y con el IVA ya calculado.": "We search more than 150 drone and FPV shops. Deals only come from EU shops, with real discounts and final prices: VAT included and no customs. In the price comparison we also add the brands' official stores and big shops in the US, UK and Asia, flagging customs and with VAT already calculated.",
-  "Escribe el producto que buscas y te enseñamos las tiendas que lo tienen disponible, de más barato a más caro: tiendas europeas (con IVA y sin aduanas) y también tiendas oficiales y de fuera de la UE, marcadas con 🌍 y con el IVA de importación ya calculado.": "Type the product you're looking for and we'll show you the shops that have it in stock, cheapest first: European shops (VAT included, no customs) and also official and non-EU shops, marked with 🌍 and with import VAT already calculated."
+  "Escribe el producto que buscas y te enseñamos las tiendas que lo tienen disponible, de más barato a más caro: tiendas europeas (con IVA y sin aduanas) y también tiendas oficiales y de fuera de la UE, marcadas con 🌍 y con el IVA de importación ya calculado.": "Type the product you're looking for and we'll show you the shops that have it in stock, cheapest first: European shops (VAT included, no customs) and also official and non-EU shops, marked with 🌍 and with import VAT already calculated.",
+  "Descuentos del 10% o más sobre el precio habitual de cada tienda. ¿Has visto un chollo que no está? Súbelo y ganas 20 mAh.": "Discounts of 10% or more on each shop's usual price. Spotted a deal we're missing? Post it and earn 20 mAh.",
+  "Chollos de la comunidad": "Community deals",
+  "+ Subir un chollo": "+ Post a deal",
+  "Ofertas que han encontrado los pilotos de RadarFPV. Las revisamos antes de publicarlas, y caducan a los 30 días. Cada chollo aprobado suma 20 mAh.": "Deals found by RadarFPV pilots. We review them before they go live, and they expire after 30 days. Each approved deal earns 20 mAh."
  },
  "patterns": [
   [
@@ -762,6 +765,33 @@
   "Recomendados por la comunidad": "Recommended by the community",
   "Vídeos de otros creadores que comparten los pilotos de RadarFPV.": "Videos by other creators shared by RadarFPV pilots.",
   "Creador o canal": "Creator or channel",
-  "Es un vídeo público de otro creador y no lo hago pasar por mío.": "It's a public video by another creator and I'm not passing it off as mine."
+  "Es un vídeo público de otro creador y no lo hago pasar por mío.": "It's a public video by another creator and I'm not passing it off as mine.",
+  "Subir un chollo</h3>": "Post a deal</h3>",
+  "Pega el enlace directo de la tienda. Lo revisamos y, si está bien, se publica y ganas 20 mAh.": "Paste the shop’s direct link. We’ll review it and, if it’s OK, it goes live and you earn 20 mAh.",
+  "'Enlace de la oferta'": "'Deal link'",
+  "Ej.: DJI O4 Air Unit Pro": "E.g.: DJI O4 Air Unit Pro",
+  "'Precio ahora (€)'": "'Price now (€)'",
+  "'Precio antes (€, opcional)'": "'Previous price (€, optional)'",
+  "FPV y piezas</option>": "FPV & parts</option>",
+  "Drones con cámara</option>": "Camera drones</option>",
+  "Drones de juguete</option>": "Toy drones</option>",
+  "'Tienda (opcional)'": "'Shop (optional)'",
+  "'Código de descuento (opcional)'": "'Discount code (optional)'",
+  "'Comentario (opcional)'": "'Comment (optional)'",
+  " La tienda envía desde la UE (sin aduanas)": " The shop ships from the EU (no customs)",
+  "Enviar chollo": "Send deal",
+  "El precio de antes tiene que ser mayor que el de ahora": "The previous price must be higher than the current one",
+  "¡Gracias! Lo revisamos y, en cuanto se publique, te sumamos 20 mAh.": "Thanks! We’ll review it, and as soon as it goes live you get 20 mAh.",
+  "Pendiente de revisión": "Awaiting review",
+  "title=\"Copiar código\"": "title=\"Copy code\"",
+  "Lo ha subido ": "Posted by ",
+  "title=\"Me gusta este chollo\"": "title=\"I like this deal\"",
+  ">Ir a la tienda<": ">Go to shop<",
+  ">Agotado<": ">Sold out<",
+  "title=\"Denunciar o avisar de que ya no está\"": "title=\"Report it or say it’s gone\"",
+  "Todavía no hay chollos de la comunidad aquí. ¿Has visto uno? Súbelo y gana 20 mAh.": "No community deals here yet. Seen one? Post it and earn 20 mAh.",
+  "'Código copiado'": "'Code copied'",
+  "No puedes votar tu propio chollo": "You can’t vote for your own deal",
+  "Marcado como agotado. ¡Gracias!": "Marked as sold out. Thanks!"
  }
 }

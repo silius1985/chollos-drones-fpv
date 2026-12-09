@@ -186,7 +186,7 @@ const pages = [];
     }
   }
   const body = ticker + hero + hotBan + shirt + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + cintro;
-  pages.push({ path, title: "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas", desc: `Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 150 tiendas. Ofertas de tiendas de la UE con IVA y sin aduanas, y comparador con tiendas de todo el mundo. ${ALL.length} ofertas activas ahora.`, body, scripts: ["ofertas"],
+  pages.push({ path, title: "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas", desc: `Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 150 tiendas. Ofertas de tiendas de la UE con IVA y sin aduanas, y comparador con tiendas de todo el mundo. ${ALL.length} ofertas activas ahora.`, body, scripts: ["ofertas", "chollos"],
     ld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "RadarFPV", url: `${SITE_URL}/`, inLanguage: "es-ES", description: "Buscador de ofertas de drones y material FPV en tiendas europeas." }, { "@context": "https://schema.org", "@type": "Organization", name: "RadarFPV", url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/og.png` }, itemListLd(top.length ? [...ALL].sort(byDiscount) : [], "Mejores ofertas de drones y FPV")] });
 }
 // Categorías y subcategorías
@@ -194,7 +194,7 @@ const subPages = [];
 for (const [k, label, s, h, lead] of SECS) {
   const path = `ofertas/${s}`;
   const list = ALL.filter((d) => d.section === k).sort(byDiscount);
-  pages.push({ path, title: `${h}: ${list.length} chollos con precio final · RadarFPV`, desc: lead, body: `<div style="height:8px"></div>` + ofertasBlock({ path, sec: k, list: ALL, h, lead }), scripts: ["ofertas"], ld: [breadcrumbLd([[null, label]]), itemListLd(list, h)] });
+  pages.push({ path, title: `${h}: ${list.length} chollos con precio final · RadarFPV`, desc: lead, body: `<div style="height:8px"></div>` + ofertasBlock({ path, sec: k, list: ALL, h, lead }), scripts: ["ofertas", "chollos"], ld: [breadcrumbLd([[null, label]]), itemListLd(list, h)] });
   if (k === "fpv") {
     for (const sub of [...new Set(list.map((d) => d.sub))].filter((x) => x && x !== "Otros")) {
       const sp = `${path}/${slug(sub)}`;
@@ -202,7 +202,7 @@ for (const [k, label, s, h, lead] of SECS) {
       const sh = `Ofertas de ${sub.toLowerCase()} FPV`;
       const slead = `${sl.length} ofertas de ${sub.toLowerCase()} para drones FPV en tiendas de España y Europa, con precio final con IVA y sin aduanas. Se actualiza cada 4 horas.`;
       subPages.push(sub);
-      pages.push({ path: sp, title: `${sh} · ${sl.length} chollos · RadarFPV`, desc: slead, body: `<div style="height:8px"></div>` + ofertasBlock({ path: sp, sec: k, sub, list: ALL, h: sh, lead: slead }), scripts: ["ofertas"], ld: [breadcrumbLd([[path, label], [null, sub]]), itemListLd(sl, sh)] });
+      pages.push({ path: sp, title: `${sh} · ${sl.length} chollos · RadarFPV`, desc: slead, body: `<div style="height:8px"></div>` + ofertasBlock({ path: sp, sec: k, sub, list: ALL, h: sh, lead: slead }), scripts: ["ofertas", "chollos"], ld: [breadcrumbLd([[path, label], [null, sub]]), itemListLd(sl, sh)] });
     }
   }
 }

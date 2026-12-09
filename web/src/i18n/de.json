@@ -66,7 +66,6 @@
   "Configuraciones, dudas y novedades.": "Setups, Fragen und Neuigkeiten.",
   "Croacia": "Kroatien",
   "Deportes": "Sport",
-  "Descuentos del 10% o más sobre el precio habitual de cada tienda. ¿Has visto un chollo que no está? Avísanos y ganas mAh.": "Rabatte von 10 % oder mehr auf den üblichen Preis jedes Shops. Ein Schnäppchen gesehen, das fehlt? Sag es uns und sammle mAh.",
   "Desde el 31 de diciembre de 2020 se aplica en toda la UE la normativa europea de drones (Reglamentos 2019/947 y 2019/945), sea cual sea el tamaño o el uso del dron. En España la completa el Real Decreto 517/2024, en vigor desde el 25 de junio de 2024.": "Seit dem 31. Dezember 2020 gelten in der ganzen EU die europäischen Drohnenvorschriften (Verordnungen 2019/947 und 2019/945), unabhängig von Größe oder Nutzung der Drohne. In Spanien werden sie durch das Königliche Dekret 517/2024 ergänzt, in Kraft seit dem 25. Juni 2024.",
   "Destaca con mAh": "Mit mAh hervorheben",
   "Destacar un anuncio de segunda mano 7 días": "Eine Gebrauchtanzeige 7 Tage hervorheben",
@@ -316,7 +315,11 @@
   "Mis favoritos · RadarFPV": "Meine Favoriten · RadarFPV",
   "Web oficial de Visor ↗": "Offizielle Visor-Website ↗",
   "Buscamos en más de 150 tiendas de drones y FPV. En las ofertas, solo tiendas de la UE con descuentos reales y precio final: IVA incluido y sin aduanas. En el comparador sumamos también las tiendas oficiales de las marcas y grandes tiendas de EE. UU., Reino Unido y Asia, avisando de las aduanas y con el IVA ya calculado.": "Wir durchsuchen über 150 Drohnen- und FPV-Shops. Bei den Angeboten nur EU-Shops mit echten Rabatten und Endpreis: inkl. MwSt. und ohne Zoll. Im Preisvergleich kommen auch die offiziellen Shops der Marken und große Shops aus den USA, Großbritannien und Asien dazu – mit Zollhinweis und bereits berechneter MwSt.",
-  "Escribe el producto que buscas y te enseñamos las tiendas que lo tienen disponible, de más barato a más caro: tiendas europeas (con IVA y sin aduanas) y también tiendas oficiales y de fuera de la UE, marcadas con 🌍 y con el IVA de importación ya calculado.": "Gib das gesuchte Produkt ein und wir zeigen dir die Shops, die es vorrätig haben, vom günstigsten zum teuersten: europäische Shops (inkl. MwSt., ohne Zoll) und auch offizielle und Nicht-EU-Shops, mit 🌍 markiert und bereits berechneter Einfuhrumsatzsteuer."
+  "Escribe el producto que buscas y te enseñamos las tiendas que lo tienen disponible, de más barato a más caro: tiendas europeas (con IVA y sin aduanas) y también tiendas oficiales y de fuera de la UE, marcadas con 🌍 y con el IVA de importación ya calculado.": "Gib das gesuchte Produkt ein und wir zeigen dir die Shops, die es vorrätig haben, vom günstigsten zum teuersten: europäische Shops (inkl. MwSt., ohne Zoll) und auch offizielle und Nicht-EU-Shops, mit 🌍 markiert und bereits berechneter Einfuhrumsatzsteuer.",
+  "Descuentos del 10% o más sobre el precio habitual de cada tienda. ¿Has visto un chollo que no está? Súbelo y ganas 20 mAh.": "Rabatte von 10 % oder mehr auf den üblichen Preis jedes Shops. Ein Angebot entdeckt, das fehlt? Teile es und erhalte 20 mAh.",
+  "Chollos de la comunidad": "Angebote der Community",
+  "+ Subir un chollo": "+ Angebot teilen",
+  "Ofertas que han encontrado los pilotos de RadarFPV. Las revisamos antes de publicarlas, y caducan a los 30 días. Cada chollo aprobado suma 20 mAh.": "Angebote, die RadarFPV-Piloten gefunden haben. Wir prüfen sie vor der Veröffentlichung, und nach 30 Tagen laufen sie ab. Jedes freigegebene Angebot bringt 20 mAh."
  },
  "patterns": [
   [
@@ -762,6 +765,33 @@
   "Recomendados por la comunidad": "Von der Community empfohlen",
   "Vídeos de otros creadores que comparten los pilotos de RadarFPV.": "Videos anderer Creator, geteilt von RadarFPV-Piloten.",
   "Creador o canal": "Creator oder Kanal",
-  "Es un vídeo público de otro creador y no lo hago pasar por mío.": "Es ist ein öffentliches Video eines anderen Creators und ich gebe es nicht als meins aus."
+  "Es un vídeo público de otro creador y no lo hago pasar por mío.": "Es ist ein öffentliches Video eines anderen Creators und ich gebe es nicht als meins aus.",
+  "Subir un chollo</h3>": "Angebot teilen</h3>",
+  "Pega el enlace directo de la tienda. Lo revisamos y, si está bien, se publica y ganas 20 mAh.": "Füge den direkten Link zum Shop ein. Wir prüfen ihn, und wenn alles passt, wird er veröffentlicht und du erhältst 20 mAh.",
+  "'Enlace de la oferta'": "'Link zum Angebot'",
+  "Ej.: DJI O4 Air Unit Pro": "Z. B.: DJI O4 Air Unit Pro",
+  "'Precio ahora (€)'": "'Preis jetzt (€)'",
+  "'Precio antes (€, opcional)'": "'Preis vorher (€, optional)'",
+  "FPV y piezas</option>": "FPV & Teile</option>",
+  "Drones con cámara</option>": "Kameradrohnen</option>",
+  "Drones de juguete</option>": "Spielzeugdrohnen</option>",
+  "'Tienda (opcional)'": "'Shop (optional)'",
+  "'Código de descuento (opcional)'": "'Rabattcode (optional)'",
+  "'Comentario (opcional)'": "'Kommentar (optional)'",
+  " La tienda envía desde la UE (sin aduanas)": " Der Shop versendet aus der EU (ohne Zoll)",
+  "Enviar chollo": "Angebot senden",
+  "El precio de antes tiene que ser mayor que el de ahora": "Der vorherige Preis muss höher sein als der aktuelle",
+  "¡Gracias! Lo revisamos y, en cuanto se publique, te sumamos 20 mAh.": "Danke! Wir prüfen es, und sobald es online ist, bekommst du 20 mAh.",
+  "Pendiente de revisión": "Wird geprüft",
+  "title=\"Copiar código\"": "title=\"Code kopieren\"",
+  "Lo ha subido ": "Geteilt von ",
+  "title=\"Me gusta este chollo\"": "title=\"Gefällt mir\"",
+  ">Ir a la tienda<": ">Zum Shop<",
+  ">Agotado<": ">Ausverkauft<",
+  "title=\"Denunciar o avisar de que ya no está\"": "title=\"Melden oder sagen, dass es weg ist\"",
+  "Todavía no hay chollos de la comunidad aquí. ¿Has visto uno? Súbelo y gana 20 mAh.": "Hier gibt es noch keine Community-Angebote. Eins gesehen? Teile es und erhalte 20 mAh.",
+  "'Código copiado'": "'Code kopiert'",
+  "No puedes votar tu propio chollo": "Du kannst dein eigenes Angebot nicht bewerten",
+  "Marcado como agotado. ¡Gracias!": "Als ausverkauft markiert. Danke!"
  }
 }
