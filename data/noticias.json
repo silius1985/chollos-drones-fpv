@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T00:43:05.886Z",
+ "updated": "2026-12-09T00:52:56.638Z",
  "items": [
+  {
+   "title": "The Best 5-inch FPV Drones and Parts",
+   "url": "https://oscarliang.com/best-5-inch-fpv-drone-parts/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-09T00:00:08.000Z",
+   "image": "",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "Los mejores drones FPV de 5 pulgadas y sus piezas"
+  },
   {
    "title": "DJI Mini 3 Combo Is $609 Again, but Two Batteries Push It Past 250 g",
    "url": "https://dronexl.co/2026/12/08/dji-mini-3-fly-more-combo-609-amazon-battery-plus-250g/",
@@ -632,6 +643,38 @@
    "title_es": "Palladyne AI prueba un enjambre de 300 drones contra interferencias y pérdidas de aeronaves"
   },
   {
+   "title": "Nueva versión de EdgeTX: \"Queen Anne's Revenge\" v2.12.6",
+   "url": "https://github.com/EdgeTX/edgetx/releases/tag/v2.12.6",
+   "source": "EdgeTX",
+   "lang": "es",
+   "date": "2026-12-02T23:24:26.000Z",
+   "image": "https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4",
+   "tag": "Lanzamientos",
+   "fpv": true
+  },
+  {
+   "title": "Nueva versión de Betaflight App: 2026.12.1",
+   "url": "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.1",
+   "source": "Betaflight App",
+   "lang": "es",
+   "date": "2026-12-02T19:29:04.000Z",
+   "image": "https://avatars.githubusercontent.com/u/6168871?s=60&amp;v=4",
+   "tag": "FPV",
+   "fpv": true,
+   "hot": "Betaflight"
+  },
+  {
+   "title": "Nueva versión de Betaflight: 2026.12.1",
+   "url": "https://github.com/betaflight/betaflight/releases/tag/2026.12.1",
+   "source": "Betaflight",
+   "lang": "es",
+   "date": "2026-12-02T19:22:30.000Z",
+   "image": "https://avatars.githubusercontent.com/u/6168871?s=60&amp;v=4",
+   "tag": "FPV",
+   "fpv": true,
+   "hot": "Betaflight"
+  },
+  {
    "title": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
    "url": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller/",
    "source": "DroneDJ",
@@ -697,6 +740,26 @@
    "fpv": true,
    "video": true,
    "title_es": "Tu Mile Dil Khile | Kumar Sanu | Alka Yagnik | Nagarjuna | Criminal | Canción romántica hindi de los 90😍🎹🎻"
+  },
+  {
+   "title": "Nueva versión de EdgeTX: \"Milky Way\" v3.0.0-rc1",
+   "url": "https://github.com/EdgeTX/edgetx/releases/tag/v3.0.0-rc1",
+   "source": "EdgeTX",
+   "lang": "es",
+   "date": "2026-11-29T06:37:24.000Z",
+   "image": "https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4",
+   "tag": "Lanzamientos",
+   "fpv": true
+  },
+  {
+   "title": "Nueva versión de EdgeTX: \"Jolly Mon\" v2.11.9",
+   "url": "https://github.com/EdgeTX/edgetx/releases/tag/v2.11.9",
+   "source": "EdgeTX",
+   "lang": "es",
+   "date": "2026-11-29T06:05:49.000Z",
+   "image": "https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4",
+   "tag": "Lanzamientos",
+   "fpv": true
   },
   {
    "title": "Best FPV Drone Gifts in 2026 (That Pilots Actually Want)",
