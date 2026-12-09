@@ -47,5 +47,5 @@ const SHIP_CBS=[];
 function mapConsent(el,init){if(!el)return;let ok=false;try{ok=localStorage.getItem('rfMaps')==='1'}catch{}
   if(ok){init();return}
   const o=document.createElement('div');o.className='mapgate';
-  o.innerHTML='<div><b>Mapa</b><p>El mapa lo sirven OpenStreetMap y, en normativa, ENAIRE. Al mostrarlo, tu navegador se conecta a sus servidores.</p><button type="button" class="btn p">Mostrar mapa</button></div>';
+  o.innerHTML='<div><span class="mg-ic">🗺️</span><b>Mapa</b><p>El mapa lo sirven OpenStreetMap y, en normativa, ENAIRE. Al mostrarlo, tu navegador se conecta a sus servidores.</p><button type="button" class="btn p">Mostrar mapa</button></div>';
   el.appendChild(o);o.querySelector('button').onclick=()=>{try{localStorage.setItem('rfMaps','1')}catch{}o.remove();init()}}
