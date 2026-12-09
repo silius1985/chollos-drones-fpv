@@ -332,7 +332,15 @@
   "y te añadimos.": "und wir nehmen dich auf.",
   "Escribe para comparar": "Tippen zum Vergleichen",
   "Comparar": "Vergleichen",
-  "Básicos para pilotos": "Grundausstattung für Piloten"
+  "Básicos para pilotos": "Grundausstattung für Piloten",
+  "Chats": "Chats",
+  "Elige un chat": "Chat wählen",
+  "🇪🇺 Europa": "🇪🇺 Europa",
+  "🇪🇸 España": "🇪🇸 Spanien",
+  "Escribe un mensaje…": "Nachricht schreiben…",
+  "Enviar": "Senden",
+  "Sé respetuoso. Los mensajes con insultos o spam se ocultan y la cuenta se puede bloquear.": "Bleib respektvoll. Nachrichten mit Beleidigungen oder Spam werden ausgeblendet und das Konto kann gesperrt werden.",
+  "Publicaciones": "Beiträge"
  },
  "patterns": [
   [
@@ -806,6 +814,10 @@
   "'Código copiado'": "'Code kopiert'",
   "No puedes votar tu propio chollo": "Du kannst dein eigenes Angebot nicht bewerten",
   "Marcado como agotado. ¡Gracias!": "Als ausverkauft markiert. Danke!",
-  ":'Básicos para pilotos'": ":'Grundausstattung für Piloten'"
+  ":'Básicos para pilotos'": ":'Grundausstattung für Piloten'",
+  "Todavía no hay mensajes en este chat. ¡Saluda!": "Noch keine Nachrichten in diesem Chat. Sag Hallo!",
+  "Tu mensaje se revisará antes de mostrarse": "Deine Nachricht wird vor der Anzeige geprüft",
+  "title=\"Borrar\"": "title=\"Löschen\"",
+  "title=\"Denunciar\"": "title=\"Melden\""
  }
 }

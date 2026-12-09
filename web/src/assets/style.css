@@ -328,3 +328,10 @@ html{scrollbar-width:auto;scrollbar-color:#ff4d00 #14171c}
 .deal.ud .udbtns{margin-top:auto;gap:6px;flex-wrap:wrap;align-items:center}.deal.ud .udbtns .btn{padding:6px 12px;min-height:0;font-size:14px}
 .deal.ud .udcode{align-self:flex-start;font-family:monospace}
 .deal.ud.pend{opacity:.75;border-style:dashed}
+/* Chats */
+.chatbox{margin:8px 0 10px}.chatbox .tophead{align-items:center;gap:10px;flex-wrap:wrap}.chatbox select{max-width:260px;min-height:40px}
+.chlog{height:380px;overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.chm{max-width:85%;align-self:flex-start;background:color-mix(in srgb,var(--ink) 7%,transparent);border-radius:12px;padding:7px 11px}.chm.me{align-self:flex-end;background:rgba(255,77,0,.16)}
+.chh{font-size:12px;color:var(--mut,#aab0b9);display:flex;gap:6px;align-items:center}.chh b{color:inherit;font-weight:600}.chh button{margin-left:auto;background:none;border:0;color:inherit;cursor:pointer;opacity:.6;padding:0 2px}
+.chb{white-space:pre-wrap;word-break:break-word;font-size:15px;margin-top:2px}
+.chform{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:8px}.chform input{min-height:46px}

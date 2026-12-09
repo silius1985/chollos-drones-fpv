@@ -1,6 +1,17 @@
 <section class="band" id="comunidad"><div class="wrap">
   <h2>Comunidad</h2>
   <p class="lead">Comparte vuelos, configuraciones y dudas. Sigue a otros pilotos y descubre spots nuevos.</p>
+  <div class="chatbox" id="chatbox">
+    <div class="tophead"><h2>Chats</h2><select id="chRoom" aria-label="Elige un chat">
+      <option value="europa">🇪🇺 Europa</option><option value="espana" selected>🇪🇸 España</option>
+      <optgroup label="Comunidades autónomas">
+        <option value="andalucia">Andalucía</option><option value="aragon">Aragón</option><option value="asturias">Asturias</option><option value="baleares">Islas Baleares</option><option value="canarias">Canarias</option><option value="cantabria">Cantabria</option><option value="castilla-la-mancha">Castilla-La Mancha</option><option value="castilla-y-leon">Castilla y León</option><option value="cataluna">Cataluña</option><option value="ceuta">Ceuta</option><option value="extremadura">Extremadura</option><option value="galicia">Galicia</option><option value="la-rioja">La Rioja</option><option value="madrid">Comunidad de Madrid</option><option value="melilla">Melilla</option><option value="murcia">Región de Murcia</option><option value="navarra">Navarra</option><option value="pais-vasco">País Vasco</option><option value="valencia">Comunidad Valenciana</option>
+      </optgroup></select></div>
+    <div class="chlog" id="chLog" aria-live="polite"></div>
+    <form class="chform" id="chForm"><input id="chIn" maxlength="500" autocomplete="off" placeholder="Escribe un mensaje…" aria-label="Mensaje"><button class="btn p">Enviar</button></form>
+    <p class="sample" style="margin:6px 0 0">Sé respetuoso. Los mensajes con insultos o spam se ocultan y la cuenta se puede bloquear.</p>
+  </div>
+  <h2 style="margin-top:34px">Publicaciones</h2>
   <div class="feed">
     <form class="post" id="compose"><textarea id="ct" rows="3" placeholder="¿Qué has volado hoy?" aria-label="Nueva publicación"></textarea><div class="row" style="justify-content:flex-end;margin-top:8px"><button class="btn p">Publicar</button></div></form>
     <div id="feed" style="display:contents"></div>
