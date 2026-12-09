@@ -1,8 +1,8 @@
 /* Ofertas: la página llega ya con las ofertas escritas (para Google) y aquí se añaden filtros
    y se refrescan los datos en directo desde GitHub entre una publicación y otra. */
 {
-const DATA_URL="https://raw.githubusercontent.com/silius1985/chollos-drones-fpv/main/data/deals.json";
-const CURATED_URL="https://raw.githubusercontent.com/silius1985/chollos-drones-fpv/main/data/curated.json";
+const DATA_URL="/data/deals.json";
+const CURATED_URL="/data/curated.json";
 const CFG=window.OF||{};                 // {sec, sub, links:{fpv:url,...}, counts:{fpv:n,...}}
 const SEC=CFG.secs||[["fpv","FPV y piezas","fpv"],["comercial","Drones con cámara","drones-con-camara"],["juguete","Drones de juguete","drones-de-juguete"]];
 const EMPTY={fpv:"No hay ofertas FPV que coincidan con el filtro.",comercial:"Ahora mismo no hay rebajas reales de drones con cámara (DJI, Autel, Insta360…). En cuanto aparezca una, saldrá aquí.",juguete:"Ahora mismo no hay ofertas de drones de juguete con descuento real. En cuanto aparezca una, saldrá aquí."};

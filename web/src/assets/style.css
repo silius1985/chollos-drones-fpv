@@ -338,3 +338,4 @@ html{scrollbar-width:auto;scrollbar-color:#ff4d00 #14171c}
 .startfpv{display:grid;gap:6px;padding:18px 20px;margin:0 0 22px;border-radius:16px;text-decoration:none;color:#fff;background:linear-gradient(120deg,#ff4d00,#c63a00 60%,#1b1e24)}
 .startfpv .sf-k{font:600 12px Inter;letter-spacing:.08em;text-transform:uppercase;opacity:.85}.startfpv b{font:700 24px "Chakra Petch";line-height:1.1}.startfpv .sf-go{font-weight:600;margin-top:4px}
 .startfpv:hover{filter:brightness(1.06)}
+.map,#zmap{position:relative}.mapgate{position:absolute;inset:0;z-index:500;display:grid;place-items:center;background:var(--card);text-align:center;padding:20px}.mapgate>div{max-width:340px}.mapgate p{color:var(--mut);margin:6px 0 12px;font-size:14px}

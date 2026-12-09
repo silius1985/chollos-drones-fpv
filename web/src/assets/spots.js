@@ -105,7 +105,7 @@ HOOKS.spot=async c=>{RF.need();const country=$('#nc').value;let info=null;
 $('#det').addEventListener('click',async e=>{try{
   const cb=e.target.closest('[data-conf]');if(cb){RF.need();const {error}=await RF.sb.from('spot_confirmations').insert({spot_id:+cb.dataset.conf});if(error)throw error;toast('¡Gracias por confirmarlo!');await loadDb();return}
   const rb=e.target.closest('[data-srep]');if(rb)await RF.report('spots',+rb.dataset.srep)}catch(err){toast(RF.msg(err))}});
-if(window.L){
+if(window.L)mapConsent($('#map'),()=>{
   map=L.map('map',{scrollWheelZoom:false}).setView([46.5,6],4);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap'}).addTo(map);
   layer=L.layerGroup().addTo(map);
@@ -114,7 +114,8 @@ if(window.L){
     window.tmpPin=L.marker(e.latlng,{icon:L.divIcon({className:'newpin',html:'<span></span>',iconSize:[26,26],iconAnchor:[13,26]})}).addTo(map);
     map.panTo(e.latlng);openM('spot',{lat:e.latlng.lat,lon:e.latlng.lng})});
   new MutationObserver(()=>{if(!$('#modal').classList.contains('on')&&window.tmpPin){map.removeLayer(tmpPin);window.tmpPin=null}}).observe($('#modal'),{attributes:true,attributeFilter:['class']});
-}
+  draw(true);
+});
 setCountries();
 draw();
 loadDb();

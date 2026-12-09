@@ -24,8 +24,9 @@ RF.setUser=async u=>{RF.user=u;await RF.loadProfile().catch(()=>{});
   const b=document.querySelector('#authBtn');
   if(b){if(RF.profile){b.textContent=RF.profile.username+' · '+RF.profile.points+' mAh';b.dataset.open='cuenta'}else{b.textContent='Entrar';b.dataset.open='login'}}
   RF.cbs.forEach(f=>{try{f(RF.user,RF.profile)}catch(e){console.error(e)}})};
+const SB_LIB=new URL('vendor/supabase.min.js',(document.currentScript&&document.currentScript.src)||location.href).href;
 RF.ready=new Promise(res=>{const s=document.createElement('script');
-  s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';
+  s.src=SB_LIB;
   s.onload=async()=>{RF.sb=supabase.createClient(SB_URL,SB_KEY);
     const {data}=await RF.sb.auth.getSession();await RF.setUser(data.session?.user||null);
     RF.sb.auth.onAuthStateChange((ev,ses)=>{if(ev==='PASSWORD_RECOVERY')openM('newpass');
