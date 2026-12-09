@@ -7,5 +7,5 @@ jobs:
       - run: |
           for u in dji-o4-air-unit dji-goggles-n3; do
             curl -s -o p.html -w "%{http_code} %{redirect_url}\n" -H "Cookie: region=ES; lang=es" -A "Mozilla/5.0 (compatible; RadarFPVBot/1.0; +https://radarfpv.com/anunciate/#tiendas)" https://store.dji.com/es/product/$u
-            grep -o '"price":"[0-9.]*","priceCurrency":"[A-Z]*"' p.html | head -1
+            echo "TIT $(grep -o '<title>[^<]*' p.html | head -1) LEN $(wc -c < p.html)"; grep -o '"price":[^,]*,"priceCurrency":"[A-Z]*"' p.html | head -2 | sed 's/^/PR /'
           done
