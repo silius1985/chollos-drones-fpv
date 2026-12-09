@@ -344,7 +344,16 @@
   "Guía para principiantes": "Beginner’s guide",
   "¿Quieres empezar en el FPV?": "Want to get into FPV?",
   "Qué comprar, cuánto cuesta, qué dron elegir y qué papeles necesitas en España, paso a paso.": "What to buy, what it costs, which drone to choose and the paperwork you need in Spain, step by step (in Spanish).",
-  "Leer la guía →": "Read the guide →"
+  "Leer la guía →": "Read the guide →",
+  "Aviso legal": "Legal notice",
+  "Privacidad": "Privacy",
+  "Cookies": "Cookies",
+  "Política de privacidad": "Privacy policy",
+  "Política de cookies": "Cookie policy",
+  "Aviso legal · RadarFPV": "Legal notice · RadarFPV",
+  "Política de privacidad · RadarFPV": "Privacy policy · RadarFPV",
+  "Política de cookies · RadarFPV": "Cookie policy · RadarFPV",
+  "Mapa": "Map"
  },
  "patterns": [
   [
@@ -822,6 +831,10 @@
   "Todavía no hay mensajes en este chat. ¡Saluda!": "No messages in this chat yet. Say hi!",
   "Tu mensaje se revisará antes de mostrarse": "Your message will be reviewed before it is shown",
   "title=\"Borrar\"": "title=\"Delete\"",
-  "title=\"Denunciar\"": "title=\"Report\""
+  "title=\"Denunciar\"": "title=\"Report\"",
+  "El mapa lo sirven OpenStreetMap y, en normativa, ENAIRE. Al mostrarlo, tu navegador se conecta a sus servidores.": "The map is served by OpenStreetMap and, in the regulations section, ENAIRE. When you show it, your browser connects to their servers.",
+  ">Mostrar mapa<": ">Show map<",
+  "<b>Mapa</b>": "<b>Map</b>",
+  " Tengo al menos 14 años y acepto el <a href=\"/aviso-legal/\" target=\"_blank\">aviso legal</a> y la <a href=\"/privacidad/\" target=\"_blank\">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>": " I am at least 14 and accept the <a href=\"/en/aviso-legal/\" target=\"_blank\">legal notice</a> and the <a href=\"/en/privacidad/\" target=\"_blank\">privacy policy</a>: respectful content, flown within the rules and without other people’s data.</label>"
  }
 }

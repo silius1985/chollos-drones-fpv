@@ -50,7 +50,7 @@ M.login=(mode='entrar')=>{const reg=mode==='registro',forgot=mode==='olvido';
   ${reg?F('Nombre de piloto',IN('au','required minlength="2" maxlength="40" autocomplete="nickname"')):''}
   ${F('Correo',IN('ae','type="email" required autocomplete="email"'))}
   ${forgot?'':F('Contraseña',IN('ap',`type="password" required minlength="8" autocomplete="${reg?'new-password':'current-password'}"`))}
-  ${reg?'<label style="flex-direction:row;align-items:flex-start;gap:8px;font-size:13px"><input type="checkbox" required style="width:auto;min-height:0;margin-top:3px"> Acepto las normas: solo contenido propio, volado cumpliendo la normativa y sin datos de otras personas.</label>':''}
+  ${reg?'<label style="flex-direction:row;align-items:flex-start;gap:8px;font-size:13px"><input type="checkbox" required style="width:auto;min-height:0;margin-top:3px"> Tengo al menos 14 años y acepto el <a href="/aviso-legal/" target="_blank">aviso legal</a> y la <a href="/privacidad/" target="_blank">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>':''}
   <input type="hidden" id="am" value="${mode}">
   <button class="btn p">${reg?'Crear cuenta':forgot?'Enviarme el enlace':'Entrar'}</button>
   <p class="sample" style="margin:0">${reg?'¿Ya tienes cuenta? <a href="#" data-open="login" data-who="entrar">Entra</a>':forgot?'<a href="#" data-open="login" data-who="entrar">Volver</a>':'¿No tienes cuenta? <a href="#" data-open="login" data-who="registro">Créala gratis</a> · <a href="#" data-open="login" data-who="olvido">He olvidado la contraseña</a>'}</p>`};

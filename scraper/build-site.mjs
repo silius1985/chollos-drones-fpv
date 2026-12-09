@@ -53,7 +53,7 @@ const P = {};
 P.ad = await read("ad.html");
 P.adBanner = await read("ad-banner.html");
 P.shirt = await read("shirt-banner.html");
-for (const f of ["hero", "ofertas", "cintro", "buscar", "videos", "spots", "pilotos", "mercado", "eventos", "comunidad", "normativa", "recompensas", "anunciate", "admin"]) P[f] = await read(`pages/${f}.html`);
+for (const f of ["hero", "ofertas", "cintro", "buscar", "videos", "spots", "pilotos", "mercado", "eventos", "comunidad", "normativa", "recompensas", "anunciate", "admin", "aviso-legal", "privacidad", "cookies"]) P[f] = await read(`pages/${f}.html`);
 
 const NAV = [["", "Ofertas", "ofertas"], ["buscar", "Comparador"], ["spots", "Spots"], ["videos", "Vídeos"], ["pilotos", "Pilotos"], ["segunda-mano", "Segunda mano"], ["eventos", "Eventos"], ["comunidad", "Comunidad"], ["noticias", "Noticias"], ["normativa", "Normativa"], ["recompensas", "Recompensas"], ["anunciate", "Anúnciate"]];
 
@@ -65,7 +65,7 @@ function nav(path, L) {
 function footer(L) {
   const links = NAV.map(([p, label]) => `<a href="${L(p)}" style="color:#aab0b9">${label}</a>`).join(" · ");
   const cats = SECS.map(([, label, s]) => `<a href="${L(`ofertas/${s}`)}" style="color:#aab0b9">${label}</a>`).join(" · ");
-  return footerRaw.replace(/<div>Ofertas · Spots[^<]*<\/div>/, `<div>${links}<br>Ofertas: ${cats} · <a href="${L("precio")}" style="color:#aab0b9">Comparar precios</a></div>`);
+  return footerRaw.replace(/<div>Ofertas · Spots[^<]*<\/div>/, `<div>${links}<br>Ofertas: ${cats} · <a href="${L("precio")}" style="color:#aab0b9">Comparar precios</a></div>`).replace(/<div>Algunos enlaces de ofertas pueden ser de afiliado · 2026<\/div>/, `<div>Algunos enlaces de ofertas pueden ser de afiliado · 2026<br><a href="${L("aviso-legal")}" style="color:#aab0b9">Aviso legal</a> · <a href="${L("privacidad")}" style="color:#aab0b9">Privacidad</a> · <a href="${L("cookies")}" style="color:#aab0b9">Cookies</a> · <a href="mailto:info@radarfpv.com" style="color:#aab0b9">info@radarfpv.com</a></div>`);
 }
 function crumbs(trail, L) {
   return `<nav class="crumbs" aria-label="Migas de pan"><a href="${L("")}">Inicio</a>${trail.map(([p, t]) => ` › ${p == null ? esc(t) : `<a href="${L(p)}">${esc(t)}</a>`}`).join("")}</nav>`;
@@ -229,6 +229,12 @@ const COMMUNITY = [
   ["recompensas", "Recompensas", P.recompensas, ["recompensas"], "Recompensas: participa y gana visibilidad · RadarFPV", "Gana mAh añadiendo spots, avisando de ofertas y publicando eventos. Los mAh suben tu perfil de piloto y destacan tus anuncios."],
   ["anunciate", "Anúnciate", P.anunciate, [], "Publicidad para tiendas y marcas de drones · RadarFPV", "Anuncia tu tienda o marca de drones delante de pilotos que buscan comprar: banners en ofertas, tienda destacada y patrocinio de eventos."],
 ];
+// Textos legales
+for (const [path, label, title, desc] of [
+  ["aviso-legal", "Aviso legal", "Aviso legal · RadarFPV", "Titular de RadarFPV, condiciones de uso, enlaces de afiliado y responsabilidad."],
+  ["privacidad", "Privacidad", "Política de privacidad · RadarFPV", "Qué datos trata RadarFPV, para qué, con qué proveedores y cómo ejercer tus derechos."],
+  ["cookies", "Cookies", "Política de cookies · RadarFPV", "RadarFPV no usa cookies de seguimiento: qué guarda en tu navegador y por qué."],
+]) pages.push({ path, title, desc, body: section(path, P[path], label), scripts: [], ld: [breadcrumbLd([[null, label]])] });
 for (const [path, label, raw, scripts, title, desc] of COMMUNITY) pages.push({ path, title, desc, body: section(path, raw, label), scripts, ld: [breadcrumbLd([[null, label]])], head: scripts.some((s) => s.includes("leaflet")) ? '<link rel="stylesheet" href="%%ASSETS%%vendor/leaflet/leaflet.css">\n' : "" });
 
 // ---------- Noticias: titulares automáticos (data/noticias.json) + noticias propias (Supabase) ----------
