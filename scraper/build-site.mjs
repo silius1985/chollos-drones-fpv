@@ -5,6 +5,7 @@ import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { buildLanguages } from "./i18n.mjs";
 import { MODELS } from "./models.mjs";
+import { FPV_BRANDS, COMMERCIAL_BRANDS } from "./sources.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const SRC = new URL("web/src/", ROOT);
@@ -77,12 +78,19 @@ function breadcrumbLd(trail) {
 function card(d) {
   return `<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow" data-fk="oferta:${esc(d.url)}" data-fkind="oferta" data-ft="${esc(d.title)}" data-fp="${d.price}" data-fu="${esc(d.url)}" data-fi="${esc(d.image || "")}" data-fs="${esc(d.store)}"><div class="ph${d.image ? "" : " no"}">${d.image ? `<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" style="width:100%;height:100%;object-fit:contain">` : ""}<button class="fav" type="button" aria-label="Guardar en favoritos">♡</button><span class="off">-${esc(d.discount)}%</span>${d.lowest ? '<span class="low">Mínimo</span>' : ""}${d.tag ? `<span class="hot">${{ nuevo: "Novedad", top: "Top ventas", tendencia: "Tendencia" }[d.tag]}</span>` : ""}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(d.shipping)}</div></div></a>`;
 }
+const LD_BRANDS = [...new Set([...FPV_BRANDS, ...COMMERCIAL_BRANDS].map((b) => b.trim().split(" ")[0]).filter((b) => b.length > 2))];
+function ldBrand(title) {
+  const t = ` ${String(title).toLowerCase()} `;
+  for (const b of LD_BRANDS) { const i = t.search(new RegExp(`[^a-z0-9]${b.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}[^a-z0-9]`)); if (i >= 0) return String(title).slice(i, i + b.length); }
+  return null;
+}
 function itemListLd(list, name) {
   return {
     "@context": "https://schema.org", "@type": "ItemList", name, numberOfItems: list.length,
     itemListElement: list.slice(0, 30).map((d, i) => ({
       "@type": "ListItem", position: i + 1,
-      item: { "@type": "Product", name: d.title, ...(d.image ? { image: d.image } : {}), offers: { "@type": "Offer", price: d.price.toFixed(2), priceCurrency: "EUR", url: d.url, availability: "https://schema.org/InStock", seller: { "@type": "Organization", name: d.store } } },
+      // RadarFPV no vende: AggregateOffer (fragmento de producto de un comparador), no Offer (ficha de comerciante)
+      item: { "@type": "Product", name: d.title, description: `${d.title} en ${d.store}: ${d.price.toFixed(2)} €${d.was ? ` (antes ${Number(d.was).toFixed(2)} €)` : ""}. ${d.shipping || "Envío desde la UE, sin aduanas"}.`, ...(d.image ? { image: d.image } : {}), ...(ldBrand(d.title) ? { brand: { "@type": "Brand", name: ldBrand(d.title) } } : {}), offers: { "@type": "AggregateOffer", lowPrice: d.price.toFixed(2), highPrice: d.price.toFixed(2), offerCount: 1, priceCurrency: "EUR", url: d.url, availability: "https://schema.org/InStock" } },
     })),
   };
 }
@@ -381,7 +389,7 @@ const PRICE_PAGES = [];
       path, title: `${m.n}: precio desde ${eur(lo[1])} en ${shopTxt} · RadarFPV`,
       desc: `Compara el precio del ${m.n} en ${shopTxt} europeas. El más barato hoy: ${eur(lo[1])} en ${(st[lo[2]] || [])[0] || ""}. Envío desde la UE, sin aduanas.`,
       body, scripts: [],
-      ld: [breadcrumbLd([["precio", "Precios"], [null, m.n]]), { "@context": "https://schema.org", "@type": "Product", name: m.n, brand: { "@type": "Brand", name: m.n.split(" ")[0] }, offers: { "@type": "AggregateOffer", priceCurrency: "EUR", lowPrice: lo[1].toFixed(2), highPrice: hi[1].toFixed(2), offerCount: hits.length } }],
+      ld: [breadcrumbLd([["precio", "Precios"], [null, m.n]]), { "@context": "https://schema.org", "@type": "Product", name: m.n, description: `Precio del ${m.n} en ${hits.length} ofertas de tiendas europeas: desde ${lo[1].toFixed(2)} € hasta ${hi[1].toFixed(2)} €, con envío desde la UE y sin aduanas.`, brand: { "@type": "Brand", name: m.n.split(" ")[0] }, offers: { "@type": "AggregateOffer", priceCurrency: "EUR", lowPrice: lo[1].toFixed(2), highPrice: hi[1].toFixed(2), offerCount: hits.length } }],
     });
   }
   if (PRICE_PAGES.length) {
