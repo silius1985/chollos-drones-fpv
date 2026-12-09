@@ -5,7 +5,7 @@ import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { buildLanguages } from "./i18n.mjs";
 import { MODELS } from "./models.mjs";
-import { FPV_BRANDS, COMMERCIAL_BRANDS } from "./sources.mjs";
+import { FPV_BRANDS, COMMERCIAL_BRANDS, isEssential } from "./sources.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const SRC = new URL("web/src/", ROOT);
@@ -22,6 +22,7 @@ const json = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
 const slug = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 const deals = await readData("deals.json", { deals: [], stores: [] });
+for (const d of deals.deals || []) if (!d.also && d.section === "fpv" && d.sub !== "Básicos para pilotos" && isEssential(d.title)) d.also = ["Básicos para pilotos"];
 const curated = await readData("curated.json", { deals: [] });
 const norma = await readData("normativa.json", { guia: [], historial: [] });
 const seen = new Set();
@@ -146,7 +147,7 @@ const linksFrom = (path) => { const L = linker(path); return Object.fromEntries(
 function ofertasBlock({ path, sec, sub, list, h, lead, home }) {
   const L = linker(path);
   const tabs = SECS.map(([k, label, s]) => `<a class="of-tab${k === sec ? " on" : ""}" href="${L(`ofertas/${s}`)}" style="display:inline-flex;align-items:center;text-decoration:none">${label}<small>${counts[k]}</small></a>`).join("");
-  const shown = list.filter((d) => d.section === sec && (!sub || d.sub === sub)).sort(byDiscount);
+  const shown = list.filter((d) => d.section === sec && (!sub || d.sub === sub || (d.also || []).includes(sub))).sort(byDiscount);
   const empty = { fpv: "No hay ofertas FPV ahora mismo.", comercial: "Ahora mismo no hay rebajas reales de drones con cámara. En cuanto aparezca una, saldrá aquí.", juguete: "Ahora mismo no hay ofertas de drones de juguete con descuento real. En cuanto aparezca una, saldrá aquí." }[sec];
   let html = P.ofertas
     .replace('<div class="of-tabs" id="ofTabs" role="tablist"></div>', `<div class="of-tabs" id="ofTabs" role="tablist">${tabs}</div>`)
@@ -206,7 +207,7 @@ for (const [k, label, s, h, lead] of SECS) {
   if (k === "fpv") {
     for (const sub of [...new Set(list.map((d) => d.sub))].filter((x) => x && x !== "Otros")) {
       const sp = `${path}/${slug(sub)}`;
-      const sl = list.filter((d) => d.sub === sub);
+      const sl = list.filter((d) => d.sub === sub || (d.also || []).includes(sub));
       const sh = `Ofertas de ${sub.toLowerCase()} FPV`;
       const slead = `${sl.length} ofertas de ${sub.toLowerCase()} para drones FPV en tiendas de España y Europa, con precio final con IVA y sin aduanas. Se actualiza cada 4 horas.`;
       subPages.push(sub);

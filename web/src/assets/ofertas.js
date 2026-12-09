@@ -16,10 +16,10 @@ function draw(){
   if(!q$('#ofGrid'))return;
   const fixed=!!CFG.sec,cnt=k=>{const n=all.filter(d=>d.section===k).length;return n||(CFG.counts||{})[k]||0};
   q$('#ofTabs').innerHTML=SEC.map(([k,l,slug])=>fixed?`<a class="of-tab${k===sec?' on':''}" href="${(CFG.links||{})[k]||'#'}" style="display:inline-flex;align-items:center;text-decoration:none">${l}<small>${cnt(k)}</small></a>`:`<button class="of-tab${k===sec?' on':''}" data-sec="${k}" role="tab" aria-selected="${k===sec}">${l}<small>${cnt(k)}</small></button>`).join('');
-  const inS=all.filter(d=>d.section===sec),subs=[...new Set(inS.map(d=>d.sub))];
+  const inS=all.filter(d=>d.section===sec),subs=[...new Set(inS.flatMap(d=>[d.sub,...(d.also||[])]))];
   q$('#ofSubs').innerHTML=subs.length>1?[`<button class="chip${!sub?' on':''}" data-sub="">Todo</button>`,...subs.map(s=>`<button class="chip${s===sub?' on':''}" data-sub="${esc(s)}">${esc(tSub(s))}</button>`)].join(''):'';
   const q=q$('#ofQ').value.trim().toLowerCase(),st=q$('#ofStore').value,so=q$('#ofSort').value;
-  const l=inS.filter(d=>(!sub||d.sub===sub)&&(!st||d.store===st)&&(!q||d.title.toLowerCase().includes(q)));
+  const l=inS.filter(d=>(!sub||d.sub===sub||(d.also||[]).includes(sub))&&(!st||d.store===st)&&(!q||d.title.toLowerCase().includes(q)));
   l.sort(so==='asc'?(a,b)=>a.price-b.price:so==='desc'?(a,b)=>b.price-a.price:so==='new'?(a,b)=>String(b.firstSeen).localeCompare(a.firstSeen):so==='discount'?(a,b)=>b.discount-a.discount:(a,b)=>(b.section==='fpv')-(a.section==='fpv')||(b.score||0)-(a.score||0)||b.discount-a.discount);
   q$('#ofGrid').innerHTML=l.map(card).join('')||`<div class="of-empty">${EMPTY[sec]}</div>`;
 }
