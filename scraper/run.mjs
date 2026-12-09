@@ -3,7 +3,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
 import { gunzipSync } from "node:zlib";
-import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD, MODERN, OUTDATED, TOOLS_KEEP, TOOLS_DROP } from "./sources.mjs";
+import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD, MODERN, OUTDATED, TOOLS_KEEP, TOOLS_DROP, isEssential } from "./sources.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
@@ -486,6 +486,7 @@ async function processSource(src) {
         id, store: src.name, storeCountry: src.country, shipping: it.shipping || src.shipping, ...cls,
         title: it.title, url: it.url, image: it.image, price: +it.price.toFixed(2), was: +it.was.toFixed(2), discount,
         lowest: it.price <= min, firstSeen: h.first, ...(src.ships ? { ships: src.ships } : {}),
+        ...(cls.section === "fpv" && cls.sub !== "Básicos para pilotos" && isEssential(it.title) ? { also: ["Básicos para pilotos"] } : {}),
       });
       kept++;
     }

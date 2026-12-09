@@ -230,8 +230,19 @@ export const TOY = ["toy", "juguete", "niños", "kids", "holy stone hs2", "hs210
 // Impresoras 3D y filamento: de las tiendas de impresión 3D solo entran impresoras FDM y TPU (lo que usamos para piezas)
 export const TOOLS_KEEP = /\b(tpu|3d printer|printer|impresora|drucker|imprimante|stampante|kobra|centauri|neptune|ender|k1c?|k1 max|k2|k2 plus|a1|a1 mini|p1s|p1p|p2s|x1c|x1e|h2d|h2s|core one|mk4s?)\b/i;
 export const TOOLS_DROP = /(resin|resina|photon|saturn|mars|halot|refurbished|reacondicionad|nozzle|hotend|hot end|build plate|plate|spare|replacement|ersatz|kit for|accessory|accesorio|enclosure|dryer|scanner|laser|engraver|falcon|sticker|gift card|bundle \d+ ?kg)/i;
+// Básicos para pilotos también muestra (sin quitarlas de su sección) las emisoras ELRS, las gafas FPV y las mochilas
+export function isEssential(title) {
+  const t = ` ${String(title).toLowerCase()} `;
+  if (/(backpack|mochila|rucksack|sac à dos|zaino|plecak|batoh)/.test(t)) return true;
+  const part = /(strap|correa|faceplate|face plate|foam|espuma|lens|lente|antenna|antena|antenne|battery|batería|bateria|batterie|akku|case|funda|estuche|cover|tapa|protector|fan|ventilador|cable|charger|cargador|screen protector|stick end|gimbal|hall|replacement|recambio|spare|module|módulo|modul|receiver|receptor|récepteur|empfänger|\brx\b|nano rx|lanyard|neck strap|skin|sticker|protection|protección|schutz|combo|fly more|bundle|\\bdrone|\\bdron\\b|avata|dji neo|dji flip|whoop|\\bbnf\\b|\\brtf\\b|kit)/;
+  if (part.test(t)) return false;
+  if (/goggle|gafas fpv|fpv brille|lunettes fpv|occhiali fpv|gogle fpv/.test(t)) return true;
+  if (/(radiomaster (pocket|boxer|zorro|tx12|tx15|tx16|gx12|mt12)|jumper (t-?pro|t20|t15|t14|t12|t-?lite|bumblebee)|betafpv literadio|tbs tango|tbs mambo|commando 8)/.test(t)) return true;
+  if (/(transmitter|emisora|radio control|radiocontrol|fernsteuerung|radiocommande|radiocomando)/.test(t) && /(elrs|expresslrs)/.test(t)) return true;
+  return false;
+}
 export const FPV_SUB = [
-  ["Básicos para pilotos", ["impresora 3d","impresoras 3d","3d printer","3d-drucker","imprimante 3d","stampante 3d","drukarka 3d","bambu lab","prusa","creality","elegoo","anycubic","qidi","flashforge","filament","filamento","soldering","soldador","soldadura","estaño","lötkolben","fer à souder","saldatore","multimeter","multímetro","smoke stopper","pinecil","ts101","ts80"]],
+  ["Básicos para pilotos", ["impresora 3d","impresoras 3d","3d printer","3d-drucker","imprimante 3d","stampante 3d","drukarka 3d","bambu lab","prusa","creality","elegoo","anycubic","qidi","flashforge","filament","filamento","soldering","soldador","soldadura","estaño","lötkolben","fer à souder","saldatore","multimeter","multímetro","smoke stopper","pinecil","ts101","ts80","backpack","mochila","rucksack","sac à dos","zaino","plecak","batoh"]],
   ["Aviones y alas", ["flying wing","fixed wing","ala volante","ala fija","avión","avion ","aviones","airplane"," plane","aile volante","flugzeug","nurflügel","glider","planeador","velero rc","warbird","wingspan","envergadura"," wing "]],
   ["Drones", ["bnf", "pnp", "rtf", "drone", "dron ", "whoop", "cinewhoop", "toothpick", "avata", "cuadricóptero"]],
   ["Controladoras de vuelo", ["flight controller", "flightcontroller", "controladora", "contrôleur de vol", "controleur de vol", "flugcontroller", "flugsteuerung", "controllore di volo", "kontroler lotu", "letový kontrolér", " fc ", "stack", " aio", "f405", "f722", "f745", "f7 ", "h743", "h7 ", "g473", "at32f435", "kakute", "matek h7", "matek f4", "matek f7"]],
