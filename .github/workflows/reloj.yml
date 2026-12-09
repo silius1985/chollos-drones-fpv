@@ -1,0 +1,50 @@
+name: Reloj (lanza las tareas a su hora)
+# El programador de GitHub a veces se salta las horas programadas (llegó a pasar 8 h sin lanzar nada).
+# Este reloj se queda encendido casi 6 h, mira cada 2 minutos qué tarea toca y la lanza,
+# y al terminar se vuelve a lanzar a sí mismo. Las horas programadas de cada tarea siguen de reserva:
+# si una tarea ya se ha ejecutado hace poco, el reloj no la repite.
+on:
+  schedule:
+    - cron: "3 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: reloj
+  cancel-in-progress: false
+
+jobs:
+  reloj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: ${{ github.repository }}
+    steps:
+      - name: Lanzar las tareas cuando toca
+        run: |
+          # tarea  cada (minutos)
+          TAREAS="buscar.yml 240
+          noticias.yml 30
+          avisos.yml 30
+          normativa.yml 5760"
+          fin=$(( $(date +%s) + 5*3600 + 45*60 ))
+          ultima() { gh api "repos/$R/actions/workflows/$1/runs?per_page=1" -q '.workflow_runs[0].created_at // "1970-01-01T00:00:00Z"' 2>/dev/null || echo "2100-01-01T00:00:00Z"; }
+          while [ "$(date +%s)" -lt "$fin" ]; do
+            ahora=$(date +%s)
+            echo "$TAREAS" | while read -r w cada; do
+              hace=$(( (ahora - $(date -d "$(ultima "$w")" +%s)) / 60 ))
+              # margen de 3 minutos para no ir por detrás de las horas programadas
+              if [ "$hace" -ge $(( cada - 3 )) ]; then
+                echo "$(date -u +%H:%M) $w: última hace $hace min → la lanzo"
+                gh api -X POST "repos/$R/actions/workflows/$w/dispatches" -f ref=main || echo "  no se pudo lanzar $w"
+              fi
+            done
+            sleep 120
+          done
+      - name: Volver a encender el reloj
+        if: always()
+        run: gh api -X POST "repos/$R/actions/workflows/reloj.yml/dispatches" -f ref=main
