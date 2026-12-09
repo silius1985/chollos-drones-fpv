@@ -30,7 +30,8 @@ jobs:
           TAREAS="buscar.yml 240
           noticias.yml 30
           avisos.yml 30
-          normativa.yml 5760"
+          normativa.yml 5760
+          vigilante.yml 30"
           fin=$(( $(date +%s) + 5*3600 + 45*60 ))
           ultima() { gh api "repos/$R/actions/workflows/$1/runs?per_page=1" -q '.workflow_runs[0].created_at // "1970-01-01T00:00:00Z"' 2>/dev/null || echo "2100-01-01T00:00:00Z"; }
           while [ "$(date +%s)" -lt "$fin" ]; do

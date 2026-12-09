@@ -1,0 +1,27 @@
+name: Vigilante (comprueba la web y la arregla sola)
+on:
+  schedule:
+    - cron: "43 * * * *"
+  workflow_dispatch:
+permissions:
+  actions: write
+  issues: write
+  contents: read
+concurrency:
+  group: vigilante
+  cancel-in-progress: false
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scraper
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Comprobar y arreglar
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scraper/vigilante.mjs

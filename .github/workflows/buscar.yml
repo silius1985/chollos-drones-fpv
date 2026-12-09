@@ -62,3 +62,6 @@ jobs:
       - id: deploy2
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+      - name: Avisar a los buscadores (IndexNow)
+        continue-on-error: true
+        run: node scraper/indexnow.mjs
