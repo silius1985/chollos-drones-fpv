@@ -54,9 +54,9 @@ const P = {};
 P.ad = await read("ad.html");
 P.adBanner = await read("ad-banner.html");
 P.shirt = await read("shirt-banner.html");
-for (const f of ["hero", "ofertas", "cintro", "buscar", "videos", "spots", "pilotos", "mercado", "eventos", "comunidad", "normativa", "recompensas", "anunciate", "admin", "aviso-legal", "privacidad", "cookies"]) P[f] = await read(`pages/${f}.html`);
+for (const f of ["hero", "ofertas", "cintro", "buscar", "videos", "spots", "pilotos", "mercado", "eventos", "comunidad", "normativa", "recompensas", "anunciate", "admin", "aviso-legal", "privacidad", "cookies", "configurador"]) P[f] = await read(`pages/${f}.html`);
 
-const NAV = [["", "Ofertas", "ofertas"], ["buscar", "Comparador"], ["spots", "Spots"], ["videos", "Vídeos"], ["pilotos", "Pilotos"], ["segunda-mano", "Segunda mano"], ["eventos", "Eventos"], ["comunidad", "Comunidad"], ["noticias", "Noticias"], ["normativa", "Normativa"], ["recompensas", "Recompensas"], ["anunciate", "Anúnciate"]];
+const NAV = [["", "Ofertas", "ofertas"], ["buscar", "Comparador"], ["configurador", "Configurador"], ["spots", "Spots"], ["videos", "Vídeos"], ["pilotos", "Pilotos"], ["segunda-mano", "Segunda mano"], ["eventos", "Eventos"], ["comunidad", "Comunidad"], ["noticias", "Noticias"], ["normativa", "Normativa"], ["recompensas", "Recompensas"], ["anunciate", "Anúnciate"]];
 
 function nav(path, L) {
   const cur = path.startsWith("ofertas") || path === "" ? "" : path.split("/")[0];
@@ -254,6 +254,8 @@ const COMMUNITY = [
   ["recompensas", "Recompensas", P.recompensas, ["recompensas"], "Recompensas: participa y gana visibilidad · RadarFPV", "Gana mAh añadiendo spots, avisando de ofertas y publicando eventos. Los mAh suben tu perfil de piloto y destacan tus anuncios."],
   ["anunciate", "Anúnciate", P.anunciate, [], "Publicidad para tiendas y marcas de drones · RadarFPV", "Anuncia tu tienda o marca de drones delante de pilotos que buscan comprar: banners en ofertas, tienda destacada y patrocinio de eventos."],
 ];
+// Configurador de drones
+pages.push({ path: "configurador", title: "Configurador de drones FPV: monta tu dron pieza a pieza y mira el precio · RadarFPV", desc: "Elige chasis, motores, controladora, vídeo, receptor, hélices y baterías en tiendas de la UE, mira el precio total al momento y comprueba que todo encaja.", body: section("configurador", P.configurador, "Configurador"), scripts: ["configurador"], ld: [breadcrumbLd([[null, "Configurador"]]), { "@context": "https://schema.org", "@type": "WebApplication", name: "Configurador de drones FPV de RadarFPV", applicationCategory: "UtilitiesApplication", operatingSystem: "Web", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }] });
 // Textos legales
 for (const [path, label, title, desc] of [
   ["aviso-legal", "Aviso legal", "Aviso legal · RadarFPV", "Titular de RadarFPV, condiciones de uso, enlaces de afiliado y responsabilidad."],

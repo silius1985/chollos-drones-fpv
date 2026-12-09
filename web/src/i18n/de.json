@@ -365,7 +365,19 @@
   "Ofertas por marca": "Angebote nach Marke",
   "Impresoras 3D": "3D-Drucker",
   "Las marcas de FPV y de impresoras 3D que más buscan los pilotos, con sus ofertas de hoy en tiendas de España y Europa.": "Die FPV- und 3D-Drucker-Marken, nach denen Piloten am meisten suchen, mit den heutigen Angeboten in Spanien und Europa.",
-  "Marcas de drones FPV e impresoras 3D: ofertas por marca · RadarFPV": "Marken für FPV-Drohnen und 3D-Drucker: Angebote nach Marke · RadarFPV"
+  "Marcas de drones FPV e impresoras 3D: ofertas por marca · RadarFPV": "Marken für FPV-Drohnen und 3D-Drucker: Angebote nach Marke · RadarFPV",
+  "Configurador": "Konfigurator",
+  "Configurador de drones FPV": "FPV-Drohnen-Konfigurator",
+  "Elige las piezas en las tiendas de la UE, monta tu dron y mira cuánto te cuesta. Si algo no encaja, te avisamos.": "Wähle Teile aus EU-Shops, bau deine Drohne und sieh, was sie kostet. Wenn etwas nicht passt, sagen wir es dir.",
+  "Tamaño:": "Größe:",
+  "Total": "Gesamt",
+  "Compartir mi montaje": "Meinen Build teilen",
+  "Empezar de cero": "Neu beginnen",
+  "Precios de hoy en tiendas de la UE, con IVA. No incluye radio, gafas ni cargador. Antes de comprar, comprueba las medidas en la tienda.": "Heutige Preise in EU-Shops inkl. MwSt. Ohne Funke, Brille und Ladegerät. Prüfe die Maße vor dem Kauf im Shop.",
+  "Quitar": "Entfernen",
+  "Busca un modelo o mira las propuestas": "Modell suchen oder Vorschläge ansehen",
+  "Buscar pieza": "Teil suchen",
+  "Configurador de drones FPV: monta tu dron pieza a pieza y mira el precio · RadarFPV": "FPV-Drohnen-Konfigurator: Drohne Teil für Teil bauen und Preis sehen · RadarFPV"
  },
  "patterns": [
   [
@@ -868,6 +880,22 @@
   "<b>Mapa</b>": "<b>Karte</b>",
   " Tengo al menos 14 años y acepto el <a href=\"/aviso-legal/\" target=\"_blank\">aviso legal</a> y la <a href=\"/privacidad/\" target=\"_blank\">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>": " Ich bin mindestens 14 Jahre alt und akzeptiere das <a href=\"/de/aviso-legal/\" target=\"_blank\">Impressum</a> und die <a href=\"/de/privacidad/\" target=\"_blank\">Datenschutzerklärung</a>: respektvolle Inhalte, regelkonform geflogen und ohne Daten anderer Personen.</label>",
   "{primeros50:'50 primeras',video_mes:'Vídeo del mes',sorteo:'Top del mes'}": "{primeros50:'Erste 50',video_mes:'Video des Monats',sorteo:'Top des Monats'}",
-  "sorteo:'Top del mes'": "sorteo:'Top des Monats'"
+  "sorteo:'Top del mes'": "sorteo:'Top des Monats'",
+  "l:'Chasis'": "l:'Rahmen'",
+  "l:'Motores'": "l:'Motoren'",
+  "l:'Controladora + variador (stack o AIO)'": "l:'Flugcontroller + ESC (Stack oder AIO)'",
+  "l:'Vídeo: cámara + transmisor'": "l:'Video: Kamera + Sender'",
+  "l:'Receptor de radio'": "l:'Funkempfänger'",
+  "l:'Hélices (juegos)'": "l:'Propeller (Sätze)'",
+  "l:'Batería LiPo'": "l:'LiPo-Akku'",
+  "'Elegir…'": "'Wählen…'",
+  ">Elegir<": ">Wählen<",
+  ">Ver<": ">Ansehen<",
+  "Cargando el catálogo de las tiendas…": "Shop-Katalog wird geladen…",
+  "No hay resultados con ese tamaño. Prueba a escribir el modelo que buscas.": "Keine Ergebnisse für diese Größe. Tippe das gesuchte Modell ein.",
+  " de ${SLOTS.length} piezas · ": " von ${SLOTS.length} Teilen · ",
+  "'tienda':'tiendas'": "'Shop':'Shops'",
+  " · más envío de cada tienda": " · zzgl. Versand je Shop",
+  "'Enlace copiado'": "'Link kopiert'"
  }
 }

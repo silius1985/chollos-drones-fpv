@@ -365,7 +365,19 @@
   "Ofertas por marca": "Deals by brand",
   "Impresoras 3D": "3D printers",
   "Las marcas de FPV y de impresoras 3D que más buscan los pilotos, con sus ofertas de hoy en tiendas de España y Europa.": "The FPV and 3D printer brands pilots search for most, with today’s deals in shops across Spain and Europe.",
-  "Marcas de drones FPV e impresoras 3D: ofertas por marca · RadarFPV": "FPV drone and 3D printer brands: deals by brand · RadarFPV"
+  "Marcas de drones FPV e impresoras 3D: ofertas por marca · RadarFPV": "FPV drone and 3D printer brands: deals by brand · RadarFPV",
+  "Configurador": "Builder",
+  "Configurador de drones FPV": "FPV drone builder",
+  "Elige las piezas en las tiendas de la UE, monta tu dron y mira cuánto te cuesta. Si algo no encaja, te avisamos.": "Pick parts from EU shops, build your drone and see what it costs. If something doesn’t fit, we’ll tell you.",
+  "Tamaño:": "Size:",
+  "Total": "Total",
+  "Compartir mi montaje": "Share my build",
+  "Empezar de cero": "Start over",
+  "Precios de hoy en tiendas de la UE, con IVA. No incluye radio, gafas ni cargador. Antes de comprar, comprueba las medidas en la tienda.": "Today’s prices in EU shops, VAT included. Radio, goggles and charger not included. Check sizes in the shop before buying.",
+  "Quitar": "Remove",
+  "Busca un modelo o mira las propuestas": "Search a model or browse suggestions",
+  "Buscar pieza": "Search part",
+  "Configurador de drones FPV: monta tu dron pieza a pieza y mira el precio · RadarFPV": "FPV drone builder: build your drone part by part and see the price · RadarFPV"
  },
  "patterns": [
   [
@@ -868,6 +880,22 @@
   "<b>Mapa</b>": "<b>Map</b>",
   " Tengo al menos 14 años y acepto el <a href=\"/aviso-legal/\" target=\"_blank\">aviso legal</a> y la <a href=\"/privacidad/\" target=\"_blank\">política de privacidad</a>: contenido respetuoso, volado cumpliendo la normativa y sin datos de otras personas.</label>": " I am at least 14 and accept the <a href=\"/en/aviso-legal/\" target=\"_blank\">legal notice</a> and the <a href=\"/en/privacidad/\" target=\"_blank\">privacy policy</a>: respectful content, flown within the rules and without other people’s data.</label>",
   "{primeros50:'50 primeras',video_mes:'Vídeo del mes',sorteo:'Top del mes'}": "{primeros50:'First 50',video_mes:'Video of the month',sorteo:'Top of the month'}",
-  "sorteo:'Top del mes'": "sorteo:'Top of the month'"
+  "sorteo:'Top del mes'": "sorteo:'Top of the month'",
+  "l:'Chasis'": "l:'Frame'",
+  "l:'Motores'": "l:'Motors'",
+  "l:'Controladora + variador (stack o AIO)'": "l:'Flight controller + ESC (stack or AIO)'",
+  "l:'Vídeo: cámara + transmisor'": "l:'Video: camera + transmitter'",
+  "l:'Receptor de radio'": "l:'Radio receiver'",
+  "l:'Hélices (juegos)'": "l:'Props (sets)'",
+  "l:'Batería LiPo'": "l:'LiPo battery'",
+  "'Elegir…'": "'Choose…'",
+  ">Elegir<": ">Choose<",
+  ">Ver<": ">View<",
+  "Cargando el catálogo de las tiendas…": "Loading the shops catalogue…",
+  "No hay resultados con ese tamaño. Prueba a escribir el modelo que buscas.": "No results for that size. Try typing the model you want.",
+  " de ${SLOTS.length} piezas · ": " of ${SLOTS.length} parts · ",
+  "'tienda':'tiendas'": "'shop':'shops'",
+  " · más envío de cada tienda": " · plus each shop’s shipping",
+  "'Enlace copiado'": "'Link copied'"
  }
 }

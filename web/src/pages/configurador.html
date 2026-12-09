@@ -1,0 +1,22 @@
+<section class="band" id="configurador"><div class="wrap">
+  <h2>Configurador de drones FPV</h2>
+  <p class="lead">Elige las piezas en las tiendas de la UE, monta tu dron y mira cuánto te cuesta. Si algo no encaja, te avisamos.</p>
+  <div class="csizes"><span>Tamaño:</span><button class="chip" data-size="whoop">Tiny whoop</button><button class="chip" data-size="s3">2,5–3,5"</button><button class="chip on" data-size="s5">5"</button><button class="chip" data-size="s7">7"</button></div>
+  <div class="cfg">
+    <div class="cfg-left">
+      <div id="cfgSlots"></div>
+      <div class="csum">
+        <div class="cs-tot"><span>Total</span><b id="cfgTotal">0,00 €</b></div>
+        <small id="cfgInfo"></small>
+        <ul id="cfgWarn"></ul>
+        <div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn p" id="cfgShare">Compartir mi montaje</button><button class="btn" id="cfgClear">Empezar de cero</button></div>
+        <p class="sample">Precios de hoy en tiendas de la UE, con IVA. No incluye radio, gafas ni cargador. Antes de comprar, comprueba las medidas en la tienda.</p>
+      </div>
+    </div>
+    <div class="cfg-right" id="cfgPanel">
+      <div class="cp-head"><h3 id="cfgTitle">Chasis</h3><span class="cq"><button type="button" id="cfgMinus" aria-label="Menos">−</button><b id="cfgQn">1</b><button type="button" id="cfgPlus" aria-label="Más">+</button></span><button class="chip" type="button" id="cfgRm">Quitar</button></div>
+      <input id="cfgQ" type="search" placeholder="Busca un modelo o mira las propuestas" aria-label="Buscar pieza">
+      <div id="cfgList"></div>
+    </div>
+  </div>
+</div></section>
