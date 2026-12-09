@@ -345,12 +345,12 @@ html{scrollbar-width:auto;scrollbar-color:#ff4d00 #14171c}
 .bt-lab{flex:none;display:flex;flex-direction:column;justify-content:center;gap:2px;padding:0 18px;background:#ff4d00;color:#fff;text-decoration:none;max-width:250px;position:relative;z-index:1;box-shadow:12px 0 18px #0d0f12}
 .bt-lab b{font:700 17px "Chakra Petch",sans-serif;line-height:1.05;white-space:nowrap}.bt-lab span{font:500 11px/1.25 Inter,sans-serif;opacity:.92}
 .bt-run{flex:1;overflow:hidden;display:flex;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
-.bt-tk{display:flex;align-items:center;gap:14px;width:max-content;animation:btick 90s linear infinite;will-change:transform;padding-left:14px}
+.bt-tk{display:flex;align-items:center;gap:14px;width:max-content;animation:btick 90s linear infinite;padding-left:14px}
 .bt-it{flex:none;display:flex;align-items:center;gap:10px;height:50px;padding:3px 14px 3px 3px;border-radius:12px;background:#ffffff0d;border:1px solid #ffffff14;color:#eef0f3;text-decoration:none;white-space:nowrap}
 .bt-it img{width:44px;height:44px;object-fit:contain;border-radius:9px;background:#fff;flex:none}
 .bt-n{font:600 14px Inter,sans-serif;max-width:260px;overflow:hidden;text-overflow:ellipsis}.bt-p{font:700 15px "Chakra Petch",sans-serif;color:#c8f000}.bt-it em{font:700 12px Inter,sans-serif;font-style:normal;color:#fff;background:#ff4d00;border-radius:6px;padding:2px 6px}
 .bt-it:hover{border-color:#ff4d00}.bticker:hover .bt-tk{animation-play-state:paused}
-@keyframes btick{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@keyframes btick{to{transform:translateX(-50%)}}
 @media (max-width:700px){.bticker{height:56px}.bt-lab{padding:0 10px;max-width:118px}.bt-lab b{font-size:13px;white-space:normal}.bt-lab span{display:none}.bt-it{height:44px}.bt-it img{width:38px;height:38px}.bt-n{font-size:13px;max-width:180px}}
 @media (prefers-reduced-motion:reduce){.bt-tk{animation:none}.bt-run{overflow-x:auto}}
 .mapgate{background:radial-gradient(circle at 30% 30%,#ff4d0022,transparent 60%),repeating-linear-gradient(0deg,#ffffff08 0 1px,transparent 1px 34px),repeating-linear-gradient(90deg,#ffffff08 0 1px,transparent 1px 34px),var(--card)}.mapgate .mg-ic{display:block;font-size:38px;margin-bottom:4px}.mapgate b{font:700 22px "Chakra Petch",sans-serif}.mapgate .btn{min-height:48px;padding:0 26px;font-size:16px}
