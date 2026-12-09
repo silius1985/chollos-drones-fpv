@@ -167,7 +167,24 @@ const pages = [];
   const tk = ALL.filter((d) => d.price >= 15).sort((a, b) => score(b) - score(a)).slice(0, 20).map((d) => `<a href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><b>-${d.discount}%</b>${esc(d.title.slice(0, 48))}<i>${eur(d.price)}</i></a>`).join("");
   const ticker = tk ? `<div class="ticker" aria-label="Últimos chollos"><div class="tk">${tk}${tk}</div></div>` : "";
   const shirt = `<div class="wrap" style="margin-top:-8px">${P.shirt.replace("{{VIDEOS}}", L("videos").replace(/index\.html$/, ""))}</div>`;
-  const body = ticker + hero + shirt + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + cintro;
+  // Banner animado del tema del momento (data/tendencias.json): lleva a Noticias filtradas por ese tema
+  let hotBan = "";
+  {
+    const tend = (await readData("tendencias.json", { temas: [] })).temas || [];
+    const nws = ((await readData("noticias.json", { items: [] })).items || []);
+    const t = tend[0];
+    if (t) {
+      const its = nws.filter((n) => n.hot === t.nombre).slice(0, 6);
+      const heads = its.map((n) => `<span>${esc(n.title_es || n.title)} <em>· ${esc(n.source)}</em></span>`).join("");
+      hotBan = `<div class="wrap"><a class="hotban" href="${L("noticias")}?t=${encodeURIComponent(t.nombre)}">
+  <span class="hb-live"><i></i>EN DIRECTO</span>
+  <span class="hb-txt"><b>🔥 ${esc(t.titulo || `Lo último de ${t.nombre}`)}</b><span>${esc(t.subtitulo || `Todas las novedades de ${t.nombre}, al minuto y en español.`)}</span></span>
+  <span class="hb-cta">${esc(t.boton || `Sigue ${t.nombre} →`)}</span>
+  ${heads ? `<span class="hb-tk"><span class="hb-run">${heads}${heads}</span></span>` : ""}
+</a></div>`;
+    }
+  }
+  const body = ticker + hero + hotBan + shirt + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + cintro;
   pages.push({ path, title: "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas", desc: `Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 120 tiendas de España y Europa. Precio final con IVA y sin aduanas. ${ALL.length} ofertas activas ahora.`, body, scripts: ["ofertas"],
     ld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "RadarFPV", url: `${SITE_URL}/`, inLanguage: "es-ES", description: "Buscador de ofertas de drones y material FPV en tiendas europeas." }, { "@context": "https://schema.org", "@type": "Organization", name: "RadarFPV", url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/og.png` }, itemListLd(top.length ? [...ALL].sort(byDiscount) : [], "Mejores ofertas de drones y FPV")] });
 }

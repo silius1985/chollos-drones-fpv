@@ -272,3 +272,14 @@ body.vplaying *,body.vplaying *::before,body.vplaying *::after{animation-play-st
 @media(max-width:600px){.nrow{grid-template-columns:120px 1fr;gap:12px}.nrow img,.nrow .nph{width:120px;height:80px}.nrow b{font-size:15px}}
 .nfeat .nph{display:block;width:100%;aspect-ratio:16/9;background:#1d2128 url('../assets/logo-mark.svg') center/90px no-repeat}
 .nfeat.hot,.nrow.hot{box-shadow:0 0 0 2px #ff4d00 inset}.nfeat.hot .tag,.nrow.hot .tag{background:#ff4d00;color:#fff}.chip.hotchip{border-color:#ff4d00;color:#ffb000}
+.hotban{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;margin:16px 0 4px;padding:16px 22px 44px;border-radius:18px;text-decoration:none;color:#fff;overflow:hidden;background:linear-gradient(100deg,#0f1a2b,#1b1030 55%,#2a0f12);border:2px solid #ff4d00;box-shadow:0 0 30px rgba(255,77,0,.25)}
+.hotban:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,176,0,.18) 50%,transparent 70%);transform:translateX(-100%);animation:hbshine 3.5s ease-in-out infinite;pointer-events:none}
+.hotban>*{position:relative}.hb-live{display:inline-flex;align-items:center;gap:8px;font:700 13px 'Chakra Petch',sans-serif;letter-spacing:.08em;color:#ff4d00;background:rgba(255,77,0,.12);border:1px solid #ff4d00;padding:6px 10px;border-radius:999px}
+.hb-live i{width:9px;height:9px;border-radius:50%;background:#ff3b30;box-shadow:0 0 0 0 rgba(255,59,48,.7);animation:hbpulse 1.4s infinite}
+.hb-txt b{display:block;font:700 22px/1.2 'Chakra Petch',sans-serif}.hb-txt span{display:block;color:#ffd7b8;font-size:14px;margin-top:4px}
+.hb-cta{background:#ff4d00;color:#fff;font-weight:700;padding:12px 18px;border-radius:12px;white-space:nowrap;animation:hbbounce 2.4s ease-in-out infinite}
+.hb-tk{position:absolute!important;left:0;right:0;bottom:0;height:32px;overflow:hidden;background:rgba(0,0,0,.35);border-top:1px solid rgba(255,77,0,.4);display:flex;align-items:center}
+.hb-run{display:inline-flex;gap:40px;white-space:nowrap;animation:hbtick 40s linear infinite;font-size:13px;color:#fff;padding-left:20px}.hb-run em{color:#ffb000;font-style:normal}
+.hotban:hover .hb-run{animation-play-state:paused}
+@keyframes hbshine{60%,100%{transform:translateX(100%)}}@keyframes hbpulse{70%{box-shadow:0 0 0 10px rgba(255,59,48,0)}100%{box-shadow:0 0 0 0 rgba(255,59,48,0)}}@keyframes hbbounce{50%{transform:translateY(-3px)}}@keyframes hbtick{to{transform:translateX(-50%)}}
+@media(max-width:700px){.hotban{grid-template-columns:1fr;gap:10px;padding:14px 16px 44px}.hb-txt b{font-size:19px}.hb-cta{justify-self:start}}

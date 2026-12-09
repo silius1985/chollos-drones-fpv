@@ -10,6 +10,7 @@ const apply=()=>{const ok=c=>cur==='Todas'||(' '+c.dataset.tag+' ').includes(' '
   list.querySelectorAll('.nday').forEach(h=>{let e=h.nextElementSibling,any=false;while(e&&!e.classList.contains('nday')){if(!e.hidden)any=true;e=e.nextElementSibling}h.hidden=!any});
   const b=$('#nmore');if(b)b.hidden=more||cur!=='Todas'};
 const mb=$('#nmore');if(mb)mb.onclick=()=>{more=true;apply()};
+{const t=new URLSearchParams(location.search).get('t');const b=t&&[...nf.querySelectorAll('[data-nt]')].find(x=>x.dataset.nt===t);if(b){cur=t;[...nf.children].forEach(c=>c.classList.toggle('on',c===b))}}
 nf.onclick=e=>{const b=e.target.closest('[data-nt]');if(!b)return;cur=b.dataset.nt;[...nf.children].forEach(c=>c.classList.toggle('on',c===b));apply()};
 const md=t=>esc(t).split(/\n{2,}/).map(p=>`<p>${p.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(https:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\n/g,'<br>')}</p>`).join('');
 const fd=d=>new Date(d).toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});
