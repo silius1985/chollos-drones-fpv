@@ -311,7 +311,11 @@
   "🔥 Visor revoluciona las DJI Goggles 3": "🔥 Visor révolutionne les DJI Goggles 3",
   "Analógico, OSD propio y más: todas las novedades de Visor, al minuto y en español.": "Analogique, OSD personnalisé et plus : toute l’actualité de Visor, en direct.",
   "Sigue Visor →": "Suivre Visor →",
-  "EN DIRECTO": "EN DIRECT"
+  "EN DIRECTO": "EN DIRECT",
+  "Mis favoritos": "Mes favoris",
+  "Lo que has guardado con el ♡ en ofertas, el comparador y segunda mano. Sin cuenta se guarda en este navegador; con tu cuenta lo tienes en todos tus dispositivos.": "Ce que vous avez enregistré avec ♡ dans les offres, le comparateur et l’occasion. Sans compte, c’est gardé dans ce navigateur ; avec votre compte, sur tous vos appareils.",
+  "Favoritos": "Favoris",
+  "Mis favoritos · RadarFPV": "Mes favoris · RadarFPV"
  },
  "patterns": [
   [
@@ -746,6 +750,12 @@
   "Un clip corto que enseñe cómo vuelas, por ejemplo una órbita con el DJI Neo a tu alrededor. Enlace de YouTube (los Shorts valen) o Vimeo.": "Un court clip qui montre comment vous volez, par exemple une orbite du DJI Neo autour de vous. Lien YouTube (les Shorts fonctionnent) ou Vimeo.",
   "Presentación": "Présentation",
   "El vídeo tiene que ser un enlace de YouTube o Vimeo": "La vidéo doit être un lien YouTube ou Vimeo",
-  "Controladoras de vuelo": "Contrôleurs de vol"
+  "Controladoras de vuelo": "Contrôleurs de vol",
+  "Guardar en favoritos": "Ajouter aux favoris",
+  "Quitar de favoritos": "Retirer des favoris",
+  "Quitado de favoritos": "Retiré des favoris",
+  "Guardado en tus favoritos ♥": "Ajouté à vos favoris ♥",
+  "Volver arriba": "Retour en haut",
+  "♥ Mis favoritos": "♥ Mes favoris"
  }
 }
