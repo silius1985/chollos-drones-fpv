@@ -57,8 +57,13 @@ export const SOURCES = [
   // Básicos para pilotos: impresoras 3D (FDM) y filamento TPU de las tiendas oficiales con almacén en la UE
   { id: "elegoo_eu", fpv: true, tools: true, name: "ELEGOO (tienda UE)", country: "EU", type: "shopify", base: "https://eu.elegoo.com", shipping: "Almacén en la UE, sin aduanas" },
   { id: "anycubic_eu", fpv: true, tools: true, name: "Anycubic (tienda UE)", country: "EU", type: "shopify", base: "https://eu.anycubic3d.com", shipping: "Almacén en la UE, sin aduanas" },
-  { id: "bambulab_eu", fpv: true, tools: true, name: "Bambu Lab (tienda UE)", country: "EU", type: "auto", base: "https://eu.store.bambulab.com", shipping: "Almacén en la UE, sin aduanas" },
-  { id: "creality_eu", fpv: true, tools: true, name: "Creality (tienda UE)", country: "EU", type: "auto", base: "https://store.creality.com/eu", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "bambulab_eu", fpv: true, tools: true, name: "Bambu Lab (tienda UE)", country: "EU", type: "ldcollection", printersOnly: true, base: "https://eu.store.bambulab.com", list: "https://eu.store.bambulab.com/collections/3d-printer", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "creality_eu", fpv: true, tools: true, name: "Creality (tienda UE)", country: "EU", type: "ldcollection", printersOnly: true, base: "https://store.creality.com/eu", list: "https://store.creality.com/eu/collections/3d-printers", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "prusa", fpv: true, tools: true, name: "Prusa Research", country: "CZ", type: "ldcollection", base: "https://www.prusa3d.com", list: "https://www.prusa3d.com/es/", links: "https://www\\.prusa3d\\.com/es/producto/[a-z0-9-]*(?:prusa|core-one|mk4|mini|xl)[a-z0-9-]*/", max: 25, shipping: "Envío desde Chequia, sin aduanas" },
+  { id: "qidi_eu", fpv: true, tools: true, name: "QIDI (tienda UE)", country: "EU", type: "shopify", base: "https://eu.qidi3d.com", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "flashforge_eu", fpv: true, tools: true, name: "Flashforge (tienda UE)", country: "EU", type: "shopify", base: "https://eu.flashforge.com", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "snapmaker_eu", fpv: true, tools: true, name: "Snapmaker (tienda UE)", country: "EU", type: "shopify", base: "https://eu.snapmaker.com", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "artillery_es", fpv: true, tools: true, name: "Artillery (tienda España)", country: "ES", type: "shopify", base: "https://es.artillery3d.com", shipping: "Almacén en la UE, sin aduanas" },
   { id: "itsfpv", fpv: true, name: "ITSFPV", country: "DE", type: "shopify", base: "https://itsfpv.de", shipping: "Envío desde Alemania" },
   { id: "fpvcapital",
     fpv: true, name: "FPV Capital", country: "ES", type: "woo", base: "https://fpvcapital.store", shipping: "Envío desde España" },
@@ -189,6 +194,8 @@ export const SOURCES = [
 // Tiendas de fuera de la UE: SOLO para el comparador (nunca en ofertas). Se avisa de aduanas e IVA de importación.
 const W = (id, name, country, base, from) => ({ id, name, country, base, type: "auto", fpv: true, world: true, shipping: `Envío desde ${from}: aduanas e IVA al recibir` });
 export const WORLD = [
+  { ...W("sovol", "Sovol (oficial)", "CN", "https://www.sovol3d.com", "China/EE. UU."), tools: true },
+  { ...W("kingroon", "Kingroon (oficial)", "CN", "https://kingroon.com", "China"), tools: true },
   // Tiendas oficiales de marcas
   W("w_betafpv", "BetaFPV (oficial)", "CN", "https://betafpv.com", "China/EE. UU."),
   W("w_radiomaster", "RadioMaster (oficial)", "CN", "https://www.radiomasterrc.com", "China"),
@@ -229,7 +236,7 @@ export const TOY = ["toy", "juguete", "niños", "kids", "holy stone hs2", "hs210
 
 // Impresoras 3D y filamento: de las tiendas de impresión 3D solo entran impresoras FDM y TPU (lo que usamos para piezas)
 export const TOOLS_KEEP = /\b(tpu|3d printer|printer|impresora|drucker|imprimante|stampante|kobra|centauri|neptune|ender|k1c?|k1 max|k2|k2 plus|a1|a1 mini|p1s|p1p|p2s|x1c|x1e|h2d|h2s|core one|mk4s?)\b/i;
-export const TOOLS_DROP = /(resin|resina|photon|saturn|mars|halot|refurbished|reacondicionad|nozzle|hotend|hot end|build plate|plate|spare|replacement|ersatz|kit for|accessory|accesorio|enclosure|dryer|scanner|laser|engraver|falcon|sticker|gift card|bundle \d+ ?kg)/i;
+export const TOOLS_DROP = /(resin|resina|photon|saturn|mars|halot|refurbished|reacondicionad|nozzle|hotend|hot end|build plate|plate|spare|replacement|ersatz|kit for|accessory|accesorio|enclosure|dryer|scanner|laser|engraver|falcon|sticker|gift card|egift|bundle \d+ ?kg|adapter|adaptador|filament system|\bcfs\b|\bams\b|webinar|seminario|curso)/i;
 // Básicos para pilotos también muestra (sin quitarlas de su sección) las emisoras ELRS, las gafas FPV y las mochilas
 export function isEssential(title) {
   const t = ` ${String(title).toLowerCase()} `;
