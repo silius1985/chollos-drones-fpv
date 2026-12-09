@@ -225,6 +225,7 @@ export const TOY = ["toy", "juguete", "niños", "kids", "holy stone hs2", "hs210
 export const FPV_SUB = [
   ["Aviones y alas", ["flying wing","fixed wing","ala volante","ala fija","avión","avion ","aviones","airplane"," plane","aile volante","flugzeug","nurflügel","glider","planeador","velero rc","warbird","wingspan","envergadura"," wing "]],
   ["Drones", ["bnf", "pnp", "rtf", "drone", "dron ", "whoop", "cinewhoop", "toothpick", "avata", "cuadricóptero"]],
+  ["Controladoras de vuelo", ["flight controller", "flightcontroller", "controladora", "contrôleur de vol", "controleur de vol", "flugcontroller", "flugsteuerung", "controllore di volo", "kontroler lotu", "letový kontrolér", " fc ", "stack", " aio", "f405", "f722", "f745", "f7 ", "h743", "h7 ", "g473", "at32f435", "kakute", "matek h7", "matek f4", "matek f7"]],
   ["Electrónica", ["stack", "aio", " esc", "flight controller", "contrôleur", "controlador", " f7", " h7", " f4", "f722", "4-in-1", "4in1"]],
   ["Vídeo y gafas", ["goggles", "gafas", "vtx", "camera", "cámara", "caméra", " o4", " o3", "walksnail", "hdzero", "antenna", "antenne", "antena", "air unit"]],
   ["Radios", ["radio", "elrs", "crossfire", "receiver", "récepteur", "receptor", "radiomaster", "commando", "tracer"]],

@@ -306,7 +306,8 @@
   "Noticias de drones y FPV: lanzamientos, DJI y normativa · RadarFPV": "Notizie su droni e FPV: lanci, DJI e normativa · RadarFPV",
   "Cargando noticias…": "Caricamento notizie…",
   "Cada 4 días revisamos las páginas de AESA, el Real Decreto en el BOE y la normativa europea (EASA y el Diario Oficial de la UE); cuando cambian, lo verás aquí y se revisa la guía.": "Ogni 4 giorni controlliamo le pagine dell’AESA, il Regio Decreto nel BOE e la normativa europea (EASA e Gazzetta ufficiale dell’UE); quando cambiano lo vedrai qui e la guida viene rivista.",
-  "Comprobando AESA, BOE y EASA…": "Controllo di AESA, BOE ed EASA…"
+  "Comprobando AESA, BOE y EASA…": "Controllo di AESA, BOE ed EASA…",
+  "Controladoras de vuelo": "Controllori di volo"
  },
  "patterns": [
   [
@@ -740,6 +741,7 @@
   "Vídeo de presentación (opcional)": "Video di presentazione (facoltativo)",
   "Un clip corto que enseñe cómo vuelas, por ejemplo una órbita con el DJI Neo a tu alrededor. Enlace de YouTube (los Shorts valen) o Vimeo.": "Una clip breve che mostri come voli, per esempio un'orbita con il DJI Neo intorno a te. Link YouTube (gli Shorts vanno bene) o Vimeo.",
   "Presentación": "Presentazione",
-  "El vídeo tiene que ser un enlace de YouTube o Vimeo": "Il video deve essere un link di YouTube o Vimeo"
+  "El vídeo tiene que ser un enlace de YouTube o Vimeo": "Il video deve essere un link di YouTube o Vimeo",
+  "Controladoras de vuelo": "Controllori di volo"
  }
 }

@@ -306,7 +306,8 @@
   "Noticias de drones y FPV: lanzamientos, DJI y normativa · RadarFPV": "Drone and FPV news: launches, DJI and regulations · RadarFPV",
   "Cargando noticias…": "Loading news…",
   "Cada 4 días revisamos las páginas de AESA, el Real Decreto en el BOE y la normativa europea (EASA y el Diario Oficial de la UE); cuando cambian, lo verás aquí y se revisa la guía.": "Every 4 days we check AESA's pages, the Royal Decree in the BOE and EU rules (EASA and the EU Official Journal); when they change, you'll see it here and the guide is reviewed.",
-  "Comprobando AESA, BOE y EASA…": "Checking AESA, BOE and EASA…"
+  "Comprobando AESA, BOE y EASA…": "Checking AESA, BOE and EASA…",
+  "Controladoras de vuelo": "Flight controllers"
  },
  "patterns": [
   [
@@ -740,6 +741,7 @@
   "Vídeo de presentación (opcional)": "Intro video (optional)",
   "Un clip corto que enseñe cómo vuelas, por ejemplo una órbita con el DJI Neo a tu alrededor. Enlace de YouTube (los Shorts valen) o Vimeo.": "A short clip that shows how you fly, for example a DJI Neo orbit around you. YouTube link (Shorts work) or Vimeo.",
   "Presentación": "Intro",
-  "El vídeo tiene que ser un enlace de YouTube o Vimeo": "The video must be a YouTube or Vimeo link"
+  "El vídeo tiene que ser un enlace de YouTube o Vimeo": "The video must be a YouTube or Vimeo link",
+  "Controladoras de vuelo": "Flight controllers"
  }
 }
