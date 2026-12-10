@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-10T21:05:39.457Z",
+ "updated": "2026-12-10T21:34:14.320Z",
  "items": [
+  {
+   "title": "Thermal Drone Pilot Who Tracks Deer Finds Missing German Shepherd",
+   "url": "https://dronexl.co/2026/12/10/thermal-drone-finds-missing-german-shepherd-west-virginia/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T20:57:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "CBP Says Its Border Drone Ban Is A 'Control Box' To Learn Who Flies",
+   "url": "https://dronexl.co/2026/12/10/cbp-says-border-drone-ban-control-box-learn-who-flies/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T20:41:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/soldier-skydio-drone-rio-grande-border-texas.webp",
+   "tag": "Normativa",
+   "fpv": false
+  },
+  {
+   "title": "Drone Firm Says Unlicensed Sprayers Pushed It Off New York Farms",
+   "url": "https://dronexl.co/2026/12/10/new-york-drone-firm-backs-away-farm-spraying-unlicensed-operators/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T20:27:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Lanzamientos",
+   "fpv": false
+  },
   {
    "title": "Nueva versión de Betaflight App: 2026.12.2",
    "url": "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.2",
@@ -34,6 +64,26 @@
    "fpv": true,
    "video": true,
    "title_es": "Todo lo que necesitas para empezar con el FPV. En un solo kit. // GEPRC TinyGo 2"
+  },
+  {
+   "title": "Amazon Skips New Haven Drone Meeting as City Cites 92-Decibel Hover",
+   "url": "https://dronexl.co/2026/12/10/amazon-new-haven-drone-meeting-amazon-declined-residents-noise/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T19:56:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2025/12/amzn-mk30-drone-2000x1126.jpg",
+   "tag": "Lanzamientos",
+   "fpv": false
+  },
+  {
+   "title": "Philadelphia Robot Tax Drops 'Aircraft'; Drone Delivery Left Open",
+   "url": "https://dronexl.co/2026/12/10/philadelphia-robot-delivery-tax-aircraft-wing-doordash-drones-2027/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T19:43:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-drone-walmart-box-blue-sky-below.webp",
+   "tag": "Drones",
+   "fpv": false
   },
   {
    "title": "Auterion raises $150 million to expand its military drone software",
