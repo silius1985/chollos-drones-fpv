@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T20:10:24.256Z",
+ "updated": "2026-12-10T20:37:12.768Z",
  "items": [
+  {
+   "title": "Nueva versión de Betaflight App: 2026.12.2",
+   "url": "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.2",
+   "source": "Betaflight App",
+   "lang": "es",
+   "date": "2026-12-10T20:10:24.000Z",
+   "image": "https://avatars.githubusercontent.com/u/6168871?s=60&amp;v=4",
+   "tag": "FPV",
+   "fpv": true,
+   "hot": "Betaflight"
+  },
   {
    "title": "Nueva versión de Betaflight: 2026.12.2",
    "url": "https://github.com/betaflight/betaflight/releases/tag/2026.12.2",
@@ -23,17 +34,6 @@
    "fpv": true,
    "video": true,
    "title_es": "Todo lo que necesitas para empezar con el FPV. En un solo kit. // GEPRC TinyGo 2"
-  },
-  {
-   "title": "Nueva versión de Betaflight App: 2026.12.2",
-   "url": "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.2",
-   "source": "Betaflight App",
-   "lang": "es",
-   "date": "2026-12-10T20:00:45.000Z",
-   "image": "https://avatars.githubusercontent.com/u/6168871?s=60&amp;v=4",
-   "tag": "FPV",
-   "fpv": true,
-   "hot": "Betaflight"
   },
   {
    "title": "Auterion raises $150 million to expand its military drone software",
