@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:30:36.365Z",
+ "updated": "2026-12-10T12:58:55.903Z",
  "items": [
   {
    "title": "UAV Navigation-Grupo Oesía Advances Radar Low-Observability and Resilient Navigation Capabilities for Stealth Missions with Unmanned Vehicles",
@@ -9,7 +9,8 @@
    "date": "2026-12-10T12:07:50.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "UAV Navigation-Grupo Oesía mejora las capacidades de baja observabilidad del radar y de navegación resiliente para misiones furtivas con vehículos no tripulados"
   },
   {
    "title": "Assisted Visual Line of Sight (AVLOS) – Proposal to permit use of an observer under certain conditions – (CD 2625US)",
@@ -19,7 +20,8 @@
    "date": "2026-12-10T12:03:00.000Z",
    "image": "",
    "tag": "Normativa",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Línea de visión asistida (AVLOS): propuesta para permitir el uso de un observador bajo ciertas condiciones – (CD 2625US)"
   },
   {
    "title": "DAEDALUS Kicks Off: Unifly Helps Unlock Dynamic Altitude Layers for Drones",
@@ -29,7 +31,8 @@
    "date": "2026-12-10T11:57:07.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Comienza DAEDALUS: Unifly ayuda a desbloquear capas de altitud dinámicas para drones"
   },
   {
    "title": "Flytrex Joins Toast Partner Ecosystem",
@@ -39,7 +42,8 @@
    "date": "2026-12-10T11:52:03.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Flytrex se une al ecosistema de socios de Toast"
   },
   {
    "title": "DJI Price Going Up Soon in December – Will Goggles 3 and O4 Air Units Get More Expensive?",
