@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:34:14.320Z",
+ "updated": "2026-12-10T22:02:33.171Z",
  "items": [
   {
    "title": "Thermal Drone Pilot Who Tracks Deer Finds Missing German Shepherd",
@@ -9,7 +9,8 @@
    "date": "2026-12-10T20:57:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Un piloto de drones térmicos que rastrea ciervos encuentra a un pastor alemán desaparecido"
   },
   {
    "title": "CBP Says Its Border Drone Ban Is A 'Control Box' To Learn Who Flies",
@@ -19,7 +20,8 @@
    "date": "2026-12-10T20:41:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/soldier-skydio-drone-rio-grande-border-texas.webp",
    "tag": "Normativa",
-   "fpv": false
+   "fpv": false,
+   "title_es": "La CBP afirma que su prohibición de los drones en la frontera es una «caja de control» para saber quién vuela"
   },
   {
    "title": "Drone Firm Says Unlicensed Sprayers Pushed It Off New York Farms",
@@ -29,7 +31,8 @@
    "date": "2026-12-10T20:27:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
    "tag": "Lanzamientos",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Una empresa de drones afirma que los pulverizadores sin licencia la han expulsado de las granjas de Nueva York"
   },
   {
    "title": "Nueva versión de Betaflight App: 2026.12.2",
@@ -73,7 +76,8 @@
    "date": "2026-12-10T19:56:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2025/12/amzn-mk30-drone-2000x1126.jpg",
    "tag": "Lanzamientos",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Amazon no asiste a la reunión sobre drones en New Haven, ya que el Ayuntamiento alega que el ruido de vuelo estacionario es de 92 decibelios"
   },
   {
    "title": "Philadelphia Robot Tax Drops 'Aircraft'; Drone Delivery Left Open",
@@ -83,7 +87,8 @@
    "date": "2026-12-10T19:43:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-drone-walmart-box-blue-sky-below.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El impuesto a los robots de Filadelfia elimina los «aviones»; las entregas con drones quedan en el aire"
   },
   {
    "title": "Auterion raises $150 million to expand its military drone software",
