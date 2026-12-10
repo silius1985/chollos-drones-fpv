@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-10T13:27:20.501Z",
+ "updated": "2026-12-10T13:55:49.712Z",
  "items": [
+  {
+   "title": "Auterion Raises $150M As 100,000 Drones Ship With Its Software",
+   "url": "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T13:24:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/auterion-airlogix-seth-x-strike-drone-germany.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Auterion recauda 150 millones de dólares mientras se envían 100 000 drones con su software"
+  },
+  {
+   "title": "Meridian Chief Says Amazon Never Called Police Before Drone Flights",
+   "url": "https://dronexl.co/2026/12/10/meridian-police-chief-drone-near-miss-amazon-prime-air-council/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T13:11:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-delivery-drone-front-display.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El jefe de policía de Meridian afirma que Amazon nunca llamó a la policía antes de los vuelos de drones"
+  },
+  {
+   "title": "Reno Police Flew a Skydio Drone Over a Gathering, Flight Logs Show",
+   "url": "https://dronexl.co/2026/12/10/reno-police-skydio-drone-gathering-flight-logs-protest-policy/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T12:45:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-x10-drone-front-view-camera-gimbal-dark.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Según los registros de vuelo, la Policía de Reno hizo volar un dron Skydio sobre una concentración"
+  },
   {
    "title": "When a Routine Drone Flight Becomes an Airspace Violation",
    "url": "https://www.suasnews.com/2026/12/when-a-routine-drone-flight-becomes-anairspace-violation/",
@@ -11,6 +44,28 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Cuando un vuelo rutinario de dron se convierte en una violación del espacio aéreo"
+  },
+  {
+   "title": "Wing's Walmart Drones Reach Tampa Bay, Including Pinellas County",
+   "url": "https://dronexl.co/2026/12/10/wing-walmart-tampa-bay-drone-delivery-pinellas-seminole/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T12:28:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/wing-walmart-delivery-drone-tampa-bay.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los drones de Walmart de Wing llegan a la bahía de Tampa, incluido el condado de Pinellas"
+  },
+  {
+   "title": "Portland Would Stop Taking Drone Hub Filings for 120 Days",
+   "url": "https://dronexl.co/2026/12/10/portland-120-day-drone-delivery-facility-moratorium-ordinance/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T12:12:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2025/06/about-amazon-hero-hero001-archive030-aboutamazon-dronedelivery-amz-drones-arizona-24-02-3000x1998-copy-3000x1687-1.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Portland dejaría de aceptar solicitudes de centros de drones durante 120 días"
   },
   {
    "title": "UAV Navigation-Grupo Oesía Advances Radar Low-Observability and Resilient Navigation Capabilities for Stealth Missions with Unmanned Vehicles",
@@ -44,6 +99,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Comienza DAEDALUS: Unifly ayuda a desbloquear capas de altitud dinámicas para drones"
+  },
+  {
+   "title": "Russia Hints Terra Drone's Ukraine Exit Could Free Jailed Reporter",
+   "url": "https://dronexl.co/2026/12/10/russia-terra-drone-ukraine-exit-japanese-journalist-yuki-imai/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T11:54:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/terra-drone-terra-b1-interceptor-drone.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Rusia insinúa que la salida de Terra Drone de Ucrania podría liberar al periodista encarcelado"
   },
   {
    "title": "Flytrex Joins Toast Partner Ecosystem",
