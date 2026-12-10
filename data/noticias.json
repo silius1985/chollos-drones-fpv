@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-10T12:02:02.721Z",
+ "updated": "2026-12-10T12:30:36.365Z",
  "items": [
+  {
+   "title": "UAV Navigation-Grupo Oesía Advances Radar Low-Observability and Resilient Navigation Capabilities for Stealth Missions with Unmanned Vehicles",
+   "url": "https://www.suasnews.com/2026/12/uav-navigation-grupo-oesia-advances-radar-low-observability-and-resilient-navigation-capabilities-for-stealth-missions-with-unmanned-vehicles/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-10T12:07:50.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Assisted Visual Line of Sight (AVLOS) – Proposal to permit use of an observer under certain conditions – (CD 2625US)",
+   "url": "https://www.suasnews.com/2026/12/assisted-visual-line-of-sight-avlos-proposal-to-permit-use-of-an-observer-under-certain-conditions-cd-2625us/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-10T12:03:00.000Z",
+   "image": "",
+   "tag": "Normativa",
+   "fpv": false
+  },
+  {
+   "title": "DAEDALUS Kicks Off: Unifly Helps Unlock Dynamic Altitude Layers for Drones",
+   "url": "https://www.suasnews.com/2026/12/daedalus-kicks-off-unifly-helps-unlock-dynamic-altitude-layers-for-drones/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-10T11:57:07.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Flytrex Joins Toast Partner Ecosystem",
+   "url": "https://www.suasnews.com/2026/12/flytrex-joins-toast-partner-ecosystem/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-10T11:52:03.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "DJI Price Going Up Soon in December – Will Goggles 3 and O4 Air Units Get More Expensive?",
    "url": "https://oscarliang.com/dji-price-going-up-2026/",
@@ -40,7 +80,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-09T18:45:14.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/pingModule.webp?fit=600%2C250&#038;ssl=1",
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "uAvionix lanza pingModule, su receptor ADS-B más pequeño y ligero hasta la fecha, diseñado para fabricantes de equipos originales de drones de gran volumen"
@@ -161,7 +201,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-09T12:35:27.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/06/Origin-Robotics-Blaze.webp?fit=1024%2C683&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Dinamarca despliega el interceptor autónomo BLAZE en vehículos antidrones móviles"
@@ -172,7 +212,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-09T12:31:23.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/pixels-on-target.webp?fit=1200%2C675&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Píxeles en el objetivo, no resolución: cómo dimensionar una carga útil térmica para pequeños UAV"
