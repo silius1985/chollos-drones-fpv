@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:08:51.779Z",
+ "updated": "2026-12-10T20:10:24.256Z",
  "items": [
   {
    "title": "Nueva versión de Betaflight: 2026.12.2",
@@ -13,6 +13,18 @@
    "hot": "Betaflight"
   },
   {
+   "title": "Everything you need to start FPV. In one kit. // GEPRC TinyGo 2",
+   "url": "https://www.youtube.com/watch?v=aQN9gmXOO3Q",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-10T20:01:02.000Z",
+   "image": "https://www.youtube.com/v/aQN9gmXOO3Q?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Todo lo que necesitas para empezar con el FPV. En un solo kit. // GEPRC TinyGo 2"
+  },
+  {
    "title": "Nueva versión de Betaflight App: 2026.12.2",
    "url": "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.2",
    "source": "Betaflight App",
@@ -22,18 +34,6 @@
    "tag": "FPV",
    "fpv": true,
    "hot": "Betaflight"
-  },
-  {
-   "title": "🔴 YO IM BACK FOR THE LIVE STREAMS SORRY ABOUT LAST WEEK I HAD TO GO TO THE HOSPITAL BECAUSE I THOUG",
-   "url": "https://www.youtube.com/watch?v=MY-bA0V-npI",
-   "source": "Botgrinder",
-   "lang": "en",
-   "date": "2026-12-10T18:56:52.000Z",
-   "image": "https://www.youtube.com/v/MY-bA0V-npI?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "🔴 HOLA, VUELVO CON LOS DIRECTOS. PERDONAD POR LA SEMANA PASADA, TUVE QUE IR AL HOSPITAL PORQUE PENSÉ QUE"
   },
   {
    "title": "Auterion raises $150 million to expand its military drone software",
@@ -55,7 +55,7 @@
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-drone-walmart-box-overcast-sky.webp",
    "tag": "Drones",
    "fpv": false,
-   "title_es": "Primer año de Wing en Atlanta: 16 emplazamientos, 300 000 hogares, número de entregas desconocido"
+   "title_es": "Primer año de Wing en Atlanta: 16 emplazamientos, 300 000 hogares, número de entregas ilimitado"
   },
   {
    "title": "Small restaurants finally get a seat in the drone delivery boom",
