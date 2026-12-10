@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-10T19:11:48.145Z",
+ "updated": "2026-12-10T19:27:46.578Z",
  "items": [
+  {
+   "title": "🔴 YO IM BACK FOR THE LIVE STREAMS SORRY ABOUT LAST WEEK I HAD TO GO TO THE HOSPITAL BECAUSE I THOUG",
+   "url": "https://www.youtube.com/watch?v=MY-bA0V-npI",
+   "source": "Botgrinder",
+   "lang": "en",
+   "date": "2026-12-10T18:56:52.000Z",
+   "image": "https://www.youtube.com/v/MY-bA0V-npI?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "🔴 HOLA, VUELVO CON LOS DIRECTOS. PERDONAD POR LA SEMANA PASADA, TUVE QUE IR AL HOSPITAL PORQUE PENSÉ QUE"
+  },
   {
    "title": "Auterion raises $150 million to expand its military drone software",
    "url": "https://dronedj.com/2026/12/10/auterion-funding-series-c-drone/",
@@ -781,18 +793,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Cómo se aplican las normas sobre aeronaves públicas a las aeronaves no tripuladas en el espacio aéreo de Estados Unidos"
-  },
-  {
-   "title": "Q&A Livestream - December 7, 2026",
-   "url": "https://www.youtube.com/watch?v=gqSMNTKtZGg",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-08T03:05:00.000Z",
-   "image": "https://www.youtube.com/v/gqSMNTKtZGg?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Sesión de preguntas y respuestas en directo - 7 de diciembre de 2026"
   },
   {
    "title": "DroneXL Jobs Launches With 4,461 Drone Roles; 1,170 Need a Clearance",
