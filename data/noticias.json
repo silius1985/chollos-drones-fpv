@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T12:58:55.903Z",
+ "updated": "2026-12-10T13:27:20.501Z",
  "items": [
+  {
+   "title": "When a Routine Drone Flight Becomes an Airspace Violation",
+   "url": "https://www.suasnews.com/2026/12/when-a-routine-drone-flight-becomes-anairspace-violation/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-10T12:30:58.000Z",
+   "image": "",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Cuando un vuelo rutinario de dron se convierte en una violación del espacio aéreo"
+  },
   {
    "title": "UAV Navigation-Grupo Oesía Advances Radar Low-Observability and Resilient Navigation Capabilities for Stealth Missions with Unmanned Vehicles",
    "url": "https://www.suasnews.com/2026/12/uav-navigation-grupo-oesia-advances-radar-low-observability-and-resilient-navigation-capabilities-for-stealth-missions-with-unmanned-vehicles/",
@@ -73,7 +84,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-09T18:56:26.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/goldbeck-solar-drone.jpeg?fit=554%2C554&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "GOLDBECK SOLAR obtiene la aprobación del Reino Unido para los drones de mantenimiento autónomos"
