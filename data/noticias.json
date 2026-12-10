@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T13:55:49.712Z",
+ "updated": "2026-12-10T14:24:36.382Z",
  "items": [
+  {
+   "title": "UK – UAS Advisory Committee",
+   "url": "https://www.suasnews.com/2026/12/uk-uas-advisory-committee/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-10T13:54:36.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Reino Unido – Comité Asesor de UAS"
+  },
   {
    "title": "Auterion Raises $150M As 100,000 Drones Ship With Its Software",
    "url": "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/",
@@ -13,6 +24,17 @@
    "title_es": "Auterion recauda 150 millones de dólares mientras se envían 100 000 drones con su software"
   },
   {
+   "title": "Skydio Says R10 Drone Can Lose Power in Flight, in Rare Cases",
+   "url": "https://dronexl.co/2026/12/10/skydio-r10-power-loss-motor-driver-software-fix/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T13:18:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/03/R10-Image-02-w.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Skydio afirma que el dron R10 puede quedarse sin energía en vuelo, en casos excepcionales"
+  },
+  {
    "title": "Meridian Chief Says Amazon Never Called Police Before Drone Flights",
    "url": "https://dronexl.co/2026/12/10/meridian-police-chief-drone-near-miss-amazon-prime-air-council/",
    "source": "DroneXL",
@@ -22,6 +44,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El jefe de policía de Meridian afirma que Amazon nunca llamó a la policía antes de los vuelos de drones"
+  },
+  {
+   "title": "Colombia's President Says Drone Targeted His Helicopter, Killing 2",
+   "url": "https://dronexl.co/2026/12/10/colombia-drone-attack-president-helicopter-pasto-two-dead/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T13:05:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/colombian-air-force-uh-60l-black-hawk-flares.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El presidente de Colombia afirma que un dron atacó su helicóptero, matando a dos personas"
   },
   {
    "title": "Reno Police Flew a Skydio Drone Over a Gathering, Flight Logs Show",
@@ -123,6 +156,17 @@
    "title_es": "Flytrex se une al ecosistema de socios de Toast"
   },
   {
+   "title": "Oppo Teases a Pocket Camera With a 1-Inch Sensor and Two Lenses",
+   "url": "https://dronexl.co/2026/12/10/oppo-pocket-camera-1-inch-dual-lens-17-stops-dji-osmo-pocket/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-10T11:41:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-osmo-pocket-4p-wide-and-tele-cameras.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Oppo presenta una cámara de bolsillo con un sensor de 1 pulgada y dos objetivos"
+  },
+  {
    "title": "DJI Price Going Up Soon in December – Will Goggles 3 and O4 Air Units Get More Expensive?",
    "url": "https://oscarliang.com/dji-price-going-up-2026/",
    "source": "Oscar Liang",
@@ -139,7 +183,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-09T19:00:44.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/helvetis-jabali.webp?fit=600%2C373&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Helvetis publica un precio de partida para el dron VTOL de ala fija Jabali: a partir de 80 000 USD listo para volar"
