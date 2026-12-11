@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T13:18:53.247Z",
+ "updated": "2026-12-11T13:47:21.421Z",
  "items": [
+  {
+   "title": "The Case for Hardware-Agnostic Drone Operations",
+   "url": "https://dronelife.com/2026/12/11/hardware-agnostic-drone-operations/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-11T13:30:38.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/drone-page-full-NEBBLI-scaled.png",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los argumentos a favor de las operaciones con drones independientes del hardware"
+  },
   {
    "title": "Airvolute selected for the NATO DIANA 2027 Accelerator Programme",
    "url": "https://www.suasnews.com/2026/12/airvolute-selected-for-the-nato-diana-2027-accelerator-programme/",
@@ -305,7 +316,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-10T12:30:58.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/zelensky-finnish-airspace.webp?fit=733%2C410&#038;ssl=1",
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Cuando un vuelo rutinario de dron se convierte en una violación del espacio aéreo"
@@ -1643,17 +1654,6 @@
    "tag": "FPV",
    "fpv": true,
    "title_es": "Rebajas del Black Friday 2026: los mejores productos FPV con descuento en Banggood"
-  },
-  {
-   "title": "DJI Osmo Pocket 3 drops to $373 in early Black Friday deal",
-   "url": "https://dronedj.com/2026/11/19/dji-black-friday-pocket-camera/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-20T07:59:43.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/02/dji-pocket-3-vlogging-camera-firmware-update.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Osmo Pocket 3 baja a 373 $ en una oferta anticipada del Black Friday"
   }
  ]
 }
