@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:57:05.439Z",
+ "updated": "2026-12-11T20:25:38.720Z",
  "items": [
   {
    "title": "Visor G3 mod for $60 ... or Open Source for free? // DJI G3 NEW BEST ANALOG FPV GOGGLE",
@@ -13,6 +13,17 @@
    "hot": "Visor",
    "video": true,
    "title_es": "¿Modificación de las gafas G3 por 60 $... o código abierto gratis? // NUEVAS DJI G3, LAS MEJORES GAFAS FPV ANALÓGICAS"
+  },
+  {
+   "title": "Saildrone Is Hiring a Network Engineer in Alameda, California",
+   "url": "https://dronexl.co/2026/12/11/saildrone-is-hiring-a-network-engineer-in-alameda-california/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T19:18:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-saildrone-network-engineer-vehicle-communications-20261211.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Saildrone busca un ingeniero de redes en Alameda, California"
   },
   {
    "title": "Portland Votes 10-0 for Drone Hub Freeze; Next Rules Could Ban Them",
@@ -1641,17 +1652,6 @@
    "tag": "FPV",
    "fpv": false,
    "title_es": "¿Quieres jugar al aire libre? Este dron FPV de 360 grados de DJI ahora cuesta 98 $ menos"
-  },
-  {
-   "title": "Your next travel camera might not be a DJI. Insta360 Luna Pro is now $100 off",
-   "url": "https://dronedj.com/2026/11/27/insta360-luna-camera-travel-holiday/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-28T07:17:30.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/11/insta360-luna-pro-pocket-camera.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Tu próxima cámara de viaje podría no ser una DJI. La Insta360 Luna Pro ahora tiene 100 $ de descuento"
   }
  ]
 }
