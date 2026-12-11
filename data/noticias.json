@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T09:31:04.262Z",
+ "updated": "2026-12-11T09:59:39.249Z",
  "items": [
+  {
+   "title": "Small restaurants finally get a seat in the drone delivery boom",
+   "url": "https://dronedj.com/2026/12/10/flytrex-drone-delivery-toast-food/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-11T07:52:37.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/08/Flytrex-drone-delivery.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los restaurantes pequeños por fin se suman al auge de las entregas con drones"
+  },
   {
    "title": "Australia – Proposed indexation of the commercial drone registration levy – (CD 2621SS)",
    "url": "https://www.suasnews.com/2026/12/australia-proposed-indexation-of-the-commercial-drone-registration-levy-cd-2621ss/",
@@ -11,6 +22,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Australia – Propuesta de indexación de la tasa de registro de drones comerciales – (CD 2621SS)"
+  },
+  {
+   "title": "Auterion raises $150 million to expand its military drone software",
+   "url": "https://dronedj.com/2026/12/10/auterion-funding-series-c-drone/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-11T07:10:23.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/03/auterion-one-way-attack-drone-artemis.jpg?quality=82&#038;strip=all&#038;w=1600",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Auterion recauda 150 millones de dólares para ampliar su «software» para drones militares"
   },
   {
    "title": "‘Shazam for Drones’ Startup Monava Selected for NATO 2027 DIANA Cohort",
@@ -124,17 +146,6 @@
    "title_es": "El impuesto a los robots de Filadelfia elimina los «aviones»; las entregas con drones quedan en el aire"
   },
   {
-   "title": "Auterion raises $150 million to expand its military drone software",
-   "url": "https://dronedj.com/2026/12/10/auterion-funding-series-c-drone/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-10T18:10:23.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/03/auterion-one-way-attack-drone-artemis.jpg?quality=82&#038;strip=all&#038;w=1600",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Auterion recauda 150 millones de dólares para ampliar su «software» para drones militares"
-  },
-  {
    "title": "Wing's Atlanta Year One: 16 Sites, 300K Homes, No Delivery Count",
    "url": "https://dronexl.co/2026/12/10/wing-atlanta-one-year-16-sites-300k-homes-1-7m-miles/",
    "source": "DroneXL",
@@ -144,17 +155,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Primer año de Wing en Atlanta: 16 emplazamientos, 300 000 hogares, número de entregas ilimitado"
-  },
-  {
-   "title": "Small restaurants finally get a seat in the drone delivery boom",
-   "url": "https://dronedj.com/2026/12/10/flytrex-drone-delivery-toast-food/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-10T17:52:37.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/08/Flytrex-drone-delivery.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Los restaurantes pequeños por fin se suman al auge de las entregas con drones"
   },
   {
    "title": "The Race for Faster Autonomous Drones: Czech Researchers Target 350 km/h",
