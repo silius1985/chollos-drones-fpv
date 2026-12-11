@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-11T13:47:21.421Z",
+ "updated": "2026-12-11T14:15:45.445Z",
  "items": [
+  {
+   "title": "The Price of American Drone Dominance: Is the Industry Running Out of Runway? DRONELIFE Exclusive Op-Ed",
+   "url": "https://dronelife.com/2026/12/11/american-drone-industry-outlook-2027/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-11T13:51:39.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2022/02/Skydio-X2D-e1644424982426.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El precio del dominio estadounidense de los drones: ¿se está quedando sin margen de maniobra el sector? Artículo de opinión exclusivo de DRONELIFE"
+  },
+  {
+   "title": "xCraft Cleared by FCC, Federal Rule Targets Foreign Drone Batteries",
+   "url": "https://dronexl.co/2026/12/11/pilot-institute-xcraft-fcc-clearance-foreign-drone-battery-rule-covered-list-exemptions/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T13:50:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pilot-institute-week-395-xcraft-nano-black-ops-drone.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "xCraft aprobada por la FCC; la normativa federal se centra en las baterías de drones extranjeros"
+  },
+  {
+   "title": "Anduril Wins UK Apache Drone Wingman Deal in a UK-Only Tender",
+   "url": "https://dronexl.co/2026/12/11/anduril-uk-27m-project-nyx-apache-loyal-wingman/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T13:41:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/anduril-thunder-project-nyx-apache-wingman.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Anduril se adjudica el contrato de los drones «wingman» Apache del Reino Unido en una licitación exclusiva para el Reino Unido"
+  },
+  {
+   "title": "Amazon Drone Complaints Reach Star as Nampa Says Meridian Was Missed",
+   "url": "https://dronexl.co/2026/12/11/amazon-drone-complaints-star-eagle-idaho-nampa-neighbors/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T13:32:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drone-over-suburban-homes-dolton.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Las quejas sobre los drones de Amazon alcanzan su punto álgido cuando Nampa afirma que Meridian se quedó fuera"
+  },
   {
    "title": "The Case for Hardware-Agnostic Drone Operations",
    "url": "https://dronelife.com/2026/12/11/hardware-agnostic-drone-operations/",
@@ -11,6 +55,39 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Los argumentos a favor de las operaciones con drones independientes del hardware"
+  },
+  {
+   "title": "Senate Bill Would Extend Fixed-Site Drone Rule Into Class E Airspace",
+   "url": "https://dronexl.co/2026/12/11/safe-sites-act-s-5874-recreational-drone-fixed-sites-class-e-airspace/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T13:24:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Un proyecto de ley del Senado ampliaría la norma sobre drones en emplazamientos fijos al espacio aéreo de clase E"
+  },
+  {
+   "title": "AUVSI Asks House To Hand Counter-Drone Powers To Ports And Pipelines",
+   "url": "https://dronexl.co/2026/12/11/auvsi-feddersen-house-testimony-counter-drone-authority-critical-infrastructure/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T13:19:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/auvsi-feddersen-testifies-house-homeland-security-critical-infrastructure.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La AUVSI pide a la Cámara de Representantes que otorgue competencias antidrones a puertos y oleoductos"
+  },
+  {
+   "title": "NORAD Pick Can't Say Who Redacted Port Shuaiba Wounded Count",
+   "url": "https://dronexl.co/2026/12/11/frank-norad-northcom-hearing-port-shuaiba-drone-report/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T13:12:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/port-shuaiba-six-soldiers-dover-dignified-transfer-march-2026.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El portavoz del NORAD no puede decir quién censuró el número de heridos en el puerto de Shuayba"
   },
   {
    "title": "Airvolute selected for the NATO DIANA 2027 Accelerator Programme",
@@ -33,6 +110,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El Sovereign Hunter prueba una innovadora tecnología autónoma británica"
+  },
+  {
+   "title": "Met: London Prison Drone Gangs Sold Drops for Up to £3,000",
+   "url": "https://dronexl.co/2026/12/11/met-police-prison-drone-gangs-95-arrests-19-million-contraband/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T11:10:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/met-police-bodycam-officer-baton-drone-london.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Policía Metropolitana: bandas de drones en cárceles de Londres vendían entregas por hasta 3000 £"
   },
   {
    "title": "Small restaurants finally get a seat in the drone delivery boom",
@@ -1565,95 +1653,6 @@
    "fpv": true,
    "video": true,
    "title_es": "अलिबाग वडखळ रस्ता सुट्टी आली की नेहमीचेच चित्र #अलिबाग #alibag #kokan"
-  },
-  {
-   "title": "Want a drone that captures everything? The A1 is $660 off",
-   "url": "https://dronedj.com/2026/11/23/antigravity-black-friday-drone-discount/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-24T07:50:14.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/11/antigravity-a1-drone-black-friday-discount-deal.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "¿Quieres un dron que lo grabe todo? El A1 tiene un descuento de 660 $"
-  },
-  {
-   "title": "Best FPV Goggles in 2026: Beginner’s Guide to Analog and Digital FPV",
-   "url": "https://oscarliang.com/fpv-goggles/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-11-22T18:00:01.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2020/01/fpv-goggles-buyer-guide-eduardo.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Las mejores gafas FPV de 2026: guía para principiantes sobre FPV analógico y digital"
-  },
-  {
-   "title": "श्री काळबादेवी मंदिर मेढा मालवण #मालवण #malvan #कोकण",
-   "url": "https://www.youtube.com/shorts/gyE4FDUUV_k",
-   "source": "Mads Tech",
-   "lang": "en",
-   "date": "2026-11-22T08:40:04.000Z",
-   "image": "https://www.youtube.com/v/gyE4FDUUV_k?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Templo de Shri Kalbadevi en Medha, Malvan #Malvan #malvan #Konkan"
-  },
-  {
-   "title": "Black Friday makes DJI Flip’s complete drone bundle $234 cheaper",
-   "url": "https://dronedj.com/2026/11/21/dji-flip-drone-black-friday-2/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-22T07:21:10.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/03/dji-flip-best-beginner-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El Black Friday hace que el pack completo del dron DJI Flip cueste 234 $ menos"
-  },
-  {
-   "title": "FPV Deals, Coupons, Discounts & Sales (Updated Regularly)",
-   "url": "https://oscarliang.com/fpv-coupons-good-deals/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-11-22T00:00:31.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/11/fpv-product-coupon-deals-sales-promotions-discount.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Ofertas, cupones, descuentos y rebajas de FPV (se actualizan periódicamente)"
-  },
-  {
-   "title": "SkyeBrowse adds photorealism to drone 3D models, speeds up processing 3X",
-   "url": "https://dronedj.com/2026/11/20/drone-3d-model-skyebrowse-realistic/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-21T07:24:05.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/11/drone-3d-model-SkyeBrowse-Realistic.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "SkyeBrowse añade fotorrealismo a los modelos 3D de drones y acelera el procesamiento 3 veces"
-  },
-  {
-   "title": "Nearly 500 entries later, DJI names its World Heritage 3D winners",
-   "url": "https://dronedj.com/2026/11/20/drone-3d-world-heritage-sites/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-21T07:20:51.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/11/dji-drone-3d-world-heritage-sites.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Casi 500 participaciones después, DJI anuncia a los ganadores del concurso Patrimonio Mundial en 3D"
-  },
-  {
-   "title": "Black Friday Sale 2026: Top Discounted FPV Products on Banggood",
-   "url": "https://oscarliang.com/november-sale-banggood-2026/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-11-21T00:00:36.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/11/banggood-banner-261122.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Rebajas del Black Friday 2026: los mejores productos FPV con descuento en Banggood"
   }
  ]
 }
