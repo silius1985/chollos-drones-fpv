@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:58:27.808Z",
+ "updated": "2026-12-11T23:27:03.407Z",
  "items": [
   {
    "title": "DJI Mic 2 Kit Is $199 on Amazon, $60 Under the Mic 3 Kit",
@@ -321,6 +321,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La «startup» Monava, el «Shazam de los drones», seleccionada para la cohorte DIANA 2027 de la OTAN"
+  },
+  {
+   "title": "FPV Shopping List – Best FPV Drones, Parts & Gear",
+   "url": "https://oscarliang.com/fpv-shopping-list/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-11T00:00:31.000Z",
+   "image": "https://oscarliang.com/wp-content/uploads/2022/11/STP-Hobby-Armor-5C-BNF-FPV-Drone-RushFPV-elrs-rx-vista-link.jpg",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "Lista de la compra de FPV: los mejores drones, piezas y equipos de FPV"
   },
   {
    "title": "DroneXL Opens a Free Drone Pilot Directory, Certificate Required",
@@ -1642,17 +1653,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "DJI abre Pilot 2 a los complementos personalizados para las operaciones con drones de empresas"
-  },
-  {
-   "title": "Building a Budget 7-inch Long Range FPV Drone with 5km Range, Still Worth It in 2026?",
-   "url": "https://oscarliang.com/150-dollar-7inch-fpv-drone/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-11-30T00:00:50.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2024/08/cheap-7inch-fpv-drone-build-long-range-2024-18.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Construir un dron FPV económico de 7 pulgadas de largo alcance con un alcance de 5 km, ¿sigue mereciendo la pena en 2026?"
   }
  ]
 }
