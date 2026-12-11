@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T14:44:16.038Z",
+ "updated": "2026-12-11T15:12:31.854Z",
  "items": [
+  {
+   "title": "From Military Logistics to Wildfire Response: Autonomous Black Hawks Take on Firefighting",
+   "url": "https://dronelife.com/2026/12/11/autonomous-firefighting-helicopters-texas-am-near-earth/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-11T14:45:11.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Near-Earth-Firefighting-Helicopter-Photo-scaled.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "De la logística militar a la respuesta ante incendios forestales: los Black Hawk autónomos se dedican a la lucha contra incendios"
+  },
   {
    "title": "Who Should Have the Authority to Stop Drones? Industry Makes Its Case to Congress",
    "url": "https://dronelife.com/2026/12/11/congress-counter-drone-authority-critical-infrastructure/",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "¿Buscas tu primer dron? Esta puede ser la mejor oferta del Black Friday"
-  },
-  {
-   "title": "DJI’s dual-camera Air 3 hits its lowest price of 2026",
-   "url": "https://dronedj.com/2026/11/24/dji-air-3-drone-deal/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-25T07:54:10.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/06/dji-air-3-drone-buy-now-specs.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El Air 3 de DJI con cámara dual alcanza su precio más bajo de 2024"
   }
  ]
 }
