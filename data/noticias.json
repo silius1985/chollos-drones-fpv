@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T15:12:31.854Z",
+ "updated": "2026-12-11T15:40:55.946Z",
  "items": [
+  {
+   "title": "Amazon Pulls Winfield Drone Hub Plan for a Redesign After Two Delays",
+   "url": "https://dronexl.co/2026/12/11/winfield-illinois-amazon-withdraws-drone-hub-application/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T15:07:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-delivery-drone-front-display.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Amazon retira su proyecto de centro de drones de Winfield para rediseñarlo tras dos retrasos"
+  },
   {
    "title": "From Military Logistics to Wildfire Response: Autonomous Black Hawks Take on Firefighting",
    "url": "https://dronelife.com/2026/12/11/autonomous-firefighting-helicopters-texas-am-near-earth/",
@@ -1641,17 +1652,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "DJI retirará el soporte oficial de 11 productos la semana que viene. Consulta la lista completa."
-  },
-  {
-   "title": "Looking for your first drone? This may be the best Black Friday deal",
-   "url": "https://dronedj.com/2026/11/25/best-dji-deal-flip-drone/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-26T07:09:00.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/08/dji-flip-drone-discount-best-beginner-price.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "¿Buscas tu primer dron? Esta puede ser la mejor oferta del Black Friday"
   }
  ]
 }
