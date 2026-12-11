@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-11T20:54:10.542Z",
+ "updated": "2026-12-11T21:22:45.326Z",
  "items": [
+  {
+   "title": "SFSU Drone Class Trains Broadcast Students for Part 107, Not Hobbies",
+   "url": "https://dronexl.co/2026/12/11/sfsu-students-drone-videography-part-107-class/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T20:49:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/sfsu-drone-videography-class-pacifica-state-beach.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La clase de drones de la SFSU forma a los estudiantes de periodismo para la Parte 107, no para aficiones"
+  },
+  {
+   "title": "FAA's Army-Navy Game Drone Ban Covers All of New York City Saturday",
+   "url": "https://dronexl.co/2026/12/11/army-navy-game-drone-ban-vip-tfr-new-york-city/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T20:36:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/faa-no-drone-zone-army-navy-game-2026.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "La prohibición de drones de la FAA para el partido entre el Ejército y la Armada se extiende a toda la ciudad de Nueva York el sábado"
+  },
+  {
+   "title": "Ukraine Says Its Klyn Drone Swarm Beat Russian EW In First Combat Use",
+   "url": "https://dronexl.co/2026/12/11/ukraine-klyn-drone-swarm-first-combat-use-achilles/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T20:14:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukrainian-strike-drone-night-launch-unmanned-systems-brigade.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Ucrania afirma que su enjambre de drones Klyn superó a la guerra electrónica rusa en su primer uso en combate"
+  },
+  {
+   "title": "Arrow Air Asks the Public to Design Its 485-Pound Open-Source Ag Drone",
+   "url": "https://dronexl.co/2026/12/11/arrow-air-caribou-pt2-open-source-heavy-lift-hexacopter/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T19:57:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/arrow-caribou-pt15-hexacopter-texas.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Arrow Air pide al público que diseñe su dron agrícola de código abierto de 219 kg"
+  },
   {
    "title": "Visor G3 mod for $60 ... or Open Source for free? // DJI G3 NEW BEST ANALOG FPV GOGGLE",
    "url": "https://www.youtube.com/watch?v=xHRo8m72x4k",
@@ -1610,48 +1654,6 @@
    "fpv": true,
    "video": true,
    "title_es": "Tu Mile Dil Khile | Kumar Sanu | Alka Yagnik | Nagarjuna | Criminal | Canción romántica hindi de los 90😍🎹🎻"
-  },
-  {
-   "title": "Nueva versión de EdgeTX: \"Jolly Mon\" v2.11.9",
-   "url": "https://github.com/EdgeTX/edgetx/releases/tag/v2.11.9",
-   "source": "EdgeTX",
-   "lang": "es",
-   "date": "2026-11-29T06:05:49.000Z",
-   "image": "https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4",
-   "tag": "Lanzamientos",
-   "fpv": true
-  },
-  {
-   "title": "Best FPV Drone Gifts in 2026 (That Pilots Actually Want)",
-   "url": "https://oscarliang.com/fpv-gifts/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-11-29T00:00:30.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2017/11/quadcopter-rc-drone-gift-present.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Los mejores regalos de drones FPV de 2026 (que los pilotos realmente quieren)"
-  },
-  {
-   "title": "A 727 km/h y con batería: el dron récord con el que Alemania quiere cazar drones a reacción",
-   "url": "https://www.xataka.com/magnet/alemania-bate-record-velocidad-dron-bateria-727-km-h-para-probar-como-cazar-drones-a-reaccion",
-   "source": "Xataka",
-   "lang": "es",
-   "date": "2026-11-28T18:30:00.000Z",
-   "image": "https://i.blogs.es/7a8929/captura-de-pantalla-2026-11-28-a-las-11.26.54/1024_2000.jpeg",
-   "tag": "Drones",
-   "fpv": false
-  },
-  {
-   "title": "Want to take gaming outdoors? This DJI 360-degree FPV drone is now $98 cheaper",
-   "url": "https://dronedj.com/2026/11/27/dji-avata-360-fpv-drone/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-28T07:41:50.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/10/dji-avata-360-drone-new-firmware-update-2026.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "FPV",
-   "fpv": false,
-   "title_es": "¿Quieres jugar al aire libre? Este dron FPV de 360 grados de DJI ahora cuesta 98 $ menos"
   }
  ]
 }
