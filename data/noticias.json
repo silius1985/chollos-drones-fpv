@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T14:15:45.445Z",
+ "updated": "2026-12-11T14:37:19.839Z",
  "items": [
+  {
+   "title": "Who Should Have the Authority to Stop Drones? Industry Makes Its Case to Congress",
+   "url": "https://dronelife.com/2026/12/11/congress-counter-drone-authority-critical-infrastructure/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-11T14:33:05.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Drone-Over-Substation-at-Sunset.png",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "¿Quién debería tener autoridad para detener los drones? El sector expone sus argumentos ante el Congreso"
+  },
   {
    "title": "The Price of American Drone Dominance: Is the Industry Running Out of Runway? DRONELIFE Exclusive Op-Ed",
    "url": "https://dronelife.com/2026/12/11/american-drone-industry-outlook-2027/",
@@ -1641,18 +1652,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "El Air 3 de DJI con cámara dual alcanza su precio más bajo de 2024"
-  },
-  {
-   "title": "अलिबाग वडखळ रस्ता सुट्टी आली की नेहमीचेच चित्र #अलिबाग #alibag #kokan",
-   "url": "https://www.youtube.com/shorts/T2DQdfvgGZc",
-   "source": "Mads Tech",
-   "lang": "en",
-   "date": "2026-11-24T12:11:09.000Z",
-   "image": "https://www.youtube.com/v/T2DQdfvgGZc?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "अलिबाग वडखळ रस्ता सुट्टी आली की नेहमीचेच चित्र #अलिबाग #alibag #kokan"
   }
  ]
 }
