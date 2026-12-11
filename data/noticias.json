@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-11T12:50:18.946Z",
+ "updated": "2026-12-11T13:18:53.247Z",
  "items": [
+  {
+   "title": "Airvolute selected for the NATO DIANA 2027 Accelerator Programme",
+   "url": "https://www.suasnews.com/2026/12/airvolute-selected-for-the-nato-diana-2027-accelerator-programme/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-11T12:11:36.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Airvolute seleccionada para el Programa Acelerador DIANA 2027 de la OTAN"
+  },
+  {
+   "title": "Sovereign Hunter trials innovative UK autonomous tech",
+   "url": "https://www.suasnews.com/2026/12/sovereign-hunter-trials-innovative-uk-autonomous-tech/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-11T12:02:46.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Sovereign Hunter prueba una innovadora tecnología autónoma británica"
+  },
   {
    "title": "Small restaurants finally get a seat in the drone delivery boom",
    "url": "https://dronedj.com/2026/12/10/flytrex-drone-delivery-toast-food/",
@@ -316,7 +338,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-10T12:07:50.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/uav-navigation-go-low.webp?fit=600%2C340&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "UAV Navigation-Grupo Oesía mejora las capacidades de baja observabilidad del radar y de navegación resiliente para misiones furtivas con vehículos no tripulados"
@@ -327,7 +349,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-10T12:03:00.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/know-your-drone.jpeg?fit=512%2C640&#038;ssl=1",
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Línea de visión asistida (AVLOS): propuesta para permitir el uso de un observador bajo ciertas condiciones – (CD 2625US)"
@@ -1632,28 +1654,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "El DJI Osmo Pocket 3 baja a 373 $ en una oferta anticipada del Black Friday"
-  },
-  {
-   "title": "Don’t wait for Black Friday to grab this DJI drone deal",
-   "url": "https://dronedj.com/2026/11/19/dji-drone-2026-black-friday/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-20T07:58:50.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/07/dji-mini-3-dji-rc-deal-price-2024-sale-1.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "No esperes al Black Friday para hacerte con esta oferta de drones DJI"
-  },
-  {
-   "title": "DJI Osmo Action 4 hits record-low price of just $179",
-   "url": "https://dronedj.com/2026/11/19/dji-action-4-black-friday/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-20T07:38:40.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/07/Osmo-action-4-camera-dji-mimo-app-update.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La DJI Osmo Action 4 alcanza un precio récord, de solo 179 $"
   }
  ]
 }
