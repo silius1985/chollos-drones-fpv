@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:46:19.469Z",
+ "updated": "2026-12-11T07:45:12.455Z",
  "stores": [
   {
    "name": "AliExpress (almacén UE)",
@@ -43,13 +43,6 @@
    ]
   },
   {
-   "name": "iFlight Europe",
-   "ok": true,
-   "items": 106,
-   "deals": 86,
-   "ships": null
-  },
-  {
    "name": "KoneX Drone",
    "ok": true,
    "items": 32,
@@ -83,6 +76,13 @@
     "SI",
     "SK"
    ]
+  },
+  {
+   "name": "iFlight Europe",
+   "ok": true,
+   "items": 106,
+   "deals": 86,
+   "ships": null
   },
   {
    "name": "CNHL (almacén UE)",
@@ -335,234 +335,6 @@
    "ships": null
   },
   {
-   "name": "Artillery (tienda España)",
-   "ok": true,
-   "items": 19,
-   "deals": 0,
-   "ships": [
-    "AC",
-    "AE",
-    "AF",
-    "AG",
-    "AI",
-    "AM",
-    "AO",
-    "AT",
-    "AU",
-    "AW",
-    "AX",
-    "AZ",
-    "BA",
-    "BB",
-    "BD",
-    "BE",
-    "BF",
-    "BG",
-    "BH",
-    "BI",
-    "BJ",
-    "BL",
-    "BM",
-    "BN",
-    "BO",
-    "BQ",
-    "BR",
-    "BS",
-    "BT",
-    "BW",
-    "BZ",
-    "CA",
-    "CC",
-    "CD",
-    "CF",
-    "CG",
-    "CH",
-    "CI",
-    "CK",
-    "CL",
-    "CM",
-    "CN",
-    "CO",
-    "CV",
-    "CW",
-    "CX",
-    "CY",
-    "CZ",
-    "DE",
-    "DJ",
-    "DK",
-    "DM",
-    "DO",
-    "DZ",
-    "EE",
-    "EG",
-    "EH",
-    "ER",
-    "ES",
-    "ET",
-    "FI",
-    "FJ",
-    "FK",
-    "FO",
-    "FR",
-    "GA",
-    "GB",
-    "GD",
-    "GE",
-    "GG",
-    "GH",
-    "GI",
-    "GM",
-    "GN",
-    "GP",
-    "GQ",
-    "GR",
-    "GS",
-    "GW",
-    "GY",
-    "HK",
-    "HN",
-    "HR",
-    "HT",
-    "HU",
-    "ID",
-    "IE",
-    "IM",
-    "IO",
-    "IQ",
-    "IS",
-    "IT",
-    "JE",
-    "JM",
-    "JO",
-    "JP",
-    "KE",
-    "KG",
-    "KH",
-    "KI",
-    "KM",
-    "KN",
-    "KR",
-    "KW",
-    "KY",
-    "KZ",
-    "LA",
-    "LB",
-    "LC",
-    "LI",
-    "LK",
-    "LR",
-    "LS",
-    "LT",
-    "LU",
-    "LV",
-    "LY",
-    "MA",
-    "MC",
-    "MF",
-    "MG",
-    "MK",
-    "ML",
-    "MM",
-    "MN",
-    "MO",
-    "MQ",
-    "MR",
-    "MS",
-    "MT",
-    "MU",
-    "MV",
-    "MW",
-    "MY",
-    "MZ",
-    "NA",
-    "NC",
-    "NE",
-    "NF",
-    "NG",
-    "NI",
-    "NL",
-    "NO",
-    "NP",
-    "NR",
-    "NU",
-    "NZ",
-    "OM",
-    "PA",
-    "PE",
-    "PF",
-    "PG",
-    "PH",
-    "PK",
-    "PL",
-    "PM",
-    "PN",
-    "PS",
-    "PT",
-    "PY",
-    "QA",
-    "RE",
-    "RO",
-    "RS",
-    "RU",
-    "RW",
-    "SA",
-    "SB",
-    "SC",
-    "SD",
-    "SE",
-    "SG",
-    "SH",
-    "SI",
-    "SJ",
-    "SK",
-    "SL",
-    "SM",
-    "SN",
-    "SO",
-    "SR",
-    "SS",
-    "ST",
-    "SX",
-    "SZ",
-    "TA",
-    "TC",
-    "TD",
-    "TF",
-    "TG",
-    "TH",
-    "TJ",
-    "TK",
-    "TL",
-    "TM",
-    "TN",
-    "TO",
-    "TR",
-    "TT",
-    "TV",
-    "TW",
-    "TZ",
-    "UG",
-    "UM",
-    "US",
-    "UY",
-    "UZ",
-    "VC",
-    "VE",
-    "VG",
-    "VN",
-    "VU",
-    "WF",
-    "WS",
-    "XK",
-    "YE",
-    "YT",
-    "ZA",
-    "ZM",
-    "ZW"
-   ]
-  },
-  {
    "name": "ITSFPV",
    "ok": true,
    "items": 3,
@@ -803,6 +575,234 @@
    ]
   },
   {
+   "name": "Artillery (tienda España)",
+   "ok": true,
+   "items": 19,
+   "deals": 0,
+   "ships": [
+    "AC",
+    "AE",
+    "AF",
+    "AG",
+    "AI",
+    "AM",
+    "AO",
+    "AT",
+    "AU",
+    "AW",
+    "AX",
+    "AZ",
+    "BA",
+    "BB",
+    "BD",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BL",
+    "BM",
+    "BN",
+    "BO",
+    "BQ",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BZ",
+    "CA",
+    "CC",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CK",
+    "CL",
+    "CM",
+    "CN",
+    "CO",
+    "CV",
+    "CW",
+    "CX",
+    "CY",
+    "CZ",
+    "DE",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EE",
+    "EG",
+    "EH",
+    "ER",
+    "ES",
+    "ET",
+    "FI",
+    "FJ",
+    "FK",
+    "FO",
+    "FR",
+    "GA",
+    "GB",
+    "GD",
+    "GE",
+    "GG",
+    "GH",
+    "GI",
+    "GM",
+    "GN",
+    "GP",
+    "GQ",
+    "GR",
+    "GS",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "ID",
+    "IE",
+    "IM",
+    "IO",
+    "IQ",
+    "IS",
+    "IT",
+    "JE",
+    "JM",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KR",
+    "KW",
+    "KY",
+    "KZ",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MF",
+    "MG",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MQ",
+    "MR",
+    "MS",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MY",
+    "MZ",
+    "NA",
+    "NC",
+    "NE",
+    "NF",
+    "NG",
+    "NI",
+    "NL",
+    "NO",
+    "NP",
+    "NR",
+    "NU",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PF",
+    "PG",
+    "PH",
+    "PK",
+    "PL",
+    "PM",
+    "PN",
+    "PS",
+    "PT",
+    "PY",
+    "QA",
+    "RE",
+    "RO",
+    "RS",
+    "RU",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SD",
+    "SE",
+    "SG",
+    "SH",
+    "SI",
+    "SJ",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SX",
+    "SZ",
+    "TA",
+    "TC",
+    "TD",
+    "TF",
+    "TG",
+    "TH",
+    "TJ",
+    "TK",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TR",
+    "TT",
+    "TV",
+    "TW",
+    "TZ",
+    "UG",
+    "UM",
+    "US",
+    "UY",
+    "UZ",
+    "VC",
+    "VE",
+    "VG",
+    "VN",
+    "VU",
+    "WF",
+    "WS",
+    "XK",
+    "YE",
+    "YT",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
    "name": "FPV Capital",
    "ok": true,
    "items": 0,
@@ -833,10 +833,10 @@
    "ships": null
   },
   {
-   "name": "dronefpvshop.com",
+   "name": "Creality (tienda UE)",
    "ok": true,
-   "items": 0,
-   "deals": 0,
+   "items": 12,
+   "deals": 5,
    "ships": null
   },
   {
@@ -844,13 +844,6 @@
    "ok": true,
    "items": 0,
    "deals": 0,
-   "ships": null
-  },
-  {
-   "name": "Creality (tienda UE)",
-   "ok": true,
-   "items": 12,
-   "deals": 5,
    "ships": null
   },
   {
@@ -911,23 +904,18 @@
    "ships": null
   },
   {
+   "name": "dronefpvshop.com",
+   "ok": true,
+   "items": 0,
+   "deals": 0,
+   "ships": null
+  },
+  {
    "name": "dauch.fr",
    "ok": true,
    "items": 42,
    "deals": 2,
    "ships": null
-  },
-  {
-   "name": "fpv-fly.fr",
-   "ok": true,
-   "items": 917,
-   "deals": 328,
-   "ships": null
-  },
-  {
-   "name": "all-drones-racers.fr",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "maxterdrone.com",
@@ -942,9 +930,14 @@
    "ships": null
   },
   {
+   "name": "all-drones-racers.fr",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
    "name": "studiosport.fr",
    "ok": true,
-   "items": 1182,
+   "items": 1181,
    "deals": 84,
    "ships": [
     "AD",
@@ -991,6 +984,11 @@
    ]
   },
   {
+   "name": "rc-drone-3d.com",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
    "name": "AMPOW (Ovonic)",
    "ok": true,
    "items": 162,
@@ -1030,9 +1028,11 @@
    ]
   },
   {
-   "name": "rc-drone-3d.com",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
+   "name": "fpv-fly.fr",
+   "ok": true,
+   "items": 917,
+   "deals": 328,
+   "ships": null
   },
   {
    "name": "copterfarm.de",
@@ -1093,6 +1093,11 @@
    "ships": null
   },
   {
+   "name": "fpv-power.de",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
    "name": "electroya.com",
    "ok": true,
    "items": 192,
@@ -1100,16 +1105,16 @@
    "ships": null
   },
   {
-   "name": "fpv-power.de",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
    "name": "antennenfreund.de",
    "ok": true,
    "items": 0,
    "deals": 0,
    "ships": null
+  },
+  {
+   "name": "rc-innovations.es",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "gensace.de",
@@ -1156,13 +1161,6 @@
    ]
   },
   {
-   "name": "drone-doctors.fr",
-   "ok": true,
-   "items": 9,
-   "deals": 6,
-   "ships": null
-  },
-  {
    "name": "ka-nickel.eu",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
@@ -1171,6 +1169,13 @@
    "name": "n-factory.de",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "drone-doctors.fr",
+   "ok": true,
+   "items": 9,
+   "deals": 6,
+   "ships": null
   },
   {
    "name": "mylipo.de",
@@ -1190,9 +1195,11 @@
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "rc-innovations.es",
-   "ok": false,
-   "error": "no se puede leer (sin datos de producto legibles)"
+   "name": "stefansliposhop.de",
+   "ok": true,
+   "items": 0,
+   "deals": 0,
+   "ships": null
   },
   {
    "name": "dynamrc.eu",
@@ -1438,28 +1445,11 @@
    ]
   },
   {
-   "name": "droneful.de",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
-   "name": "stefansliposhop.de",
-   "ok": true,
-   "items": 0,
-   "deals": 0,
-   "ships": null
-  },
-  {
    "name": "rctech.de",
    "ok": true,
    "items": 0,
    "deals": 0,
    "ships": null
-  },
-  {
-   "name": "freakware.de",
-   "ok": false,
-   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "drone24hours.com",
@@ -1500,12 +1490,27 @@
    ]
   },
   {
+   "name": "freakware.de",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "droneful.de",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
    "name": "farinsframes.com",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "fpvcopter.de",
+   "name": "personaldrones.it",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "premium-modellbau.de",
    "ok": true,
    "items": 0,
    "deals": 0,
@@ -1517,17 +1522,12 @@
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "personaldrones.it",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
    "name": "droneshop.nl",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "premium-modellbau.de",
+   "name": "fpvcopter.de",
    "ok": true,
    "items": 0,
    "deals": 0,
@@ -1553,16 +1553,11 @@
    "ships": null
   },
   {
-   "name": "maisondudrone.com",
+   "name": "costruzionedroni.it",
    "ok": true,
-   "items": 119,
-   "deals": 18,
+   "items": 91,
+   "deals": 49,
    "ships": null
-  },
-  {
-   "name": "toprc.nl",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "speeddrones.nl",
@@ -1572,14 +1567,12 @@
    "ships": null
   },
   {
-   "name": "costruzionedroni.it",
-   "ok": true,
-   "items": 91,
-   "deals": 49,
-   "ships": null
+   "name": "quadcoptersenzo.nl",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "quadcoptersenzo.nl",
+   "name": "toprc.nl",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
   },
@@ -1589,10 +1582,17 @@
    "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
+   "name": "maisondudrone.com",
+   "ok": true,
+   "items": 119,
+   "deals": 18,
+   "ships": null
+  },
+  {
    "name": "jonathan.it",
    "ok": true,
-   "items": 500,
-   "deals": 70,
+   "items": 689,
+   "deals": 72,
    "ships": null
   },
   {
@@ -1601,16 +1601,6 @@
    "items": 5,
    "deals": 3,
    "ships": null
-  },
-  {
-   "name": "modell-hubschrauber.at",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
-   "name": "6sfull.cz",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "rotorama.cz",
@@ -1643,6 +1633,16 @@
     "LI",
     "GR"
    ]
+  },
+  {
+   "name": "modell-hubschrauber.at",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "6sfull.cz",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "fyft.cz",
@@ -1689,16 +1689,16 @@
    "ships": null
   },
   {
-   "name": "peckamodel.sk",
+   "name": "rcsvet.sk",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "deals": 0,
    "ships": null
   },
   {
-   "name": "rcsvet.sk",
+   "name": "peckamodel.sk",
    "ok": true,
-   "items": 0,
+   "items": 2,
    "deals": 0,
    "ships": null
   },
@@ -1725,6 +1725,11 @@
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
+   "name": "fn-prototyping.com",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
    "name": "dronexpert.eu",
    "ok": true,
    "items": 0,
@@ -1742,7 +1747,12 @@
    "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
-   "name": "fn-prototyping.com",
+   "name": "fpv.pl",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "rcmaniak.pl",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
   },
@@ -1752,16 +1762,6 @@
    "items": 1000,
    "deals": 3,
    "ships": null
-  },
-  {
-   "name": "rcmaniak.pl",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
-   "name": "fpv.pl",
-   "ok": false,
-   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "shop.prodrone.pl",
@@ -1784,11 +1784,21 @@
    "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
+   "name": "flyrabbit.pl",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
    "name": "nobshop.pl",
    "ok": true,
    "items": 0,
    "deals": 0,
    "ships": null
+  },
+  {
+   "name": "orqafpv.com",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "lipo.si",
@@ -1801,31 +1811,21 @@
    ]
   },
   {
-   "name": "orqafpv.com",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
-   "name": "flyrabbit.pl",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
    "name": "fpvgarage.eu",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
+   "name": "megadron.pl",
+   "ok": true,
+   "items": 118,
+   "deals": 21,
+   "ships": null
+  },
+  {
    "name": "cizfpv.ro",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
-   "name": "rcprofi.sk",
-   "ok": true,
-   "items": 0,
-   "deals": 0,
-   "ships": null
   },
   {
    "name": "fxmodells.ro",
@@ -1838,7 +1838,7 @@
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "dronshop.ro",
+   "name": "rcprofi.sk",
    "ok": true,
    "items": 0,
    "deals": 0,
@@ -1857,19 +1857,21 @@
    "ships": null
   },
   {
-   "name": "fpvracestore.eu",
-   "ok": false,
-   "error": "no se puede leer (sin datos de producto legibles)"
-  },
-  {
-   "name": "der-schweighofer.at",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
+   "name": "dronshop.ro",
+   "ok": true,
+   "items": 0,
+   "deals": 0,
+   "ships": null
   },
   {
    "name": "ariesrc.gr",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "fpvracestore.eu",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "mydroneparts.eu",
@@ -1882,6 +1884,23 @@
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
+   "name": "fpvscape.com",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "der-schweighofer.at",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "rcdalys.lt",
+   "ok": true,
+   "items": 0,
+   "deals": 0,
+   "ships": null
+  },
+  {
    "name": "kopterworx.com",
    "ok": true,
    "items": 408,
@@ -1889,19 +1908,14 @@
    "ships": null
   },
   {
-   "name": "4fpvquad.cz",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
-   "name": "fpvscape.com",
-   "ok": false,
-   "error": "no se puede leer (sin datos de producto legibles)"
-  },
-  {
    "name": "brickracing.com",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "shop.fpv.ee",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "dronai.lt",
@@ -1911,16 +1925,9 @@
    "ships": null
   },
   {
-   "name": "shop.fpv.ee",
+   "name": "4fpvquad.cz",
    "ok": false,
-   "error": "no se puede leer (sin datos de producto legibles)"
-  },
-  {
-   "name": "megadron.pl",
-   "ok": true,
-   "items": 115,
-   "deals": 21,
-   "ships": null
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "verticalhobby.com",
@@ -1928,24 +1935,9 @@
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "1dronas.lt",
-   "ok": true,
-   "items": 51,
-   "deals": 32,
-   "ships": [
-    "LT",
-    "LV",
-    "EE",
-    "FI",
-    "PL"
-   ]
-  },
-  {
-   "name": "dronubode.lv",
-   "ok": true,
-   "items": 0,
-   "deals": 0,
-   "ships": null
+   "name": "droneit.se",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "nordfpv.com",
@@ -1986,19 +1978,44 @@
    ]
   },
   {
-   "name": "droneit.se",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
    "name": "rcflight.se",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
+   "name": "1dronas.lt",
+   "ok": true,
+   "items": 51,
+   "deals": 32,
+   "ships": [
+    "LT",
+    "LV",
+    "EE",
+    "FI",
+    "PL"
+   ]
+  },
+  {
    "name": "dronist.dk",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "dronubode.lv",
+   "ok": true,
+   "items": 0,
+   "deals": 0,
+   "ships": null
+  },
+  {
+   "name": "holte-modelhobby.dk",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "elefun.se",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "emofpvdrones.com",
@@ -2008,23 +2025,6 @@
    "ships": [
     "FI"
    ]
-  },
-  {
-   "name": "elefun.se",
-   "ok": false,
-   "error": "no se puede leer (sin datos de producto legibles)"
-  },
-  {
-   "name": "holte-modelhobby.dk",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
-   "name": "rcdalys.lt",
-   "ok": true,
-   "items": 0,
-   "deals": 0,
-   "ships": null
   },
   {
    "name": "Sovol (oficial)",
@@ -2166,6 +2166,18 @@
    ]
   },
   {
+   "name": "radiocontrolledshop.ie",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
+   "name": "BetaFPV (oficial)",
+   "ok": true,
+   "items": 15,
+   "deals": 0,
+   "ships": null
+  },
+  {
    "name": "Kingroon (oficial)",
    "ok": true,
    "items": 47,
@@ -2228,13 +2240,6 @@
     "VA",
     "XK"
    ]
-  },
-  {
-   "name": "BetaFPV (oficial)",
-   "ok": true,
-   "items": 15,
-   "deals": 0,
-   "ships": null
   },
   {
    "name": "RadioMaster (oficial)",
@@ -2314,11 +2319,6 @@
    ]
   },
   {
-   "name": "radiocontrolledshop.ie",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
-  },
-  {
    "name": "elefun.dk",
    "ok": false,
    "error": "no se puede leer (sin datos de producto legibles)"
@@ -2329,16 +2329,16 @@
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
+   "name": "SpeedyBee (oficial)",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
+  },
+  {
    "name": "iFlight (oficial)",
    "ok": true,
    "items": 0,
    "deals": 0,
    "ships": null
-  },
-  {
-   "name": "SpeedyBee (oficial)",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "HDZero (oficial)",
@@ -2596,16 +2596,16 @@
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
+   "name": "Foxeer (oficial)",
+   "ok": false,
+   "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
    "name": "Flywoo (oficial)",
    "ok": true,
    "items": 0,
    "deals": 0,
    "ships": null
-  },
-  {
-   "name": "Foxeer (oficial)",
-   "ok": false,
-   "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
    "name": "HGLRC (oficial)",
@@ -2858,15 +2858,6 @@
    ]
   },
   {
-   "name": "skanehobby.se",
-   "ok": true,
-   "items": 42,
-   "deals": 2,
-   "ships": [
-    "SE"
-   ]
-  },
-  {
    "name": "Holybro (oficial)",
    "ok": true,
    "items": 0,
@@ -2951,14 +2942,18 @@
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "Tattu / Gens Ace (oficial)",
+   "name": "rc-netbutik.dk",
    "ok": false,
    "error": "no se puede leer (sin mapa de productos)"
   },
   {
-   "name": "rc-netbutik.dk",
-   "ok": false,
-   "error": "no se puede leer (sin mapa de productos)"
+   "name": "skanehobby.se",
+   "ok": true,
+   "items": 42,
+   "deals": 2,
+   "ships": [
+    "SE"
+   ]
   },
   {
    "name": "RaceDayQuads",
@@ -2968,16 +2963,21 @@
    "ships": null
   },
   {
-   "name": "Axisflying (oficial)",
-   "ok": true,
-   "items": 0,
-   "deals": 0,
-   "ships": null
+   "name": "Tattu / Gens Ace (oficial)",
+   "ok": false,
+   "error": "no se puede leer (sin mapa de productos)"
   },
   {
    "name": "Rotor Riot",
    "ok": true,
    "items": 196,
+   "deals": 0,
+   "ships": null
+  },
+  {
+   "name": "Axisflying (oficial)",
+   "ok": true,
+   "items": 0,
    "deals": 0,
    "ships": null
   },
@@ -3238,13 +3238,6 @@
    "error": "no se puede leer (sin datos de producto legibles)"
   },
   {
-   "name": "heliland.com",
-   "ok": true,
-   "items": 630,
-   "deals": 12,
-   "ships": null
-  },
-  {
    "name": "GetFPV",
    "ok": true,
    "items": 885,
@@ -3252,10 +3245,10 @@
    "ships": null
   },
   {
-   "name": "rcshop.lt",
+   "name": "heliland.com",
    "ok": true,
-   "items": 1,
-   "deals": 0,
+   "items": 630,
+   "deals": 12,
    "ships": null
   },
   {
@@ -3276,6 +3269,13 @@
    "name": "onedrone.com",
    "ok": false,
    "error": "no se puede leer (sin datos de producto legibles)"
+  },
+  {
+   "name": "rcshop.lt",
+   "ok": true,
+   "items": 1,
+   "deals": 0,
+   "ships": null
   }
  ],
  "deals": [
@@ -11694,23 +11694,6 @@
    "score": 63.25
   },
   {
-   "id": "speeddrones_nl:/tattu-lipo-1200mah-6s-150c-r-line-50.html",
-   "store": "speeddrones.nl",
-   "storeCountry": "NL",
-   "shipping": "Envío desde Países Bajos, sin aduanas",
-   "section": "fpv",
-   "sub": "Baterías",
-   "title": "Tattu LiPo - 1200mAh - 6S - 150C - R-Line 5.0",
-   "url": "https://www.speeddrones.nl/tattu-lipo-1200mah-6s-150c-r-line-50.html",
-   "image": "https://cdn.webshopapp.com/shops/220682/files/423670820/genspow-tattu-lipo-1200mah-6s-150c-r-line-50.jpg",
-   "price": 33.95,
-   "was": 39.95,
-   "discount": 15,
-   "lowest": true,
-   "firstSeen": "2026-12-08T23:37:20.692Z",
-   "score": 63.25
-  },
-  {
    "id": "costruzionedroni_it:/walksnail-ascent-goggles-visore-fpv-digitale",
    "store": "costruzionedroni.it",
    "storeCountry": "IT",
@@ -11728,6 +11711,23 @@
    "also": [
     "Básicos para pilotos"
    ],
+   "score": 63.25
+  },
+  {
+   "id": "speeddrones_nl:/tattu-lipo-1200mah-6s-150c-r-line-50.html",
+   "store": "speeddrones.nl",
+   "storeCountry": "NL",
+   "shipping": "Envío desde Países Bajos, sin aduanas",
+   "section": "fpv",
+   "sub": "Baterías",
+   "title": "Tattu LiPo - 1200mAh - 6S - 150C - R-Line 5.0",
+   "url": "https://www.speeddrones.nl/tattu-lipo-1200mah-6s-150c-r-line-50.html",
+   "image": "https://cdn.webshopapp.com/shops/220682/files/423670820/genspow-tattu-lipo-1200mah-6s-150c-r-line-50.jpg",
+   "price": 33.95,
+   "was": 39.95,
+   "discount": 15,
+   "lowest": true,
+   "firstSeen": "2026-12-08T23:37:20.692Z",
    "score": 63.25
   },
   {
@@ -15052,23 +15052,6 @@
    "score": 51.1
   },
   {
-   "id": "fpv_fly_fr:/t-motor-velox-v45a-v2-4in1-esc.html",
-   "store": "fpv-fly.fr",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "fpv",
-   "sub": "Electrónica",
-   "title": "T-MOTOR VELOX V45A V2 4IN1 ESC",
-   "url": "https://www.fpv-fly.fr/t-motor-velox-v45a-v2-4in1-esc.html",
-   "image": "https://www.fpv-fly.fr/media/catalog/product/cache/b9b022feb9780527fea1da918d184499/t/-/t-motor-velox-v45a-v2-4in1-esc.jpg",
-   "price": 49.52,
-   "was": 61.9,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-08T10:17:17.059Z",
-   "score": 51
-  },
-  {
    "id": "studiosport_fr:/products/firefly-hex-nano-v1-2-polar-nano-hd-flywoo",
    "store": "studiosport.fr",
    "storeCountry": "FR",
@@ -15128,6 +15111,23 @@
    ],
    "score": 51,
    "tag": "nuevo"
+  },
+  {
+   "id": "fpv_fly_fr:/t-motor-velox-v45a-v2-4in1-esc.html",
+   "store": "fpv-fly.fr",
+   "storeCountry": "FR",
+   "shipping": "Envío desde Francia, sin aduanas",
+   "section": "fpv",
+   "sub": "Electrónica",
+   "title": "T-MOTOR VELOX V45A V2 4IN1 ESC",
+   "url": "https://www.fpv-fly.fr/t-motor-velox-v45a-v2-4in1-esc.html",
+   "image": "https://www.fpv-fly.fr/media/catalog/product/cache/b9b022feb9780527fea1da918d184499/t/-/t-motor-velox-v45a-v2-4in1-esc.jpg",
+   "price": 49.52,
+   "was": 61.9,
+   "discount": 20,
+   "lowest": true,
+   "firstSeen": "2026-12-08T10:17:17.059Z",
+   "score": 51
   },
   {
    "id": "costruzionedroni_it:/speedybee-mario-5-dc-xh-pro-version-fpv-frame",
@@ -19205,7 +19205,7 @@
    "sub": "Básicos para pilotos",
    "title": "TPU 95A Filament 10-100kg Deals",
    "url": "https://eu.anycubic3d.com/products/tpu-filament-10-100kg-deals",
-   "image": "https://cdn.shopify.com/s/files/1/0744/1979/8102/files/TPU_48731e27-e1d0-4f5a-87a7-4a4a9394bfc4.jpg?v=1792745007",
+   "image": "https://cdn.shopify.com/s/files/1/0744/1979/8102/files/TPU_e10ec9f1-7b65-4a71-84b6-ee4e011365c4.jpg?v=1796961582",
    "price": 154.84,
    "was": 389.9,
    "discount": 60,
@@ -22699,23 +22699,6 @@
    "score": 30.5
   },
   {
-   "id": "fpv_fly_fr:/filtre-tbs-nd16-pour-camera-hd-1.html",
-   "store": "fpv-fly.fr",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "fpv",
-   "sub": "Otros",
-   "title": "Filtre TBS ETHIX ND32 pour Gopro 8 / Session 4-5",
-   "url": "https://www.fpv-fly.fr/filtre-tbs-nd16-pour-camera-hd-1.html",
-   "image": "https://www.fpv-fly.fr/media/catalog/product/cache/b9b022feb9780527fea1da918d184499/a/7/a7301147.jpg",
-   "price": 8.9,
-   "was": 13.9,
-   "discount": 36,
-   "lowest": true,
-   "firstSeen": "2026-12-08T10:59:48.027Z",
-   "score": 30.4
-  },
-  {
    "id": "ampow_com:/products/2-pack-ovonic-2s-3000mah-5c-7-4v-lipo-battery-w-xt30-plug",
    "store": "AMPOW (Ovonic)",
    "storeCountry": "DE",
@@ -22763,6 +22746,23 @@
     "SI",
     "SK"
    ],
+   "score": 30.4
+  },
+  {
+   "id": "fpv_fly_fr:/filtre-tbs-nd16-pour-camera-hd-1.html",
+   "store": "fpv-fly.fr",
+   "storeCountry": "FR",
+   "shipping": "Envío desde Francia, sin aduanas",
+   "section": "fpv",
+   "sub": "Otros",
+   "title": "Filtre TBS ETHIX ND32 pour Gopro 8 / Session 4-5",
+   "url": "https://www.fpv-fly.fr/filtre-tbs-nd16-pour-camera-hd-1.html",
+   "image": "https://www.fpv-fly.fr/media/catalog/product/cache/b9b022feb9780527fea1da918d184499/a/7/a7301147.jpg",
+   "price": 8.9,
+   "was": 13.9,
+   "discount": 36,
+   "lowest": true,
+   "firstSeen": "2026-12-08T10:59:48.027Z",
    "score": 30.4
   },
   {
@@ -24837,23 +24837,6 @@
    "score": 26
   },
   {
-   "id": "speeddrones_nl:/fli14-receiver-flysky.html",
-   "store": "speeddrones.nl",
-   "storeCountry": "NL",
-   "shipping": "Envío desde Países Bajos, sin aduanas",
-   "section": "fpv",
-   "sub": "Radios",
-   "title": "Fli14+ receiver Flysky voor FlySky / Underground FPV Nirvana",
-   "url": "https://www.speeddrones.nl/fli14-receiver-flysky.html",
-   "image": "https://cdn.webshopapp.com/shops/220682/files/272424865/fli14-receiver-flysky.jpg",
-   "price": 19.95,
-   "was": 24.95,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-08T15:22:22.712Z",
-   "score": 26
-  },
-  {
    "id": "costruzionedroni_it:/runcam-robin-3-v2-1200tvl-fpv-camera",
    "store": "costruzionedroni.it",
    "storeCountry": "IT",
@@ -24868,6 +24851,23 @@
    "discount": 20,
    "lowest": true,
    "firstSeen": "2026-12-08T03:48:50.853Z",
+   "score": 26
+  },
+  {
+   "id": "speeddrones_nl:/fli14-receiver-flysky.html",
+   "store": "speeddrones.nl",
+   "storeCountry": "NL",
+   "shipping": "Envío desde Países Bajos, sin aduanas",
+   "section": "fpv",
+   "sub": "Radios",
+   "title": "Fli14+ receiver Flysky voor FlySky / Underground FPV Nirvana",
+   "url": "https://www.speeddrones.nl/fli14-receiver-flysky.html",
+   "image": "https://cdn.webshopapp.com/shops/220682/files/272424865/fli14-receiver-flysky.jpg",
+   "price": 19.95,
+   "was": 24.95,
+   "discount": 20,
+   "lowest": true,
+   "firstSeen": "2026-12-08T15:22:22.712Z",
    "score": 26
   },
   {
@@ -28648,40 +28648,6 @@
    "tag": "nuevo"
   },
   {
-   "id": "speeddrones_nl:/foxeer-predator-nano-v5-roodpad.html",
-   "store": "speeddrones.nl",
-   "storeCountry": "NL",
-   "shipping": "Envío desde Países Bajos, sin aduanas",
-   "section": "fpv",
-   "sub": "Otros",
-   "title": "Foxeer Predator V5 Zwart",
-   "url": "https://www.speeddrones.nl/foxeer-predator-nano-v5-roodpad.html",
-   "image": "https://cdn.webshopapp.com/shops/220682/files/376008278/foxeer-predator-nano-v5-rood-pad-versie.jpg",
-   "price": 39.95,
-   "was": 44.95,
-   "discount": 11,
-   "lowest": true,
-   "firstSeen": "2026-12-08T15:22:22.712Z",
-   "score": 18.65
-  },
-  {
-   "id": "speeddrones_nl:/foxeer-predator-nano-v5-zwart.html",
-   "store": "speeddrones.nl",
-   "storeCountry": "NL",
-   "shipping": "Envío desde Países Bajos, sin aduanas",
-   "section": "fpv",
-   "sub": "Otros",
-   "title": "Foxeer Predator V5 Zwart",
-   "url": "https://www.speeddrones.nl/foxeer-predator-nano-v5-zwart.html",
-   "image": "https://cdn.webshopapp.com/shops/220682/files/497909396/foxeer-predator-nano-v5-zwart.jpg",
-   "price": 39.95,
-   "was": 44.95,
-   "discount": 11,
-   "lowest": true,
-   "firstSeen": "2026-12-08T15:22:22.712Z",
-   "score": 18.65
-  },
-  {
    "id": "costruzionedroni_it:/frsky-td-sr12-ricevente-dualband-24ghz-900mhz-long-range",
    "store": "costruzionedroni.it",
    "storeCountry": "IT",
@@ -28713,6 +28679,40 @@
    "discount": 11,
    "lowest": true,
    "firstSeen": "2026-12-08T10:17:17.059Z",
+   "score": 18.65
+  },
+  {
+   "id": "speeddrones_nl:/foxeer-predator-nano-v5-roodpad.html",
+   "store": "speeddrones.nl",
+   "storeCountry": "NL",
+   "shipping": "Envío desde Países Bajos, sin aduanas",
+   "section": "fpv",
+   "sub": "Otros",
+   "title": "Foxeer Predator V5 Zwart",
+   "url": "https://www.speeddrones.nl/foxeer-predator-nano-v5-roodpad.html",
+   "image": "https://cdn.webshopapp.com/shops/220682/files/376008278/foxeer-predator-nano-v5-rood-pad-versie.jpg",
+   "price": 39.95,
+   "was": 44.95,
+   "discount": 11,
+   "lowest": true,
+   "firstSeen": "2026-12-08T15:22:22.712Z",
+   "score": 18.65
+  },
+  {
+   "id": "speeddrones_nl:/foxeer-predator-nano-v5-zwart.html",
+   "store": "speeddrones.nl",
+   "storeCountry": "NL",
+   "shipping": "Envío desde Países Bajos, sin aduanas",
+   "section": "fpv",
+   "sub": "Otros",
+   "title": "Foxeer Predator V5 Zwart",
+   "url": "https://www.speeddrones.nl/foxeer-predator-nano-v5-zwart.html",
+   "image": "https://cdn.webshopapp.com/shops/220682/files/497909396/foxeer-predator-nano-v5-zwart.jpg",
+   "price": 39.95,
+   "was": 44.95,
+   "discount": 11,
+   "lowest": true,
+   "firstSeen": "2026-12-08T15:22:22.712Z",
    "score": 18.65
   },
   {
@@ -29421,7 +29421,7 @@
    "sub": "Básicos para pilotos",
    "title": "TPU 68D 10-100KG Deals",
    "url": "https://eu.anycubic3d.com/products/tpu-68d-10-100kg-deals",
-   "image": "https://cdn.shopify.com/s/files/1/0744/1979/8102/files/TPUforACE.jpg?v=1792745822",
+   "image": "https://cdn.shopify.com/s/files/1/0744/1979/8102/files/TPUforACE_aae928c1-12b0-4b97-816c-1273d246acad.jpg?v=1796967432",
    "price": 213.74,
    "was": 399.88,
    "discount": 47,
@@ -29581,6 +29581,67 @@
    "score": 15.5
   },
   {
+   "id": "studiosport_fr:/products/hoverair-x1-pro-max",
+   "store": "studiosport.fr",
+   "storeCountry": "FR",
+   "shipping": "Envío desde Francia, sin aduanas",
+   "section": "comercial",
+   "sub": "Drones con cámara",
+   "title": "HOVERAir X1 PRO MAX",
+   "url": "https://www.studiosport.fr/products/hoverair-x1-pro-max",
+   "image": "https://cdn.shopify.com/s/files/1/1062/7579/9378/files/hoverair-x1-pro-max-p-image-284710-grande_4cbdb963-dac2-4f5e-9748-c8d136e5c6f7.jpg?v=1796792885",
+   "price": 739,
+   "was": 959,
+   "discount": 23,
+   "lowest": true,
+   "firstSeen": "2026-12-07T21:08:03.847Z",
+   "ships": [
+    "AD",
+    "AT",
+    "BE",
+    "BG",
+    "BL",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GF",
+    "GP",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "ME",
+    "MF",
+    "MQ",
+    "NC",
+    "NL",
+    "NO",
+    "PF",
+    "PL",
+    "PM",
+    "PT",
+    "RE",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "TF",
+    "WF",
+    "YT"
+   ],
+   "score": 15.45,
+   "tag": "nuevo"
+  },
+  {
    "id": "iflighteu:/products/cinelr-7-tpu-3d-prints",
    "store": "iFlight Europe",
    "storeCountry": "AT",
@@ -29645,67 +29706,6 @@
     "SK"
    ],
    "score": 15
-  },
-  {
-   "id": "studiosport_fr:/products/hoverair-x1-pro-max",
-   "store": "studiosport.fr",
-   "storeCountry": "FR",
-   "shipping": "Envío desde Francia, sin aduanas",
-   "section": "comercial",
-   "sub": "Drones con cámara",
-   "title": "HOVERAir X1 PRO MAX",
-   "url": "https://www.studiosport.fr/products/hoverair-x1-pro-max",
-   "image": "https://cdn.shopify.com/s/files/1/1062/7579/9378/files/hoverair-x1-pro-max-p-image-284710-grande_4cbdb963-dac2-4f5e-9748-c8d136e5c6f7.jpg?v=1796792885",
-   "price": 779,
-   "was": 959,
-   "discount": 19,
-   "lowest": true,
-   "firstSeen": "2026-12-07T21:08:03.847Z",
-   "ships": [
-    "AD",
-    "AT",
-    "BE",
-    "BG",
-    "BL",
-    "CH",
-    "CY",
-    "CZ",
-    "DE",
-    "EE",
-    "ES",
-    "FI",
-    "FR",
-    "GF",
-    "GP",
-    "GR",
-    "HR",
-    "HU",
-    "IE",
-    "IT",
-    "LT",
-    "LU",
-    "LV",
-    "ME",
-    "MF",
-    "MQ",
-    "NC",
-    "NL",
-    "NO",
-    "PF",
-    "PL",
-    "PM",
-    "PT",
-    "RE",
-    "RO",
-    "SE",
-    "SI",
-    "SK",
-    "TF",
-    "WF",
-    "YT"
-   ],
-   "score": 14.85,
-   "tag": "nuevo"
   },
   {
    "id": "iflighteu:/products/nazgul-xl5-v1-1-eco-frame-kit",
@@ -32337,6 +32337,23 @@
    "score": 7.3999999999999995
   },
   {
+   "id": "jonathan_it:/it/fms-baionetta-p51-140cm",
+   "store": "jonathan.it",
+   "storeCountry": "IT",
+   "shipping": "Envío desde Italia, sin aduanas",
+   "section": "fpv",
+   "sub": "Electrónica",
+   "title": "FMS Baionetta P51 140cm",
+   "url": "https://shop.jonathan.it/it/fms-baionetta-p51-140cm",
+   "image": "https://shop.jonathan.it/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/f/m/fmssu136.jpg",
+   "price": 10.9,
+   "was": 17,
+   "discount": 36,
+   "lowest": true,
+   "firstSeen": "2026-12-11T07:45:12.455Z",
+   "score": 7.3999999999999995
+  },
+  {
    "id": "iharace:/producto/kit-de-cuadro-defender-25/",
    "store": "Iha Race",
    "storeCountry": "ES",
@@ -33009,6 +33026,23 @@
    "score": 6.2
   },
   {
+   "id": "jonathan_it:/it/fms-baionetta-ali-ask23",
+   "store": "jonathan.it",
+   "storeCountry": "IT",
+   "shipping": "Envío desde Italia, sin aduanas",
+   "section": "fpv",
+   "sub": "Electrónica",
+   "title": "FMS Baionetta ali ASK23",
+   "url": "https://shop.jonathan.it/it/fms-baionetta-ali-ask23",
+   "image": "https://shop.jonathan.it/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/F/M/FMS_23m_ask23_so117_1.jpg",
+   "price": 7.9,
+   "was": 11,
+   "discount": 28,
+   "lowest": true,
+   "firstSeen": "2026-12-11T07:45:12.455Z",
+   "score": 6.2
+  },
+  {
    "id": "dronai_lt:/produktas/huion-kamvas-24/",
    "store": "dronai.lt",
    "storeCountry": "LT",
@@ -33538,23 +33572,6 @@
    "score": 5.75
   },
   {
-   "id": "speeddrones_nl:/mini-antenne-mmcx-connector.html",
-   "store": "speeddrones.nl",
-   "storeCountry": "NL",
-   "shipping": "Envío desde Países Bajos, sin aduanas",
-   "section": "fpv",
-   "sub": "Drones",
-   "title": "Mini antenne MMCX connectorvoor FPV racedrone",
-   "url": "https://www.speeddrones.nl/mini-antenne-mmcx-connector.html",
-   "image": "https://cdn.webshopapp.com/shops/220682/files/299877312/mini-antenne-mmcx-connector.jpg",
-   "price": 5.95,
-   "was": 7.95,
-   "discount": 25,
-   "lowest": true,
-   "firstSeen": "2026-12-08T22:00:04.432Z",
-   "score": 5.75
-  },
-  {
    "id": "costruzionedroni_it:/azor-vista-hd-fpv-digital-frame-215mm-5",
    "store": "costruzionedroni.it",
    "storeCountry": "IT",
@@ -33569,6 +33586,23 @@
    "discount": 25,
    "lowest": true,
    "firstSeen": "2026-12-08T10:59:48.027Z",
+   "score": 5.75
+  },
+  {
+   "id": "speeddrones_nl:/mini-antenne-mmcx-connector.html",
+   "store": "speeddrones.nl",
+   "storeCountry": "NL",
+   "shipping": "Envío desde Países Bajos, sin aduanas",
+   "section": "fpv",
+   "sub": "Drones",
+   "title": "Mini antenne MMCX connectorvoor FPV racedrone",
+   "url": "https://www.speeddrones.nl/mini-antenne-mmcx-connector.html",
+   "image": "https://cdn.webshopapp.com/shops/220682/files/299877312/mini-antenne-mmcx-connector.jpg",
+   "price": 5.95,
+   "was": 7.95,
+   "discount": 25,
+   "lowest": true,
+   "firstSeen": "2026-12-08T22:00:04.432Z",
    "score": 5.75
   },
   {
@@ -33957,6 +33991,57 @@
    "score": 5
   },
   {
+   "id": "flyingfolk_com:/produkt/5040-5042-5045-propeller-5x4-2x3-5x4-5x3-5x4x3-5x4x4-schubkraft/",
+   "store": "flyingfolk.com",
+   "storeCountry": "DE",
+   "shipping": "Envío desde Alemania, sin aduanas",
+   "section": "fpv",
+   "sub": "Hélices",
+   "title": "10x SET verschiedene SCHUBKRAFT 3-Blatt Racing Propeller – 5040 5042 5045 verschiedene Farben",
+   "url": "https://flyingfolk.com/produkt/5040-5042-5045-propeller-5x4-2x3-5x4-5x3-5x4x3-5x4x4-schubkraft/",
+   "image": "https://flyingfolk.com/wp-content/uploads/2020/09/Schubkraft-5040-5042-5045-3-Blade-Blade-Racing-Props-Propeller-colors-1.jpg",
+   "price": 29.41,
+   "was": 36.94,
+   "discount": 20,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 5
+  },
+  {
+   "id": "flyingfolk_com:/produkt/5042-propeller-5x4-2x3-schubkraft-wings-3-blatt-blade-props-cw-ccw-fpv-racing-multicopter-electric-green-10-set/",
+   "store": "flyingfolk.com",
+   "storeCountry": "DE",
+   "shipping": "Envío desde Alemania, sin aduanas",
+   "section": "fpv",
+   "sub": "Hélices",
+   "title": "10x SET 5×4.2×3 SCHUBKRAFT WINGS 3-Blatt Racing Propeller – Electric Green",
+   "url": "https://flyingfolk.com/produkt/5042-propeller-5x4-2x3-schubkraft-wings-3-blatt-blade-props-cw-ccw-fpv-racing-multicopter-electric-green-10-set/",
+   "image": "https://flyingfolk.com/wp-content/uploads/2020/09/10er-Pack-Schubkraft-5042-5x4.2x3-3-Blade-Props-Propeller-electric-green.jpg",
+   "price": 29.41,
+   "was": 36.94,
+   "discount": 20,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 5
+  },
+  {
+   "id": "flyingfolk_com:/produkt/5042-propeller-5x4-2x3-schubkraft-wings-3-blatt-blade-props-cw-ccw-fpv-racing-multicopter-purple-lila-10-set/",
+   "store": "flyingfolk.com",
+   "storeCountry": "DE",
+   "shipping": "Envío desde Alemania, sin aduanas",
+   "section": "fpv",
+   "sub": "Hélices",
+   "title": "10x SET 5×4.2×3 SCHUBKRAFT WINGS 3-Blatt Racing Propeller – Purple",
+   "url": "https://flyingfolk.com/produkt/5042-propeller-5x4-2x3-schubkraft-wings-3-blatt-blade-props-cw-ccw-fpv-racing-multicopter-purple-lila-10-set/",
+   "image": "https://flyingfolk.com/wp-content/uploads/2020/09/10er-Pack-Schubkraft-5042-5x4.2x3-3-Blade-Props-Propeller-Purple.jpg",
+   "price": 29.41,
+   "was": 36.94,
+   "discount": 20,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 5
+  },
+  {
    "id": "fpv_fly_fr:/moteur-flash-1303-5-5500kv-flyfishrc.html",
    "store": "fpv-fly.fr",
    "storeCountry": "FR",
@@ -34073,57 +34158,6 @@
    "discount": 20,
    "lowest": true,
    "firstSeen": "2026-12-08T15:22:22.712Z",
-   "score": 5
-  },
-  {
-   "id": "flyingfolk_com:/produkt/5040-5042-5045-propeller-5x4-2x3-5x4-5x3-5x4x3-5x4x4-schubkraft/",
-   "store": "flyingfolk.com",
-   "storeCountry": "DE",
-   "shipping": "Envío desde Alemania, sin aduanas",
-   "section": "fpv",
-   "sub": "Hélices",
-   "title": "10x SET verschiedene SCHUBKRAFT 3-Blatt Racing Propeller – 5040 5042 5045 verschiedene Farben",
-   "url": "https://flyingfolk.com/produkt/5040-5042-5045-propeller-5x4-2x3-5x4-5x3-5x4x3-5x4x4-schubkraft/",
-   "image": "https://flyingfolk.com/wp-content/uploads/2020/09/Schubkraft-5040-5042-5045-3-Blade-Blade-Racing-Props-Propeller-colors-1.jpg",
-   "price": 29.41,
-   "was": 36.94,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 5
-  },
-  {
-   "id": "flyingfolk_com:/produkt/5042-propeller-5x4-2x3-schubkraft-wings-3-blatt-blade-props-cw-ccw-fpv-racing-multicopter-electric-green-10-set/",
-   "store": "flyingfolk.com",
-   "storeCountry": "DE",
-   "shipping": "Envío desde Alemania, sin aduanas",
-   "section": "fpv",
-   "sub": "Hélices",
-   "title": "10x SET 5×4.2×3 SCHUBKRAFT WINGS 3-Blatt Racing Propeller – Electric Green",
-   "url": "https://flyingfolk.com/produkt/5042-propeller-5x4-2x3-schubkraft-wings-3-blatt-blade-props-cw-ccw-fpv-racing-multicopter-electric-green-10-set/",
-   "image": "https://flyingfolk.com/wp-content/uploads/2020/09/10er-Pack-Schubkraft-5042-5x4.2x3-3-Blade-Props-Propeller-electric-green.jpg",
-   "price": 29.41,
-   "was": 36.94,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 5
-  },
-  {
-   "id": "flyingfolk_com:/produkt/5042-propeller-5x4-2x3-schubkraft-wings-3-blatt-blade-props-cw-ccw-fpv-racing-multicopter-purple-lila-10-set/",
-   "store": "flyingfolk.com",
-   "storeCountry": "DE",
-   "shipping": "Envío desde Alemania, sin aduanas",
-   "section": "fpv",
-   "sub": "Hélices",
-   "title": "10x SET 5×4.2×3 SCHUBKRAFT WINGS 3-Blatt Racing Propeller – Purple",
-   "url": "https://flyingfolk.com/produkt/5042-propeller-5x4-2x3-schubkraft-wings-3-blatt-blade-props-cw-ccw-fpv-racing-multicopter-purple-lila-10-set/",
-   "image": "https://flyingfolk.com/wp-content/uploads/2020/09/10er-Pack-Schubkraft-5042-5x4.2x3-3-Blade-Props-Propeller-Purple.jpg",
-   "price": 29.41,
-   "was": 36.94,
-   "discount": 20,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 5
   },
   {
@@ -35352,40 +35386,6 @@
    "score": 4.25
   },
   {
-   "id": "iflighteu:/products/vci-4215-630kv",
-   "store": "iFlight Europe",
-   "storeCountry": "AT",
-   "shipping": "Envío desde Austria, sin aduanas",
-   "section": "fpv",
-   "sub": "Motores",
-   "title": "VCI 4215 630KV FPV-Motor",
-   "url": "https://iflight-rc.eu/products/vci-4215-630kv",
-   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/files/vci-4215-630kv-fpv-motor-iflight-europe-4494626.jpg?v=1779288735",
-   "price": 50.92,
-   "was": 59.9,
-   "discount": 15,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 4.25
-  },
-  {
-   "id": "iflighteu:/products/vci-4218-350kv",
-   "store": "iFlight Europe",
-   "storeCountry": "AT",
-   "shipping": "Envío desde Austria, sin aduanas",
-   "section": "fpv",
-   "sub": "Vídeo y gafas",
-   "title": "VCI 4218 350KV FPV-Motor",
-   "url": "https://iflight-rc.eu/products/vci-4218-350kv",
-   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/files/vci-4218-350kv-fpv-motor-iflight-europe-7111018.jpg?v=1779288736",
-   "price": 59.42,
-   "was": 69.9,
-   "discount": 15,
-   "lowest": true,
-   "firstSeen": "2026-12-07T20:59:12.297Z",
-   "score": 4.25
-  },
-  {
    "id": "konex:/products/konex-ultra-light-rgb-leds-pack-8-leds",
    "store": "KoneX Drone",
    "storeCountry": "ES",
@@ -35429,6 +35429,40 @@
     "SI",
     "SK"
    ],
+   "score": 4.25
+  },
+  {
+   "id": "iflighteu:/products/vci-4215-630kv",
+   "store": "iFlight Europe",
+   "storeCountry": "AT",
+   "shipping": "Envío desde Austria, sin aduanas",
+   "section": "fpv",
+   "sub": "Motores",
+   "title": "VCI 4215 630KV FPV-Motor",
+   "url": "https://iflight-rc.eu/products/vci-4215-630kv",
+   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/files/vci-4215-630kv-fpv-motor-iflight-europe-4494626.jpg?v=1779288735",
+   "price": 50.92,
+   "was": 59.9,
+   "discount": 15,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
+   "score": 4.25
+  },
+  {
+   "id": "iflighteu:/products/vci-4218-350kv",
+   "store": "iFlight Europe",
+   "storeCountry": "AT",
+   "shipping": "Envío desde Austria, sin aduanas",
+   "section": "fpv",
+   "sub": "Vídeo y gafas",
+   "title": "VCI 4218 350KV FPV-Motor",
+   "url": "https://iflight-rc.eu/products/vci-4218-350kv",
+   "image": "https://cdn.shopify.com/s/files/1/0657/0527/9753/files/vci-4218-350kv-fpv-motor-iflight-europe-7111018.jpg?v=1779288736",
+   "price": 59.42,
+   "was": 69.9,
+   "discount": 15,
+   "lowest": true,
+   "firstSeen": "2026-12-07T20:59:12.297Z",
    "score": 4.25
   },
   {
