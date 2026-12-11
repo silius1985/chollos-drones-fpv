@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-11T19:00:01.839Z",
+ "updated": "2026-12-11T19:28:36.297Z",
  "items": [
+  {
+   "title": "Visor G3 mod for $60 ... or Open Source for free? // DJI G3 NEW BEST ANALOG FPV GOGGLE",
+   "url": "https://www.youtube.com/watch?v=xHRo8m72x4k",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-11T19:21:43.000Z",
+   "image": "https://www.youtube.com/v/xHRo8m72x4k?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "hot": "Visor",
+   "video": true,
+   "title_es": "¿Modificación de las gafas G3 por 60 $... o código abierto gratis? // NUEVAS DJI G3, LAS MEJORES GAFAS FPV ANALÓGICAS"
+  },
   {
    "title": "Portland Votes 10-0 for Drone Hub Freeze; Next Rules Could Ban Them",
    "url": "https://dronexl.co/2026/12/11/portland-council-passes-120-day-drone-delivery-hub-moratorium/",
@@ -308,18 +321,6 @@
    "tag": "FPV",
    "fpv": true,
    "hot": "Betaflight"
-  },
-  {
-   "title": "Everything you need to start FPV. In one kit. // GEPRC TinyGo 2",
-   "url": "https://www.youtube.com/watch?v=aQN9gmXOO3Q",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-10T20:01:02.000Z",
-   "image": "https://www.youtube.com/v/aQN9gmXOO3Q?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Todo lo que necesitas para empezar con el FPV. En un solo kit. // GEPRC TinyGo 2"
   },
   {
    "title": "Amazon Skips New Haven Drone Meeting as City Cites 92-Decibel Hover",
