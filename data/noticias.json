@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T15:40:55.946Z",
+ "updated": "2026-12-11T16:09:23.752Z",
  "items": [
+  {
+   "title": "Portland Votes 10-0 for Drone Hub Freeze; Next Rules Could Ban Them",
+   "url": "https://dronexl.co/2026/12/11/portland-council-passes-120-day-drone-delivery-hub-moratorium/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T15:26:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/amazon-mk30-drone-display-stand-front.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Portland vota 10-0 a favor de la paralización de los centros de drones; las próximas normas podrían prohibirlos"
+  },
   {
    "title": "Amazon Pulls Winfield Drone Hub Plan for a Redesign After Two Delays",
    "url": "https://dronexl.co/2026/12/11/winfield-illinois-amazon-withdraws-drone-hub-application/",
@@ -11,6 +22,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Amazon retira su proyecto de centro de drones de Winfield para rediseñarlo tras dos retrasos"
+  },
+  {
+   "title": "Xtra's Muse 2 Pro Is on Sale in the US Without FCC Authorization",
+   "url": "https://dronexl.co/2026/12/11/xtra-muse-2-pro-on-sale-us-without-fcc-authorization/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T14:54:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/06/4_1d6a56cc-8922-4fa0-ad32-bee51a9ab871_1.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Muse 2 Pro de Xtra está a la venta en EE. UU. sin la autorización de la FCC"
   },
   {
    "title": "From Military Logistics to Wildfire Response: Autonomous Black Hawks Take on Firefighting",
@@ -24,6 +46,17 @@
    "title_es": "De la logística militar a la respuesta ante incendios forestales: los Black Hawk autónomos se dedican a la lucha contra incendios"
   },
   {
+   "title": "DJI Sets Dec. 17 Gimbal Launch, and the Osmo Mobile 9 Name Is a Guess",
+   "url": "https://dronexl.co/2026/12/11/dji-teases-new-smartphone-gimbal-december-17-osmo-mobile-9-rumored/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T14:39:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/04/DJI-Osmo-Mobile-8P-gimbal.jpg",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI fija el lanzamiento del gimbal para el 17 de diciembre, y se baraja el nombre de Osmo Mobile 9"
+  },
+  {
    "title": "Who Should Have the Authority to Stop Drones? Industry Makes Its Case to Congress",
    "url": "https://dronelife.com/2026/12/11/congress-counter-drone-authority-critical-infrastructure/",
    "source": "DroneLife",
@@ -33,6 +66,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "¿Quién debería tener autoridad para detener los drones? El sector expone sus argumentos ante el Congreso"
+  },
+  {
+   "title": "DJI Agriculture Launches T120 and Moves Into Irrigation in China",
+   "url": "https://dronexl.co/2026/12/11/dji-agriculture-t120-supply-station-sv-smart-irrigation-china/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-11T14:23:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI Agriculture lanza el T120 y se adentra en el sector del riego en China"
   },
   {
    "title": "The Price of American Drone Dominance: Is the Industry Running Out of Runway? DRONELIFE Exclusive Op-Ed",
@@ -1607,51 +1651,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "Tu próxima cámara de viaje podría no ser una DJI. La Insta360 Luna Pro ahora tiene 100 $ de descuento"
-  },
-  {
-   "title": "New LSM6DSK320X Gyro for FPV Flight Controllers: Is It Better Than the ICM-42688-P?",
-   "url": "https://oscarliang.com/new-gyro-lsm6dsk320x/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-11-27T12:11:50.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/11/icm-42688-p-vs-ST-LSM6DSK320X-gyro-flight-controller-fpv.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Nuevo giroscopio LSM6DSK320X para controladores de vuelo FPV: ¿es mejor que el ICM-42688-P?"
-  },
-  {
-   "title": "DJI Goggles 3 Visor Mod: Custom OSD, 60Mbps USB and Fewer Padlocks",
-   "url": "https://blog.unmanned.tech/dji-goggles-3-visor-mod-osd-usb/",
-   "source": "Unmanned Tech",
-   "lang": "en",
-   "date": "2026-11-26T22:42:31.000Z",
-   "image": "https://cdn.getmidnight.com/8aee729bc77d09ed01e86b375983212f/2026/11/337a9716-e064-4d13-b1e3-5f0eb55e31f0.webp",
-   "tag": "FPV",
-   "fpv": true,
-   "hot": "Visor",
-   "title_es": "Módulo de visor DJI Goggles 3: OSD personalizado, USB de 60 Mbps y menos candados"
-  },
-  {
-   "title": "StickTime: This FPV Simulator Runs Directly on Your Radio, No Computer Needed!",
-   "url": "https://oscarliang.com/sticktime-fpv-simulator/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-11-26T13:16:08.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/11/sticktime-edgetx-lua-radio-fpv-simulator.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "StickTime: este simulador de FPV funciona directamente en tu emisora, ¡sin necesidad de ordenador!"
-  },
-  {
-   "title": "DJI retires official support for 11 products next week. Check full list",
-   "url": "https://dronedj.com/2026/11/25/dji-service-end-repair-suspension/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-11-26T07:51:00.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/10/dji-logo.jpeg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "DJI retirará el soporte oficial de 11 productos la semana que viene. Consulta la lista completa."
   }
  ]
 }
