@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-12T17:04:00.970Z",
+ "updated": "2026-12-12T17:32:35.725Z",
  "items": [
+  {
+   "title": "Pakistan Bill Would Jail Unauthorized Drone Pilots at Least 2 Years",
+   "url": "https://dronexl.co/2026/12/12/pakistan-drone-bill-section-188a-prison-unauthorized-flights/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T16:42:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pakistan-parliament-house-islamabad-national-assembly.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un proyecto de ley paquistaní encarcelaría a los pilotos de drones no autorizados durante al menos 2 años"
+  },
+  {
+   "title": "Skyports Drone Services Hires Drone Hub Operators in Singapore",
+   "url": "https://dronexl.co/2026/12/12/skyports-drone-services-hires-drone-hub-operators-in-singapore/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T16:25:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-skyports-drone-services-drone-hub-operator-20261212.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Skyports Drone Services contrata a operadores de centros de drones en Singapur"
+  },
+  {
+   "title": "NDAA Stall Holds Up Hegseth's Drone Command Powers, Interceptor Buys",
+   "url": "https://dronexl.co/2026/12/12/ndaa-autowarcom-counter-drone-interceptors-house-rule-vote-fails/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T15:58:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/hegseth-quantico-wide-stage-flag-seals.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El bloqueo de la NDAA retrasa las competencias de Hegseth sobre el mando de los drones y las compras de interceptores"
+  },
   {
    "title": "51 Drones Hits 400K Subscribers, Gives Away Antigravity A1 Bundle",
    "url": "https://dronexl.co/2026/12/12/51-drones-400000-subscribers-antigravity-a1-infinity-bundle-giveaway/",
@@ -11,6 +44,28 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "51 Drones alcanza los 400 000 suscriptores y sortea un pack Antigravity A1"
+  },
+  {
+   "title": "FAA Drone Noise Complaints Nearly Triple, Led by 3 Prime Air States",
+   "url": "https://dronexl.co/2026/12/12/faa-drone-noise-complaints-nearly-triple-amazon-prime-air/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T15:35:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/amazon-prime-air-mk30-launch-site-takeoff.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Las quejas por el ruido de los drones a la FAA casi se triplican, encabezadas por 3 estados de Prime Air"
+  },
+  {
+   "title": "SFPD Ended a Chase and Let a Skydio Drone Track a Car Reported Stolen",
+   "url": "https://dronexl.co/2026/12/12/sfpd-drone-pursuit-stolen-car-alpr-skydio-video/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T15:01:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/sfpd-skydio-drone-tracks-stolen-car-intersection.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La Policía de San Francisco puso fin a una persecución y dejó que un dron Skydio siguiera a un coche denunciado como robado"
   },
   {
    "title": "DJI Pocket 4P Firmware Switches D-Log Automatically Between Cameras",
@@ -34,6 +89,72 @@
    "fpv": true,
    "video": true,
    "title_es": "Encontrar nuevos lugares a los que volar."
+  },
+  {
+   "title": "Syracuse Airport Police Charge Pilot Accused of 50+ Drone Flights",
+   "url": "https://dronexl.co/2026/12/12/syracuse-airport-drone-pilot-charged-50-flights/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T14:24:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/syracuse-hancock-international-airport-syr-terminal-sign.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La policía del aeropuerto de Siracusa acusa a un piloto de más de 50 vuelos con drones"
+  },
+  {
+   "title": "Secret Service Says It Can Bring Down G20 Drones as Miami Ban Grows",
+   "url": "https://dronexl.co/2026/12/12/secret-service-g20-drone-detection-mitigation-miami-tfr-changes/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T13:57:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/trump-national-doral-blue-monster-g20-venue.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "El Servicio Secreto afirma que puede derribar los drones del G20 a medida que aumenta la prohibición en Miami"
+  },
+  {
+   "title": "Iran Claims Its EW Landed 3 US Red Dragon Drones Built to Beat Jamming",
+   "url": "https://dronexl.co/2026/12/12/irgc-claims-ew-landed-three-us-red-dragon-drones/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T13:39:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/aerovironment-red-dragon-attack-drone.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Irán afirma que su guerra electrónica derribó 3 drones Red Dragon estadounidenses diseñados para superar las interferencias"
+  },
+  {
+   "title": "Bukele Video Shows Drones Tracking and Striking Gang Suspects in Haiti",
+   "url": "https://dronexl.co/2026/12/12/bukele-haiti-drone-strike-video-carrefour-gangs/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T13:03:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/bukele-salutes-soldiers-inauguration.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un vídeo de Bukele muestra cómo los drones localizan y atacan a sospechosos de pertenecer a bandas en Haití"
+  },
+  {
+   "title": "DJI Flip Fly More Combo Drops $181 to Its $545 Cyber Monday Price",
+   "url": "https://dronexl.co/2026/12/12/dji-flip-fly-more-combo-545-amazon-again-rc-2-449/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T12:35:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-rc-2-controller-hovering-snow-trail.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El DJI Flip Fly More Combo baja 181 $ hasta quedarse en 545 $ para el Cyber Monday"
+  },
+  {
+   "title": "Pentagon's $100M Drone Fleet Contest Goes to Anduril, Palantir, SpaceX",
+   "url": "https://dronexl.co/2026/12/12/pentagon-avo-challenge-winners-anduril-palantir-spacex/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T11:34:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/typhoon-unmanned-surface-vessel-keen-sword-iwakuni.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El concurso de 100 millones de dólares del Pentágono para una flota de drones se lo llevan Anduril, Palantir y SpaceX"
   },
   {
    "title": "मनवा ना माने, बतियाँ सताएँ रे ❤️🎹 | Panchayat Season 5 | Casio Cover 🎶#ManvaNaMane #PanchayatSeason5",
@@ -1532,127 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Una empresa china de espacios de oficinas acaba de invertir 135 millones de dólares en drones estadounidenses"
-  },
-  {
-   "title": "DJI Matrice 5T drone update brings better thermal inspections",
-   "url": "https://dronedj.com/2026/12/04/dji-matrice-5t-drone-firmware/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-05T07:16:47.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-matrice-5t-drone-firmware.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La actualización del dron DJI Matrice 5T permite realizar mejores inspecciones térmicas"
-  },
-  {
-   "title": "DJI Goggles 3: The New King of Analog FPV Goggles? Visor Analog Plugin Review & Tutorial",
-   "url": "https://oscarliang.com/dji-goggles-3-visor-analog-review/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-04T17:52:02.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/12/DJI-Goggles-3-Visor-analog-plugin-fpv-goggles.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "hot": "Visor",
-   "title_es": "DJI Goggles 3: ¿Las nuevas gafas FPV analógicas por excelencia? Análisis y tutorial del complemento Visor Analog"
-  },
-  {
-   "title": "From Drone Data to Asset Intelligence: Trevor Perrott, Co-Founder Censys Technologies on the Drone Radio Show!",
-   "url": "https://dronelife.com/2026/12/04/drone-asset-intelligence-censys-technologies/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-04T16:51:07.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2022/06/4Y0A1653-e1656527364874.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "De los datos de los drones a la inteligencia sobre activos: Trevor Perrott, cofundador de Censys Technologies, en el programa de radio sobre drones."
-  },
-  {
-   "title": "Heavy-Cargo Drones Attract New Investment as Elroy Air Goes Public",
-   "url": "https://dronelife.com/2026/12/04/heavy-cargo-drones-elroy-air-public-investment/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-04T16:36:30.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/IMG_8720.jpg",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Los drones de carga pesada atraen nuevas inversiones con la salida a bolsa de Elroy Air"
-  },
-  {
-   "title": "Dronavia launches discounted replacement programme for Kronos drone parachutes",
-   "url": "https://www.suasnews.com/2026/12/dronavia-launches-discounted-replacement-programme-for-kronos-drone-parachutes/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-04T15:03:37.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/kronos-parachute-system.jpeg?fit=800%2C800&#038;ssl=1",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Dronavia lanza un programa de sustitución con descuento para los paracaídas de drones Kronos"
-  },
-  {
-   "title": "How to Setup the RadioMaster GX10: Beginner’s Guide and Best Settings",
-   "url": "https://oscarliang.com/setup-radiomaster-gx10/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-03T22:38:47.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/11/Radiomaster-GX10-radio-zorro-v2-transmitter-unbox-accessories.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Cómo configurar el RadioMaster GX10: guía para principiantes y mejores ajustes"
-  },
-  {
-   "title": "Palladyne AI tests 300-drone swarm against jamming and aircraft losses",
-   "url": "https://dronedj.com/2026/12/02/palladyne-ai-swarmos-autonomous-drones/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-03T07:15:22.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Palladyne-AI-SwarmOS-autonomous-drones.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Palladyne AI prueba un enjambre de 300 drones contra interferencias y pérdidas de aeronaves"
-  },
-  {
-   "title": "Nueva versión de EdgeTX: \"Queen Anne's Revenge\" v2.12.6",
-   "url": "https://github.com/EdgeTX/edgetx/releases/tag/v2.12.6",
-   "source": "EdgeTX",
-   "lang": "es",
-   "date": "2026-12-02T23:24:26.000Z",
-   "image": "https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4",
-   "tag": "Lanzamientos",
-   "fpv": true
-  },
-  {
-   "title": "Nueva versión de Betaflight App: 2026.12.1",
-   "url": "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.1",
-   "source": "Betaflight App",
-   "lang": "es",
-   "date": "2026-12-02T19:29:04.000Z",
-   "image": "https://avatars.githubusercontent.com/u/6168871?s=60&amp;v=4",
-   "tag": "FPV",
-   "fpv": true,
-   "hot": "Betaflight"
-  },
-  {
-   "title": "Nueva versión de Betaflight: 2026.12.1",
-   "url": "https://github.com/betaflight/betaflight/releases/tag/2026.12.1",
-   "source": "Betaflight",
-   "lang": "es",
-   "date": "2026-12-02T19:22:30.000Z",
-   "image": "https://avatars.githubusercontent.com/u/6168871?s=60&amp;v=4",
-   "tag": "FPV",
-   "fpv": true,
-   "hot": "Betaflight"
-  },
-  {
-   "title": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
-   "url": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-02T07:58:18.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Ruko incorpora un controlador con pantalla táctil de 1200 nits a su último dron con cámara"
   }
  ]
 }
