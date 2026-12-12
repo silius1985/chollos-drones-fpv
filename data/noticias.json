@@ -1,14 +1,36 @@
 {
- "updated": "2026-12-12T16:07:09.384Z",
+ "updated": "2026-12-12T16:35:37.546Z",
  "items": [
   {
-   "title": "Finding new places to fly.",
+   "title": "51 Drones Hits 400K Subscribers, Gives Away Antigravity A1 Bundle",
+   "url": "https://dronexl.co/2026/12/12/51-drones-400000-subscribers-antigravity-a1-infinity-bundle-giveaway/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T15:53:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/51-drones-400000-subscribers-antigravity-giveaway-sweater.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "51 Drones alcanza los 400 000 suscriptores y sortea un pack Antigravity A1"
+  },
+  {
+   "title": "DJI Pocket 4P Firmware Switches D-Log Automatically Between Cameras",
+   "url": "https://dronexl.co/2026/12/12/dji-pocket-4p-firmware-d-log-switch-cameras-jake-sloan/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-12T15:01:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/jake-sloan-dji-pocket-4p-firmware-update-alaska.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El firmware de la DJI Pocket 4P cambia automáticamente el D-Log entre cámaras"
+  },
+  {
+   "title": "Would you fly these spots?",
    "url": "https://www.youtube.com/watch?v=HVFYql6Rv60",
    "source": "Botgrinder",
    "lang": "en",
    "date": "2026-12-12T15:00:08.000Z",
    "image": "https://www.youtube.com/v/HVFYql6Rv60?version=3",
-   "tag": "Lanzamientos",
+   "tag": "FPV",
    "fpv": true,
    "video": true,
    "title_es": "Encontrar nuevos lugares a los que volar."
@@ -1631,28 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Ruko incorpora un controlador con pantalla táctil de 1200 nits a su último dron con cámara"
-  },
-  {
-   "title": "DJI Osmo Action 6 gets new Film Tones, FrameTap remote support",
-   "url": "https://dronedj.com/2026/12/01/dji-action-6-firmware-frametap/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-02T07:38:01.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/11/dji-osmo-action-6-camera-global-launch.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La DJI Osmo Action 6 incorpora nuevos tonos de película y compatibilidad con el mando a distancia FrameTap"
-  },
-  {
-   "title": "DJI Goggles 3 Hacked to Support Analog FPV – No Extra Hardware Needed!",
-   "url": "https://oscarliang.com/dji-goggles-3-visor-analog-hack/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-01T22:59:17.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/12/DJI-Goggles-3-Hack-exploit-Unlocks-Analog-fpv-Support.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Las DJI Goggles 3 se han hackeado para que sean compatibles con el FPV analógico, ¡sin necesidad de hardware adicional!"
   }
  ]
 }
