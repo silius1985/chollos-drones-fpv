@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T01:49:23.823Z",
+ "updated": "2026-12-12T02:17:53.461Z",
  "items": [
+  {
+   "title": "🔴 YO IM BACK FOR THE LIVE STREAMS SORRY ABOUT LAST WEEK I HAD TO GO TO THE HOSPITAL BECAUSE I THOUG",
+   "url": "https://www.youtube.com/watch?v=MY-bA0V-npI",
+   "source": "Botgrinder",
+   "lang": "en",
+   "date": "2026-12-12T02:02:35.000Z",
+   "image": "https://www.youtube.com/v/MY-bA0V-npI?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "🔴 HOLA, VUELVO CON LOS DIRECTOS. PERDONAD POR LA SEMANA PASADA, TUVE QUE IR AL HOSPITAL PORQUE PENSABA QUE"
+  },
   {
    "title": "DJI Mic 2 Kit Is $199 on Amazon, $60 Under the Mic 3 Kit",
    "url": "https://dronexl.co/2026/12/11/dji-mic-2-199-amazon-pocket-3-creator-combo-549/",
@@ -55,19 +67,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Arrow Air pide al público que diseñe su dron agrícola de código abierto de 219 kg"
-  },
-  {
-   "title": "Visor G3 mod for $60 ... or Open Source for free? // DJI G3 NEW BEST ANALOG FPV GOGGLE",
-   "url": "https://www.youtube.com/watch?v=xHRo8m72x4k",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-11T19:21:43.000Z",
-   "image": "https://www.youtube.com/v/xHRo8m72x4k?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "hot": "Visor",
-   "video": true,
-   "title_es": "¿Modificación de las gafas G3 por 60 $... o código abierto gratis? // NUEVAS DJI G3, LAS MEJORES GAFAS FPV ANALÓGICAS"
   },
   {
    "title": "Saildrone Is Hiring a Network Engineer in Alameda, California",
