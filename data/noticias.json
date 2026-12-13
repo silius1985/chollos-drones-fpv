@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-13T19:58:28.735Z",
+ "updated": "2026-12-13T20:26:50.848Z",
  "items": [
+  {
+   "title": "Q&A Livestream - December 13, 2026",
+   "url": "https://www.youtube.com/watch?v=R77GiJllDeo",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-13T20:11:56.000Z",
+   "image": "https://www.youtube.com/v/R77GiJllDeo?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Sesión de preguntas y respuestas en directo - 13 de diciembre de 2026"
+  },
   {
    "title": "Forterra Is Hiring a Staff Mechanical Engineer in Maryland",
    "url": "https://dronexl.co/2026/12/13/forterra-is-hiring-a-staff-mechanical-engineer-in-maryland/",
@@ -32,18 +44,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La protesta contra los drones de Amazon llega al centro de Nampa tras superar la petición las 2000 firmas"
-  },
-  {
-   "title": "Tiny drones can finally fly HD ... without compromises! // CADDX NEXUS X5 AIO",
-   "url": "https://www.youtube.com/watch?v=9tVtD0fUGz8",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-13T14:00:02.000Z",
-   "image": "https://www.youtube.com/v/9tVtD0fUGz8?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Por fin, los drones pequeños pueden volar en HD... ¡sin renunciar a nada! // CADDX NEXUS X5 AIO"
   },
   {
    "title": "Aston Martin F1 Staff Left Over Ondas Drone Deal, Guardian Reports",
