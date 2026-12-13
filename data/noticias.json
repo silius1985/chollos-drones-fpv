@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-13T16:09:13.101Z",
+ "updated": "2026-12-13T16:37:36.285Z",
  "items": [
+  {
+   "title": "China ha aprendido a fabricar coches como churros. Ahora quiere hacer exactamente lo mismo con 100.000 drones kamikaze",
+   "url": "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze",
+   "source": "Xataka",
+   "lang": "es",
+   "date": "2026-12-13T16:31:21.000Z",
+   "image": "https://i.blogs.es/412fc1/cloud-shadow-200/1024_2000.jpeg",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "Amazon Drone Protest Reaches Nampa Hub as Petition Passes 2,000",
    "url": "https://dronexl.co/2026/12/13/amazon-nampa-drone-protest-petition-2000-signatures/",
@@ -1642,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Sky Spy recauda 6,7 millones de dólares para ampliar sus sistemas de inteligencia de señales tras más de 150 misiones de combate con éxito en Ucrania"
-  },
-  {
-   "title": "Best FPV Drone Propellers: Beginner’s Guide to Size, Pitch and Recommendations",
-   "url": "https://oscarliang.com/propellers/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-07T00:00:09.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2020/07/best-tiny-whoop-propellers-shoot-out-comparison-testing-thrust-response-efficiency-micro-fpv-drone-.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Las mejores hélices para drones FPV: guía para principiantes sobre tamaños, pasos y recomendaciones"
   }
  ]
 }
