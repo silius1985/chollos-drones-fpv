@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-13T14:05:21.631Z",
+ "updated": "2026-12-13T14:15:43.319Z",
  "items": [
+  {
+   "title": "Tiny drones can finally fly HD ... without compromises! // CADDX NEXUS X5 AIO",
+   "url": "https://www.youtube.com/watch?v=9tVtD0fUGz8",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-13T14:00:02.000Z",
+   "image": "https://www.youtube.com/v/9tVtD0fUGz8?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Por fin, los drones pequeños pueden volar en HD... ¡sin renunciar a nada! // CADDX NEXUS X5 AIO"
+  },
+  {
+   "title": "FPV Motor and Propeller Size Lookup Table: KV, Battery and Weight",
+   "url": "https://oscarliang.com/table-prop-motor-lipo-weight/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-13T00:00:33.000Z",
+   "image": "",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "Tabla de consulta de tamaños de motores y hélices FPV: KV, batería y peso"
+  },
   {
    "title": "Pakistan Bill Would Jail Unauthorized Drone Pilots at Least 2 Years",
    "url": "https://dronexl.co/2026/12/12/pakistan-drone-bill-section-188a-prison-unauthorized-flights/",
@@ -77,18 +100,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "El firmware de la DJI Pocket 4P cambia automáticamente el D-Log entre cámaras"
-  },
-  {
-   "title": "Would you fly these spots?",
-   "url": "https://www.youtube.com/watch?v=HVFYql6Rv60",
-   "source": "Botgrinder",
-   "lang": "en",
-   "date": "2026-12-12T15:00:08.000Z",
-   "image": "https://www.youtube.com/v/HVFYql6Rv60?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Encontrar nuevos lugares a los que volar."
   },
   {
    "title": "Syracuse Airport Police Charge Pilot Accused of 50+ Drone Flights",
@@ -1642,17 +1653,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "La actualización de DJI Mimo permite editar las grabaciones de la cámara con un solo toque"
-  },
-  {
-   "title": "A Chinese office-space company just bet $135M on US drones",
-   "url": "https://dronedj.com/2026/12/04/aero-velocity-ucommune-drone-us/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-05T07:58:05.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Aero-Velocity-ucommune-drone-us.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Una empresa china de espacios de oficinas acaba de invertir 135 millones de dólares en drones estadounidenses"
   }
  ]
 }
