@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T14:15:43.319Z",
+ "updated": "2026-12-13T14:44:14.617Z",
  "items": [
+  {
+   "title": "Amazon Drone Protest Reaches Nampa Hub as Petition Passes 2,000",
+   "url": "https://dronexl.co/2026/12/13/amazon-nampa-drone-protest-petition-2000-signatures/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-13T14:05:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-prime-air-mk30-drone-lowering-package-nampa.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La protesta contra los drones de Amazon llega al centro de Nampa tras superar la petición las 2000 firmas"
+  },
   {
    "title": "Tiny drones can finally fly HD ... without compromises! // CADDX NEXUS X5 AIO",
    "url": "https://www.youtube.com/watch?v=9tVtD0fUGz8",
@@ -14,12 +25,100 @@
    "title_es": "Por fin, los drones pequeños pueden volar en HD... ¡sin renunciar a nada! // CADDX NEXUS X5 AIO"
   },
   {
+   "title": "Aston Martin F1 Staff Left Over Ondas Drone Deal, Guardian Reports",
+   "url": "https://dronexl.co/2026/12/13/aston-martin-f1-staff-ondas-israeli-drone-sponsorship/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-13T13:36:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ondas-aston-martin-f1-nose.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El personal de Aston Martin F1 se marchó por el acuerdo con Ondas Drone, según informa The Guardian"
+  },
+  {
+   "title": "Commerce Opens Drone Tariff Relief for US Factories but Sets No Clock",
+   "url": "https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-13T13:26:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/03/Zipline-Hosts-Commerce-Secretary-Lutnick-at-Its-US-Autonomous-Aircraft-Factory.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Departamento de Comercio de EE. UU. ofrece una exención arancelaria para los drones a las fábricas estadounidenses, pero no establece un plazo"
+  },
+  {
+   "title": "DJI Pocket 4P Teleconverter Is Official At 299 Yuan, In China Only",
+   "url": "https://dronexl.co/2026/12/13/dji-osmo-pocket-4p-teleconverter-official-china-299-yuan/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-13T13:06:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/07/dji-osmo-pocket-4p-july-30-launch.jpg",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El teleconvertidor DJI Pocket 4P se presenta oficialmente por 299 yuanes, solo en China"
+  },
+  {
+   "title": "Zipline Drone Towers: No Hearing in Glendale, Not Allowed in Surprise",
+   "url": "https://dronexl.co/2026/12/13/zipline-phoenix-drone-towers-city-rules-glendale-scottsdale-surprise/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-13T12:39:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/zipline-charger-docking-towers-drone-arriving.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Torres de drones de Zipline: no habrá audiencia en Glendale y no están permitidas en Surprise"
+  },
+  {
+   "title": "Army Puts Loaded Missile Launchers on Palm Beach as Drone TFRs Start",
+   "url": "https://dronexl.co/2026/12/13/palm-beach-army-missile-launchers-norad-tfr-january-3/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-13T12:17:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-avenger-air-defense-stinger-launch.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Ejército despliega lanzamisiles cargados en Palm Beach con el inicio de las zonas de restricción temporal de vuelo (TFR) por drones"
+  },
+  {
+   "title": "Air Force Chief Flew the F-15EX That Sent Fury After a Live Target",
+   "url": "https://dronexl.co/2026/12/13/air-force-chief-f-15ex-yfq-44-fury-aim-120-live-target-emerald-flag/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-13T11:48:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/f-15ex-yfq-44a-fury-emerald-flag-formation.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El jefe de la Fuerza Aérea pilotó el F-15EX que lanzó el misil Fury contra un objetivo real"
+  },
+  {
+   "title": "Bars Missile-Drone Maker Hit By Phishing, Surveillance In Germany",
+   "url": "https://dronexl.co/2026/12/13/bars-missile-drone-maker-germany-phishing-surveillance/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-13T11:32:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/bars-missile-drone-eurosatory.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El fabricante de drones-misiles Bars sufre un ataque de «phishing» y vigilancia en Alemania"
+  },
+  {
+   "title": "Marines 3D Print And Fly A Drone Against The Clock At Camp Pendleton",
+   "url": "https://dronexl.co/2026/12/13/marines-3d-print-fly-drone-steel-knight-26-camp-pendleton/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-13T11:05:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/marines-3d-printed-drone-flight-steel-knight-26.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los marines imprimen en 3D y pilotan un dron contrarreloj en Camp Pendleton"
+  },
+  {
    "title": "FPV Motor and Propeller Size Lookup Table: KV, Battery and Weight",
    "url": "https://oscarliang.com/table-prop-motor-lipo-weight/",
    "source": "Oscar Liang",
    "lang": "en",
    "date": "2026-12-13T00:00:33.000Z",
-   "image": "",
+   "image": "https://oscarliang.com/wp-content/uploads/2024/12/table-motor-size-kv-propeller-battery-lipo-voltage-cells-weight.jpg",
    "tag": "FPV",
    "fpv": true,
    "title_es": "Tabla de consulta de tamaños de motores y hélices FPV: KV, batería y peso"
@@ -1554,105 +1653,6 @@
    "tag": "FPV",
    "fpv": true,
    "title_es": "Las mejores hélices para drones FPV: guía para principiantes sobre tamaños, pasos y recomendaciones"
-  },
-  {
-   "title": "FBI: Local Police Detected 578 Drones Since July, Mitigated 32",
-   "url": "https://dronexl.co/2026/12/06/fbi-local-police-578-drones-detected-32-mitigated-since-july/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-06T21:43:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-military-police-dronegun-counter-drone-training-bavaria.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "FBI: La policía local ha detectado 578 drones desde julio y ha neutralizado 32"
-  },
-  {
-   "title": "DJI Amazon Deals: A '6% Off' Mini 5 Pro Bundle Costs $201 More",
-   "url": "https://dronexl.co/2026/12/06/dji-amazon-deals-mini-5-pro-bundle-201-more-pocket-3-action-4/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-06T17:51:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mini-5-pro-controller-in-hand-hovering-meadow.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Ofertas de DJI en Amazon: un pack Mini 5 Pro con un «6 % de descuento» cuesta 201 $ más"
-  },
-  {
-   "title": "Air Force Seeks DJI Mavic 4 Pro For ICBM Base. DJI Never Sold It Here",
-   "url": "https://dronexl.co/2026/12/06/air-force-dji-mavic-4-pro-fe-warren-icbm-base-counter-drone/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-06T16:11:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-mavic-3-air-force-counter-drone-training.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La Fuerza Aérea busca un DJI Mavic 4 Pro para una base de misiles balísticos intercontinentales. DJI nunca lo vendió aquí"
-  },
-  {
-   "title": "Tokyo Lab's Tello Drone Smells With Antennae Cut From Silk Moths",
-   "url": "https://dronexl.co/2026/12/06/tokyo-tello-drone-silk-moth-antennae-odor-sensing/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-06T15:22:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/silkmoth-antenna-odor-sensing-drone-university-of-tokyo.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El dron Tello de Tokyo Lab huele con antenas extraídas de polillas de seda"
-  },
-  {
-   "title": "QuantX Drone Detects a Sunken Shipwreck Without Ever Seeing It",
-   "url": "https://dronexl.co/2026/12/06/quantx-labs-sentio-quantum-magnetometer-drone-shipwreck/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-06T14:36:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/quantx-labs-sentio-quantum-magnetometer.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El dron QuantX detecta un barco hundido sin verlo nunca"
-  },
-  {
-   "title": "Netherlands Buys Polish Piorun Missiles as US Stingers Run Short",
-   "url": "https://dronexl.co/2026/12/06/netherlands-piorun-manpads-stinger-shortage-drone-threat/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-06T13:22:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/piorun-manpads-soldier-aiming-netherlands.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Los Países Bajos compran misiles polacos Piorun ante la escasez de Stingers estadounidenses"
-  },
-  {
-   "title": "Pueblo Police Drone Finds 3 People and a Bearded Dragon Lost in Smoke",
-   "url": "https://dronexl.co/2026/12/06/pueblo-police-drone-thermal-lake-minnequa-fire-rescue/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-06T12:36:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pueblo-police-drone-thermal-lake-minnequa-rescue.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un dron de la policía de Pueblo encuentra a 3 personas y a un dragón barbudo perdidos entre el humo"
-  },
-  {
-   "title": "Vampire Bomber Downs Four Russian FPVs With Its Props, SkyFall Says",
-   "url": "https://dronexl.co/2026/12/06/skyfall-vampire-bomber-four-russian-fpv-drones-propellers/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-06T11:48:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukraine-vampire-bomber-drone-soldiers.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El bombardero Vampire derriba cuatro FPV rusos con sus hélices, según SkyFall"
-  },
-  {
-   "title": "DJI Mimo update makes editing camera footage a one-tap affair",
-   "url": "https://dronedj.com/2026/12/05/new-dji-mimo-app-update/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-06T07:20:10.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-dji-mimo-app-update.jpg?quality=82&#038;strip=all&#038;w=1340",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La actualización de DJI Mimo permite editar las grabaciones de la cámara con un solo toque"
   }
  ]
 }
