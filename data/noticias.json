@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T17:06:02.068Z",
+ "updated": "2026-12-13T17:34:27.962Z",
  "items": [
+  {
+   "title": "Forterra Is Hiring a Staff Mechanical Engineer in Maryland",
+   "url": "https://dronexl.co/2026/12/13/forterra-is-hiring-a-staff-mechanical-engineer-in-maryland/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-13T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-forterra-staff-mechanical-engineer-20261213.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Forterra busca un ingeniero mecánico para su plantilla en Maryland"
+  },
   {
    "title": "China ha aprendido a fabricar coches como churros. Ahora quiere hacer exactamente lo mismo con 100.000 drones kamikaze",
    "url": "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Claude pilota un Tello de 100 $ sin el mapa que hizo fracasar la prueba de Anthropic"
-  },
-  {
-   "title": "Sky Spy raises $6.7m to scale signal intelligence systems after 150+ successful combat missions in Ukraine",
-   "url": "https://www.suasnews.com/2026/12/sky-spy-raises-6-7m-to-scale-signal-intelligence-systems-after-150-successful-combat-missions-in-ukraine/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-07T10:06:25.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/spy-sky.jpeg?fit=617%2C324&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Sky Spy recauda 6,7 millones de dólares para ampliar sus sistemas de inteligencia de señales tras más de 150 misiones de combate con éxito en Ucrania"
   }
  ]
 }
