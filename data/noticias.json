@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T16:49:01.951Z",
+ "updated": "2026-12-14T17:17:31.026Z",
  "items": [
+  {
+   "title": "Portland Halts New Drone Delivery Hubs, Highlighting a Growing Challenge for the Industry",
+   "url": "https://dronelife.com/2026/12/14/portland-drone-delivery-moratorium/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-14T17:12:56.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/11/admin-ajax-1.jpeg",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Portland frena la creación de nuevos centros de reparto con drones, lo que pone de manifiesto un problema cada vez mayor para el sector"
+  },
+  {
+   "title": "Skydio Hires a Senior Technical Support Specialist in Bangalore",
+   "url": "https://dronexl.co/2026/12/14/skydio-hires-a-senior-technical-support-specialist-in-bangalore/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-skydio-senior-technical-support-specialist-20261214.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Skydio contrata a un especialista sénior en asistencia técnica en Bangalore"
+  },
   {
    "title": "QinetiQ takes laser weapon expertise to international defence summit",
    "url": "https://www.suasnews.com/2026/12/qinetiq-takes-laser-weapon-expertise-to-international-defence-summit/",
@@ -756,7 +778,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-11T07:33:43.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/commercial-drone-levy.jpeg?fit=800%2C1000&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Australia – Propuesta de indexación de la tasa de registro de drones comerciales – (CD 2621SS)"
@@ -1629,28 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Red Cat, demandada por inversores por el oleoducto militar que está detrás de su objetivo de 150 millones de dólares"
-  },
-  {
-   "title": "The Engine Room Comes Home",
-   "url": "https://www.suasnews.com/2026/12/the-engine-room-comes-home/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-08T05:08:53.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2019/09/uav-engines.jpg?fit=1200%2C817&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La sala de máquinas vuelve a casa"
-  },
-  {
-   "title": "How public aircraft rules govern unmanned aircraft in United States airspace",
-   "url": "https://www.suasnews.com/2026/12/how-public-aircraft-rules-govern-unmanned-aircraft-in-united-states-airspace/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-08T04:50:02.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2016/12/FAA-Puma1-OPTIMIZED.jpg?fit=1100%2C600&#038;ssl=1",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Cómo se aplican las normas sobre aeronaves públicas a las aeronaves no tripuladas en el espacio aéreo de Estados Unidos"
   }
  ]
 }
