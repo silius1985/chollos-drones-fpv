@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-14T09:41:42.864Z",
+ "updated": "2026-12-14T10:09:53.356Z",
  "items": [
+  {
+   "title": "Aston Martin F1 Drops Drone Maker Ondas Within a Month, Won't Say Why",
+   "url": "https://dronexl.co/2026/12/14/aston-martin-drops-ondas-sponsorship/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T09:21:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ondas-aston-martin-f1-nose.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "DJI Power Auro 2000 Elite launches in Canada, but US buyers miss out",
    "url": "https://dronedj.com/2026/12/14/dji-power-auro-2000-elite/",
@@ -1641,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un avión de combate de la RAF derriba un dron que volaba cerca del HMS Prince of Wales; el Ministerio de Defensa afirma que no se trató de un ataque"
-  },
-  {
-   "title": "Anno.ai Plans Lake Superior Drone Range; UMD Ties Draw Pushback",
-   "url": "https://dronexl.co/2026/12/07/anno-ai-lake-superior-drone-test-range-umd/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-07T12:03:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/anno-ai-quadcopter-versus-camp-grafton.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Anno.ai planea un campo de pruebas de drones en el lago Superior; las conexiones de la UMD provocan rechazo"
   }
  ]
 }
