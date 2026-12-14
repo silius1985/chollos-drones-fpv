@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T22:02:09.214Z",
+ "updated": "2026-12-14T22:30:37.096Z",
  "items": [
+  {
+   "title": "DroneXL Now Has One Marketplace for Drone Jobs, Providers and Projects",
+   "url": "https://dronexl.co/2026/12/14/dronexl-projects-launch-drone-jobs-directory-marketplace/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T21:46:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-operator-flying-over-soybean-field.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "DroneXL cuenta ahora con un mercado para trabajos, proveedores y proyectos relacionados con drones"
+  },
+  {
+   "title": "DJI Pocket 4P Update Fixes A 2x Zoom That Lost To The Cheaper Pocket 3",
+   "url": "https://dronexl.co/2026/12/14/dji-pocket-4p-firmware-update-the-drone-creative-recap/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T21:32:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-pocket-4p-screen-d-log2-1x-3x-the-drone-creative.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La actualización de la DJI Pocket 4P corrige un zoom 2x que perdía frente a la Pocket 3, más barata"
+  },
   {
    "title": "Caddx Nexus X5 Tops BetaFPV's P1 in Bardwell Test, Needs Fixes to Fly",
    "url": "https://dronexl.co/2026/12/14/caddx-nexus-x5-aio-walksnail-ascent-whoop-bardwell-test/",
@@ -1629,28 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Sistemas Quantum y LiDAR de LightWare: vuelo autónomo, en cualquier lugar"
-  },
-  {
-   "title": "Legal Notice regarding STARK Equity",
-   "url": "https://www.suasnews.com/2026/12/legal-notice-regarding-stark-equity/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-08T12:50:51.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2025/07/stark-airframe.jpeg?fit=800%2C533&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Aviso legal sobre STARK Equity"
-  },
-  {
-   "title": "DJI Pocket 4P Teleconverter Leaks At Zhuhai With A 30x Zoom Claim",
-   "url": "https://dronexl.co/2026/12/08/dji-osmo-pocket-4p-teleconverter-leak-zhuhai-30x-zoom/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T12:30:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-osmo-pocket-4p-wide-and-tele-cameras.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Se filtra el teleconvertidor de la DJI Pocket 4P en Zhuhai con un supuesto zoom de 30x"
   }
  ]
 }
