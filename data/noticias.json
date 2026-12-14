@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T17:45:49.115Z",
+ "updated": "2026-12-14T18:14:18.209Z",
  "items": [
+  {
+   "title": "Protecting the Power Grid: The Cybersecurity Challenge of Drone Inspection Data",
+   "url": "https://dronelife.com/2026/12/14/drone-inspection-data-power-grid-cybersecurity/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-14T18:01:54.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Buzz-Solutions-1.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Proteger la red eléctrica: el reto de la ciberseguridad de los datos de las inspecciones con drones"
+  },
+  {
+   "title": "Michigan’s Drone Manufacturing Boom: Is Federal Policy Paying Off?",
+   "url": "https://dronelife.com/2026/12/14/michigan-drone-manufacturing-growth/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-14T17:46:36.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/05/M-Air-drones-robots-scaled.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El auge de la fabricación de drones en Míchigan: ¿está dando sus frutos la política federal?"
+  },
   {
    "title": "Portland Halts New Drone Delivery Hubs, Highlighting a Growing Challenge for the Industry",
    "url": "https://dronelife.com/2026/12/14/portland-drone-delivery-moratorium/",
@@ -745,7 +767,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-11T12:02:46.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/soverign-hunter.jpeg?fit=800%2C434&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "El Sovereign Hunter prueba una innovadora tecnología autónoma británica"
@@ -1629,28 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La planta de Helsing en Virginia Occidental fabrica 115 drones de ataque HX-2 en una semana"
-  },
-  {
-   "title": "L3Harris Wins Up to $500M Army Deal for Domestic Shield Drone Defense",
-   "url": "https://dronexl.co/2026/12/08/l3harris-500m-army-wescam-counter-drone-aerovironment-locust-x3/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T11:37:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/aerovironment-locust-x3-laser-weapon-system.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "L3Harris se adjudica un contrato de hasta 500 millones de dólares con el Ejército para la defensa contra drones «Domestic Shield»"
-  },
-  {
-   "title": "Red Cat Sued by Investors Over Military Pipeline Behind Its $150M Goal",
-   "url": "https://dronexl.co/2026/12/08/red-cat-securities-class-action-military-sales-pipeline/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T11:26:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/red-cat-black-widow-golden-hour-flight.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Red Cat, demandada por inversores por el oleoducto militar que está detrás de su objetivo de 150 millones de dólares"
   }
  ]
 }
