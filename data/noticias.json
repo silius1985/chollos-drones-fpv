@@ -1,12 +1,122 @@
 {
- "updated": "2026-12-14T13:29:31.664Z",
+ "updated": "2026-12-14T13:57:58.206Z",
  "items": [
+  {
+   "title": "DJI's New Home Battery Hits Canada With US-Style Outlets, Not The US",
+   "url": "https://dronexl.co/2026/12/14/dji-power-auro-2000-elite-canada-launch-not-us/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T13:23:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-power-auro-2000-elite-canada.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La nueva batería doméstica de DJI llega a Canadá con enchufes al estilo estadounidense, pero no a Estados Unidos"
+  },
+  {
+   "title": "Fairfax County Drones Find 3 Critically Missing People in 3 Days",
+   "url": "https://dronexl.co/2026/12/14/fairfax-county-police-dfr-drones-find-three-missing-people/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T13:08:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/fairfax-county-police-dfr-drone-missing-person-thermal.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los drones del condado de Fairfax encuentran a 3 personas desaparecidas en estado crítico en 3 días"
+  },
+  {
+   "title": "Colombia Drone Ambush Kills 6 Soldiers; Army Points to the ELN",
+   "url": "https://dronexl.co/2026/12/14/colombia-eln-drone-attack-abrego-six-soldiers-killed/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T12:56:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/colombian-army-soldiers-tolemaida-training.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Una emboscada con drones en Colombia mata a 6 soldados; el Ejército apunta al ELN"
+  },
+  {
+   "title": "China Video Shows 610 Interceptor Drones Against a 400-Drone Swarm",
+   "url": "https://dronexl.co/2026/12/14/china-cec-1010-drone-swarm-vs-swarm-counter-drone-drill-zhuhai/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T12:45:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/airshow-china-zhuhai-exhibition-hall-aerial.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un vídeo de China muestra 610 drones interceptores contra un enjambre de 400 drones"
+  },
+  {
+   "title": "Arizona Drone Pilot Cited for Surveilling Neighbor Who Broke No Law",
+   "url": "https://dronexl.co/2026/12/14/arizona-drone-neighbor-backyard-harassment-cited-yavapai/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T12:27:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mini-5-pro-hovering-park-trees.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Piloto de dron de Arizona denunciado por vigilar a un vecino que no había cometido ningún delito"
+  },
+  {
+   "title": "Axon Is Building a Taser Drone Its Ethics Board Advised Against",
+   "url": "https://dronexl.co/2026/12/14/axon-taser-drone-thor-wired-face-recognition/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T12:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/axon-sky-hero-tactical-drone-operator.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Axon está desarrollando un dron táser a pesar de que su comité de ética desaconsejó hacerlo"
+  },
+  {
+   "title": "Leaked DJI Osmo Mobile 9 Photos Match the Buttons on DJI's Own Teaser",
+   "url": "https://dronexl.co/2026/12/14/dji-osmo-mobile-9-leak-photos-december-17/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T12:01:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/04/DJI-Osmo-Mobile-8P-gimbal.jpg",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "Las 9 fotos filtradas del DJI Osmo Mobile coinciden con los botones del propio «teaser» de DJI"
+  },
+  {
+   "title": "Army Gives D-Fend Up to $200M for Drone Takeover, Then Orders Sensors",
+   "url": "https://dronexl.co/2026/12/14/jiatf-401-d-fend-200-million-counter-drone-idiq/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T11:46:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/d-fend-enforceair-2-us-army-soldier-hohenfels.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Ejército concede a D-Fend hasta 200 millones de dólares para la neutralización de drones y, a continuación, encarga sensores"
+  },
+  {
+   "title": "South Korea Logs 6,550 Drone Deliveries as US BVLOS Rule Stalls",
+   "url": "https://dronexl.co/2026/12/14/south-korea-6550-drone-deliveries-2026-utm-remote-id/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T11:38:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/south-korea-jeju-drone-delivery-emergency-medicine.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Corea del Sur registra 6550 entregas con drones mientras la normativa estadounidense sobre BVLOS se estanca"
+  },
+  {
+   "title": "Iran Claims It Destroyed a US Drone Command Center in Kuwait",
+   "url": "https://dronexl.co/2026/12/14/irgc-claims-kuwait-ali-al-salem-drone-command-center/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T11:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/mq-9-reaper-runway-ali-al-salem-air-base-kuwait.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Irán afirma haber destruido un centro de mando de drones estadounidense en Kuwait"
+  },
   {
    "title": "Aston Martin F1 Drops Drone Maker Ondas Within a Month, Won't Say Why",
    "url": "https://dronexl.co/2026/12/14/aston-martin-drops-ondas-sponsorship/",
    "source": "DroneXL",
    "lang": "en",
-   "date": "2026-12-14T09:21:00.000Z",
+   "date": "2026-12-14T11:00:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ondas-aston-martin-f1-nose.webp",
    "tag": "Drones",
    "fpv": false,
@@ -1541,117 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "A medida que las empresas de drones se expanden en EE. UU., ¿a quién contratarán? Artículo de invitado exclusivo de DRONELIFE."
-  },
-  {
-   "title": "W.A. Island Declared Mouse Free With Help From Drones",
-   "url": "https://dronelife.com/2026/12/07/w-a-island-declared-mouse-free-with-help-from-drones/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-07T17:29:30.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/DroneBaiting_12_@DBCA-scaled-e1796664250724.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Una isla de Australia Occidental declarada libre de ratones gracias a la ayuda de drones"
-  },
-  {
-   "title": "🚩 🙏 श्री विठोबाची जत्रा व पालखी सोहळा 📍 वरसोली अलिबाग",
-   "url": "https://www.youtube.com/shorts/DCJedOZgRdQ",
-   "source": "Mads Tech",
-   "lang": "en",
-   "date": "2026-12-07T17:19:48.000Z",
-   "image": "https://www.youtube.com/v/DCJedOZgRdQ?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "🚩 🙏 श्री विठोबाची जत्रा व पालखी सोहळा 📍 वरसोली अलिबाग"
-  },
-  {
-   "title": "Wing and DoorDash Plan 2027 Drone Delivery Expansion Across 10 U.S. Metros",
-   "url": "https://dronelife.com/2026/12/07/wing-and-doordash-plan-2027-drone-delivery-expansion-across-10-u-s-metros/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-07T17:18:18.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/1796582307413-e1796663428493.jpeg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Wing y DoorDash planean ampliar las entregas con drones a 10 áreas metropolitanas de EE. UU. en 2027"
-  },
-  {
-   "title": "FCC Exempts More Drones From Covered List as Onshoring Strategy Takes Shape",
-   "url": "https://dronelife.com/2026/12/07/fcc-drone-exemptions-xcraft-onshoring/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-07T17:14:42.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Nano-Black-Ops.jpeg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La FCC exime a más drones de la lista de dispositivos cubiertos a medida que va tomando forma la estrategia de repatriación"
-  },
-  {
-   "title": "DJI Flip Is $389 on Amazon, $120 Above Its Black Friday Price",
-   "url": "https://dronexl.co/2026/12/07/dji-flip-389-amazon-pocket-4-590-action-4-199/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-07T15:13:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-flip-palm-autumn-forest-269-amazon.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Flip cuesta 389 $ en Amazon, 120 $ más que su precio del Black Friday"
-  },
-  {
-   "title": "Neiry Now Sells Pigeon Aerial Photography as a Way Around Drone Rules",
-   "url": "https://dronexl.co/2026/12/07/neiry-pigeon-biodrone-aerial-photography-service/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-07T14:02:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/neiry-pigeon-biodrone-glove.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Neiry vende ahora fotografías aéreas tomadas por palomas como alternativa a las normas sobre drones"
-  },
-  {
-   "title": "Houthi Drone Hits Riyadh's Faisaliah Tower a Day After Naming It",
-   "url": "https://dronexl.co/2026/12/07/houthi-drone-riyadh-faisaliah-tower/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-07T13:42:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/faisaliah-tower-riyadh.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un dron hutí impacta contra la torre Faisaliah de Riad un día después de anunciarlo"
-  },
-  {
-   "title": "DJI Stores Say Dec. 19 Price Hike Reaches Drones This Time",
-   "url": "https://dronexl.co/2026/12/07/dji-second-price-increase-december-19-drones-avata-neo-osmo-action/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-07T13:09:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-osmo-action-6-action-camera-size-comparison-in-hand.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Las tiendas DJI afirman que la subida de precios del 19 de diciembre afectará esta vez a los drones"
-  },
-  {
-   "title": "Wing and DoorDash Bring Drones to Detroit, Where Amazon Already Flies",
-   "url": "https://dronexl.co/2026/12/07/wing-doordash-drone-delivery-seven-cities-detroit-kansas-city-2027/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-07T12:53:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2025/11/cx-wing-dd-au.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Wing y DoorDash llevan los drones a Detroit, donde Amazon ya los utiliza"
-  },
-  {
-   "title": "RAF Jet Downed Drone Flying at HMS Prince of Wales, MoD Says No Attack",
-   "url": "https://dronexl.co/2026/12/07/raf-typhoon-drone-hms-prince-of-wales-red-sea/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-07T12:27:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/hms-prince-of-wales-red-sea-transit-carrier-strike-group.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un avión de combate de la RAF derriba un dron que volaba cerca del HMS Prince of Wales; el Ministerio de Defensa afirma que no se trató de un ataque"
   }
  ]
 }
