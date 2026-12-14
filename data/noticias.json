@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T02:23:40.393Z",
+ "updated": "2026-12-14T02:51:59.855Z",
  "items": [
+  {
+   "title": "How to Waterproof FPV Drones with Conformal Coating",
+   "url": "https://oscarliang.com/waterproofing-drone-electronics/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-14T00:00:53.000Z",
+   "image": "",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "Cómo impermeabilizar los drones FPV con recubrimiento conformado"
+  },
   {
    "title": "Q&A Livestream - December 13, 2026",
    "url": "https://www.youtube.com/watch?v=R77GiJllDeo",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un dron con cámara se estrella contra la pista de la Copa del Mundo de Beaver Creek detrás de un esquiador"
-  },
-  {
-   "title": "Claude Flies a $100 Tello Without the Map That Sank Anthropic's Test",
-   "url": "https://dronexl.co/2026/12/07/claude-ryze-tello-drone-finds-hidden-picture-no-map/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-07T11:15:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ryze-tello-ai-pilot-oleksandr-gorpynich.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Claude pilota un Tello de 100 $ sin el mapa que hizo fracasar la prueba de Anthropic"
   }
  ]
 }
