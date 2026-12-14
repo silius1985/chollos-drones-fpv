@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T07:35:48.434Z",
+ "updated": "2026-12-14T08:04:14.436Z",
  "items": [
+  {
+   "title": "DJI Power Auro 2000 Elite launches in Canada, but US buyers miss out",
+   "url": "https://dronedj.com/2026/12/14/dji-power-auro-2000-elite/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-14T08:02:00.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-power-auro-2000-elite-portable-station.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El DJI Power Auro 2000 Elite se lanza en Canadá, pero los compradores estadounidenses se quedan sin él"
+  },
   {
    "title": "How to Waterproof FPV Drones with Conformal Coating",
    "url": "https://oscarliang.com/waterproofing-drone-electronics/",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Anno.ai planea un campo de pruebas de drones en el lago Superior; las conexiones de la UMD provocan rechazo"
-  },
-  {
-   "title": "Camera Drone Crashes Onto Beaver Creek World Cup Course Behind Racer",
-   "url": "https://dronexl.co/2026/12/07/beaver-creek-world-cup-camera-drone-crash-borgnaes/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-07T11:31:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/beaver-creek-birds-of-prey-world-cup-course.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un dron con cámara se estrella contra la pista de la Copa del Mundo de Beaver Creek detrás de un esquiador"
   }
  ]
 }
