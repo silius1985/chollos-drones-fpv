@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T19:39:36.878Z",
+ "updated": "2026-12-14T20:08:07.450Z",
  "items": [
+  {
+   "title": "Caddx Nexus X5 Tops BetaFPV's P1 in Bardwell Test, Needs Fixes to Fly",
+   "url": "https://dronexl.co/2026/12/14/caddx-nexus-x5-aio-walksnail-ascent-whoop-bardwell-test/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T18:53:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/caddx-nexus-x5-aio-whoop-board-in-hand.webp",
+   "tag": "FPV",
+   "fpv": false,
+   "title_es": "La Caddx Nexus X5 supera a la P1 de BetaFPV en la prueba de Bardwell, pero necesita mejoras para volar"
+  },
+  {
+   "title": "This Drone Flies in Any Weather: DJI Matrice 5T Hands-On",
+   "url": "https://dronexl.co/2026/12/14/dji-matrice-5t-flies-in-any-weather-hands-on/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T18:38:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-matrice-5t-mihail-svilenov-cover.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "Este dron vuela con cualquier tiempo: prueba práctica del DJI Matrice 5T"
+  },
   {
    "title": "Protecting the Power Grid: The Cybersecurity Challenge of Drone Inspection Data",
    "url": "https://dronelife.com/2026/12/14/drone-inspection-data-power-grid-cybersecurity/",
@@ -1629,28 +1651,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "Se filtra el teleconvertidor de la DJI Pocket 4P en Zhuhai con un supuesto zoom de 30x"
-  },
-  {
-   "title": "Shield AI Lights X-BAT's Engine in Kansas; Free Flight Slips to 2027",
-   "url": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-tethered-flight-2027/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T12:11:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/shield-ai-x-bat-prototype-wing-hivemind.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Shield AI ilumina el motor del X-BAT en Kansas; el vuelo libre se retrasa hasta 2027"
-  },
-  {
-   "title": "Helsing's West Virginia Plant Builds 115 HX-2 Strike Drones In A Week",
-   "url": "https://dronexl.co/2026/12/08/helsing-west-virginia-factory-115-hx-2-strike-drones-first-week/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T11:57:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/helsing-hx-2-strike-drones-warehouse.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La planta de Helsing en Virginia Occidental fabrica 115 drones de ataque HX-2 en una semana"
   }
  ]
 }
