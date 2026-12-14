@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-14T15:23:32.045Z",
+ "updated": "2026-12-14T15:51:53.431Z",
  "items": [
+  {
+   "title": "QinetiQ takes laser weapon expertise to international defence summit",
+   "url": "https://www.suasnews.com/2026/12/qinetiq-takes-laser-weapon-expertise-to-international-defence-summit/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-14T15:30:14.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "QinetiQ lleva su experiencia en armas láser a la cumbre internacional de defensa"
+  },
+  {
+   "title": "Apache drone ‘loyal wingmen’ to be delivered by Anduril UK as Defence signs latest uncrewed contract",
+   "url": "https://www.suasnews.com/2026/12/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-14T15:22:59.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Anduril UK entregará los drones «ala de escolta» Apache, tras la firma por parte del Ministerio de Defensa del último contrato de vehículos no tripulados"
+  },
+  {
+   "title": "Avilus 9Z Bussard: 14-hour fixed-wing reconnaissance without reliance on GNSS",
+   "url": "https://www.suasnews.com/2026/12/avilus-9z-bussard-14-hour-fixed-wing-reconnaissance-without-reliance-on-gnss/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-14T15:11:46.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Avilus 9Z Bussard: reconocimiento con ala fija durante 14 horas sin depender del GNSS"
+  },
   {
    "title": "DJI's New Home Battery Hits Canada With US-Style Outlets, Not The US",
    "url": "https://dronexl.co/2026/12/14/dji-power-auro-2000-elite-canada-launch-not-us/",
@@ -745,7 +778,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-11T05:52:12.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/Monava-microphone-ball.webp?fit=600%2C475&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "La «startup» Monava, el «Shazam de los drones», seleccionada para la cohorte DIANA 2027 de la OTAN"
@@ -921,7 +954,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-10T13:54:36.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2019/04/CAA-you-have-control.png?fit=1024%2C702&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Reino Unido – Comité Asesor de UAS"
@@ -1618,39 +1651,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Cómo se aplican las normas sobre aeronaves públicas a las aeronaves no tripuladas en el espacio aéreo de Estados Unidos"
-  },
-  {
-   "title": "DroneXL Jobs Launches With 4,461 Drone Roles; 1,170 Need a Clearance",
-   "url": "https://dronexl.co/2026/12/07/dronexl-jobs-launch-drone-job-board/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T00:18:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dronexl-jobs-drone-companies-hiring.webp",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "DroneXL Jobs se lanza con 4461 puestos de trabajo relacionados con drones; 1170 requieren una autorización"
-  },
-  {
-   "title": "FAA Misses Part 108 Deadline After 150 Days Under White House Review",
-   "url": "https://dronexl.co/2026/12/07/faa-misses-part-108-deadline-white-house-review-150-days/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-07T22:45:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/eisenhower-executive-office-building-omb-oira.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "La FAA no cumple el plazo de la Parte 108 tras 150 días de revisión por parte de la Casa Blanca"
-  },
-  {
-   "title": "As Drone Companies Expand into the U.S., Who Will They Hire? DRONELIFE Exclusive Guest Post.",
-   "url": "https://dronelife.com/2026/12/07/drone-industry-hiring-us-expansion/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-07T17:33:36.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/11/Meteobase_fly.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "A medida que las empresas de drones se expanden en EE. UU., ¿a quién contratarán? Artículo de invitado exclusivo de DRONELIFE."
   }
  ]
 }
