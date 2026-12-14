@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T23:27:39.990Z",
+ "updated": "2026-12-14T23:56:14.832Z",
  "items": [
+  {
+   "title": "Pentagon Objects to Part 108 Drone Rule, Which Could Slip to 2027",
+   "url": "https://dronexl.co/2026/12/14/pentagon-objects-part-108-bvlos-rule/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T23:37:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/pentagon-aerial-view-arlington.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "El Pentágono se opone a la norma sobre drones de la Parte 108, que podría retrasarse hasta 2027"
+  },
+  {
+   "title": "Skydio R10 at $6,000 vs. a $958 Lit Avata 2: What the Extra Money Buys",
+   "url": "https://dronexl.co/2026/12/14/skydio-r10-webinar-dji-avata-2-light-kit-indoor-dfr/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-14T23:18:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/skydio-r10-floodlights-indoor-dfr.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Skydio R10 por 6000 $ frente al DJI Avata 2 por 958 $: qué se compra con el dinero extra"
+  },
   {
    "title": "DroneXL Now Has One Marketplace for Drone Jobs, Providers and Projects",
    "url": "https://dronexl.co/2026/12/14/dronexl-projects-launch-drone-jobs-directory-marketplace/",
@@ -1629,28 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La FCC aprueba el FLYKR de xCraft, un dron para consumidores que se lanzará en Kickstarter por 599 $"
-  },
-  {
-   "title": "Shield AI Fires Up X-BAT in Kansas; Untethered Flight Set for 2027",
-   "url": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-first-flight-2027/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T13:31:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/shield-x-bat-prototype-hangar.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Shield AI pone en marcha el X-BAT en Kansas; vuelo sin ataduras previsto para 2027"
-  },
-  {
-   "title": "Quantum Systems and LightWare LiDAR: autonomous flight, anywhere",
-   "url": "https://www.suasnews.com/2026/12/quantum-systems-and-lightware-lidar-autonomous-flight-anywhere/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-08T12:55:50.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/lightware-quantum.jpeg?fit=960%2C1200&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Sistemas Quantum y LiDAR de LightWare: vuelo autónomo, en cualquier lugar"
   }
  ]
 }
