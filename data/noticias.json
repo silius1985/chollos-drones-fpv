@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-15T14:08:45.170Z",
+ "updated": "2026-12-15T14:37:27.979Z",
  "items": [
+  {
+   "title": "Dronetag Says Hackers Stole Owner Records, Reached Military Documents",
+   "url": "https://dronexl.co/2026/12/15/dronetag-cyberattack-data-theft-military-documents-signing-keys/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-15T13:41:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dronetag-remote-id-modules-cyberattack.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Sheep Followed a DJI Mini 4 Pro to Food, but Not Into a Pen",
+   "url": "https://dronexl.co/2026/12/15/sheep-follow-drone-food-swansea-study-dji-mini-4-pro/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-15T13:21:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/sheep-follow-drone-feeding-trough-swansea.webp",
+   "tag": "DJI",
+   "fpv": false
+  },
+  {
+   "title": "Taiwan's $972M Drone Tender Bans Chinese Parts Down to the Brand Name",
+   "url": "https://dronexl.co/2026/12/15/taiwan-drone-tender-972-million-no-chinese-parts/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-15T12:50:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/taiwan-ncsist-chien-hsiang-loitering-munition.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "DOJ Says Trump's Arch Is Needed for 'Drone and Countersniper Fire'",
+   "url": "https://dronexl.co/2026/12/15/trump-arch-drone-counter-sniper-doj-dc-circuit-stay/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-15T12:31:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/memorial-circle-triumphal-arch-rendering.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Hermeus Wins Record $1.15B DIU Deal With No Service Buyer Named Yet",
+   "url": "https://dronexl.co/2026/12/15/hermeus-diu-1-15-billion-quarterhorse-strike/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-15T12:10:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/hermeus-quarterhorse-mk-2-1-side-profile.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "General Atomics Bets $600M on Reopening the Reaper Line It Shut",
+   "url": "https://dronexl.co/2026/12/15/general-atomics-600-million-restart-mq-9-reaper-production/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-15T11:56:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/general-atomics-mq-9a-block-5-reaper-in-flight.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Feds: Messages in Reddit Drug Case Cite a Drone Drop at a County Jail",
+   "url": "https://dronexl.co/2026/12/15/seatown-sudz-reddit-drone-drop-kent-jail-brenchley/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-15T11:32:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Spray Drone Pilot Hit 27,000 Acres and Is Still Waiting on the FAA",
+   "url": "https://dronexl.co/2026/12/15/pennsylvania-spray-drone-operator-27000-acres-faa-44807-delays/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-15T11:14:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-agras-spray-drone-cornfield-asdc.webp",
+   "tag": "Normativa",
+   "fpv": false
+  },
   {
    "title": "These Are Not the Lasers You Are Looking For…",
    "url": "https://www.suasnews.com/2026/12/these-are-not-the-lasers-you-are-looking-for/",
@@ -1563,94 +1643,6 @@
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "Los drones de xCraft y los robots de Avridh y Fabmatics obtienen exenciones de la Lista Cubierta de la FCC tras la revisión del Departamento de Comercio"
-  },
-  {
-   "title": "The Best 5-inch FPV Drones and Parts",
-   "url": "https://oscarliang.com/best-5-inch-fpv-drone-parts/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-09T00:00:08.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2019/02/STRIX-Screech-Freestyle-Frame-build.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Los mejores drones FPV de 5 pulgadas y sus piezas"
-  },
-  {
-   "title": "DJI Mini 3 Combo Is $609 Again, but Two Batteries Push It Past 250 g",
-   "url": "https://dronexl.co/2026/12/08/dji-mini-3-fly-more-combo-609-amazon-battery-plus-250g/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T20:20:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-mini-3-fly-more-combo-rc-n1-charging-hub.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Mini 3 Combo vuelve a costar 609 $, pero con dos baterías supera los 250 g"
-  },
-  {
-   "title": "New Federal Drone Rule Puts Foreign Batteries in the Crosshairs",
-   "url": "https://dronelife.com/2026/12/08/federal-drone-battery-restrictions/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-08T20:15:30.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2023/04/Battery-compartment-without-batteries-horizontal-version.jpg",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "La nueva normativa federal sobre drones pone en el punto de mira a las baterías extranjeras"
-  },
-  {
-   "title": "Federal Drone Parts List Names Motors It Says Carry No Cyber Risk",
-   "url": "https://dronexl.co/2026/12/08/fasc-asda-associated-elements-drone-parts-motors-batteries/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T16:31:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/marine-solders-drone-flight-controller.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La lista federal de piezas de drones incluye motores que, según se afirma, no conllevan ningún riesgo cibernético"
-  },
-  {
-   "title": "Oakland Police Want 13 Skydio 911 Drones Inside a $12.9M Axon Deal",
-   "url": "https://dronexl.co/2026/12/08/oakland-police-13-skydio-drones-axon-san-diego-fire-rescue-drones/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T16:14:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-docks-rooftop-three-units.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La Policía de Oakland quiere 13 drones Skydio 911 en un acuerdo con Axon por valor de 12,9 millones de dólares"
-  },
-  {
-   "title": "Fighting Wildfires Before They Spread: Seneca Launches Autonomous Firefighting Aircraft",
-   "url": "https://dronelife.com/2026/12/08/seneca-ax-1-autonomous-firefighting-drones/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-08T16:08:12.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Seneca.jpg",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Combatir los incendios forestales antes de que se propaguen: Seneca lanza una aeronave autónoma de extinción de incendios"
-  },
-  {
-   "title": "U.S. Mapping Standards Are Changing: Is Your Drone Data Ready?",
-   "url": "https://dronelife.com/2026/12/08/us-mapping-standards-drone-data-nsrs/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-08T15:51:02.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/drone-operators-from-the-us-army-corps-of-engineers-2889f6.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Los estándares cartográficos de EE. UU. están cambiando: ¿están listos sus datos de dron?"
-  },
-  {
-   "title": "BVLOS Rule Deadline Passes as Industry Calls for Regulatory Certainty",
-   "url": "https://dronelife.com/2026/12/08/bvlos-rule-deadline-part-108-regulatory-review/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-08T15:23:42.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2022/08/White_House_Washington-scaled-e1718465630530.jpg",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Pasa el plazo de la norma BVLOS mientras el sector pide seguridad regulatoria"
   }
  ]
 }
