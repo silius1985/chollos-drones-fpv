@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:50:31.163Z",
+ "updated": "2026-12-15T02:18:56.132Z",
  "items": [
   {
    "title": "Pentagon Objects to Part 108 Drone Rule, Which Could Slip to 2027",
@@ -31,7 +31,8 @@
    "date": "2026-12-14T23:17:46.000Z",
    "image": "https://oscarliang.com/wp-content/uploads/2026/12/vifly-whoopstor-v3-charger-firmware-update-v1.20-new-UI-interface-compare-old.jpg",
    "tag": "FPV",
-   "fpv": true
+   "fpv": true,
+   "title_es": "VIFLY WhoopStor 3 cuenta con una interfaz de usuario mejorada gracias a la actualización del firmware V1.20"
   },
   {
    "title": "DroneXL Now Has One Marketplace for Drone Jobs, Providers and Projects",
