@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-15T15:34:41.366Z",
+ "updated": "2026-12-15T16:03:02.904Z",
  "items": [
+  {
+   "title": "Commerce Opens Drone Tariff Relief Program to Encourage U.S. Manufacturing",
+   "url": "https://dronelife.com/2026/12/15/drone-tariff-relief-us-manufacturing/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-15T15:54:13.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Drone-Assembly-Line-with-American-Flag.png",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Departamento de Comercio pone en marcha un programa de reducción de aranceles a los drones para fomentar la fabricación en EE. UU."
+  },
+  {
+   "title": "Pentagon Objections Could Push Final BVLOS Drone Rule Into 2027",
+   "url": "https://dronelife.com/2026/12/15/pentagon-objections-could-push-final-bvlos-drone-rule-into-2027/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-15T15:28:08.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Pentagon_satellite_image.jpg",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Las objeciones del Pentágono podrían retrasar la normativa definitiva sobre drones BVLOS hasta 2027"
+  },
   {
    "title": "Amazon Tells Suffolk, Va. a Drone Delivery Sounds Like a Passing Car",
    "url": "https://dronexl.co/2026/12/15/amazon-prime-air-suffolk-virginia-drone-delivery-2027/",
@@ -283,7 +305,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-14T15:11:46.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/Avilus-9Z-Bussard.webp?fit=1200%2C800&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Avilus 9Z Bussard: reconocimiento con ala fija durante 14 horas sin depender del GNSS"
@@ -954,7 +976,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-11T12:11:36.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/airvolute-diana.webp?fit=600%2C338&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Airvolute seleccionada para el Programa Acelerador DIANA 2027 de la OTAN"
@@ -1629,28 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La colaboración de K-State Salina con la Patrulla de Carreteras de Kansas protege a las multitudes en la Feria Estatal de Kansas"
-  },
-  {
-   "title": "Event 38 Delivers E455 VTOL UAS to U.S. Coast Guard Research and Development Center",
-   "url": "https://www.suasnews.com/2026/12/event-38-delivers-e455-vtol-uas-to-u-s-coast-guard-research-and-development-center/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-09T06:54:46.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/cgrdc-event38.webp?fit=600%2C323&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Event 38 entrega el UAS VTOL E455 al Centro de Investigación y Desarrollo de la Guardia Costera de los Estados Unidos"
-  },
-  {
-   "title": "ResilienX, Behind 2 of the FAA’s 3 Surveillance Data Service Approvals, Explains What It Takes to Bring Routine Drone Operations to Any City or Region",
-   "url": "https://www.suasnews.com/2026/12/resilienx-behind-2-of-the-faas-3-surveillance-data-service-approvals-explains-what-it-takes-to-bring-routine-drone-operations-to-any-city-or-region/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-09T06:00:11.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/Surveillance-Data-Service-Approvals-scaled-1.webp?fit=600%2C403&#038;ssl=1",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "ResilienX, responsable de 2 de las 3 aprobaciones de servicios de datos de vigilancia de la FAA, explica lo que se necesita para llevar las operaciones rutinarias de drones a cualquier ciudad o región"
   }
  ]
 }
