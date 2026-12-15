@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T16:31:26.735Z",
+ "updated": "2026-12-15T16:59:53.857Z",
  "items": [
+  {
+   "title": "Terra Drone develops Japan-made transmitter for interceptor drones",
+   "url": "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-15T16:36:38.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Terra-Drone-B1-interceptor-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Terra Drone desarrolla un transmisor fabricado en Japón para drones interceptores"
+  },
   {
    "title": "The perfect size surface radio for little hands: Radiomaster MT8",
    "url": "https://www.youtube.com/watch?v=DrkCh1iGSXA",
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Wing y DoorDash van a ofrecer entregas con drones en otras 7 ciudades de EE. UU."
-  },
-  {
-   "title": "Red Cat Holdings (NASDAQ: RCAT) Faces Utah Federal Class Action Following 32% Stock Plunge",
-   "url": "https://www.suasnews.com/2026/12/red-cat-holdings-nasdaq-rcat-faces-utah-federal-class-action-following-32-stock-plunge/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-09T07:17:34.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/06/redcat-hellcat.webp?fit=600%2C338&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Red Cat Holdings (NASDAQ: RCAT) se enfrenta a una demanda colectiva federal en Utah tras una caída del 32 % en sus acciones"
   }
  ]
 }
