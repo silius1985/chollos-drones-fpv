@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-15T19:22:05.649Z",
+ "updated": "2026-12-15T19:50:33.233Z",
  "items": [
+  {
+   "title": "Hegseth Unveils “Elite 8” Autonomous and Counter-UAS Pathways Under Drone Dominance",
+   "url": "https://www.suasnews.com/2026/12/hegseth-unveils-elite-8-autonomous-and-counter-uas-pathways-under-drone-dominance/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-15T19:41:49.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Hegseth presenta las «Elite 8», vías autónomas y de lucha contra los UAS en un contexto de dominio de los drones"
+  },
+  {
+   "title": "Terra Drone Strengthens Domestic Production of Interceptor Drones by Localizing Critical Communications Equipment",
+   "url": "https://www.suasnews.com/2026/12/terra-drone-strengthens-domestic-production-of-interceptor-drones-by-localizing-critical-communications-equipment/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-15T19:18:13.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Terra Drone refuerza la producción nacional de drones interceptores al localizar equipos de comunicaciones críticos"
+  },
   {
    "title": "Zone 5 Technologies Hires Manufacturing Engineer in Paso Robles",
    "url": "https://dronexl.co/2026/12/15/zone-5-technologies-hires-manufacturing-engineer-in-paso-robles/",
@@ -1629,28 +1651,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "El identificador remoto permitió a un desarrollador contar 248 pasadas de drones de reparto en un día"
-  },
-  {
-   "title": "San Mateo County Tables $44M Axon Drone Deal Over Who Sees the Data",
-   "url": "https://dronexl.co/2026/12/09/san-mateo-county-tables-axon-skydio-drone-first-responder-deal/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-09T11:37:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-operator-radio-drone-feed.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El condado de San Mateo pone sobre la mesa un acuerdo de 44 millones de dólares con Axon por drones, en función de quién vea los datos"
-  },
-  {
-   "title": "AeroVironment Books $1.2B in a Quarter as Red Cat Faces Investor Suit",
-   "url": "https://dronexl.co/2026/12/09/aerovironment-q2-fiscal-2027-record-backlog-red-cat-sued/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-09T11:18:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/aerovironment-switchblade-600-loitering-munition-flight.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "AeroVironment registra 1200 millones de dólares en un trimestre mientras Red Cat se enfrenta a una demanda de inversores"
   }
  ]
 }
