@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T10:20:18.137Z",
+ "updated": "2026-12-15T10:48:52.517Z",
  "items": [
+  {
+   "title": "These Are Not the Lasers You Are Looking For…",
+   "url": "https://www.suasnews.com/2026/12/these-are-not-the-lasers-you-are-looking-for/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-15T10:10:44.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Estos no son los láseres que está buscando..."
+  },
   {
    "title": "DroneShield Delivers Counter-UAS Capability to U.S. Air Forces Central",
    "url": "https://www.suasnews.com/2026/12/droneshield-delivers-counter-uas-capability-to-u-s-air-forces-central/",
@@ -1640,17 +1651,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Pasa el plazo de la norma BVLOS mientras el sector pide seguridad regulatoria"
-  },
-  {
-   "title": "DJI Lightbridge Chipmaker Kuxin More Than Doubles in Hong Kong Debut",
-   "url": "https://dronexl.co/2026/12/08/dji-lightbridge-chipmaker-kuxin-hong-kong-ipo-debut/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T14:20:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-rc-2-controller-pilot-drone-in-flight.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El fabricante de chips de DJI Lightbridge, Kuxin, se revaloriza más del doble en su debut en Hong Kong"
   }
  ]
 }
