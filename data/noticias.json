@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T14:37:27.979Z",
+ "updated": "2026-12-15T15:06:00.360Z",
  "items": [
+  {
+   "title": "Amazon Tells Suffolk, Va. a Drone Delivery Sounds Like a Passing Car",
+   "url": "https://dronexl.co/2026/12/15/amazon-prime-air-suffolk-virginia-drone-delivery-2027/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-15T14:08:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-prime-air-mk30-drones-launch-pad-one-flying.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Amazon le dice a Suffolk, Virginia, que el ruido de un dron de reparto es como el de un coche que pasa"
+  },
   {
    "title": "Dronetag Says Hackers Stole Owner Records, Reached Military Documents",
    "url": "https://dronexl.co/2026/12/15/dronetag-cyberattack-data-theft-military-documents-signing-keys/",
@@ -9,7 +20,8 @@
    "date": "2026-12-15T13:41:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dronetag-remote-id-modules-cyberattack.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Dronetag afirma que los hackers robaron registros de propietarios y accedieron a documentos militares"
   },
   {
    "title": "Sheep Followed a DJI Mini 4 Pro to Food, but Not Into a Pen",
@@ -19,7 +31,8 @@
    "date": "2026-12-15T13:21:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/sheep-follow-drone-feeding-trough-swansea.webp",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Unas ovejas siguieron a un DJI Mini 4 Pro hasta la comida, pero no hasta el corral"
   },
   {
    "title": "Taiwan's $972M Drone Tender Bans Chinese Parts Down to the Brand Name",
@@ -29,7 +42,8 @@
    "date": "2026-12-15T12:50:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/taiwan-ncsist-chien-hsiang-loitering-munition.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "La licitación de drones de Taiwán, por valor de 972 millones de dólares, prohíbe las piezas chinas hasta el nombre de la marca"
   },
   {
    "title": "DOJ Says Trump's Arch Is Needed for 'Drone and Countersniper Fire'",
@@ -39,7 +53,8 @@
    "date": "2026-12-15T12:31:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/memorial-circle-triumphal-arch-rendering.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El Departamento de Justicia afirma que el arco de Trump es necesario para «los drones y los disparos de los francotiradores enemigos»"
   },
   {
    "title": "Hermeus Wins Record $1.15B DIU Deal With No Service Buyer Named Yet",
@@ -49,7 +64,8 @@
    "date": "2026-12-15T12:10:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/hermeus-quarterhorse-mk-2-1-side-profile.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Hermeus consigue un contrato récord de 1150 millones de dólares con la DIU, aunque aún no se ha anunciado quién será el comprador del servicio"
   },
   {
    "title": "General Atomics Bets $600M on Reopening the Reaper Line It Shut",
@@ -59,7 +75,8 @@
    "date": "2026-12-15T11:56:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/general-atomics-mq-9a-block-5-reaper-in-flight.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "General Atomics apuesta 600 millones de dólares por la reapertura de la línea de producción de los Reaper que había cerrado"
   },
   {
    "title": "Feds: Messages in Reddit Drug Case Cite a Drone Drop at a County Jail",
@@ -69,7 +86,8 @@
    "date": "2026-12-15T11:32:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Agentes federales: Los mensajes del caso de drogas de Reddit mencionan una entrega con dron en una cárcel del condado"
   },
   {
    "title": "Spray Drone Pilot Hit 27,000 Acres and Is Still Waiting on the FAA",
@@ -79,7 +97,8 @@
    "date": "2026-12-15T11:14:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-agras-spray-drone-cornfield-asdc.webp",
    "tag": "Normativa",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El piloto de un dron pulverizador ha cubierto 27 000 acres y sigue esperando la aprobación de la FAA"
   },
   {
    "title": "These Are Not the Lasers You Are Looking For…",
@@ -1632,17 +1651,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "ResilienX, responsable de 2 de las 3 aprobaciones de servicios de datos de vigilancia de la FAA, explica lo que se necesita para llevar las operaciones rutinarias de drones a cualquier ciudad o región"
-  },
-  {
-   "title": "xCraft Drones, Avridh and Fabmatics Robots Win FCC Covered List Exemptions Following DoW Review",
-   "url": "https://www.suasnews.com/2026/12/xcraft-drones-avridh-and-fabmatics-robots-win-fcc-covered-list-exemptions-following-dow-review/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-09T05:50:46.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/01/banned-dji-drone-over-fcc-logo.webp?fit=901%2C471&#038;ssl=1",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Los drones de xCraft y los robots de Avridh y Fabmatics obtienen exenciones de la Lista Cubierta de la FCC tras la revisión del Departamento de Comercio"
   }
  ]
 }
