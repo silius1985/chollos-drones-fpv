@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T22:41:07.711Z",
+ "updated": "2026-12-15T23:09:27.304Z",
  "items": [
+  {
+   "title": "No More Ads for Patreon Members: New Patreon Benefit",
+   "url": "https://oscarliang.com/no-more-ads-for-patreon-members/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-15T22:21:45.000Z",
+   "image": "https://oscarliang.com/wp-content/uploads/2026/12/New-Patreon-Benefit-visit-website-Without-Ads-remove-all-advertisement-banners.jpg",
+   "tag": "Lanzamientos",
+   "fpv": true,
+   "title_es": "Se acabaron los anuncios para los miembros de Patreon: una nueva ventaja de Patreon"
+  },
   {
    "title": "FAA 2026–2046 UAS Compendium: Imports Collapse 75% While Part 107 and Large UAS Fleets Surge",
    "url": "https://www.suasnews.com/2026/12/faa-2026-2046-uas-compendium-imports-collapse-75-while-part-107-and-large-uas-fleets-surge/",
@@ -360,7 +371,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-14T15:30:14.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/QinetiQ-HELENA.webp?fit=600%2C400&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "QinetiQ lleva su experiencia en armas láser a la cumbre internacional de defensa"
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Advanced Navigation inaugura un centro de PNT en el Reino Unido y se centra en la tecnología europea para acelerar la lucha antidrones y la navegación de vehículos blindados"
-  },
-  {
-   "title": "Bryan, Texas Approves 911 Drones That Can't Patrol or Use Force",
-   "url": "https://dronexl.co/2026/12/09/bryan-texas-skydio-911-drones-axon-irvine-porch-pirates/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-09T12:22:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-x10-dock-rooftop-launch.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Bryan, Texas, aprueba el uso de drones para el 911 que no pueden patrullar ni usar la fuerza"
   }
  ]
 }
