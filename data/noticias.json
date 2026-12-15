@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-15T16:03:02.904Z",
+ "updated": "2026-12-15T16:31:26.735Z",
  "items": [
+  {
+   "title": "The perfect size surface radio for little hands: Radiomaster MT8",
+   "url": "https://www.youtube.com/watch?v=DrkCh1iGSXA",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-15T16:17:17.000Z",
+   "image": "https://www.youtube.com/v/DrkCh1iGSXA?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "La emisora de tamaño perfecto para manos pequeñas: Radiomaster MT8"
+  },
+  {
+   "title": "While Part 108 Waits, the FAA’s BVLOS Waiver Strategy Is Paying Off",
+   "url": "https://dronelife.com/2026/12/15/faa-bvlos-waivers-utility-drone-operations/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-15T16:15:10.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Drone-Inspecting-Power-Lines.png",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Mientras se espera la Parte 108, la estrategia de exenciones para operaciones BVLOS de la FAA está dando sus frutos"
+  },
   {
    "title": "Commerce Opens Drone Tariff Relief Program to Encourage U.S. Manufacturing",
    "url": "https://dronelife.com/2026/12/15/drone-tariff-relief-us-manufacturing/",
@@ -134,6 +157,17 @@
    "title_es": "Estos no son los láseres que está buscando..."
   },
   {
+   "title": "DJI Power Auro 2000 Elite launches in Canada, but US buyers miss out",
+   "url": "https://dronedj.com/2026/12/14/dji-power-auro-2000-elite/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-15T07:02:00.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-power-auro-2000-elite-portable-station.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El DJI Power Auro 2000 Elite se lanza en Canadá, pero los compradores estadounidenses se quedan sin él"
+  },
+  {
    "title": "DroneShield Delivers Counter-UAS Capability to U.S. Air Forces Central",
    "url": "https://www.suasnews.com/2026/12/droneshield-delivers-counter-uas-capability-to-u-s-air-forces-central/",
    "source": "sUAS News",
@@ -143,18 +177,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "DroneShield proporciona capacidad antidrones a las Fuerzas Aéreas Centrales de EE. UU."
-  },
-  {
-   "title": "Q&A Livestream - December 14, 2026",
-   "url": "https://www.youtube.com/watch?v=-STvDie2Ho8",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-15T03:05:58.000Z",
-   "image": "https://www.youtube.com/v/-STvDie2Ho8?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Sesión de preguntas y respuestas en directo - 14 de diciembre de 2026"
   },
   {
    "title": "Pentagon Objects to Part 108 Drone Rule, Which Could Slip to 2027",
@@ -430,17 +452,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Aston Martin F1 prescinde del fabricante de drones Ondas en menos de un mes y no revela el motivo"
-  },
-  {
-   "title": "DJI Power Auro 2000 Elite launches in Canada, but US buyers miss out",
-   "url": "https://dronedj.com/2026/12/14/dji-power-auro-2000-elite/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-14T08:02:00.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-power-auro-2000-elite-portable-station.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Power Auro 2000 Elite se lanza en Canadá, pero los compradores estadounidenses se quedan sin él"
   },
   {
    "title": "How to Waterproof FPV Drones with Conformal Coating",
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Red Cat Holdings (NASDAQ: RCAT) se enfrenta a una demanda colectiva federal en Utah tras una caída del 32 % en sus acciones"
-  },
-  {
-   "title": "K-State Salina’s partnership with the Kansas Highway Patrol protects crowds at Kansas State Fair",
-   "url": "https://www.suasnews.com/2026/12/k-state-salinas-partnership-with-the-kansas-highway-patrol-protects-crowds-at-kansas-state-fair/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-09T07:01:55.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/ebee-vision.webp?fit=600%2C346&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La colaboración de K-State Salina con la Patrulla de Carreteras de Kansas protege a las multitudes en la Feria Estatal de Kansas"
   }
  ]
 }
