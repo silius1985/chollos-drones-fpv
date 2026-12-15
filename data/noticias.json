@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T20:47:25.016Z",
+ "updated": "2026-12-15T21:16:04.165Z",
  "items": [
+  {
+   "title": "FAA 2026–2046 UAS Compendium: Imports Collapse 75% While Part 107 and Large UAS Fleets Surge",
+   "url": "https://www.suasnews.com/2026/12/faa-2026-2046-uas-compendium-imports-collapse-75-while-part-107-and-large-uas-fleets-surge/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-15T19:57:48.000Z",
+   "image": "",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Compendio de UAS de la FAA para 2026-2046: las importaciones se desploman un 75 %, mientras que las flotas de UAS de la Parte 107 y las flotas de UAS grandes aumentan"
+  },
   {
    "title": "Hegseth Unveils “Elite 8” Autonomous and Counter-UAS Pathways Under Drone Dominance",
    "url": "https://www.suasnews.com/2026/12/hegseth-unveils-elite-8-autonomous-and-counter-uas-pathways-under-drone-dominance/",
@@ -360,7 +371,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-14T15:22:59.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/anduril-apache-wingman.jpeg?fit=480%2C320&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Anduril UK entregará los drones «ala de escolta» Apache, tras la firma por parte del Ministerio de Defensa del último contrato de vehículos no tripulados"
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Bryan, Texas, aprueba el uso de drones para el 911 que no pueden patrullar ni usar la fuerza"
-  },
-  {
-   "title": "Remote ID Let a Developer Count 248 Delivery Drone Passes in One Day",
-   "url": "https://dronexl.co/2026/12/09/remote-id-rooftop-receiver-248-delivery-drone-passes/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-09T11:57:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/remote-id-station-daily-delivery-drone-passes-chart.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "El identificador remoto permitió a un desarrollador contar 248 pasadas de drones de reparto en un día"
   }
  ]
 }
