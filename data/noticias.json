@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:21:49.942Z",
+ "updated": "2026-12-15T01:50:31.163Z",
  "items": [
   {
    "title": "Pentagon Objects to Part 108 Drone Rule, Which Could Slip to 2027",
@@ -22,6 +22,16 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El Skydio R10 por 6000 $ frente al DJI Avata 2 por 958 $: qué se compra con el dinero extra"
+  },
+  {
+   "title": "VIFLY WhoopStor 3 Gets a Better UI by Updating Firmware V1.20",
+   "url": "https://oscarliang.com/vifly-whoopstor-3-new-ui-firmware/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-14T23:17:46.000Z",
+   "image": "https://oscarliang.com/wp-content/uploads/2026/12/vifly-whoopstor-v3-charger-firmware-update-v1.20-new-UI-interface-compare-old.jpg",
+   "tag": "FPV",
+   "fpv": true
   },
   {
    "title": "DroneXL Now Has One Marketplace for Drone Jobs, Providers and Projects",
@@ -1640,17 +1650,6 @@
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "ePropelled amplía su cartera de componentes electrónicos para UAV con nuevos controladores de motor y un ESC 4 en 1"
-  },
-  {
-   "title": "FCC Clears xCraft's $599 FLYKR, a Consumer Drone Headed to Kickstarter",
-   "url": "https://dronexl.co/2026/12/08/fcc-xcraft-nano-black-ops-flykr-covered-list-exemption/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-08T13:46:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/xcraft-drone-american-flag-hayden-idaho.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La FCC aprueba el FLYKR de xCraft, un dron para consumidores que se lanzará en Kickstarter por 599 $"
   }
  ]
 }
