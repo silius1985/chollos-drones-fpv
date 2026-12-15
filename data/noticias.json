@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T02:57:20.197Z",
+ "updated": "2026-12-15T03:16:00.998Z",
  "items": [
+  {
+   "title": "Q&A Livestream - December 14, 2026",
+   "url": "https://www.youtube.com/watch?v=-STvDie2Ho8",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-15T03:05:58.000Z",
+   "image": "https://www.youtube.com/v/-STvDie2Ho8?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Sesión de preguntas y respuestas en directo - 14 de diciembre de 2026"
+  },
   {
    "title": "Pentagon Objects to Part 108 Drone Rule, Which Could Slip to 2027",
    "url": "https://dronexl.co/2026/12/14/pentagon-objects-part-108-bvlos-rule/",
@@ -297,18 +309,6 @@
    "tag": "FPV",
    "fpv": true,
    "title_es": "Cómo impermeabilizar los drones FPV con recubrimiento conformado"
-  },
-  {
-   "title": "Q&A Livestream - December 13, 2026",
-   "url": "https://www.youtube.com/watch?v=R77GiJllDeo",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-13T20:11:56.000Z",
-   "image": "https://www.youtube.com/v/R77GiJllDeo?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Sesión de preguntas y respuestas en directo - 13 de diciembre de 2026"
   },
   {
    "title": "Forterra Is Hiring a Staff Mechanical Engineer in Maryland",
