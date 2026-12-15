@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T05:38:51.711Z",
+ "updated": "2026-12-15T06:07:23.453Z",
  "items": [
+  {
+   "title": "DroneShield Delivers Counter-UAS Capability to U.S. Air Forces Central",
+   "url": "https://www.suasnews.com/2026/12/droneshield-delivers-counter-uas-capability-to-u-s-air-forces-central/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-15T05:18:53.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "DroneShield proporciona capacidad antidrones a las Fuerzas Aéreas Centrales de EE. UU."
+  },
   {
    "title": "Q&A Livestream - December 14, 2026",
    "url": "https://www.youtube.com/watch?v=-STvDie2Ho8",
@@ -1640,17 +1651,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "El fabricante de chips de DJI Lightbridge, Kuxin, se revaloriza más del doble en su debut en Hong Kong"
-  },
-  {
-   "title": "ePropelled Expands UAV Electronics Portfolio with New Motor Controllers and 4-in-1 ESC",
-   "url": "https://www.suasnews.com/2026/12/epropelled-expands-uav-electronics-portfolio-with-new-motor-controllers-and-4-in-1-esc/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-08T14:15:50.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/epropelled-4-in-1-.webp?fit=600%2C422&#038;ssl=1",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "ePropelled amplía su cartera de componentes electrónicos para UAV con nuevos controladores de motor y un ESC 4 en 1"
   }
  ]
 }
