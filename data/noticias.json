@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T14:42:31.969Z",
+ "updated": "2026-12-16T15:10:53.856Z",
  "items": [
+  {
+   "title": "Ready for the Next 911 Call: BRINC Introduces Robotic Battery Swapping",
+   "url": "https://dronelife.com/2026/12/16/drone-battery-swapping-brinc-roboswap/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-16T15:02:09.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Responder-Station-RoboSwap-in-Front-of-BRINC-HQ-1024x683.jpg",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "Meridian Police Say Amazon Drones Don't Avoid Theirs After 2 Incidents",
    "url": "https://dronexl.co/2026/12/16/meridian-police-amazon-drones-two-incidents-detect-and-avoid/",
@@ -404,7 +414,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-15T05:18:53.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/droneshield-shotgun.webp?fit=600%2C396&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "DroneShield proporciona capacidad antidrones a las Fuerzas Aéreas Centrales de EE. UU."
@@ -1640,17 +1650,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "xCraft obtiene la autorización de la FCC para dos drones muy diferentes"
-  },
-  {
-   "title": "DJI Price Going Up Soon in December – Will Goggles 3 and O4 Air Units Get More Expensive?",
-   "url": "https://oscarliang.com/dji-price-going-up-2026/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-10T01:01:02.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/12/dji-goggles-3-o4-pro-wide-air-units-price-go-up.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Los precios de DJI van a subir pronto, en diciembre. ¿Subirán también los precios de las Goggles 3 y las O4 Air Units?"
   }
  ]
 }
