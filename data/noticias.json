@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T15:10:53.856Z",
+ "updated": "2026-12-16T15:39:19.714Z",
  "items": [
+  {
+   "title": "Flying Over Water: The Overlooked Risk in Commercial Drone Operations",
+   "url": "https://dronelife.com/2026/12/16/drone-water-recovery-commercial-operations/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-16T15:17:22.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Industrial-Drone-Water-Crash.png",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Volar sobre el agua: el riesgo pasado por alto en las operaciones con drones comerciales"
+  },
   {
    "title": "Ready for the Next 911 Call: BRINC Introduces Robotic Battery Swapping",
    "url": "https://dronelife.com/2026/12/16/drone-battery-swapping-brinc-roboswap/",
@@ -9,7 +20,8 @@
    "date": "2026-12-16T15:02:09.000Z",
    "image": "https://dronelife.com/wp-content/uploads/2026/12/Responder-Station-RoboSwap-in-Front-of-BRINC-HQ-1024x683.jpg",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Preparados para la próxima llamada al 911: BRINC presenta el cambio de baterías robótico"
   },
   {
    "title": "Meridian Police Say Amazon Drones Don't Avoid Theirs After 2 Incidents",
@@ -1639,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Insitu cierra un contrato de 80 millones de dólares para mejorar los drones ScanEagle destinados a un cliente de defensa de Oriente Medio"
-  },
-  {
-   "title": "xCraft gets FCC clearance for two very different drones",
-   "url": "https://dronedj.com/2026/12/09/xcraft-drone-flykr-nano-black/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-10T07:43:23.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/xcraft-drone-flykr-nano-black.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "xCraft obtiene la autorización de la FCC para dos drones muy diferentes"
   }
  ]
 }
