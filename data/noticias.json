@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T14:13:55.318Z",
+ "updated": "2026-12-16T14:42:31.969Z",
  "items": [
+  {
+   "title": "Meridian Police Say Amazon Drones Don't Avoid Theirs After 2 Incidents",
+   "url": "https://dronexl.co/2026/12/16/meridian-police-amazon-drones-two-incidents-detect-and-avoid/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-16T13:49:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drone-over-suburban-homes-dolton.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La Policía de Meridian afirma que los drones de Amazon no esquivan los suyos tras dos incidentes"
+  },
   {
    "title": "Amazon Opens Matteson Drone Delivery. The Village Said Nov. 8",
    "url": "https://dronexl.co/2026/12/16/amazon-matteson-drone-delivery-opens-village-said-november-8/",
@@ -1640,17 +1651,6 @@
    "tag": "FPV",
    "fpv": true,
    "title_es": "Los precios de DJI van a subir pronto, en diciembre. ¿Subirán también los precios de las Goggles 3 y las O4 Air Units?"
-  },
-  {
-   "title": "Helvetis publishes a starting price for the Jabali fixed-wing VTOL drone: from USD 80,000 ready to fly",
-   "url": "https://www.suasnews.com/2026/12/helvetis-publishes-a-starting-price-for-the-jabali-fixed-wing-vtol-drone-from-usd-80000-ready-to-fly/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-09T19:00:44.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/helvetis-jabali.webp?fit=600%2C373&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Helvetis publica un precio de partida para el dron VTOL de ala fija Jabali: a partir de 80 000 USD listo para volar"
   }
  ]
 }
