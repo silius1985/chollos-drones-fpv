@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-16T22:20:23.986Z",
+ "updated": "2026-12-16T22:47:46.870Z",
  "items": [
+  {
+   "title": "FREE analog on DJI G3: Tinkerglass vs. $60 Visor",
+   "url": "https://www.youtube.com/watch?v=MRg-B9iOAIs",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-16T22:24:01.000Z",
+   "image": "https://www.youtube.com/v/MRg-B9iOAIs?version=3",
+   "tag": "DJI",
+   "fpv": true,
+   "hot": "Visor",
+   "video": true,
+   "title_es": "Alternativa GRATUITA al DJI G3: Tinkerglass frente a unas gafas de 60 $"
+  },
   {
    "title": "BRINC Announces RoboSwap Nest for Responder Drone, Removing the Need to Charge your DFR Drone",
    "url": "https://www.suasnews.com/2026/12/brinc-announces-roboswap-nest-for-responder-drone-removing-the-need-to-charge-your-dfr-drone/",
@@ -363,18 +376,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Terra Drone desarrolla un transmisor fabricado en Japón para drones interceptores"
-  },
-  {
-   "title": "The perfect size surface radio for little hands: Radiomaster MT8",
-   "url": "https://www.youtube.com/watch?v=DrkCh1iGSXA",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-15T16:17:17.000Z",
-   "image": "https://www.youtube.com/v/DrkCh1iGSXA?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "La emisora de tamaño perfecto para manos pequeñas: Radiomaster MT8"
   },
   {
    "title": "While Part 108 Waits, the FAA’s BVLOS Waiver Strategy Is Paying Off",
