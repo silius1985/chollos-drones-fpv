@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-16T16:36:23.339Z",
+ "updated": "2026-12-16T17:04:44.208Z",
  "items": [
+  {
+   "title": "Echodyne and Airwise Sign Strategic Collaboration Agreement for Airspace Awareness",
+   "url": "https://www.suasnews.com/2026/12/echodyne-and-airwise-sign-strategic-collaboration-agreement-for-airspace-awareness/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-16T16:59:14.000Z",
+   "image": "",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Echodyne y Airwise firman un acuerdo de colaboración estratégica para el conocimiento del espacio aéreo"
+  },
+  {
+   "title": "Wing partners with Tesco for drone delivery trial in Chorley",
+   "url": "https://www.suasnews.com/2026/12/wing-partners-with-tesco-for-drone-delivery-trial-in-chorley/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-16T16:55:19.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Wing se asocia con Tesco para probar las entregas con drones en Chorley"
+  },
+  {
+   "title": "ePropelled Appoints Paul Ginsburg as Vice President of Customer Success to Lead New Rapid Prototyping and Customer Engineering Initiatives",
+   "url": "https://www.suasnews.com/2026/12/epropelled-appoints-paul-ginsburg-as-vice-president-of-customer-success-to-lead-new-rapid-prototyping-and-customer-engineering-initiatives/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-16T16:51:01.000Z",
+   "image": "",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "ePropelled nombra a Paul Ginsburg vicepresidente de Éxito del Cliente para dirigir las nuevas iniciativas de prototipado rápido e ingeniería orientada al cliente"
+  },
   {
    "title": "Global Ordnance Holdings Acquires AG3 Labs",
    "url": "https://dronelife.com/2026/12/16/global-ordnance-holdings-acquires-ag3-labs/",
@@ -9,7 +42,8 @@
    "date": "2026-12-16T16:29:47.000Z",
    "image": "https://dronelife.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-9.53.04-AM-e1797437988372.png",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Global Ordnance Holdings adquiere AG3 Labs"
   },
   {
    "title": "Where the Money Is Going: What December’s Drone Investments Tell Us About 2027",
@@ -19,7 +53,8 @@
    "date": "2026-12-16T16:25:18.000Z",
    "image": "https://dronelife.com/wp-content/uploads/2026/12/morpheus-website-012.jpeg",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "A dónde va el dinero: lo que las inversiones en drones de diciembre nos dicen sobre 2027"
   },
   {
    "title": "Google Patent Application Describes 3D Flight Maps Built From LiDAR Scans",
@@ -29,7 +64,8 @@
    "date": "2026-12-16T16:13:35.000Z",
    "image": "https://dronelife.com/wp-content/uploads/2026/12/20260376468-figure-sheet05-w1024-e1797437603795.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Una solicitud de patente de Google describe mapas de vuelo en 3D creados a partir de escaneos LiDAR"
   },
   {
    "title": "Tesco and Wing Plan UK Drone Delivery Trial, Awaiting Local Planning Approval",
@@ -1615,39 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Portland dejaría de aceptar solicitudes de centros de drones durante 120 días"
-  },
-  {
-   "title": "UAV Navigation-Grupo Oesía Advances Radar Low-Observability and Resilient Navigation Capabilities for Stealth Missions with Unmanned Vehicles",
-   "url": "https://www.suasnews.com/2026/12/uav-navigation-grupo-oesia-advances-radar-low-observability-and-resilient-navigation-capabilities-for-stealth-missions-with-unmanned-vehicles/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-10T12:07:50.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/uav-navigation-go-low.webp?fit=600%2C340&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "UAV Navigation-Grupo Oesía mejora las capacidades de baja observabilidad del radar y de navegación resiliente para misiones furtivas con vehículos no tripulados"
-  },
-  {
-   "title": "Assisted Visual Line of Sight (AVLOS) – Proposal to permit use of an observer under certain conditions – (CD 2625US)",
-   "url": "https://www.suasnews.com/2026/12/assisted-visual-line-of-sight-avlos-proposal-to-permit-use-of-an-observer-under-certain-conditions-cd-2625us/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-10T12:03:00.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/know-your-drone.jpeg?fit=512%2C640&#038;ssl=1",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Línea de visión asistida (AVLOS): propuesta para permitir el uso de un observador bajo ciertas condiciones – (CD 2625US)"
-  },
-  {
-   "title": "DAEDALUS Kicks Off: Unifly Helps Unlock Dynamic Altitude Layers for Drones",
-   "url": "https://www.suasnews.com/2026/12/daedalus-kicks-off-unifly-helps-unlock-dynamic-altitude-layers-for-drones/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-10T11:57:07.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/Daedalus-Unifly.webp?fit=600%2C377&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Comienza DAEDALUS: Unifly ayuda a desbloquear capas de altitud dinámicas para drones"
   }
  ]
 }
