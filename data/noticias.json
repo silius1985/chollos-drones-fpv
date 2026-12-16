@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T06:53:18.322Z",
+ "updated": "2026-12-16T07:21:36.851Z",
  "items": [
+  {
+   "title": "Lockheed Martin Successfully Demonstrates Collaborative Swarm Autonomy at Grand Sky",
+   "url": "https://www.suasnews.com/2026/12/lockheed-martin-successfully-demonstrates-collaborative-swarm-autonomy-at-grand-sky/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-16T06:03:34.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Lockheed Martin demuestra con éxito la autonomía colaborativa de enjambres en Grand Sky"
+  },
   {
    "title": "WINFLY Says Its STR 17 Can Park Interceptors at 3 km on Starlink",
    "url": "https://dronexl.co/2026/12/15/winfly-str-17-interceptor-carrier-starlink/",
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Dinamarca despliega el interceptor autónomo BLAZE en vehículos antidrones móviles"
-  },
-  {
-   "title": "Pixels on Target, Not resolution: Sizing a Thermal Payload for small UAVs",
-   "url": "https://www.suasnews.com/2026/12/pixels-on-target-not-resolution-sizing-a-thermal-payload-for-small-uavs/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-09T12:31:23.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/pixels-on-target.webp?fit=1200%2C675&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Píxeles en el objetivo, no resolución: cómo dimensionar una carga útil térmica para pequeños UAV"
   }
  ]
 }
