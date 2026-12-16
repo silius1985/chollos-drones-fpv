@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T00:06:18.635Z",
+ "updated": "2026-12-16T00:34:30.365Z",
  "items": [
+  {
+   "title": "WINFLY Says Its STR 17 Can Park Interceptors at 3 km on Starlink",
+   "url": "https://dronexl.co/2026/12/15/winfly-str-17-interceptor-carrier-starlink/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-15T23:04:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/winfly-str-17-interceptor-carrier-in-flight.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "WINFLY afirma que su STR 17 puede estacionar interceptores a 3 km con Starlink"
+  },
   {
    "title": "No More Ads for Patreon Members: New Patreon Benefit",
    "url": "https://oscarliang.com/no-more-ads-for-patreon-members/",
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Píxeles en el objetivo, no resolución: cómo dimensionar una carga útil térmica para pequeños UAV"
-  },
-  {
-   "title": "Advanced Navigation opens UK PNT centre and targets European tech to speed up counter-drone and armour navigation",
-   "url": "https://www.suasnews.com/2026/12/advanced-navigation-opens-uk-pnt-centre-and-targets-european-tech-to-speed-up-counter-drone-and-armour-navigation/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-09T12:25:25.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/boreas-d90.webp?fit=600%2C329&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Advanced Navigation inaugura un centro de PNT en el Reino Unido y se centra en la tecnología europea para acelerar la lucha antidrones y la navegación de vehículos blindados"
   }
  ]
 }
