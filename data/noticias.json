@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:55:27.075Z",
+ "updated": "2026-12-16T20:23:50.025Z",
  "items": [
   {
    "title": "BRINC Announces RoboSwap Nest for Responder Drone, Removing the Need to Charge your DFR Drone",
@@ -9,7 +9,8 @@
    "date": "2026-12-16T18:33:55.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "BRINC presenta RoboSwap Nest para el dron Responder, que elimina la necesidad de cargar tu dron DFR"
   },
   {
    "title": "WINFLY introduces STR 17 heavy quadcopter with 3 km working altitude and Starlink control",
