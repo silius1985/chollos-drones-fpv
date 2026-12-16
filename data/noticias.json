@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T18:58:34.758Z",
+ "updated": "2026-12-16T19:26:54.005Z",
  "items": [
+  {
+   "title": "BRINC Announces RoboSwap Nest for Responder Drone, Removing the Need to Charge your DFR Drone",
+   "url": "https://www.suasnews.com/2026/12/brinc-announces-roboswap-nest-for-responder-drone-removing-the-need-to-charge-your-dfr-drone/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-16T18:33:55.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "BRINC presenta RoboSwap Nest para el dron Responder, que elimina la necesidad de cargar tu dron DFR"
+  },
   {
    "title": "WINFLY introduces STR 17 heavy quadcopter with 3 km working altitude and Starlink control",
    "url": "https://www.suasnews.com/2026/12/winfly-introduces-str-17-heavy-quadcopter-with-3-km-working-altitude-and-starlink-control/",
@@ -304,7 +315,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-15T19:57:48.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/FAA-forecast.webp?fit=617%2C377&#038;ssl=1",
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Compendio de UAS de la FAA para 2026-2046: las importaciones se desploman un 75 %, mientras que las flotas de UAS de la Parte 107 y las flotas de UAS grandes aumentan"
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Según los registros de vuelo, la Policía de Reno hizo volar un dron Skydio sobre una concentración"
-  },
-  {
-   "title": "When a Routine Drone Flight Becomes an Airspace Violation",
-   "url": "https://www.suasnews.com/2026/12/when-a-routine-drone-flight-becomes-anairspace-violation/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-10T12:30:58.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/zelensky-finnish-airspace.webp?fit=733%2C410&#038;ssl=1",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Cuando un vuelo rutinario de dron se convierte en una violación del espacio aéreo"
   }
  ]
 }
