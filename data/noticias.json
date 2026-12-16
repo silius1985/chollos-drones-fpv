@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T15:49:01.896Z",
+ "updated": "2026-12-16T16:07:48.300Z",
  "items": [
+  {
+   "title": "Tesco and Wing Plan UK Drone Delivery Trial, Awaiting Local Planning Approval",
+   "url": "https://dronelife.com/2026/12/16/tesco-wing-uk-drone-delivery-trial/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-16T15:56:44.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Wing-Tesco.jpeg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Tesco y Wing planean una prueba de entregas con drones en el Reino Unido, a la espera de la aprobación de la planificación local"
+  },
   {
    "title": "Flying Over Water: The Overlooked Risk in Commercial Drone Operations",
    "url": "https://dronelife.com/2026/12/16/drone-water-recovery-commercial-operations/",
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Oppo presenta una cámara de bolsillo con un sensor de 1 pulgada y dos objetivos"
-  },
-  {
-   "title": "Insitu lands $80 million deal to upgrade ScanEagle drones for Middle East defense customer",
-   "url": "https://dronedj.com/2026/12/09/archer-insitu-scaneagle-defense-drone/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-10T07:47:24.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/archer-Insitu-ScanEagle-defense-drone.jpg?quality=82&#038;strip=all&#038;w=1206",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Insitu cierra un contrato de 80 millones de dólares para mejorar los drones ScanEagle destinados a un cliente de defensa de Oriente Medio"
   }
  ]
 }
