@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-17T13:26:57.577Z",
+ "updated": "2026-12-17T13:55:29.525Z",
  "items": [
+  {
+   "title": "Airspace Security as a Service: Hidden Level Expands Into Industrial Infrastructure",
+   "url": "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-17T13:41:41.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Industrial-Campus-at-Dusk.png",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "La seguridad del espacio aéreo como servicio: Hidden Level se expande a las infraestructuras industriales"
+  },
+  {
+   "title": "Federal Funding Targets Faster, Lower-Cost American Drone Manufacturing",
+   "url": "https://dronelife.com/2026/12/17/american-drone-manufacturing-aevex-mississippi-state/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-17T13:29:50.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/msstateopa_211304957198158_6728330401709211640_ACI-Sunset-Photo.png",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La financiación federal se centra en una fabricación de drones estadounidense más rápida y de menor coste"
+  },
   {
    "title": "Congress Passes ROTOR Act: What New Aviation Safety Requirements Mean for Drone Integration",
    "url": "https://dronelife.com/2026/12/17/rotor-act-drone-integration-aviation-safety/",
@@ -11,6 +33,72 @@
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "El Congreso aprueba la Ley ROTOR: qué implican los nuevos requisitos de seguridad aérea para la integración de los drones"
+  },
+  {
+   "title": "Rajant Says One Operator Flew 71 Drones at Once in Kentucky",
+   "url": "https://dronexl.co/2026/12/17/rajant-71-drones-three-autonomous-missions-one-operator-kentucky/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T12:44:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/rajant-71-drone-swarm-kentucky.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Rajant afirma que un operador hizo volar 71 drones a la vez en Kentucky"
+  },
+  {
+   "title": "FAA Lets Four Utilities Fly Four Drones Per Pilot Without Part 108",
+   "url": "https://dronexl.co/2026/12/17/faa-waivers-four-utilities-four-drones-one-pilot-bvlos/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T12:32:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/06/DE108175_DroneHero_Christian-Espina.jpg",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "La FAA permite a cuatro empresas de servicios públicos volar cuatro drones por piloto sin la Parte 108"
+  },
+  {
+   "title": "Pima County Calls FAA's Zipline Drone Review 'Wholly Inadequate'",
+   "url": "https://dronexl.co/2026/12/17/pima-county-opposes-zipline-tucson-drone-delivery-birds-bats-zoning/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T12:07:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/zipline-platform-2-drone-pod-tether-sky-2026.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "El condado de Pima califica de «totalmente inadecuada» la revisión de los drones Zipline por parte de la FAA"
+  },
+  {
+   "title": "AeroVironment Says Army-Hired Tester Verified P550 Open Architecture",
+   "url": "https://dronexl.co/2026/12/17/aerovironment-p550-mosa-verification-army-long-range-reconnaissance/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T11:50:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/aerovironment-p550-mosa-verification-army-lrr.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "AeroVironment afirma que un probador contratado por el Ejército ha verificado la arquitectura abierta del P550"
+  },
+  {
+   "title": "AEye Stock Jumps 83% on Anduril Lidar Deal With No Dollar Figure",
+   "url": "https://dronexl.co/2026/12/17/aeye-anduril-apollo-lidar-deal-stock/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T11:24:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/aeye-apollo-lidar-sensor-anduril.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Las acciones de AEye suben un 83 % tras el acuerdo de Anduril Lidar, sin que se haya revelado la cifra en dólares"
+  },
+  {
+   "title": "DJI Flip Combo at $545 Now Arrives Before Christmas, the Neo Doesn't",
+   "url": "https://dronexl.co/2026/12/17/dji-flip-fly-more-combo-545-amazon-christmas-rc-2-449/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T11:06:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-rc-2-controller-pilot-drone-in-flight.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El DJI Flip Combo, ahora a 545 $, llegará antes de Navidad, pero el Neo no"
   },
   {
    "title": "Tinkerglass: FREE Analog FPV Mod for DJI Goggles 3 – Better Than Visor?",
@@ -98,7 +186,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-16T16:51:01.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/pail-ginsburg.jpg?fit=1200%2C1200&#038;ssl=1",
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "ePropelled nombra a Paul Ginsburg vicepresidente de Éxito del Cliente para dirigir las nuevas iniciativas de prototipado rápido e ingeniería orientada al cliente"
@@ -1565,94 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La carrera por los drones autónomos más rápidos: los investigadores checos se proponen alcanzar los 350 km/h"
-  },
-  {
-   "title": "Beyond the Big Brands: Flytrex and Toast Bring Drone Delivery to Local Restaurants",
-   "url": "https://dronelife.com/2026/12/10/flytrex-toast-drone-delivery-local-restaurants/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-10T16:40:36.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/flytrex-drone-delivery-dock-foortop-loading-front.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Más allá de las grandes marcas: Flytrex y Toast llevan las entregas con drones a los restaurantes locales"
-  },
-  {
-   "title": "Bipartisan Senate Bill Would Expand Airspace Access for Recreational Drone and Model Aircraft Flyers",
-   "url": "https://dronelife.com/2026/12/10/safe-sites-act-recreational-drone-airspace/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-10T16:31:00.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2019/03/www.maxpixel.net-Controlled-Rotor-Photography-Hobby-Filming-Remote-3041390-e1553626641762.jpg",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Un proyecto de ley bipartidista del Senado ampliaría el acceso al espacio aéreo para los usuarios de drones recreativos y aeromodelos"
-  },
-  {
-   "title": "Carr: More Covered List Additions Coming, but No Specifics",
-   "url": "https://dronexl.co/2026/12/10/fcc-carr-covered-list-additions-2027-drones-robotics/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T15:33:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/brendan-carr-fcc-drone-summit-interview.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Carr: Se avecinan más incorporaciones a la lista de medicamentos cubiertos, pero sin detalles concretos"
-  },
-  {
-   "title": "Helsing Wins First US Military HX-2 Deal For Special Ops Exercise",
-   "url": "https://dronexl.co/2026/12/10/helsing-first-us-military-hx-2-drone-contract/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T15:21:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/07/helsing-hx-2-strike-drone-factory-west-virginia-front.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Helsing se adjudica el primer contrato militar estadounidense de HX-2 para un ejercicio de operaciones especiales"
-  },
-  {
-   "title": "UK – UAS Advisory Committee",
-   "url": "https://www.suasnews.com/2026/12/uk-uas-advisory-committee/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-10T13:54:36.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2019/04/CAA-you-have-control.png?fit=1024%2C702&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Reino Unido – Comité Asesor de UAS"
-  },
-  {
-   "title": "Auterion Raises $150M As 100,000 Drones Ship With Its Software",
-   "url": "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T13:24:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/auterion-airlogix-seth-x-strike-drone-germany.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Auterion recauda 150 millones de dólares mientras se envían 100 000 drones con su software"
-  },
-  {
-   "title": "Skydio Says R10 Drone Can Lose Power in Flight, in Rare Cases",
-   "url": "https://dronexl.co/2026/12/10/skydio-r10-power-loss-motor-driver-software-fix/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T13:18:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/03/R10-Image-02-w.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Skydio afirma que el dron R10 puede quedarse sin energía en vuelo, en casos excepcionales"
-  },
-  {
-   "title": "Meridian Chief Says Amazon Never Called Police Before Drone Flights",
-   "url": "https://dronexl.co/2026/12/10/meridian-police-chief-drone-near-miss-amazon-prime-air-council/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T13:11:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-delivery-drone-front-display.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El jefe de policía de Meridian afirma que Amazon nunca llamó a la policía antes de los vuelos de drones"
   }
  ]
 }
