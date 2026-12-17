@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-17T20:18:11.771Z",
+ "updated": "2026-12-17T20:45:54.605Z",
  "items": [
+  {
+   "title": "Airspace Link Is Hiring an Enterprise Account Manager",
+   "url": "https://dronexl.co/2026/12/17/airspace-link-is-hiring-an-enterprise-account-manager/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T19:01:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-airspace-link-enterprise-account-manager-medical-device-20261217.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Airspace Link busca un gestor de cuentas empresariales"
+  },
   {
    "title": "Russian Clip Claims Intercept of Schmidt's Hornet Drone on a Balloon",
    "url": "https://dronexl.co/2026/12/17/russia-intercepts-hornet-drone-starlink-balloon/",
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un piloto de drones térmicos que rastrea ciervos encuentra a un pastor alemán desaparecido"
-  },
-  {
-   "title": "CBP Says Its Border Drone Ban Is A 'Control Box' To Learn Who Flies",
-   "url": "https://dronexl.co/2026/12/10/cbp-says-border-drone-ban-control-box-learn-who-flies/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T20:41:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/soldier-skydio-drone-rio-grande-border-texas.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "La CBP afirma que su prohibición de los drones en la frontera es una «caja de control» para saber quién vuela"
   }
  ]
 }
