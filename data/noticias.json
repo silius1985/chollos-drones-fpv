@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-17T22:39:57.971Z",
+ "updated": "2026-12-17T23:08:22.040Z",
  "items": [
+  {
+   "title": "Tinkerglass (DJI) vs. RapidFire vs. HDZero",
+   "url": "https://www.youtube.com/watch?v=guh0bJNTjfc",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-17T22:43:28.000Z",
+   "image": "https://www.youtube.com/v/guh0bJNTjfc?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Tinkerglass (DJI) frente a RapidFire frente a HDZero"
+  },
+  {
+   "title": "Air Force Plans Drone Defense Crews of Up to 26 Airmen at 52 Bases",
+   "url": "https://dronexl.co/2026/12/17/air-force-point-defense-52-bases-counter-drone-teams/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T22:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/air-force-point-defense-battle-lab-grand-forks-drone-operator.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La Fuerza Aérea planea crear equipos de defensa de drones de hasta 26 aviadores en 52 bases"
+  },
+  {
+   "title": "NATO Trial Lead Says Arctic Cold Cuts Drone Battery Life to a Third",
+   "url": "https://dronexl.co/2026/12/17/nato-task-force-x-arctic-drone-network-norway/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T22:03:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/nato-task-force-x-arctic-maritime-robotics-usv.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El responsable de las pruebas de la OTAN afirma que el frío del Ártico reduce a un tercio la duración de la batería de los drones"
+  },
+  {
+   "title": "UK CAA Opens Drone Permission Hub While US BVLOS Waits on Part 108",
+   "url": "https://dronexl.co/2026/12/17/uk-caa-specific-category-hub-uas-calculator-sora/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T21:34:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/uk-caa-specific-category-hub-uas-calculator.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La CAA del Reino Unido abre un centro de permisos para drones mientras el BVLOS de EE. UU. espera la Parte 108"
+  },
   {
    "title": "Airspace Link Is Hiring an Enterprise Account Manager",
    "url": "https://dronexl.co/2026/12/17/airspace-link-is-hiring-an-enterprise-account-manager/",
@@ -199,19 +244,6 @@
    "fpv": true,
    "hot": "Visor",
    "title_es": "Tinkerglass: Mod FPV analógico GRATUITO para DJI Goggles 3 – ¿Mejor que Visor?"
-  },
-  {
-   "title": "FREE analog on DJI G3: Tinkerglass vs. $60 Visor",
-   "url": "https://www.youtube.com/watch?v=MRg-B9iOAIs",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-16T22:24:01.000Z",
-   "image": "https://www.youtube.com/v/MRg-B9iOAIs?version=3",
-   "tag": "DJI",
-   "fpv": true,
-   "hot": "Visor",
-   "video": true,
-   "title_es": "Alternativa GRATUITA al DJI G3: Tinkerglass frente a unas gafas de 60 $"
   },
   {
    "title": "BRINC Announces RoboSwap Nest for Responder Drone, Removing the Need to Charge your DFR Drone",
@@ -1620,39 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La «startup» Monava, el «Shazam de los drones», seleccionada para la cohorte DIANA 2027 de la OTAN"
-  },
-  {
-   "title": "FPV Shopping List – Best FPV Drones, Parts & Gear",
-   "url": "https://oscarliang.com/fpv-shopping-list/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-11T00:00:31.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2022/11/STP-Hobby-Armor-5C-BNF-FPV-Drone-RushFPV-elrs-rx-vista-link.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Lista de la compra de FPV: los mejores drones, piezas y equipos de FPV"
-  },
-  {
-   "title": "DroneXL Opens a Free Drone Pilot Directory, Certificate Required",
-   "url": "https://dronexl.co/2026/12/10/dronexl-drone-service-providers-directory-launch/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T23:43:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dronexl-dsp-directory-sample-provider-profile.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "DroneXL abre un directorio gratuito de pilotos de drones, con certificado obligatorio"
-  },
-  {
-   "title": "Thermal Drone Pilot Who Tracks Deer Finds Missing German Shepherd",
-   "url": "https://dronexl.co/2026/12/10/thermal-drone-finds-missing-german-shepherd-west-virginia/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T20:57:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un piloto de drones térmicos que rastrea ciervos encuentra a un pastor alemán desaparecido"
   }
  ]
 }
