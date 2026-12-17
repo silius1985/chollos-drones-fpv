@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-17T16:58:54.991Z",
+ "updated": "2026-12-17T17:27:19.445Z",
  "items": [
+  {
+   "title": "Russian Clip Claims Intercept of Schmidt's Hornet Drone on a Balloon",
+   "url": "https://dronexl.co/2026/12/17/russia-intercepts-hornet-drone-starlink-balloon/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T15:29:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/us-army-hornet-strike-drone-saber-junction-26.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un vídeo ruso afirma haber interceptado el dron Hornet de Schmidt en un globo"
+  },
+  {
+   "title": "Red Cat's Quaze Wins $150,000 Army Prize for Backpack Drone Charger",
+   "url": "https://dronexl.co/2026/12/17/red-cat-quaze-fox-army-xtech-kinetic-reach-wireless-charging/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T15:15:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/quaze-fox-soldier-drone-recovery-dusk.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Quaze de Red Cat gana un premio del Ejército de 150 000 $ por su cargador de dron para mochila"
+  },
+  {
+   "title": "Joliet Approves $2.2M Axon Drone Program 8-1 Over Surveillance Fears",
+   "url": "https://dronexl.co/2026/12/17/joliet-axon-drone-first-responder-8-1-vote-manteca-decatur/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T14:56:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-x10-dock-rooftop-launch.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Joliet aprueba el programa de drones de Axon por valor de 2,2 millones de dólares por 8 votos a favor y 1 en contra, a pesar de los temores relacionados con la vigilancia"
+  },
+  {
+   "title": "CASA's FPV Spotter Plan Would Bring Australia Close to US Rules",
+   "url": "https://dronexl.co/2026/12/17/casa-avlos-fpv-visual-observer-proposal-australia/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T14:35:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2025/12/Antigravity-A1-World-First-8K-360-Drone-First-Impressions-0033.jpg",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "El plan de observadores de FPV de la CASA acercaría a Australia a las normas estadounidenses"
+  },
+  {
+   "title": "Australia Drops About 100 Drones From a C-130J to Test Its Defenses",
+   "url": "https://dronexl.co/2026/12/17/australia-c-130j-100-drone-swarm-southern-arrow-26/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T14:05:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/southern-arrow-26-target-drone-launch-shoalwater-bay.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Australia lanza unos 100 drones desde un C-130J para probar sus defensas"
+  },
+  {
+   "title": "State Department's $61.5M Quantum Systems Drone Deal Reaches Pakistan",
+   "url": "https://dronexl.co/2026/12/17/state-department-quantum-systems-vector-drones-pakistan-inl/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T13:52:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/quantum-systems-vector-drones-parked-airfield.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El acuerdo de 61,5 millones de dólares del Departamento de Estado para drones de Quantum Systems llega a Pakistán"
+  },
   {
    "title": "Airspace Security as a Service: Hidden Level Expands Into Industrial Infrastructure",
    "url": "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services/",
@@ -22,6 +88,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La financiación federal se centra en una fabricación de drones estadounidense más rápida y de menor coste"
+  },
+  {
+   "title": "If a Drone Is Spying on YOU, Here’s What To Do!",
+   "url": "https://dronexl.co/2026/12/17/drone-spying-on-you-what-to-do-federal-crime-to-shoot-down/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-17T13:27:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-spying-what-to-do-51-drones-cover.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Si un dron te está espiando, ¡esto es lo que debes hacer!"
   },
   {
    "title": "Congress Passes ROTOR Act: What New Aviation Safety Requirements Mean for Drone Integration",
@@ -1576,83 +1653,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "La CBP afirma que su prohibición de los drones en la frontera es una «caja de control» para saber quién vuela"
-  },
-  {
-   "title": "Drone Firm Says Unlicensed Sprayers Pushed It Off New York Farms",
-   "url": "https://dronexl.co/2026/12/10/new-york-drone-firm-backs-away-farm-spraying-unlicensed-operators/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T20:27:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Una empresa de drones afirma que los pulverizadores sin licencia la han expulsado de las granjas de Nueva York"
-  },
-  {
-   "title": "Nueva versión de Betaflight App: 2026.12.2",
-   "url": "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.2",
-   "source": "Betaflight App",
-   "lang": "es",
-   "date": "2026-12-10T20:10:24.000Z",
-   "image": "https://avatars.githubusercontent.com/u/6168871?s=60&amp;v=4",
-   "tag": "FPV",
-   "fpv": true,
-   "hot": "Betaflight"
-  },
-  {
-   "title": "Nueva versión de Betaflight: 2026.12.2",
-   "url": "https://github.com/betaflight/betaflight/releases/tag/2026.12.2",
-   "source": "Betaflight",
-   "lang": "es",
-   "date": "2026-12-10T20:02:06.000Z",
-   "image": "https://avatars.githubusercontent.com/u/6168871?s=60&amp;v=4",
-   "tag": "FPV",
-   "fpv": true,
-   "hot": "Betaflight"
-  },
-  {
-   "title": "Amazon Skips New Haven Drone Meeting as City Cites 92-Decibel Hover",
-   "url": "https://dronexl.co/2026/12/10/amazon-new-haven-drone-meeting-amazon-declined-residents-noise/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T19:56:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2025/12/amzn-mk30-drone-2000x1126.jpg",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Amazon no asiste a la reunión sobre drones en New Haven, ya que el Ayuntamiento alega que el ruido de vuelo estacionario es de 92 decibelios"
-  },
-  {
-   "title": "Philadelphia Robot Tax Drops 'Aircraft'; Drone Delivery Left Open",
-   "url": "https://dronexl.co/2026/12/10/philadelphia-robot-delivery-tax-aircraft-wing-doordash-drones-2027/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T19:43:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-drone-walmart-box-blue-sky-below.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El impuesto a los robots de Filadelfia elimina los «aviones»; las entregas con drones quedan en el aire"
-  },
-  {
-   "title": "Wing's Atlanta Year One: 16 Sites, 300K Homes, No Delivery Count",
-   "url": "https://dronexl.co/2026/12/10/wing-atlanta-one-year-16-sites-300k-homes-1-7m-miles/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T18:10:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-drone-walmart-box-overcast-sky.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Primer año de Wing en Atlanta: 16 emplazamientos, 300 000 hogares, número de entregas ilimitado"
-  },
-  {
-   "title": "The Race for Faster Autonomous Drones: Czech Researchers Target 350 km/h",
-   "url": "https://dronelife.com/2026/12/10/high-speed-autonomous-drones-czech-research/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-10T16:52:10.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/017-1-scaled.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La carrera por los drones autónomos más rápidos: los investigadores checos se proponen alcanzar los 350 km/h"
   }
  ]
 }
