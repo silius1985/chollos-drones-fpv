@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-17T12:58:15.271Z",
+ "updated": "2026-12-17T13:26:57.577Z",
  "items": [
+  {
+   "title": "Congress Passes ROTOR Act: What New Aviation Safety Requirements Mean for Drone Integration",
+   "url": "https://dronelife.com/2026/12/17/rotor-act-drone-integration-aviation-safety/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-17T13:19:47.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Dark-Blue-Utility-Helicopter-in-Flight.png",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "El Congreso aprueba la Ley ROTOR: qué implican los nuevos requisitos de seguridad aérea para la integración de los drones"
+  },
   {
    "title": "Tinkerglass: FREE Analog FPV Mod for DJI Goggles 3 – Better Than Visor?",
    "url": "https://oscarliang.com/tinkerglass-mod-dji-goggles-3/",
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El jefe de policía de Meridian afirma que Amazon nunca llamó a la policía antes de los vuelos de drones"
-  },
-  {
-   "title": "Colombia's President Says Drone Targeted His Helicopter, Killing 2",
-   "url": "https://dronexl.co/2026/12/10/colombia-drone-attack-president-helicopter-pasto-two-dead/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-10T13:05:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/colombian-air-force-uh-60l-black-hawk-flares.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El presidente de Colombia afirma que un dron atacó su helicóptero, matando a dos personas"
   }
  ]
 }
