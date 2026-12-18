@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-18T18:50:02.608Z",
+ "updated": "2026-12-18T19:18:27.898Z",
  "items": [
+  {
+   "title": "Apellix Joins $90 Million Initiative to Modernize U.S. Military Manufacturing",
+   "url": "https://dronelife.com/2026/12/18/apellix-military-manufacturing-modernization/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-18T19:00:42.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Apellix-US-Flag.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Apellix se une a una iniciativa de 90 millones de dólares para modernizar la fabricación militar estadounidense"
+  },
+  {
+   "title": "UC Riverside Leads $1.5 Million U.S.-Japan Project to Build Intelligent Drone Networks",
+   "url": "https://dronelife.com/2026/12/18/wireless-drone-networks-urban-delivery-research/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-18T18:45:55.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Smart-City-Drone-Delivery-Network.png",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La Universidad de California en Riverside lidera un proyecto conjunto entre Estados Unidos y Japón, dotado con 1,5 millones de dólares, para crear redes de drones inteligentes"
+  },
   {
    "title": "Amazon Partners With Zipline to Expand Drone Delivery Across the U.S.",
    "url": "https://dronelife.com/2026/12/18/amazon-zipline-drone-delivery-partnership/",
@@ -283,7 +305,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-18T06:47:54.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/kratosky.webp?fit=600%2C233&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "KrateoSky sale a la luz para convertirse en el líder estadounidense en robótica aérea autónoma"
@@ -1630,28 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un vídeo de Bukele muestra cómo los drones localizan y atacan a sospechosos de pertenecer a bandas en Haití"
-  },
-  {
-   "title": "DJI Flip Fly More Combo Drops $181 to Its $545 Cyber Monday Price",
-   "url": "https://dronexl.co/2026/12/12/dji-flip-fly-more-combo-545-amazon-again-rc-2-449/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-12T12:35:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-rc-2-controller-hovering-snow-trail.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Flip Fly More Combo baja 181 $ hasta quedarse en 545 $ para el Cyber Monday"
-  },
-  {
-   "title": "Pentagon's $100M Drone Fleet Contest Goes to Anduril, Palantir, SpaceX",
-   "url": "https://dronexl.co/2026/12/12/pentagon-avo-challenge-winners-anduril-palantir-spacex/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-12T11:34:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/typhoon-unmanned-surface-vessel-keen-sword-iwakuni.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El concurso de 100 millones de dólares del Pentágono para una flota de drones se lo llevan Anduril, Palantir y SpaceX"
   }
  ]
 }
