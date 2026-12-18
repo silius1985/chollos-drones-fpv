@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-18T08:15:21.525Z",
+ "updated": "2026-12-18T08:44:05.640Z",
  "items": [
+  {
+   "title": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
+   "url": "https://www.suasnews.com/2026/12/mq-9b-completes-first-flight-with-block-30-ground-control-station/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-18T08:10:44.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "AVSS to Scale Made-in-Canada Flying Beehive Drone System for Canadian Armed Forces",
+   "url": "https://www.suasnews.com/2026/12/avss-to-scale-made-in-canada-flying-beehive-drone-system-for-canadian-armed-forces/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-18T08:06:00.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "K-State to offer state’s first 3-year bachelor’s degree option",
+   "url": "https://www.suasnews.com/2026/12/k-state-to-offer-states-first-3-year-bachelors-degree-option/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-18T08:00:55.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "AeroLookout adds FAA airspace to its free traffic app for drone and RC pilots",
    "url": "https://www.suasnews.com/2026/12/aerolookout-adds-faa-airspace-to-its-free-traffic-app-for-drone-and-rc-pilots/",
@@ -52,7 +82,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-18T06:09:37.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/02/avss-snow.webp?fit=1200%2C800&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "El Gobierno de Canadá va a adquirir y probar 840 drones de fabricación canadiense para las Fuerzas Armadas Canadienses"
@@ -318,7 +348,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-16T18:33:55.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/brinc-charge-doc.webp?fit=600%2C222&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "BRINC presenta RoboSwap Nest para el dron Responder, que elimina la necesidad de cargar tu dron DFR"
@@ -329,7 +359,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-16T17:36:33.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/winfly-str-17.webp?fit=600%2C420&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "WINFLY presenta el cuadricóptero pesado STR 17 con 3 km de altitud de trabajo y control Starlink"
@@ -1620,39 +1650,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Un proyecto de ley del Senado ampliaría la norma sobre drones en emplazamientos fijos al espacio aéreo de clase E"
-  },
-  {
-   "title": "AUVSI Asks House To Hand Counter-Drone Powers To Ports And Pipelines",
-   "url": "https://dronexl.co/2026/12/11/auvsi-feddersen-house-testimony-counter-drone-authority-critical-infrastructure/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T13:19:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/auvsi-feddersen-testifies-house-homeland-security-critical-infrastructure.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La AUVSI pide a la Cámara de Representantes que otorgue competencias antidrones a puertos y oleoductos"
-  },
-  {
-   "title": "NORAD Pick Can't Say Who Redacted Port Shuaiba Wounded Count",
-   "url": "https://dronexl.co/2026/12/11/frank-norad-northcom-hearing-port-shuaiba-drone-report/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T13:12:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/port-shuaiba-six-soldiers-dover-dignified-transfer-march-2026.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El portavoz del NORAD no puede decir quién censuró el número de heridos en el puerto de Shuayba"
-  },
-  {
-   "title": "Airvolute selected for the NATO DIANA 2027 Accelerator Programme",
-   "url": "https://www.suasnews.com/2026/12/airvolute-selected-for-the-nato-diana-2027-accelerator-programme/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-11T12:11:36.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/airvolute-diana.webp?fit=600%2C338&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Airvolute seleccionada para el Programa Acelerador DIANA 2027 de la OTAN"
   }
  ]
 }
