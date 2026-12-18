@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T11:34:33.290Z",
+ "updated": "2026-12-18T12:03:00.923Z",
  "items": [
+  {
+   "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
+   "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-18T12:02:28.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Ruko presentará un dron 8K y una nueva cámara de bolsillo con «gimbal» en el CES 2027"
+  },
   {
    "title": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
    "url": "https://www.suasnews.com/2026/12/mq-9b-completes-first-flight-with-block-30-ground-control-station/",
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Los argumentos a favor de las operaciones con drones independientes del hardware"
-  },
-  {
-   "title": "Senate Bill Would Extend Fixed-Site Drone Rule Into Class E Airspace",
-   "url": "https://dronexl.co/2026/12/11/safe-sites-act-s-5874-recreational-drone-fixed-sites-class-e-airspace/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T13:24:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Un proyecto de ley del Senado ampliaría la norma sobre drones en emplazamientos fijos al espacio aéreo de clase E"
   }
  ]
 }
