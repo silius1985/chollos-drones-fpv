@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T12:03:00.923Z",
+ "updated": "2026-12-18T12:31:41.808Z",
  "items": [
+  {
+   "title": "Axon says police drones are cutting response times by 65%",
+   "url": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-18T12:10:06.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/axon-air-dfr-skydio-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Axon afirma que los drones policiales están reduciendo los tiempos de respuesta en un 65 %"
+  },
   {
    "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
    "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Las quejas sobre los drones de Amazon alcanzan su punto álgido cuando Nampa afirma que Meridian se quedó fuera"
-  },
-  {
-   "title": "The Case for Hardware-Agnostic Drone Operations",
-   "url": "https://dronelife.com/2026/12/11/hardware-agnostic-drone-operations/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-11T13:30:38.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/drone-page-full-NEBBLI-scaled.png",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Los argumentos a favor de las operaciones con drones independientes del hardware"
   }
  ]
 }
