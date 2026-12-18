@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:44:05.640Z",
+ "updated": "2026-12-18T09:12:31.274Z",
  "items": [
   {
    "title": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
@@ -618,6 +618,17 @@
    "title_es": "El New York Times, Reuters y ProPublica demandan a la FAA por la prohibición de drones en la frontera entre EE. UU. y México"
   },
   {
+   "title": "Terra Drone develops Japan-made transmitter for interceptor drones",
+   "url": "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-16T07:36:38.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Terra-Drone-B1-interceptor-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Terra Drone desarrolla un transmisor fabricado en Japón para drones interceptores"
+  },
+  {
    "title": "Lockheed Martin Successfully Demonstrates Collaborative Swarm Autonomy at Grand Sky",
    "url": "https://www.suasnews.com/2026/12/lockheed-martin-successfully-demonstrates-collaborative-swarm-autonomy-at-grand-sky/",
    "source": "sUAS News",
@@ -693,17 +704,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Zone 5 Technologies contrata a un ingeniero de producción en Paso Robles"
-  },
-  {
-   "title": "Terra Drone develops Japan-made transmitter for interceptor drones",
-   "url": "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-15T16:36:38.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Terra-Drone-B1-interceptor-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Terra Drone desarrolla un transmisor fabricado en Japón para drones interceptores"
   },
   {
    "title": "While Part 108 Waits, the FAA’s BVLOS Waiver Strategy Is Paying Off",
