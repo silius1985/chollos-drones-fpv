@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:12:31.274Z",
+ "updated": "2026-12-18T09:40:38.432Z",
  "items": [
   {
    "title": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
@@ -9,7 +9,8 @@
    "date": "2026-12-18T08:10:44.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El MQ-9B completa su primer vuelo con la estación de control en tierra Block 30"
   },
   {
    "title": "AVSS to Scale Made-in-Canada Flying Beehive Drone System for Canadian Armed Forces",
@@ -19,7 +20,8 @@
    "date": "2026-12-18T08:06:00.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "AVSS va a ampliar el sistema de drones Flying Beehive, fabricado en Canadá, para las Fuerzas Armadas Canadienses"
   },
   {
    "title": "K-State to offer state’s first 3-year bachelor’s degree option",
@@ -29,7 +31,8 @@
    "date": "2026-12-18T08:00:55.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "K-State ofrecerá la primera opción de grado de 3 años del estado"
   },
   {
    "title": "AeroLookout adds FAA airspace to its free traffic app for drone and RC pilots",
