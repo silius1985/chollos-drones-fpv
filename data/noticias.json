@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T06:49:58.026Z",
+ "updated": "2026-12-18T07:18:19.732Z",
  "items": [
+  {
+   "title": "Some sunsets are not just seen, they are felt! Kolamb Beach, Malvan❤️🌊🌴✨#malvan #kokan #sunset",
+   "url": "https://www.youtube.com/shorts/DW7tWKFarHk",
+   "source": "Mads Tech",
+   "lang": "en",
+   "date": "2026-12-18T06:30:17.000Z",
+   "image": "https://www.youtube.com/v/DW7tWKFarHk?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "¡Algunas puestas de sol no solo se ven, sino que se sienten! Playa de Kolamb, Malvan❤️🌊🌴✨#malvan #kokan #puestadesol"
+  },
   {
    "title": "Government of Canada to acquire and test 840 Canadian-made drones for the Canadian Armed Forces",
    "url": "https://www.suasnews.com/2026/12/government-of-canada-to-acquire-and-test-840-canadian-made-drones-for-the-canadian-armed-forces/",
@@ -1641,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Los restaurantes pequeños por fin se suman al auge de las entregas con drones"
-  },
-  {
-   "title": "Australia – Proposed indexation of the commercial drone registration levy – (CD 2621SS)",
-   "url": "https://www.suasnews.com/2026/12/australia-proposed-indexation-of-the-commercial-drone-registration-levy-cd-2621ss/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-11T07:33:43.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/commercial-drone-levy.jpeg?fit=800%2C1000&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Australia – Propuesta de indexación de la tasa de registro de drones comerciales – (CD 2621SS)"
   }
  ]
 }
