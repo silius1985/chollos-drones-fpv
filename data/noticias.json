@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-18T18:21:39.015Z",
+ "updated": "2026-12-18T18:50:02.608Z",
  "items": [
+  {
+   "title": "Amazon Partners With Zipline to Expand Drone Delivery Across the U.S.",
+   "url": "https://dronelife.com/2026/12/18/amazon-zipline-drone-delivery-partnership/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-18T18:31:07.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/07/Zipline-1-scaled-e1784132161517.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Amazon se asocia con Zipline para ampliar las entregas con drones en todo Estados Unidos"
+  },
+  {
+   "title": "Amazon Signs Zipline for Drone Delivery While Flying Its Own MK30",
+   "url": "https://dronexl.co/2026/12/18/amazon-zipline-drone-delivery-agreement-amazon-now-2027/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T18:26:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/zipline-delivery-pod-tether-front-door-amazon-agreement.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Amazon firma un acuerdo con Zipline para las entregas con drones mientras vuela su propio MK30"
+  },
   {
    "title": "Pyka Is Hiring a Logistics Coordinator in Alameda, California",
    "url": "https://dronexl.co/2026/12/18/pyka-is-hiring-a-logistics-coordinator-in-alameda-california/",
@@ -1630,29 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El concurso de 100 millones de dólares del Pentágono para una flota de drones se lo llevan Anduril, Palantir y SpaceX"
-  },
-  {
-   "title": "मनवा ना माने, बतियाँ सताएँ रे ❤️🎹 | Panchayat Season 5 | Casio Cover 🎶#ManvaNaMane #PanchayatSeason5",
-   "url": "https://www.youtube.com/shorts/8yBLPamF3Iw",
-   "source": "Mads Tech",
-   "lang": "en",
-   "date": "2026-12-12T07:36:11.000Z",
-   "image": "https://www.youtube.com/v/8yBLPamF3Iw?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "मनवा ना माने, बतियाँ सताएँ रे ❤️🎹 | Panchayat, temporada 5 | Versión de Casio 🎶#ManvaNaMane #PanchayatTemporada5"
-  },
-  {
-   "title": "DJI Mic 2 Kit Is $199 on Amazon, $60 Under the Mic 3 Kit",
-   "url": "https://dronexl.co/2026/12/11/dji-mic-2-199-amazon-pocket-3-creator-combo-549/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T22:43:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-mic-2-charging-case-camera-desk.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El kit DJI Mic 2 cuesta 199 $ en Amazon, 60 $ menos que el kit Mic 3"
   }
  ]
 }
