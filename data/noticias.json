@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T15:24:58.986Z",
+ "updated": "2026-12-18T15:51:12.391Z",
  "items": [
+  {
+   "title": "Start-Up Uses Next-Generation Tech to Make Safer Drone Batteries",
+   "url": "https://dronelife.com/2026/12/18/start-up-uses-next-generation-tech-to-make-safer-drone-batteries/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-18T15:37:25.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Voltwing-scaled-e1797608082946.jpeg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Una «start-up» utiliza tecnología de última generación para fabricar baterías de drones más seguras"
+  },
   {
    "title": "🔴 THIS IS YOUR LAST CHANCE TO TAKE HOME ONE OF THE HIGHLY COVETED 2026 BOTCOIN CHALLENGE COINS DAWG",
    "url": "https://www.youtube.com/watch?v=WB9uEz8h9H4",
@@ -10,7 +21,96 @@
    "image": "https://www.youtube.com/v/WB9uEz8h9H4?version=3",
    "tag": "FPV",
    "fpv": true,
-   "video": true
+   "video": true,
+   "title_es": "🔴 ESTA ES TU ÚLTIMA OPORTUNIDAD DE LLEVARTE A CASA UNA DE LAS TAN CODICIADAS MONEDAS DEL RETO BOTCOIN 2026, AMIGO"
+  },
+  {
+   "title": "TSA Awards AI Coding Startup Cognition $10M No-Bid Counter-Drone Deal",
+   "url": "https://dronexl.co/2026/12/18/tsa-cognition-ai-no-bid-counter-drone-contract/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T14:51:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/federal-air-marshal-service-operations-center-dhs.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La TSA concede a la «startup» de programación de IA Cognition un contrato de 10 millones de dólares para la lucha contra los drones sin licitación"
+  },
+  {
+   "title": "Walmart Drone Deliveries Doubled to 2 Million, and Switches Fly High",
+   "url": "https://dronexl.co/2026/12/18/walmart-2-million-drone-deliveries-nintendo-switch-airpods/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T14:07:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-delivery-drone-walmart-pickup-close.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Las entregas con drones de Walmart se han duplicado hasta alcanzar los 2 millones, y Switches Fly High"
+  },
+  {
+   "title": "Shreveport Police Plan About 10 DFR Drones, FAA Waiver Already in Hand",
+   "url": "https://dronexl.co/2026/12/18/shreveport-police-dfr-10-drones-2027/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T13:24:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-dock-x10-rooftop-dfr.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "La Policía de Shreveport planea utilizar unos 10 drones DFR, con la exención de la FAA ya en su poder"
+  },
+  {
+   "title": "Arvada Residents Seek a Drone Hub Freeze Before Walmart's Next Filing",
+   "url": "https://dronexl.co/2026/12/18/arvada-residents-moratorium-walmart-wing-drone-hub-council/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T13:11:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-drone-nest-walmart-parking-lot-aerial.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los residentes de Arvada quieren congelar el centro de drones antes de la próxima solicitud de Walmart"
+  },
+  {
+   "title": "FAA Gives Contractor Cyberhawk a Four-Drone, One-Pilot BVLOS Waiver",
+   "url": "https://dronexl.co/2026/12/18/cyberhawk-faa-waiver-four-drones-per-pilot-nationwide/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T12:59:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/cyberhawk-four-drone-bvlos-waiver-transmission-towers.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "La FAA concede al contratista Cyberhawk una exención BVLOS de cuatro drones y un piloto"
+  },
+  {
+   "title": "FAA UAS Forecast, Media Sue FAA Over Border Ban, Sheriff Drone Smasher",
+   "url": "https://dronexl.co/2026/12/18/pilot-institute-faa-uas-forecast-media-outlets-sue-faa-border-drone-ban-sheriff-drone-smashed/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T12:43:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pilot-institute-news-update-week-396-faa-uas-forecast.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Previsiones de la FAA sobre los SANT, los medios demandan a la FAA por la prohibición de cruzar fronteras, el «destructor de drones» del sheriff"
+  },
+  {
+   "title": "Iraq's 181 Seized Drones Include 70 Meraj-532s and Jet Hadid-110s",
+   "url": "https://dronexl.co/2026/12/18/iraq-cts-181-drones-meraj-532-shahed-hadid-110-baghdad/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T12:32:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/iraq-cts-seized-drones-baghdad-cover.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Entre los 181 drones incautados en Irak hay 70 Meraj-532 y Jet Hadid-110"
+  },
+  {
+   "title": "Baton Rouge Residents Say Amazon's Drone Changes Moved the Noise",
+   "url": "https://dronexl.co/2026/12/18/amazon-baton-rouge-residents-drone-changes-moved-noise/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T12:21:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drone-over-suburban-homes-dolton.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los residentes de Baton Rouge dicen que los cambios en los drones de Amazon han reducido el ruido"
   },
   {
    "title": "Axon says police drones are cutting response times by 65%",
@@ -24,6 +124,17 @@
    "title_es": "Axon afirma que los drones policiales están reduciendo los tiempos de respuesta en un 65 %"
   },
   {
+   "title": "Fulton Jail's Dedrone Flagged a Drone; Warrant Lists No Contraband",
+   "url": "https://dronexl.co/2026/12/18/fulton-county-jail-dedrone-drone-arrests/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T12:09:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dedrone-drone-over-prison-fence.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El sistema Dedrone de la cárcel de Fulton detectó un dron; la orden no menciona ningún objeto de contrabando"
+  },
+  {
    "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
    "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
    "source": "DroneDJ",
@@ -33,6 +144,61 @@
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "Ruko presentará un dron 8K y una nueva cámara de bolsillo con «gimbal» en el CES 2027"
+  },
+  {
+   "title": "Canada's Record Drone Test Buy: 840 FPVs From a Drone Parachute Maker",
+   "url": "https://dronexl.co/2026/12/18/canada-avss-840-fpv-drones-flying-beehive/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T11:57:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/avss-fpv-drones-canadian-armed-forces-ottawa.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Compra récord de drones de prueba en Canadá: 840 FPV de un fabricante de paracaídas para drones"
+  },
+  {
+   "title": "Tesco's Chorley Drone Base Welcomed, With Noise and Privacy Caveats",
+   "url": "https://dronexl.co/2026/12/18/tesco-chorley-drone-delivery-chamber-of-commerce-noise-privacy/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T11:43:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/wing-drone-tesco-extra-chorley-test-flight.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La base de drones de Tesco en Chorley es bien recibida, con reservas por el ruido y la privacidad"
+  },
+  {
+   "title": "DJI Flip Is $269 Again, but Amazon's Estimate Misses Christmas",
+   "url": "https://dronexl.co/2026/12/18/dji-flip-269-amazon-misses-christmas-pocket-3-creator-combo-495/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T11:32:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-quickshot-boy-dog-no-controller.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El DJI Flip vuelve a costar 269 $, pero la fecha estimada de entrega de Amazon no llega a Navidad"
+  },
+  {
+   "title": "Russia's Quiet Ring-Wing KVS FPV Drones Hit Zaporizhzhia",
+   "url": "https://dronexl.co/2026/12/18/russia-kvs-ring-wing-fpv-drones-zaporizhzhia/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T11:17:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "FPV",
+   "fpv": false,
+   "title_es": "Los silenciosos drones FPV KVS de ala anular de Rusia atacan Zaporiyia"
+  },
+  {
+   "title": "ROTOR Act Fixes Military ADS-B, Not Drones' Blind Spot for Helicopters",
+   "url": "https://dronexl.co/2026/12/18/rotor-act-passes-congress-ads-b-in-2031-drones/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-18T11:05:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/rotor-act-ads-b-in-cover.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La Ley ROTOR soluciona el problema del ADS-B militar, pero no el del ángulo muerto de los drones para los helicópteros"
   },
   {
    "title": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
@@ -95,7 +261,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-18T06:43:00.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/airpelego.webp?fit=1200%2C800&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Manifestación de interés en el Reino Unido – Operador de UAS"
@@ -1487,171 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La clase de drones de la SFSU forma a los estudiantes de periodismo para la Parte 107, no para aficiones"
-  },
-  {
-   "title": "FAA's Army-Navy Game Drone Ban Covers All of New York City Saturday",
-   "url": "https://dronexl.co/2026/12/11/army-navy-game-drone-ban-vip-tfr-new-york-city/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T20:36:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/faa-no-drone-zone-army-navy-game-2026.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "La prohibición de drones de la FAA para el partido entre el Ejército y la Armada se extiende a toda la ciudad de Nueva York el sábado"
-  },
-  {
-   "title": "Ukraine Says Its Klyn Drone Swarm Beat Russian EW In First Combat Use",
-   "url": "https://dronexl.co/2026/12/11/ukraine-klyn-drone-swarm-first-combat-use-achilles/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T20:14:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukrainian-strike-drone-night-launch-unmanned-systems-brigade.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Ucrania afirma que su enjambre de drones Klyn superó a la guerra electrónica rusa en su primer uso en combate"
-  },
-  {
-   "title": "Arrow Air Asks the Public to Design Its 485-Pound Open-Source Ag Drone",
-   "url": "https://dronexl.co/2026/12/11/arrow-air-caribou-pt2-open-source-heavy-lift-hexacopter/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T19:57:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/arrow-caribou-pt15-hexacopter-texas.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Arrow Air pide al público que diseñe su dron agrícola de código abierto de 219 kg"
-  },
-  {
-   "title": "Saildrone Is Hiring a Network Engineer in Alameda, California",
-   "url": "https://dronexl.co/2026/12/11/saildrone-is-hiring-a-network-engineer-in-alameda-california/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T19:18:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-saildrone-network-engineer-vehicle-communications-20261211.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Saildrone busca un ingeniero de redes en Alameda, California"
-  },
-  {
-   "title": "Portland Votes 10-0 for Drone Hub Freeze; Next Rules Could Ban Them",
-   "url": "https://dronexl.co/2026/12/11/portland-council-passes-120-day-drone-delivery-hub-moratorium/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T15:26:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/amazon-mk30-drone-display-stand-front.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Portland vota 10-0 a favor de la paralización de los centros de drones; las próximas normas podrían prohibirlos"
-  },
-  {
-   "title": "Amazon Pulls Winfield Drone Hub Plan for a Redesign After Two Delays",
-   "url": "https://dronexl.co/2026/12/11/winfield-illinois-amazon-withdraws-drone-hub-application/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T15:07:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-delivery-drone-front-display.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Amazon retira su proyecto de centro de drones de Winfield para rediseñarlo tras dos retrasos"
-  },
-  {
-   "title": "Xtra's Muse 2 Pro Is on Sale in the US Without FCC Authorization",
-   "url": "https://dronexl.co/2026/12/11/xtra-muse-2-pro-on-sale-us-without-fcc-authorization/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T14:54:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/06/4_1d6a56cc-8922-4fa0-ad32-bee51a9ab871_1.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Muse 2 Pro de Xtra está a la venta en EE. UU. sin la autorización de la FCC"
-  },
-  {
-   "title": "From Military Logistics to Wildfire Response: Autonomous Black Hawks Take on Firefighting",
-   "url": "https://dronelife.com/2026/12/11/autonomous-firefighting-helicopters-texas-am-near-earth/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-11T14:45:11.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Near-Earth-Firefighting-Helicopter-Photo-scaled.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "De la logística militar a la respuesta ante incendios forestales: los Black Hawk autónomos se dedican a la lucha contra incendios"
-  },
-  {
-   "title": "DJI Sets Dec. 17 Gimbal Launch, and the Osmo Mobile 9 Name Is a Guess",
-   "url": "https://dronexl.co/2026/12/11/dji-teases-new-smartphone-gimbal-december-17-osmo-mobile-9-rumored/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T14:39:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/04/DJI-Osmo-Mobile-8P-gimbal.jpg",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "DJI fija el lanzamiento del gimbal para el 17 de diciembre, y se baraja el nombre de Osmo Mobile 9"
-  },
-  {
-   "title": "Who Should Have the Authority to Stop Drones? Industry Makes Its Case to Congress",
-   "url": "https://dronelife.com/2026/12/11/congress-counter-drone-authority-critical-infrastructure/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-11T14:33:05.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Drone-Over-Substation-at-Sunset.png",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "¿Quién debería tener autoridad para detener los drones? El sector expone sus argumentos ante el Congreso"
-  },
-  {
-   "title": "DJI Agriculture Launches T120 and Moves Into Irrigation in China",
-   "url": "https://dronexl.co/2026/12/11/dji-agriculture-t120-supply-station-sv-smart-irrigation-china/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T14:23:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "DJI Agriculture lanza el T120 y se adentra en el sector del riego en China"
-  },
-  {
-   "title": "The Price of American Drone Dominance: Is the Industry Running Out of Runway? DRONELIFE Exclusive Op-Ed",
-   "url": "https://dronelife.com/2026/12/11/american-drone-industry-outlook-2027/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-11T13:51:39.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2022/02/Skydio-X2D-e1644424982426.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El precio del dominio estadounidense de los drones: ¿se está quedando sin margen de maniobra el sector? Artículo de opinión exclusivo de DRONELIFE"
-  },
-  {
-   "title": "xCraft Cleared by FCC, Federal Rule Targets Foreign Drone Batteries",
-   "url": "https://dronexl.co/2026/12/11/pilot-institute-xcraft-fcc-clearance-foreign-drone-battery-rule-covered-list-exemptions/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T13:50:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pilot-institute-week-395-xcraft-nano-black-ops-drone.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "xCraft aprobada por la FCC; la normativa federal se centra en las baterías de drones extranjeros"
-  },
-  {
-   "title": "Anduril Wins UK Apache Drone Wingman Deal in a UK-Only Tender",
-   "url": "https://dronexl.co/2026/12/11/anduril-uk-27m-project-nyx-apache-loyal-wingman/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T13:41:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/anduril-thunder-project-nyx-apache-wingman.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Anduril se adjudica el contrato de los drones «wingman» Apache del Reino Unido en una licitación exclusiva para el Reino Unido"
-  },
-  {
-   "title": "Amazon Drone Complaints Reach Star as Nampa Says Meridian Was Missed",
-   "url": "https://dronexl.co/2026/12/11/amazon-drone-complaints-star-eagle-idaho-nampa-neighbors/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-11T13:32:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drone-over-suburban-homes-dolton.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Las quejas sobre los drones de Amazon alcanzan su punto álgido cuando Nampa afirma que Meridian se quedó fuera"
   }
  ]
 }
