@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-19T14:06:25.991Z",
+ "updated": "2026-12-19T14:35:07.816Z",
  "items": [
+  {
+   "title": "Swiss SORA 2.5 Approval Lets Vertical Master Train FlyCart 100 Pilots",
+   "url": "https://dronexl.co/2026/12/19/vertical-master-flycart-100-sora-lodrino/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-19T13:56:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-flycart-100-mountain-flight.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Ammo Maker First Breach Plans Drone Battery Packs in Maryland",
+   "url": "https://dronexl.co/2026/12/19/first-breach-drone-battery-packs-maryland/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-19T13:50:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/first-breach-drone-prototypes-hagerstown.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "DJI Christmas Giveaway Hits 5,000 Reposts, Adds a Second Osmo 360 II",
    "url": "https://dronexl.co/2026/12/19/dji-osmo-360-ii-christmas-giveaway-x/",
@@ -1630,28 +1650,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "51 Drones alcanza los 400 000 suscriptores y sortea un pack Antigravity A1"
-  },
-  {
-   "title": "FAA Drone Noise Complaints Nearly Triple, Led by 3 Prime Air States",
-   "url": "https://dronexl.co/2026/12/12/faa-drone-noise-complaints-nearly-triple-amazon-prime-air/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-12T15:35:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/amazon-prime-air-mk30-launch-site-takeoff.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Las quejas por el ruido de los drones a la FAA casi se triplican, encabezadas por 3 estados de Prime Air"
-  },
-  {
-   "title": "SFPD Ended a Chase and Let a Skydio Drone Track a Car Reported Stolen",
-   "url": "https://dronexl.co/2026/12/12/sfpd-drone-pursuit-stolen-car-alpr-skydio-video/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-12T15:01:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/sfpd-skydio-drone-tracks-stolen-car-intersection.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La Policía de San Francisco puso fin a una persecución y dejó que un dron Skydio siguiera a un coche denunciado como robado"
   }
  ]
 }
