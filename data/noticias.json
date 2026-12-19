@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-19T13:41:31.533Z",
+ "updated": "2026-12-19T14:06:25.991Z",
  "items": [
+  {
+   "title": "DJI Christmas Giveaway Hits 5,000 Reposts, Adds a Second Osmo 360 II",
+   "url": "https://dronexl.co/2026/12/19/dji-osmo-360-ii-christmas-giveaway-x/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-19T13:44:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-osmo-360-ii-christmas-giveaway-tiny-planet.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El sorteo de Navidad de DJI alcanza las 5000 republicaciones y añade una segunda Osmo 360 II"
+  },
+  {
+   "title": "Manna Paused Its First Tulsa Base on Oct. 21 for Emergency Helicopters",
+   "url": "https://dronexl.co/2026/12/19/manna-pauses-tulsa-cherry-street-base-emergency-helicopters/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-19T13:40:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/manna-drone-tether-delivery-residential-street.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Manna suspendió su primera base de Tulsa el 21 de octubre para dar paso a los helicópteros de emergencia"
+  },
+  {
+   "title": "California Man Indicted Over Shot-Down Utility Drone: Up to 20 Years",
+   "url": "https://dronexl.co/2026/12/19/federal-indictment-tracy-man-shot-down-utility-drone/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-19T13:34:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-matrice-30-enterprise-inspection-drone-front.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un hombre de California acusado por derribar un dron de una empresa de servicios públicos: hasta 20 años de cárcel"
+  },
   {
    "title": "FCC Gives Court a February Target for Its DJI Covered List Ruling",
    "url": "https://dronexl.co/2026/12/19/fcc-dji-mandamus-answer-february-covered-list-decision/",
@@ -1619,39 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La Policía de San Francisco puso fin a una persecución y dejó que un dron Skydio siguiera a un coche denunciado como robado"
-  },
-  {
-   "title": "DJI Pocket 4P Firmware Switches D-Log Automatically Between Cameras",
-   "url": "https://dronexl.co/2026/12/12/dji-pocket-4p-firmware-d-log-switch-cameras-jake-sloan/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-12T15:01:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/jake-sloan-dji-pocket-4p-firmware-update-alaska.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El firmware de la DJI Pocket 4P cambia automáticamente el D-Log entre cámaras"
-  },
-  {
-   "title": "Syracuse Airport Police Charge Pilot Accused of 50+ Drone Flights",
-   "url": "https://dronexl.co/2026/12/12/syracuse-airport-drone-pilot-charged-50-flights/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-12T14:24:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/syracuse-hancock-international-airport-syr-terminal-sign.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La policía del aeropuerto de Siracusa acusa a un piloto de más de 50 vuelos con drones"
-  },
-  {
-   "title": "Secret Service Says It Can Bring Down G20 Drones as Miami Ban Grows",
-   "url": "https://dronexl.co/2026/12/12/secret-service-g20-drone-detection-mitigation-miami-tfr-changes/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-12T13:57:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/trump-national-doral-blue-monster-g20-venue.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "El Servicio Secreto afirma que puede derribar los drones del G20 a medida que aumenta la prohibición en Miami"
   }
  ]
 }
