@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:31:52.255Z",
+ "updated": "2026-12-19T16:00:31.147Z",
  "items": [
   {
    "title": "The worlds greatest drone pilot?",
@@ -12,6 +12,39 @@
    "fpv": true,
    "video": true,
    "title_es": "¿El mejor piloto de drones del mundo?"
+  },
+  {
+   "title": "DJI Mini 5 Pro Bundle Undercuts Standard Kit, Due Before Christmas",
+   "url": "https://dronexl.co/2026/12/19/dji-mini-5-pro-bundle-1124-amazon-before-christmas/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-19T14:58:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mini-5-pro-controller-in-hand-hovering-meadow.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El pack DJI Mini 5 Pro cuesta menos que el kit estándar y llegará antes de Navidad"
+  },
+  {
+   "title": "Germany Keeps €3,000 Fawn-Rescue Drone Grant, Cuts 2027 Pot to €1.8M",
+   "url": "https://dronexl.co/2026/12/19/germany-thermal-drone-fawn-rescue-subsidy-2027/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-19T14:47:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Alemania mantiene la subvención de 3000 € para drones de rescate de cervatillos y recorta el presupuesto de 2027 a 1,8 millones de euros"
+  },
+  {
+   "title": "Proposed Nampa Drone Freeze Leaves Amazon Flying, Covers Expansion",
+   "url": "https://dronexl.co/2026/12/19/amazon-nampa-drone-moratorium-182-days-council-vote/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-19T14:35:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-prime-air-mk30-drone-lowering-package-nampa.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La propuesta de prohibición de drones en Nampa deja a Amazon en el aire y frena su expansión"
   },
   {
    "title": "Swiss SORA 2.5 Approval Lets Vertical Master Train FlyCart 100 Pilots",
@@ -1619,39 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un proyecto de ley paquistaní encarcelaría a los pilotos de drones no autorizados durante al menos 2 años"
-  },
-  {
-   "title": "Skyports Drone Services Hires Drone Hub Operators in Singapore",
-   "url": "https://dronexl.co/2026/12/12/skyports-drone-services-hires-drone-hub-operators-in-singapore/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-12T16:25:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-skyports-drone-services-drone-hub-operator-20261212.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Skyports Drone Services contrata a operadores de centros de drones en Singapur"
-  },
-  {
-   "title": "NDAA Stall Holds Up Hegseth's Drone Command Powers, Interceptor Buys",
-   "url": "https://dronexl.co/2026/12/12/ndaa-autowarcom-counter-drone-interceptors-house-rule-vote-fails/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-12T15:58:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/hegseth-quantico-wide-stage-flag-seals.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El bloqueo de la NDAA retrasa las competencias de Hegseth sobre el mando de los drones y las compras de interceptores"
-  },
-  {
-   "title": "51 Drones Hits 400K Subscribers, Gives Away Antigravity A1 Bundle",
-   "url": "https://dronexl.co/2026/12/12/51-drones-400000-subscribers-antigravity-a1-infinity-bundle-giveaway/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-12T15:53:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/51-drones-400000-subscribers-antigravity-giveaway-sweater.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "51 Drones alcanza los 400 000 suscriptores y sortea un pack Antigravity A1"
   }
  ]
 }
