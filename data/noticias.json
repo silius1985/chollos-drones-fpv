@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T17:02:17.858Z",
+ "updated": "2026-12-20T17:30:47.006Z",
  "items": [
+  {
+   "title": "CX2 Is Hiring a Manufacturing Supervisor in El Segundo",
+   "url": "https://dronexl.co/2026/12/20/cx2-is-hiring-a-manufacturing-supervisor-in-el-segundo/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-20T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-cx2-manufacturing-supervisor-20261220.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "CX2 busca un supervisor de producción en El Segundo"
+  },
   {
    "title": "SolaNika Flew a Drone With a 90-Second Battery for 12 Hours by Laser",
    "url": "https://dronexl.co/2026/12/20/solanika-laser-powered-drone-12-hour-flight-tunnel/",
@@ -1641,17 +1652,6 @@
    "image": "https://i.blogs.es/412fc1/cloud-shadow-200/1024_2000.jpeg",
    "tag": "Drones",
    "fpv": false
-  },
-  {
-   "title": "Amazon Drone Protest Reaches Nampa Hub as Petition Passes 2,000",
-   "url": "https://dronexl.co/2026/12/13/amazon-nampa-drone-protest-petition-2000-signatures/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-13T14:05:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-prime-air-mk30-drone-lowering-package-nampa.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La protesta contra los drones de Amazon llega al centro de Nampa tras superar la petición las 2000 firmas"
   }
  ]
 }
