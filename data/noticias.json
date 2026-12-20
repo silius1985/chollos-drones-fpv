@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T20:01:01.844Z",
+ "updated": "2026-12-20T20:24:33.780Z",
  "items": [
+  {
+   "title": "Q&A Livestream - December 20, 2026",
+   "url": "https://www.youtube.com/watch?v=Vts0ZmKSDLA",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-20T20:10:58.000Z",
+   "image": "https://www.youtube.com/v/Vts0ZmKSDLA?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true
+  },
   {
    "title": "Colombia Asks Ukraine for Anti-Drone Help, Eyes Production at Home",
    "url": "https://dronexl.co/2026/12/20/colombia-asks-ukraine-help-anti-drone-shield/",
@@ -132,18 +143,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Chaos Industries contrata a un especialista en asistencia informática en Los Ángeles"
-  },
-  {
-   "title": "The worlds greatest drone pilot?",
-   "url": "https://www.youtube.com/watch?v=J1QJlXke8vw",
-   "source": "Botgrinder",
-   "lang": "en",
-   "date": "2026-12-19T15:00:09.000Z",
-   "image": "https://www.youtube.com/v/J1QJlXke8vw?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "¿El mejor piloto de drones del mundo?"
   },
   {
    "title": "DJI Mini 5 Pro Bundle Undercuts Standard Kit, Due Before Christmas",
