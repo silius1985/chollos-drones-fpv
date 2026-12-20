@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:53:24.559Z",
+ "updated": "2026-12-20T18:56:13.077Z",
  "items": [
   {
    "title": "Colombia Asks Ukraine for Anti-Drone Help, Eyes Production at Home",
@@ -9,7 +9,8 @@
    "date": "2026-12-20T17:44:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/colombian-air-force-uh-60l-black-hawk-flares.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Colombia pide ayuda a Ucrania para combatir los drones y se plantea producirlos en el país"
   },
   {
    "title": "Epirus Says Leonidas Microwave Could Guard a US Base by Christmas",
@@ -19,7 +20,8 @@
    "date": "2026-12-20T17:33:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/epirus-leonidas-hpm-field-deployment.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Epirus afirma que el sistema Leonidas Microwave podría proteger una base estadounidense para Navidad"
   },
   {
    "title": "CX2 Is Hiring a Manufacturing Supervisor in El Segundo",
