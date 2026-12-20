@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-20T17:59:13.196Z",
+ "updated": "2026-12-20T18:52:48.572Z",
  "items": [
+  {
+   "title": "Colombia Asks Ukraine for Anti-Drone Help, Eyes Production at Home",
+   "url": "https://dronexl.co/2026/12/20/colombia-asks-ukraine-help-anti-drone-shield/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-20T17:44:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/colombian-air-force-uh-60l-black-hawk-flares.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Colombia pide ayuda a Ucrania para combatir los drones y se plantea producirlos en el país"
+  },
+  {
+   "title": "Epirus Says Leonidas Microwave Could Guard a US Base by Christmas",
+   "url": "https://dronexl.co/2026/12/20/epirus-leonidas-microwave-first-us-base-deployment-christmas/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-20T17:33:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/epirus-leonidas-hpm-field-deployment.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Epirus afirma que el sistema Leonidas Microwave podría proteger una base estadounidense para Navidad"
+  },
   {
    "title": "CX2 Is Hiring a Manufacturing Supervisor in El Segundo",
    "url": "https://dronexl.co/2026/12/20/cx2-is-hiring-a-manufacturing-supervisor-in-el-segundo/",
@@ -1631,27 +1653,6 @@
    "tag": "FPV",
    "fpv": true,
    "title_es": "Cómo impermeabilizar los drones FPV con recubrimiento conformado"
-  },
-  {
-   "title": "Forterra Is Hiring a Staff Mechanical Engineer in Maryland",
-   "url": "https://dronexl.co/2026/12/13/forterra-is-hiring-a-staff-mechanical-engineer-in-maryland/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-13T17:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-forterra-staff-mechanical-engineer-20261213.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Forterra busca un ingeniero mecánico para su plantilla en Maryland"
-  },
-  {
-   "title": "China ha aprendido a fabricar coches como churros. Ahora quiere hacer exactamente lo mismo con 100.000 drones kamikaze",
-   "url": "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze",
-   "source": "Xataka",
-   "lang": "es",
-   "date": "2026-12-13T16:31:21.000Z",
-   "image": "https://i.blogs.es/412fc1/cloud-shadow-200/1024_2000.jpeg",
-   "tag": "Drones",
-   "fpv": false
   }
  ]
 }
