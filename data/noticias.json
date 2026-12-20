@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-20T15:40:08.310Z",
+ "updated": "2026-12-20T15:57:21.140Z",
  "items": [
+  {
+   "title": "SolaNika Flew a Drone With a 90-Second Battery for 12 Hours by Laser",
+   "url": "https://dronexl.co/2026/12/20/solanika-laser-powered-drone-12-hour-flight-tunnel/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-20T14:57:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/solanika-laser-powered-drone-12-hour-flight-cover.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Amazon Seeks Philadelphia Drone Flights From NJ; Comments Due Jan. 4",
+   "url": "https://dronexl.co/2026/12/20/amazon-prime-air-philadelphia-west-deptford-mk30-dep-notice/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-20T14:46:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-prime-air-mk30-drones-launch-pad-one-flying.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Japan's 80,000-Drone Goal Is Commercial, With Wartime in Mind",
+   "url": "https://dronexl.co/2026/12/20/japan-national-security-strategy-80000-drones-2030/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-20T14:33:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "Asheville Police Captain Says His Skydio R10 Costs Over $8K a Year",
    "url": "https://dronexl.co/2026/12/20/skydio-r10-annual-cost-asheville-police/",
@@ -1619,39 +1649,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La protesta contra los drones de Amazon llega al centro de Nampa tras superar la petición las 2000 firmas"
-  },
-  {
-   "title": "Aston Martin F1 Staff Left Over Ondas Drone Deal, Guardian Reports",
-   "url": "https://dronexl.co/2026/12/13/aston-martin-f1-staff-ondas-israeli-drone-sponsorship/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-13T13:36:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ondas-aston-martin-f1-nose.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El personal de Aston Martin F1 se marchó por el acuerdo con Ondas Drone, según informa The Guardian"
-  },
-  {
-   "title": "Commerce Opens Drone Tariff Relief for US Factories but Sets No Clock",
-   "url": "https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-13T13:26:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/03/Zipline-Hosts-Commerce-Secretary-Lutnick-at-Its-US-Autonomous-Aircraft-Factory.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Departamento de Comercio de EE. UU. ofrece una exención arancelaria para los drones a las fábricas estadounidenses, pero no establece un plazo"
-  },
-  {
-   "title": "DJI Pocket 4P Teleconverter Is Official At 299 Yuan, In China Only",
-   "url": "https://dronexl.co/2026/12/13/dji-osmo-pocket-4p-teleconverter-official-china-299-yuan/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-13T13:06:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/07/dji-osmo-pocket-4p-july-30-launch.jpg",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El teleconvertidor DJI Pocket 4P se presenta oficialmente por 299 yuanes, solo en China"
   }
  ]
 }
