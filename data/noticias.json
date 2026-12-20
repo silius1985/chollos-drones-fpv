@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-20T11:12:58.124Z",
+ "updated": "2026-12-20T11:41:09.720Z",
  "items": [
+  {
+   "title": "Asheville Police Captain Says His Skydio R10 Costs Over $8K a Year",
+   "url": "https://dronexl.co/2026/12/20/skydio-r10-annual-cost-asheville-police/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-20T10:36:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/skydio-r10-indoor-drone-pipe-lights.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El capitán de la Policía de Asheville afirma que su Skydio R10 cuesta más de 8000 $ al año"
+  },
+  {
+   "title": "Allenwood Drone Plot Ends in Prison, With a Registration Conviction",
+   "url": "https://dronexl.co/2026/12/20/allenwood-prison-drone-sentencing/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-20T10:24:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/usp-allenwood-entrance-fcc-sign.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El plan de los drones de Allenwood termina en prisión, con una condena por registro"
+  },
+  {
+   "title": "No Trojan Robots Act Runs the DJI Playbook on Robot Dogs, Not Drones",
+   "url": "https://dronexl.co/2026/12/20/no-trojan-robots-act/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-20T10:14:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/marines-unitree-go1-robot-goat-twentynine-palms.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La Ley de Robots Troyanos no se aplica al manual de DJI sobre perros robot, sino a los drones"
+  },
+  {
+   "title": "Army Sends 15 Counter-Drone Finalists, Including Powerus, to Morocco",
+   "url": "https://dronexl.co/2026/12/20/army-c-uas-fly-away-kit-finalists-morocco/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-20T10:03:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-c-uas-fly-away-kit-bumblebee-morocco.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Ejército envía a Marruecos a 15 finalistas en el ámbito de la lucha antidrones, entre ellos Powerus"
+  },
   {
    "title": "Analog FPV Video on Your Android Phone? (fpvDROID Setup & Testing)",
    "url": "https://oscarliang.com/analog-android-phone-fpvdroid/",
@@ -1608,50 +1652,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "El teleconvertidor DJI Pocket 4P se presenta oficialmente por 299 yuanes, solo en China"
-  },
-  {
-   "title": "Zipline Drone Towers: No Hearing in Glendale, Not Allowed in Surprise",
-   "url": "https://dronexl.co/2026/12/13/zipline-phoenix-drone-towers-city-rules-glendale-scottsdale-surprise/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-13T12:39:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/zipline-charger-docking-towers-drone-arriving.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Torres de drones de Zipline: no habrá audiencia en Glendale y no están permitidas en Surprise"
-  },
-  {
-   "title": "Army Puts Loaded Missile Launchers on Palm Beach as Drone TFRs Start",
-   "url": "https://dronexl.co/2026/12/13/palm-beach-army-missile-launchers-norad-tfr-january-3/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-13T12:17:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-avenger-air-defense-stinger-launch.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Ejército despliega lanzamisiles cargados en Palm Beach con el inicio de las zonas de restricción temporal de vuelo (TFR) por drones"
-  },
-  {
-   "title": "Air Force Chief Flew the F-15EX That Sent Fury After a Live Target",
-   "url": "https://dronexl.co/2026/12/13/air-force-chief-f-15ex-yfq-44-fury-aim-120-live-target-emerald-flag/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-13T11:48:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/f-15ex-yfq-44a-fury-emerald-flag-formation.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El jefe de la Fuerza Aérea pilotó el F-15EX que lanzó el misil Fury contra un objetivo real"
-  },
-  {
-   "title": "Bars Missile-Drone Maker Hit By Phishing, Surveillance In Germany",
-   "url": "https://dronexl.co/2026/12/13/bars-missile-drone-maker-germany-phishing-surveillance/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-13T11:32:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/bars-missile-drone-eurosatory.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El fabricante de drones-misiles Bars sufre un ataque de «phishing» y vigilancia en Alemania"
   }
  ]
 }
