@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:57:21.140Z",
+ "updated": "2026-12-20T16:05:43.099Z",
  "items": [
   {
    "title": "SolaNika Flew a Drone With a 90-Second Battery for 12 Hours by Laser",
@@ -9,7 +9,8 @@
    "date": "2026-12-20T14:57:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/solanika-laser-powered-drone-12-hour-flight-cover.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "SolaNika hizo volar un dron con una batería de 90 segundos durante 12 horas gracias a un láser"
   },
   {
    "title": "Amazon Seeks Philadelphia Drone Flights From NJ; Comments Due Jan. 4",
@@ -19,7 +20,8 @@
    "date": "2026-12-20T14:46:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-prime-air-mk30-drones-launch-pad-one-flying.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Amazon busca realizar vuelos con drones desde Nueva Jersey hasta Filadelfia; plazo para presentar comentarios: 4 de enero"
   },
   {
    "title": "Japan's 80,000-Drone Goal Is Commercial, With Wartime in Mind",
@@ -29,7 +31,8 @@
    "date": "2026-12-20T14:33:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El objetivo de Japón de 80 000 drones es comercial, pero teniendo en cuenta la posibilidad de una guerra"
   },
   {
    "title": "Asheville Police Captain Says His Skydio R10 Costs Over $8K a Year",
