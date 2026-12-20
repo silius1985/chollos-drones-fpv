@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T03:17:38.510Z",
+ "updated": "2026-12-20T03:27:05.316Z",
  "items": [
+  {
+   "title": "Analog FPV Video on Your Android Phone? (fpvDROID Setup & Testing)",
+   "url": "https://oscarliang.com/analog-android-phone-fpvdroid/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-19T18:53:09.000Z",
+   "image": "https://oscarliang.com/wp-content/uploads/2026/12/Analog-FPV-Video-Android-Phone-fpvDROID-testing-setup.png",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "¿Vídeo FPV analógico en tu teléfono Android? (Configuración y pruebas de fpvDROID)"
+  },
   {
    "title": "Chaos Industries Hires an IT Support Specialist in Los Angeles",
    "url": "https://dronexl.co/2026/12/19/chaos-industries-hires-an-it-support-specialist-in-los-angeles/",
@@ -128,11 +139,22 @@
    "url": "https://oscarliang.com/dji-goggles-mods/",
    "source": "Oscar Liang",
    "lang": "en",
-   "date": "2026-12-19T00:00:58.000Z",
+   "date": "2026-12-19T00:01:58.000Z",
    "image": "https://oscarliang.com/wp-content/uploads/2026/12/analog-mod-hack-dji-goggles-3-N3-2-integra-compare.png",
    "tag": "FPV",
    "fpv": true,
    "title_es": "Comparativa de todos los módulos analógicos para DJI Goggles (G3, N3, G2 e Integra): ¿cuál deberías elegir?"
+  },
+  {
+   "title": "Christmas Sale 2026: Top Discounted FPV Products on Banggood",
+   "url": "https://oscarliang.com/december-sale-banggood-2026/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-19T00:00:14.000Z",
+   "image": "https://oscarliang.com/wp-content/uploads/2026/12/banggood-banner-261912.jpg",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "Rebajas de Navidad de 2026: los mejores productos FPV rebajados en Banggood"
   },
   {
    "title": "Apellix Joins $90 Million Initiative to Modernize U.S. Military Manufacturing",
@@ -1630,28 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El fabricante de drones-misiles Bars sufre un ataque de «phishing» y vigilancia en Alemania"
-  },
-  {
-   "title": "Marines 3D Print And Fly A Drone Against The Clock At Camp Pendleton",
-   "url": "https://dronexl.co/2026/12/13/marines-3d-print-fly-drone-steel-knight-26-camp-pendleton/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-13T11:05:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/marines-3d-printed-drone-flight-steel-knight-26.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Los marines imprimen en 3D y pilotan un dron contrarreloj en Camp Pendleton"
-  },
-  {
-   "title": "FPV Motor and Propeller Size Lookup Table: KV, Battery and Weight",
-   "url": "https://oscarliang.com/table-prop-motor-lipo-weight/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-13T00:00:33.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2024/12/table-motor-size-kv-propeller-battery-lipo-voltage-cells-weight.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Tabla de consulta de tamaños de motores y hélices FPV: KV, batería y peso"
   }
  ]
 }
