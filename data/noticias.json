@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:21:42.157Z",
+ "updated": "2026-12-21T11:49:59.326Z",
  "items": [
   {
    "title": "UK Defence – The Worst Is Booked for Next Year",
@@ -9,7 +9,8 @@
    "date": "2026-12-21T11:01:22.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Defensa del Reino Unido: lo peor está reservado para el próximo año"
   },
   {
    "title": "DJI Beginner Drone Gifts: $269 Flip Cuts It Close, $169 Neo Is Late",
@@ -19,7 +20,8 @@
    "date": "2026-12-21T10:43:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-follow-family-walk-mountains.webp",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Drones DJI para principiantes como regalo: el Flip por 269 $ está a punto, el Neo por 169 $ llega tarde"
   },
   {
    "title": "FPV UK secures CAA authorisation for observer-free FPV flights with sub-50g drones",
