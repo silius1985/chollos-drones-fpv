@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-21T10:04:10.504Z",
+ "updated": "2026-12-21T10:12:15.747Z",
  "items": [
+  {
+   "title": "FPV UK secures CAA authorisation for observer-free FPV flights withsub-50g drones",
+   "url": "https://www.suasnews.com/2026/12/fpv-uk-secures-caa-authorisation-for-observer-free-fpv-flights-withsub-50g-drones/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-21T09:47:40.000Z",
+   "image": "",
+   "tag": "FPV",
+   "fpv": false,
+   "title_es": "FPV UK obtiene la autorización de la CAA para realizar vuelos FPV sin observador con drones de menos de 50 g"
+  },
+  {
+   "title": "Lithuanian startup AMI WINGS pushes electric W-1E strike drone to 250km in winter trials",
+   "url": "https://www.suasnews.com/2026/12/lithuanian-startup-ami-wings-pushes-electric-w-1e-strike-drone-to-250km-in-winter-trials/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-21T09:39:35.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La «startup» lituana AMI WINGS lleva el dron de ataque eléctrico W-1E a 250 km en las pruebas de invierno"
+  },
+  {
+   "title": "MS Dhoni-backed Garuda Aerospace Bags Indian Coast Guard Contract to Train 40 Personnel in Drone Operations",
+   "url": "https://www.suasnews.com/2026/12/ms-dhoni-backed-garuda-aerospace-bags-indian-coast-guard-contract-to-train-40-personnel-in-drone-operations/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-21T09:30:59.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Garuda Aerospace, respaldada por MS Dhoni, consigue un contrato con la Guardia Costera de la India para formar a 40 personas en operaciones con drones"
+  },
   {
    "title": "Q&A Livestream - December 20, 2026",
    "url": "https://www.youtube.com/watch?v=Vts0ZmKSDLA",
@@ -547,7 +580,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-18T06:53:45.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/aerolookout-new-york.webp?fit=300%2C649&#038;ssl=1",
    "tag": "Normativa",
    "fpv": false,
    "title_es": "AeroLookout añade el espacio aéreo de la FAA a su aplicación gratuita de tráfico para pilotos de drones y de modelos a radiocontrol"
@@ -1620,39 +1653,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Corea del Sur registra 6550 entregas con drones mientras la normativa estadounidense sobre BVLOS se estanca"
-  },
-  {
-   "title": "Iran Claims It Destroyed a US Drone Command Center in Kuwait",
-   "url": "https://dronexl.co/2026/12/14/irgc-claims-kuwait-ali-al-salem-drone-command-center/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T11:20:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/mq-9-reaper-runway-ali-al-salem-air-base-kuwait.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Irán afirma haber destruido un centro de mando de drones estadounidense en Kuwait"
-  },
-  {
-   "title": "Aston Martin F1 Drops Drone Maker Ondas Within a Month, Won't Say Why",
-   "url": "https://dronexl.co/2026/12/14/aston-martin-drops-ondas-sponsorship/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T11:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ondas-aston-martin-f1-nose.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Aston Martin F1 prescinde del fabricante de drones Ondas en menos de un mes y no revela el motivo"
-  },
-  {
-   "title": "How to Waterproof FPV Drones with Conformal Coating",
-   "url": "https://oscarliang.com/waterproofing-drone-electronics/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-14T00:00:53.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2019/02/silicone-conformal-coating-waterproof-drone-electronics-quadcopter-fpv.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Cómo impermeabilizar los drones FPV con recubrimiento conformado"
   }
  ]
 }
