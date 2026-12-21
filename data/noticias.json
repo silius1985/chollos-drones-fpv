@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-21T13:15:29.307Z",
+ "updated": "2026-12-21T13:43:55.507Z",
  "items": [
+  {
+   "title": "Cyberhawk Secures FAA Waiver to Fly Four Inspection Drones per Pilot",
+   "url": "https://dronelife.com/2026/12/21/cyberhawk-faa-waiver-multiple-drone-operations/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-21T13:33:43.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/unnamed-230.jpg",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Cyberhawk obtiene una exención de la FAA para volar cuatro drones de inspección por piloto"
+  },
+  {
+   "title": "Canada Fast-Tracks Military Drone Procurement to Build Domestic Industry",
+   "url": "https://dronelife.com/2026/12/21/canada-military-drone-procurement/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-21T13:24:24.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/55488807162_3567f716de_c.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Canadá acelera la adquisición de drones militares para desarrollar la industria nacional"
+  },
+  {
+   "title": "FCC Targets February Decision on DJI’s Covered List Challenge",
+   "url": "https://dronelife.com/2026/12/21/dji-fcc-ban-february-2027-decision/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-21T13:08:37.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/11/DJI-Matrice-5T-scaled.jpg",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La FCC prevé tomar una decisión en febrero sobre el recurso de DJI contra su inclusión en la «Covered List»"
+  },
+  {
+   "title": "Ruko F11PRO 2 Plus (RC4) First Flight: Flies Like a DJI Drone",
+   "url": "https://dronexl.co/2026/12/21/ruko-f11pro-2-plus-rc4-first-flight/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T13:08:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ruko-f11pro-2-plus-rc4-first-impressions-cover.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "Primer vuelo del Ruko F11PRO 2 Plus (RC4): vuela como un dron DJI"
+  },
   {
    "title": "CubePilot Celebrates 30,000 Herelink Radio Systems Manufactured in Geelong, Australia",
    "url": "https://www.suasnews.com/2026/12/cubepilot-celebrates-30000-herelink-radio-systems-manufactured-in-geelong-australia/",
@@ -51,7 +95,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-21T09:39:35.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/W-1E-Strike-Drone.webp?fit=600%2C379&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "La «startup» lituana AMI WINGS lleva el dron de ataque eléctrico W-1E a 250 km en las pruebas de invierno"
@@ -62,7 +106,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-21T09:30:59.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/garuda-training.webp?fit=600%2C390&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Garuda Aerospace, respaldada por MS Dhoni, consigue un contrato con la Guardia Costera de la India para formar a 40 personas en operaciones con drones"
@@ -580,7 +624,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-18T08:10:44.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2015/09/MQ9trainer.jpg?fit=534%2C401&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "El MQ-9B completa su primer vuelo con la estación de control en tierra Block 30"
@@ -1609,50 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Los drones del condado de Fairfax encuentran a 3 personas desaparecidas en estado crítico en 3 días"
-  },
-  {
-   "title": "Colombia Drone Ambush Kills 6 Soldiers; Army Points to the ELN",
-   "url": "https://dronexl.co/2026/12/14/colombia-eln-drone-attack-abrego-six-soldiers-killed/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T12:56:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/colombian-army-soldiers-tolemaida-training.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Una emboscada con drones en Colombia mata a 6 soldados; el Ejército apunta al ELN"
-  },
-  {
-   "title": "China Video Shows 610 Interceptor Drones Against a 400-Drone Swarm",
-   "url": "https://dronexl.co/2026/12/14/china-cec-1010-drone-swarm-vs-swarm-counter-drone-drill-zhuhai/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T12:45:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/airshow-china-zhuhai-exhibition-hall-aerial.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un vídeo de China muestra 610 drones interceptores contra un enjambre de 400 drones"
-  },
-  {
-   "title": "Arizona Drone Pilot Cited for Surveilling Neighbor Who Broke No Law",
-   "url": "https://dronexl.co/2026/12/14/arizona-drone-neighbor-backyard-harassment-cited-yavapai/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T12:27:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mini-5-pro-hovering-park-trees.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Piloto de dron de Arizona denunciado por vigilar a un vecino que no había cometido ningún delito"
-  },
-  {
-   "title": "Axon Is Building a Taser Drone Its Ethics Board Advised Against",
-   "url": "https://dronexl.co/2026/12/14/axon-taser-drone-thor-wired-face-recognition/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T12:20:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/axon-sky-hero-tactical-drone-operator.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Axon está desarrollando un dron táser a pesar de que su comité de ética desaconsejó hacerlo"
   }
  ]
 }
