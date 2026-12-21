@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-21T20:52:43.525Z",
+ "updated": "2026-12-21T21:21:10.317Z",
  "items": [
+  {
+   "title": "Navy Growler Jammer Shows Up With a Sidewinder and a Drone Kill Mark",
+   "url": "https://dronexl.co/2026/12/21/navy-ea-18g-growler-aim-9x-drone-kill-mark/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T20:58:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/navy-ea-18g-growler-aim-9x-drone-kill-mark-uss-george-hw-bush.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un Growler Jammer de la Armada aparece con un Sidewinder y una marca de derribo de dron"
+  },
+  {
+   "title": "DroneShield Kit Updates 10 RfPatrol Drone Detectors at Once, Offline",
+   "url": "https://dronexl.co/2026/12/21/droneshield-rfupdate-kit-rfpatrol-air-gapped-updates/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T20:43:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/droneshield-rfupdate-kit-rfpatrol-case.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El kit de DroneShield actualiza 10 detectores de drones RfPatrol a la vez, sin conexión"
+  },
+  {
+   "title": "Coventry Police's Week-Old $8,000 Drone Finds Missing Woman in Woods",
+   "url": "https://dronexl.co/2026/12/21/coventry-police-drone-finds-missing-80-year-old-woman-woods/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T20:29:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El dron de 8000 $ que la Policía de Coventry tiene desde hace una semana encuentra a una mujer desaparecida en el bosque"
+  },
+  {
+   "title": "Bulloch County Drone Team Finds Lost Child, the Job It Was Built For",
+   "url": "https://dronexl.co/2026/12/21/bulloch-county-sheriff-drone-finds-missing-child-georgia/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T20:15:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El equipo de drones del condado de Bulloch encuentra a un niño perdido, la tarea para la que fue creado"
+  },
+  {
+   "title": "Drone Drops Cannabis Sock Into Reims Prison Yard, Union Wants Defenses",
+   "url": "https://dronexl.co/2026/12/21/reims-prison-drone-cannabis-resin-fo-justice/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T20:02:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un dron lanza un calcetín con cannabis al patio de la prisión de Reims; el sindicato pide medidas de protección"
+  },
   {
    "title": "AVSS lands $7.6 million deal for Canadian military drone system",
    "url": "https://dronedj.com/2026/12/21/canada-avss-drone-flying-beehive/",
@@ -1598,61 +1653,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "El DJI Power Auro 2000 Elite se lanza en Canadá, pero los compradores estadounidenses se quedan sin él"
-  },
-  {
-   "title": "DroneShield Delivers Counter-UAS Capability to U.S. Air Forces Central",
-   "url": "https://www.suasnews.com/2026/12/droneshield-delivers-counter-uas-capability-to-u-s-air-forces-central/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-15T05:18:53.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/droneshield-shotgun.webp?fit=600%2C396&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "DroneShield proporciona capacidad antidrones a las Fuerzas Aéreas Centrales de EE. UU."
-  },
-  {
-   "title": "Pentagon Objects to Part 108 Drone Rule, Which Could Slip to 2027",
-   "url": "https://dronexl.co/2026/12/14/pentagon-objects-part-108-bvlos-rule/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T23:37:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/pentagon-aerial-view-arlington.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "El Pentágono se opone a la norma sobre drones de la Parte 108, que podría retrasarse hasta 2027"
-  },
-  {
-   "title": "Skydio R10 at $6,000 vs. a $958 Lit Avata 2: What the Extra Money Buys",
-   "url": "https://dronexl.co/2026/12/14/skydio-r10-webinar-dji-avata-2-light-kit-indoor-dfr/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T23:18:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/skydio-r10-floodlights-indoor-dfr.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Skydio R10 por 6000 $ frente al DJI Avata 2 por 958 $: qué se compra con el dinero extra"
-  },
-  {
-   "title": "VIFLY WhoopStor 3 Gets a Better UI by Updating Firmware V1.20",
-   "url": "https://oscarliang.com/vifly-whoopstor-3-new-ui-firmware/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-14T23:17:46.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/12/vifly-whoopstor-v3-charger-firmware-update-v1.20-new-UI-interface-compare-old.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "VIFLY WhoopStor 3 cuenta con una interfaz de usuario mejorada gracias a la actualización del firmware V1.20"
-  },
-  {
-   "title": "DroneXL Now Has One Marketplace for Drone Jobs, Providers and Projects",
-   "url": "https://dronexl.co/2026/12/14/dronexl-projects-launch-drone-jobs-directory-marketplace/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T21:46:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-operator-flying-over-soybean-field.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "DroneXL cuenta ahora con un mercado para trabajos, proveedores y proyectos relacionados con drones"
   }
  ]
 }
