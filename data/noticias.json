@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T15:38:05.445Z",
+ "updated": "2026-12-21T16:06:29.061Z",
  "items": [
+  {
+   "title": "Army Special Ops Drone Techs Filmed Training on Chinese Airframes",
+   "url": "https://dronexl.co/2026/12/21/army-special-ops-robotics-technicians-chinese-heewing-skywalker-drones/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T15:28:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-sof-robotics-technician-heewing-t2-cruza.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Técnicos de drones de las operaciones especiales del Ejército grabados durante un entrenamiento con fuselajes chinos"
+  },
   {
    "title": "Birdstop: Detroit Car Parts Can Match China's Drone Prices in 2 Years",
    "url": "https://dronexl.co/2026/12/21/birdstop-detroit-auto-parts-us-drones-china-prices/",
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Anduril UK entregará los drones «ala de escolta» Apache, tras la firma por parte del Ministerio de Defensa del último contrato de vehículos no tripulados"
-  },
-  {
-   "title": "Avilus 9Z Bussard: 14-hour fixed-wing reconnaissance without reliance on GNSS",
-   "url": "https://www.suasnews.com/2026/12/avilus-9z-bussard-14-hour-fixed-wing-reconnaissance-without-reliance-on-gnss/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-14T15:11:46.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/Avilus-9Z-Bussard.webp?fit=1200%2C800&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Avilus 9Z Bussard: reconocimiento con ala fija durante 14 horas sin depender del GNSS"
   }
  ]
 }
