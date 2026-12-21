@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T17:31:40.440Z",
+ "updated": "2026-12-21T18:00:03.130Z",
  "items": [
+  {
+   "title": "Fire Point Built a €35M Crimean Bridge Replica to Practice Hitting It",
+   "url": "https://dronexl.co/2026/12/21/fire-point-kerch-bridge-replica-35-million-fp-1-shaped-charge/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T17:32:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/fire-point-fp-1-strike-drone-launch-rail-kerch-bridge-tests.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Fire Point construyó una réplica del puente de Crimea de 35 millones de euros para practicar cómo derribarlo"
+  },
   {
    "title": "Doodle Labs Is Hiring a Planner in Singapore",
    "url": "https://dronexl.co/2026/12/21/doodle-labs-is-hiring-a-planner-in-singapore/",
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Skydio contrata a un especialista sénior en asistencia técnica en Bangalore"
-  },
-  {
-   "title": "QinetiQ takes laser weapon expertise to international defence summit",
-   "url": "https://www.suasnews.com/2026/12/qinetiq-takes-laser-weapon-expertise-to-international-defence-summit/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-14T15:30:14.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/QinetiQ-HELENA.webp?fit=600%2C400&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "QinetiQ lleva su experiencia en armas láser a la cumbre internacional de defensa"
   }
  ]
 }
