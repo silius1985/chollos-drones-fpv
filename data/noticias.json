@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-21T10:52:58.866Z",
+ "updated": "2026-12-21T11:21:42.157Z",
  "items": [
   {
-   "title": "FPV UK secures CAA authorisation for observer-free FPV flights withsub-50g drones",
+   "title": "UK Defence – The Worst Is Booked for Next Year",
+   "url": "https://www.suasnews.com/2026/12/uk-defence-the-worst-is-booked-for-next-year/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-21T11:01:22.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "DJI Beginner Drone Gifts: $269 Flip Cuts It Close, $169 Neo Is Late",
+   "url": "https://dronexl.co/2026/12/21/dji-beginner-drone-christmas-gift-amazon-prime-mini-3/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T10:43:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-follow-family-walk-mountains.webp",
+   "tag": "DJI",
+   "fpv": false
+  },
+  {
+   "title": "FPV UK secures CAA authorisation for observer-free FPV flights with sub-50g drones",
    "url": "https://www.suasnews.com/2026/12/fpv-uk-secures-caa-authorisation-for-observer-free-fpv-flights-withsub-50g-drones/",
    "source": "sUAS News",
    "lang": "en",
@@ -569,7 +589,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-18T08:00:55.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/salina-uas.jpg?fit=1200%2C800&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "K-State ofrecerá la primera opción de grado de 3 años del estado"
@@ -1631,28 +1651,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "Las 9 fotos filtradas del DJI Osmo Mobile coinciden con los botones del propio «teaser» de DJI"
-  },
-  {
-   "title": "Army Gives D-Fend Up to $200M for Drone Takeover, Then Orders Sensors",
-   "url": "https://dronexl.co/2026/12/14/jiatf-401-d-fend-200-million-counter-drone-idiq/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T11:46:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/d-fend-enforceair-2-us-army-soldier-hohenfels.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Ejército concede a D-Fend hasta 200 millones de dólares para la neutralización de drones y, a continuación, encarga sensores"
-  },
-  {
-   "title": "South Korea Logs 6,550 Drone Deliveries as US BVLOS Rule Stalls",
-   "url": "https://dronexl.co/2026/12/14/south-korea-6550-drone-deliveries-2026-utm-remote-id/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T11:38:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/south-korea-jeju-drone-delivery-emergency-medicine.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Corea del Sur registra 6550 entregas con drones mientras la normativa estadounidense sobre BVLOS se estanca"
   }
  ]
 }
