@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:16:53.856Z",
+ "updated": "2026-12-21T18:28:25.361Z",
  "items": [
   {
    "title": "Fire Point Built a €35M Crimean Bridge Replica to Practice Hitting It",
@@ -9,7 +9,8 @@
    "date": "2026-12-21T17:32:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/fire-point-fp-1-strike-drone-launch-rail-kerch-bridge-tests.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Fire Point construyó una réplica del puente de Crimea de 35 millones de euros para practicar cómo derribarlo"
   },
   {
    "title": "Doodle Labs Is Hiring a Planner in Singapore",
@@ -409,6 +410,28 @@
    "title_es": "La FCC da al tribunal el mes de febrero como fecha límite para su fallo sobre la lista de entidades prohibidas de DJI"
   },
   {
+   "title": "Axon says police drones are cutting response times by 65%",
+   "url": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-19T07:10:06.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/axon-air-dfr-skydio-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Axon afirma que los drones policiales están reduciendo los tiempos de respuesta en un 65 %"
+  },
+  {
+   "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
+   "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-19T07:02:28.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Ruko presentará un dron 8K y una nueva cámara de bolsillo con «gimbal» en el CES 2027"
+  },
+  {
    "title": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
    "url": "https://oscarliang.com/dji-goggles-mods/",
    "source": "Oscar Liang",
@@ -585,17 +608,6 @@
    "title_es": "Los residentes de Baton Rouge dicen que los cambios en los drones de Amazon han reducido el ruido"
   },
   {
-   "title": "Axon says police drones are cutting response times by 65%",
-   "url": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-18T12:10:06.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/axon-air-dfr-skydio-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Axon afirma que los drones policiales están reduciendo los tiempos de respuesta en un 65 %"
-  },
-  {
    "title": "Fulton Jail's Dedrone Flagged a Drone; Warrant Lists No Contraband",
    "url": "https://dronexl.co/2026/12/18/fulton-county-jail-dedrone-drone-arrests/",
    "source": "DroneXL",
@@ -605,17 +617,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El sistema Dedrone de la cárcel de Fulton detectó un dron; la orden no menciona ningún objeto de contrabando"
-  },
-  {
-   "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
-   "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-18T12:02:28.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Ruko presentará un dron 8K y una nueva cámara de bolsillo con «gimbal» en el CES 2027"
   },
   {
    "title": "Canada's Record Drone Test Buy: 840 FPVs From a Drone Parachute Maker",
