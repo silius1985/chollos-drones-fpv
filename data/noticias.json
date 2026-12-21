@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T22:40:58.859Z",
+ "updated": "2026-12-21T22:46:33.572Z",
  "items": [
+  {
+   "title": "DJI Osmo 360 II Approval Falls in the FCC's 30-Day Set-Aside Window",
+   "url": "https://dronexl.co/2026/12/21/dji-fcc-set-aside-approvals-30-day-window-osmo-360-ii/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T22:33:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/dji-osmo-360-ii.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La aprobación de la DJI Osmo 360 II entra en el plazo de 30 días de suspensión de la FCC"
+  },
   {
    "title": "Navy Growler Jammer Shows Up With a Sidewinder and a Drone Kill Mark",
    "url": "https://dronexl.co/2026/12/21/navy-ea-18g-growler-aim-9x-drone-kill-mark/",
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Estos no son los láseres que está buscando..."
-  },
-  {
-   "title": "DJI Power Auro 2000 Elite launches in Canada, but US buyers miss out",
-   "url": "https://dronedj.com/2026/12/14/dji-power-auro-2000-elite/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-15T07:02:00.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-power-auro-2000-elite-portable-station.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Power Auro 2000 Elite se lanza en Canadá, pero los compradores estadounidenses se quedan sin él"
   }
  ]
 }
