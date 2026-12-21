@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-21T18:28:25.361Z",
+ "updated": "2026-12-21T18:56:52.521Z",
  "items": [
+  {
+   "title": "Cyberhawk wins FAA waiver to fly four inspection drones per pilot",
+   "url": "https://dronedj.com/2026/12/21/cyberhawk-drone-inspection-faa-waiver/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-21T18:48:44.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/cyberhawk-drone-inspection-faa-waiver.jpg?quality=82&#038;strip=all&#038;w=1247",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Cyberhawk obtiene una exención de la FAA para volar cuatro drones de inspección por piloto"
+  },
+  {
+   "title": "Amazon partners with Zipline to bring drone deliveries nationwide",
+   "url": "https://dronedj.com/2026/12/21/amazon-drone-delivery-zipline/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-21T18:35:50.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/11/zipline-drone-delivery-funding-valuation.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Amazon se asocia con Zipline para ofrecer entregas con drones en todo el país"
+  },
+  {
+   "title": "Bulgaria Votes to Shoot Down Drones, but Not Where the Ships Sank",
+   "url": "https://dronexl.co/2026/12/21/bulgaria-drone-shootdown-law-black-sea-eez/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T18:28:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/bulgarian-navy-frigate-drazki-black-sea.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Bulgaria vota a favor de derribar drones, pero no en la zona donde se hundieron los barcos"
+  },
+  {
+   "title": "Pulaski County Standoff Drone Finds Armed Man Dead in Basement",
+   "url": "https://dronexl.co/2026/12/21/pulaski-county-kentucky-drone-robot-standoff-two-dead/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T18:15:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pulaski-county-special-response-team-hazmat-4-drone-van.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un dron utilizado en un enfrentamiento en el condado de Pulaski encuentra a un hombre armado muerto en un sótano"
+  },
+  {
+   "title": "South Korea Draft Would Let Airports Jam Drones Without Liability",
+   "url": "https://dronexl.co/2026/12/21/south-korea-counter-drone-act-jamming-immunity-airports-nuclear-plants/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T18:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/shin-kori-nuclear-power-plant-south-korea.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un proyecto de ley de Corea del Sur permitiría a los aeropuertos bloquear drones sin incurrir en responsabilidad alguna"
+  },
+  {
+   "title": "SkyFall's StarGate Drone Flies 10th Wounded Soldier Out in 14°F Frost",
+   "url": "https://dronexl.co/2026/12/21/stargate-drone-tenth-evacuation-frostbite-minus-10c/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-21T17:46:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skyfall-stargate-drone-flight-closed-stretcher-pod.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El dron StarGate de SkyFall transporta al décimo soldado herido en medio de una helada de -10 °C"
+  },
   {
    "title": "Fire Point Built a €35M Crimean Bridge Replica to Practice Hitting It",
    "url": "https://dronexl.co/2026/12/21/fire-point-kerch-bridge-replica-35-million-fp-1-shaped-charge/",
@@ -1587,72 +1653,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "La actualización de la DJI Pocket 4P corrige un zoom 2x que era inferior al de la Pocket 3, más barata"
-  },
-  {
-   "title": "Caddx Nexus X5 Tops BetaFPV's P1 in Bardwell Test, Needs Fixes to Fly",
-   "url": "https://dronexl.co/2026/12/14/caddx-nexus-x5-aio-walksnail-ascent-whoop-bardwell-test/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T18:53:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/caddx-nexus-x5-aio-whoop-board-in-hand.webp",
-   "tag": "FPV",
-   "fpv": false,
-   "title_es": "La Caddx Nexus X5 supera a la P1 de BetaFPV en la prueba de Bardwell, pero necesita mejoras para volar"
-  },
-  {
-   "title": "This Drone Flies in Any Weather: DJI Matrice 5T Hands-On",
-   "url": "https://dronexl.co/2026/12/14/dji-matrice-5t-flies-in-any-weather-hands-on/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T18:38:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-matrice-5t-mihail-svilenov-cover.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Este dron vuela con cualquier tiempo: prueba práctica del DJI Matrice 5T"
-  },
-  {
-   "title": "Protecting the Power Grid: The Cybersecurity Challenge of Drone Inspection Data",
-   "url": "https://dronelife.com/2026/12/14/drone-inspection-data-power-grid-cybersecurity/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-14T18:01:54.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Buzz-Solutions-1.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Proteger la red eléctrica: el reto de la ciberseguridad de los datos de las inspecciones con drones"
-  },
-  {
-   "title": "Michigan’s Drone Manufacturing Boom: Is Federal Policy Paying Off?",
-   "url": "https://dronelife.com/2026/12/14/michigan-drone-manufacturing-growth/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-14T17:46:36.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/05/M-Air-drones-robots-scaled.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El auge de la fabricación de drones en Míchigan: ¿está dando sus frutos la política federal?"
-  },
-  {
-   "title": "Portland Halts New Drone Delivery Hubs, Highlighting a Growing Challenge for the Industry",
-   "url": "https://dronelife.com/2026/12/14/portland-drone-delivery-moratorium/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-14T17:12:56.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/11/admin-ajax-1.jpeg",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Portland frena la creación de nuevos centros de reparto con drones, lo que pone de manifiesto un problema cada vez mayor para el sector"
-  },
-  {
-   "title": "Skydio Hires a Senior Technical Support Specialist in Bangalore",
-   "url": "https://dronexl.co/2026/12/14/skydio-hires-a-senior-technical-support-specialist-in-bangalore/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T17:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-skydio-senior-technical-support-specialist-20261214.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Skydio contrata a un especialista sénior en asistencia técnica en Bangalore"
   }
  ]
 }
