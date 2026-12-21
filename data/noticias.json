@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T12:46:54.312Z",
+ "updated": "2026-12-21T13:15:29.307Z",
  "items": [
+  {
+   "title": "CubePilot Celebrates 30,000 Herelink Radio Systems Manufactured in Geelong, Australia",
+   "url": "https://www.suasnews.com/2026/12/cubepilot-celebrates-30000-herelink-radio-systems-manufactured-in-geelong-australia/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-21T12:43:08.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "CubePilot celebra la fabricación de 30 000 sistemas de radio Herelink en Geelong, Australia"
+  },
   {
    "title": "UK Defence – The Worst Is Booked for Next Year",
    "url": "https://www.suasnews.com/2026/12/uk-defence-the-worst-is-booked-for-next-year/",
@@ -580,7 +591,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-18T08:06:00.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/AVSS-FPV.webp?fit=600%2C450&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "AVSS ampliará el sistema de drones Flying Beehive «Made in Canada» para las Fuerzas Armadas Canadienses"
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Axon está desarrollando un dron táser a pesar de que su comité de ética desaconsejó hacerlo"
-  },
-  {
-   "title": "Leaked DJI Osmo Mobile 9 Photos Match the Buttons on DJI's Own Teaser",
-   "url": "https://dronexl.co/2026/12/14/dji-osmo-mobile-9-leak-photos-december-17/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-14T12:01:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/04/DJI-Osmo-Mobile-8P-gimbal.jpg",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Las 9 fotos filtradas del DJI Osmo Mobile coinciden con los botones del propio «teaser» de DJI"
   }
  ]
 }
