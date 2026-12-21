@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-21T14:04:43.814Z",
+ "updated": "2026-12-21T14:12:26.065Z",
  "items": [
+  {
+   "title": "Soldering Iron with a space-ship dashboard: AlienTek T200",
+   "url": "https://www.youtube.com/watch?v=w6FHED_J2cA",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-21T14:00:10.000Z",
+   "image": "https://www.youtube.com/v/w6FHED_J2cA?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Soldador con panel de control de nave espacial: AlienTek T200"
+  },
   {
    "title": "Cyberhawk Secures FAA Waiver to Fly Four Inspection Drones per Pilot",
    "url": "https://dronelife.com/2026/12/21/cyberhawk-faa-waiver-multiple-drone-operations/",
@@ -40,7 +52,7 @@
    "source": "DroneXL",
    "lang": "en",
    "date": "2026-12-21T13:08:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ruko-f11pro-2-plus-rc4-first-impressions-cover.webp",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ruko-f11pro-2-plus-rc4-drone-controller-landing-pad-cover.webp",
    "tag": "DJI",
    "fpv": false,
    "title_es": "Primer vuelo del Ruko F11PRO 2 Plus (RC4): vuela como un dron DJI"
@@ -110,18 +122,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Garuda Aerospace, respaldada por MS Dhoni, consigue un contrato con la Guardia Costera de la India para formar a 40 personas en operaciones con drones"
-  },
-  {
-   "title": "Q&A Livestream - December 20, 2026",
-   "url": "https://www.youtube.com/watch?v=Vts0ZmKSDLA",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-20T20:10:58.000Z",
-   "image": "https://www.youtube.com/v/Vts0ZmKSDLA?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Sesión de preguntas y respuestas en directo - 20 de diciembre de 2026"
   },
   {
    "title": "Colombia Asks Ukraine for Anti-Drone Help, Eyes Production at Home",
