@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:11:49.218Z",
+ "updated": "2026-12-22T00:40:20.665Z",
  "items": [
   {
    "title": "DJI Osmo 360 II Approval Falls in the FCC's 30-Day Set-Aside Window",
@@ -595,6 +595,17 @@
    "tag": "FPV",
    "fpv": true,
    "title_es": "Rebajas de Navidad de 2026: los mejores productos FPV rebajados en Banggood"
+  },
+  {
+   "title": "Community Showcase: NURK by Yo2B Production",
+   "url": "https://betaflight.com/blog/2026/12/19/nurk-by-yo2b-production",
+   "source": "Betaflight (blog)",
+   "lang": "en",
+   "date": "2026-12-19T00:00:00.000Z",
+   "image": "",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "Presentación de la comunidad: NURK, de Yo2B Production"
   },
   {
    "title": "Apellix Joins $90 Million Initiative to Modernize U.S. Military Manufacturing",
@@ -1642,17 +1653,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "El piloto de un dron pulverizador ha cubierto 27 000 acres y sigue esperando la aprobación de la FAA"
-  },
-  {
-   "title": "These Are Not the Lasers You Are Looking For…",
-   "url": "https://www.suasnews.com/2026/12/these-are-not-the-lasers-you-are-looking-for/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-15T10:10:44.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/star-wars-shot.webp?fit=600%2C337&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Estos no son los láseres que está buscando..."
   }
  ]
 }
