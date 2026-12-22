@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-22T20:56:34.244Z",
+ "updated": "2026-12-22T21:25:07.173Z",
  "items": [
+  {
+   "title": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge",
+   "url": "https://dronexl.co/2026/12/22/jiatf-401-counter-drone-fundamentals-handbook/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T20:58:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/soldier-drone-jammer-counter-uas-training-korea.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El manual de defensa contra drones del Pentágono afirma que los atacantes siguen llevando ventaja"
+  },
+  {
+   "title": "Asylon Drones and Robots Scan C-130 in Under 3 Hours, Land $30M+",
+   "url": "https://dronexl.co/2026/12/22/asylon-c-130-drone-ground-robot-inspection-warner-robins/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T20:43:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/asylon-guardian-drone-base-station-warner-robins.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los drones y robots de Asylon escanean un C-130 en menos de 3 horas y consiguen un contrato de más de 30 millones de dólares"
+  },
+  {
+   "title": "Benton Harbor Gets BRINC Drone Free for a Year, Eyes Grants to Keep It",
+   "url": "https://dronexl.co/2026/12/22/benton-harbor-public-safety-brinc-drone-free-first-year/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T20:31:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/brinc-drone-docking-station-benton-harbor.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Benton Harbor recibe un dron BRINC gratis durante un año y busca subvenciones para conservarlo"
+  },
+  {
+   "title": "France Made Drone Owners Register, Then Hackers Stole Their Data",
+   "url": "https://dronexl.co/2026/12/22/france-alphatango-drone-registry-cyberattack-data-stolen/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T20:17:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-mavic-3-pro-drone-white-background.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Francia obligó a los propietarios de drones a registrarse y luego los hackers robaron sus datos"
+  },
+  {
+   "title": "Meridian Police Report 4 Amazon Drone Encounters to the FAA",
+   "url": "https://dronexl.co/2026/12/22/meridian-police-four-amazon-drone-encounters-faa-utm/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T20:02:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/amazon-prime-air-mk30-launch-site-takeoff.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "La Policía de Meridian informa a la FAA de 4 encuentros con drones de Amazon"
+  },
   {
    "title": "DRONE ONLY – Additional Restricted Airspace – National Security Act (Prohibited Places), effective from 24 December 2026",
    "url": "https://www.suasnews.com/2026/12/drone-only-additional-restricted-airspace-national-security-act-prohibited-places-effective-from-24-december-2026/",
@@ -1598,61 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Una solicitud de patente de Google describe mapas de vuelo en 3D creados a partir de escaneos LiDAR"
-  },
-  {
-   "title": "Tesco and Wing Plan UK Drone Delivery Trial, Awaiting Local Planning Approval",
-   "url": "https://dronelife.com/2026/12/16/tesco-wing-uk-drone-delivery-trial/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-16T15:56:44.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Wing-Tesco.jpeg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Tesco y Wing planean una prueba de entregas con drones en el Reino Unido, a la espera de la aprobación de la planificación local"
-  },
-  {
-   "title": "Flying Over Water: The Overlooked Risk in Commercial Drone Operations",
-   "url": "https://dronelife.com/2026/12/16/drone-water-recovery-commercial-operations/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-16T15:17:22.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Industrial-Drone-Water-Crash.png",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Volar sobre el agua: el riesgo pasado por alto en las operaciones con drones comerciales"
-  },
-  {
-   "title": "Ready for the Next 911 Call: BRINC Introduces Robotic Battery Swapping",
-   "url": "https://dronelife.com/2026/12/16/drone-battery-swapping-brinc-roboswap/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-16T15:02:09.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Responder-Station-RoboSwap-in-Front-of-BRINC-HQ-1024x683.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Preparados para la próxima llamada al 911: BRINC presenta el cambio de baterías robótico"
-  },
-  {
-   "title": "Meridian Police Say Amazon Drones Don't Avoid Theirs After 2 Incidents",
-   "url": "https://dronexl.co/2026/12/16/meridian-police-amazon-drones-two-incidents-detect-and-avoid/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-16T13:49:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drone-over-suburban-homes-dolton.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La Policía de Meridian afirma que los drones de Amazon no esquivan los suyos tras dos incidentes"
-  },
-  {
-   "title": "Amazon Opens Matteson Drone Delivery. The Village Said Nov. 8",
-   "url": "https://dronexl.co/2026/12/16/amazon-matteson-drone-delivery-opens-village-said-november-8/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-16T13:43:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-delivery-drone-front-display.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Amazon inaugura el servicio de entrega con drones en Matteson. El Ayuntamiento lo anunció el 8 de noviembre"
   }
  ]
 }
