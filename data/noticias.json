@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-22T08:15:42.597Z",
+ "updated": "2026-12-22T08:44:54.367Z",
  "items": [
+  {
+   "title": "Alejandro, combatiente español en Ucrania: “Vi un dron FPV delante de mí y me puse el arma debajo de la mandíbula; si me tiene que quitar la vida el dron, me la quito yo”",
+   "url": "https://www.xataka.com/magnet/alejandro-combatiente-espanol-ucrania-vi-dron-fpv-delante-mi-me-puse-arma-debajo-mandibula-me-tiene-que-quitar-vida-dron-me-quito-yo",
+   "source": "Xataka",
+   "lang": "es",
+   "date": "2026-12-22T08:09:03.000Z",
+   "image": "https://i.blogs.es/e2b1e9/a_ukrainian_soldier_engages_operational_forces_during_security_operations_training_-2702535-/1024_2000.jpeg",
+   "tag": "FPV",
+   "fpv": false
+  },
   {
    "title": "Q&A Livestream - December 21, 2026",
    "url": "https://www.youtube.com/watch?v=FSMXgUJ6Q8Q",
@@ -1642,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "General Atomics apuesta 600 millones de dólares por la reapertura de la línea de producción de los Reaper que había cerrado"
-  },
-  {
-   "title": "Feds: Messages in Reddit Drug Case Cite a Drone Drop at a County Jail",
-   "url": "https://dronexl.co/2026/12/15/seatown-sudz-reddit-drone-drop-kent-jail-brenchley/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-15T11:32:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Agentes federales: Los mensajes del caso de drogas de Reddit mencionan una entrega con dron en una cárcel del condado"
   }
  ]
 }
