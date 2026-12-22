@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T16:26:20.110Z",
+ "updated": "2026-12-22T16:30:11.416Z",
  "items": [
+  {
+   "title": "The Road to $11 Billion: How Quantum Systems Became a Defense Technology Powerhouse",
+   "url": "https://dronelife.com/2026/12/22/quantum-systems-11-billion-valuation/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-22T16:23:46.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2024/02/PhaseOne-Quantum-Systems-Trinity-scaled.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El camino hacia los 11 000 millones de dólares: cómo los sistemas cuánticos se convirtieron en una potencia tecnológica de defensa"
+  },
   {
    "title": "How Solar Technology Is Extending Drone Flight Endurance: Ascent Solar Technologies on the Drone Radio Show",
    "url": "https://dronelife.com/2026/12/22/solar-powered-drones-flight-endurance/",
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La competición de disparo láser del Pentágono termina con estudios de 1 millón de dólares para 4 de los 7 equipos"
-  },
-  {
-   "title": "Colombia Drone Attack Aimed at Police Injures 60 at a Town Festival",
-   "url": "https://dronexl.co/2026/12/16/colombia-drone-attack-inza-cauca-festival-60-injured/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-16T11:55:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/colombia-national-police-officers-patrol-car.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un ataque con drones en Colombia dirigido contra la policía hiere a 60 personas en una fiesta popular"
   }
  ]
 }
