@@ -20,11 +20,11 @@ export function fromLd(html, base) {
 export function fromPs(html, base) {
   html = html.replace(/<(script|style|noscript|template)\b[\s\S]*?<\/\1>/gi, ""); const out = [];
   for (const b of html.split(/<(?:article|div)[^>]*class="[^"]*\b(?:js-)?product-miniature(?=[\s"])/i).slice(1).map((x) => x.slice(0, 16000))) {
-    const l = b.match(/class="[^"]*product-(?:title|name)[^"]*"[^>]*>\s*<a[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i) || b.match(/<a[^>]*href="([^"]+)"[^>]*class="[^"]*product-(?:title|name)[^"]*"[^>]*>([\s\S]*?)<\/a>/i); if (!l) continue;
-    const pr = b.match(/class="(?:[^"]*\s)?(?:price|product-price|current-price)(?:\s[^"]*)?"[^>]*(?:content="([\d.]+)")?[^>]*>([\s\S]{0,120}?)<\//i); if (!pr) continue;
+    const l = b.match(/class="[^"]*product-(?:miniature__)?(?:title|name)[^"]*"[^>]*>\s*<a[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i) || b.match(/<a[^>]*href="([^"]+)"[^>]*class="[^"]*product-(?:title|name)[^"]*"[^>]*>([\s\S]*?)<\/a>/i); if (!l) continue;
+    const pr = b.match(/class="(?:[^"]*\s)?(?:price|product-price|current-price)(?:\s[^"]*)?"[^>]*(?:content="([\d.]+)")?[^>]*>([\s\S]{0,700}?)<\//i); if (!pr) continue;
     const price = pr[1] ? +pr[1] : money(pr[2]), was = money((b.match(/class="[^"]*regular-price[^"]*"[^>]*>([\s\S]*?)<\//i) || [])[1]) || 0; if (!(price > 0)) continue;
     const im = b.match(/<img[^>]*\s(?:data-src|src)\s*=\s*"([^"]+\.(?:jpe?g|png|webp)[^"]*)"/i); let u; try { u = new URL(l[1], base).href.replace(/#.*$/, ""); } catch { continue; }
-    out.push({ title: txt(l[2]), url: u, image: im ? im[1] : "", price, was: was > price ? was : 0, currency: "EUR", inStock: !/out[- _]of[- _]stock|agotado|sin stock|no disponible|rupture|épuisé/i.test(txt(b)), cats: "" });
+    out.push({ title: txt(l[2]), url: u, image: im ? im[1] : "", price, was: was > price ? was : 0, currency: "EUR", inStock: !/out[- _]of[- _]stock|agotado|sin stock|no disponible|consultar disponibilidad|rupture|épuisé|réapprovisionnement/i.test(txt(b)), cats: "" });
   }
   return out;
 }

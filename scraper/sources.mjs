@@ -132,7 +132,7 @@ export const SOURCES = [
   // Marcas con almacén en la UE. Zeee tiene varios almacenes por producto: solo se lee la opción "EU"
   { id: "zeee_eu", fpv: true, name: "Zeee (almacén UE)", country: "EU", type: "shopify", base: "https://zeeebattery.com", collection: "europe", variant: "^EU$", skip: "hard ?case|shorty|rc car", shipping: "Almacén en la UE, sin aduanas" },
   { id: "hoverair_eu", fpv: true, name: "HOVERAir (tienda UE)", country: "EU", type: "shopify", base: "https://eu.hoverair.com", shipping: "Almacén en la UE, sin aduanas" },
-  { id: "telesin_eu", name: "Telesin (almacén UE)", country: "EU", type: "shopify", base: "https://www.telesinstore.com", collection: "eu-warehouse", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "telesin_eu", name: "Telesin (almacén UE)", country: "EU", type: "shopify", base: "https://www.telesinstore.com", collection: "eu-warehouse", skip: "phone|galaxy|iphone|fog|fill light|keyboard", shipping: "Almacén en la UE, sin aduanas" },
   { id: "neewer_eu", name: "Neewer (tienda UE)", country: "EU", type: "shopify", base: "https://eu.neewer.com", shipping: "Almacén en la UE, sin aduanas" },
   // FNIRSI (soldadores, multímetros): siempre "a mitad de precio", así que solo cuenta para comparar, no como chollo
   { id: "fnirsi_eu", fpv: true, soloCat: true, name: "FNIRSI (almacén UE)", country: "EU", type: "shopify", base: "https://www.fnirsi.com", collection: "in-stock-at-eu-warehouse", shipping: "Almacén en la UE, sin aduanas" },
