@@ -93,17 +93,18 @@ export async function buildLanguages({ OUT, SRC, SITE_URL, PREVIEW }) {
     const href = (c) => up + (c === "es" ? "" : c + "/") + (p === "404.html" ? "" : p) + (PREVIEW && !p.endsWith(".html") ? "index.html" : "");
     return `<details class="langsel"><summary aria-label="Idioma">${lang.toUpperCase()}</summary><div>${all.map((c) => `<a href="${href(c)}" hreflang="${c}" lang="${c}"${c === lang ? ' aria-current="true"' : ""}>${LANGS[c][0]}</a>`).join("")}</div></details>`;
   };
+  const onlyEs = (f) => /^noticias\/[^/]+\//.test(f); // los artículos propios solo están en español
   const hreflang = (f) => {
     const p = pagePath(f);
-    if (p === "404.html") return "";
+    if (p === "404.html" || onlyEs(f)) return "";
     return all.map((c) => `<link rel="alternate" hreflang="${c}" href="${SITE_URL}/${c === "es" ? "" : c + "/"}${p}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE_URL}/${p}">`;
   };
-  const inject = (html, f, lang) => html.replace("</head>", `${hreflang(f)}\n</head>`).replace(/(<button class="btn" id="authBtn" data-open="login">)/, `${selector(f, lang)}$1`);
+  // Google corta los títulos a ~60 letras y las descripciones a ~160: se recortan ya traducidos
+  const clip = (t, n) => (t.length <= n ? t : t.slice(0, n - 1).replace(/\s+\S*$/, "").replace(/[,;:.·]$/, "") + "…");
+  const seo = (html) => html.replace(/<title>([^<]*)<\/title>/, (m, t) => `<title>${t.length > 60 ? t.replace(/ · RadarFPV$/, "") : t}</title>`)
+    .replace(/(<meta name="description" content=")([^"]*)"/, (m, a, t) => `${a}${escH(clip(unesc(t), 160))}"`);
+  const inject = (html, f, lang) => seo(html).replace("</head>", `${hreflang(f)}\n</head>`).replace(/(<button class="btn" id="authBtn" data-open="login">)/, `${selector(f, lang)}$1`);
 
-  for (const f of htmlFiles) {
-    const u = new URL(f, OUT);
-    await writeFile(u, inject(await readFile(u, "utf8"), f, "es"));
-  }
   for (const lang of codes) {
     const dict = JSON.parse(await readFile(new URL(`${lang}.json`, dir), "utf8"));
     const tr = makeTr(dict);
@@ -118,7 +119,7 @@ export async function buildLanguages({ OUT, SRC, SITE_URL, PREVIEW }) {
         // quitar el selector/hreflang de la versión española antes de traducir
         h = h.replace(/<details class="langsel">[\s\S]*?<\/details>/, "").replace(/(<link rel="alternate" hreflang[^>]*>)+/, "");
         h = translateHtml(h, tr).replace('<html lang="es">', `<html lang="${lang}">`)
-          .replace(/(rel="canonical" href="|property="og:url" content=")([^"]+)"/g, (m, a, url) => `${a}${url.replace(SITE_URL + "/", `${SITE_URL}/${lang}/`)}"`)
+          .replace(/(rel="canonical" href="|property="og:url" content=")([^"]+)"/g, (m, a, url) => onlyEs(f) ? m : `${a}${url.replace(SITE_URL + "/", `${SITE_URL}/${lang}/`)}"`)
           .replace('content="es_ES"', `content="${LANGS[lang][1].replace("-", "_")}"`)
           .replace(/<script>window\.OF=/, `<script>window.LANG="${lang}";window.OF=`);
         await writeFile(dst, inject(h, f, lang));
@@ -130,11 +131,16 @@ export async function buildLanguages({ OUT, SRC, SITE_URL, PREVIEW }) {
       else await cp(src, dst);
     }
   }
+  // La versión en español se remata al final: los otros idiomas se traducen desde el texto completo
+  for (const f of htmlFiles) {
+    const u = new URL(f, OUT);
+    await writeFile(u, inject(await readFile(u, "utf8"), f, "es"));
+  }
   // Sitemap con todos los idiomas
   try {
     const sm = await readFile(new URL("sitemap.xml", OUT), "utf8");
     const urls = [...sm.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => m[1]);
-    const extra = codes.flatMap((c) => urls.map((u) => `<url>${u.replace(`<loc>${SITE_URL}/`, `<loc>${SITE_URL}/${c}/`)}</url>`));
+    const extra = codes.flatMap((c) => urls.filter((u) => !/<loc>[^<]*\/noticias\/[^/<]+\//.test(u)).map((u) => `<url>${u.replace(`<loc>${SITE_URL}/`, `<loc>${SITE_URL}/${c}/`)}</url>`));
     await writeFile(new URL("sitemap.xml", OUT), sm.replace("</urlset>", extra.join("\n") + "\n</urlset>"));
   } catch {}
   return all;

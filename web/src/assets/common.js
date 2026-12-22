@@ -49,3 +49,17 @@ function mapConsent(el,init){if(!el)return;let ok=false;try{ok=localStorage.getI
   const o=document.createElement('div');o.className='mapgate';
   o.innerHTML='<div><span class="mg-ic">🗺️</span><b>Mapa</b><p>El mapa lo sirven OpenStreetMap y, en normativa, ENAIRE. Al mostrarlo, tu navegador se conecta a sus servidores.</p><button type="button" class="btn p">Mostrar mapa</button></div>';
   el.appendChild(o);o.querySelector('button').onclick=()=>{try{localStorage.setItem('rfMaps','1')}catch{}o.remove();init()}}
+
+/* Menú en dos bloques, barra inferior del móvil y país de envío */
+{
+const nav=document.querySelector('.nav'),sh=document.getElementById('sheet'),mb=document.getElementById('menuBtn'),sel=document.getElementById('shipTo'),slot=document.getElementById('shipSlot');
+nav?.addEventListener('click',e=>{const b=e.target.closest('[data-ng]');if(!b)return;const k=b.dataset.ng;nav.querySelectorAll('[data-g]').forEach(x=>{x.hidden=x.dataset.g!==k});nav.querySelectorAll('[data-ng]').forEach(x=>x.classList.toggle('on',x===b))});
+const names=()=>document.querySelectorAll('.shipname').forEach(e=>{e.textContent=SHIP_C[SHIPTO]});names();SHIP_CBS.push(names);
+const mob=matchMedia('(max-width:760px)'),place=()=>{if(sel&&slot)(mob.matches?slot:nav.querySelector('.shiphome')||nav).appendChild(sel)};
+if(sel){const h=document.createElement('span');h.className='shiphome';sel.replaceWith(h);h.appendChild(sel)}place();mob.addEventListener('change',place);
+const open=v=>{if(!sh)return;sh.hidden=!v;mb.setAttribute('aria-expanded',v);document.body.classList.toggle('noscroll',v)};
+if(mb)mb.onclick=()=>open(sh.hidden);
+sh?.addEventListener('click',e=>{if(e.target===sh||e.target.id==='sheetX'||e.target.closest('a'))open(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')open(false)});
+document.addEventListener('click',e=>{if(e.target.closest('[data-ship]')){if(mob.matches)open(true);sel?.focus();try{sel?.showPicker()}catch{}}});
+}

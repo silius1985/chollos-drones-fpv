@@ -1,10 +1,11 @@
 /* Efectos: estelas LED de drones en el fondo, aparición al hacer scroll y contadores animados */
 {
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,small=innerWidth<=760;
 
 /* --- Estelas de luz (como un dron con LEDs en larga exposición) --- */
 /* Logo gigante difuminado en el fondo (hélice y radar animados) */
-{const src=document.querySelector('.nav .lg');if(src){const w=document.createElement('div');w.className='bglogo';w.setAttribute('aria-hidden','true');const c=src.cloneNode(true);c.removeAttribute('width');c.removeAttribute('height');w.appendChild(c);document.body.prepend(w)}}
+{const src=document.querySelector('.nav .lg');if(src&&!small){const w=document.createElement('div');w.className='bglogo';w.setAttribute('aria-hidden','true');const c=src.cloneNode(true);c.removeAttribute('width');c.removeAttribute('height');w.appendChild(c);document.body.prepend(w)}}
+if(!small){
 const cv=document.createElement('canvas');cv.id='trails';cv.setAttribute('aria-hidden','true');document.body.prepend(cv);
 const cx=cv.getContext('2d');let W,H,dpr;
 const COLS=['255,77,0','200,240,0','0,212,255','255,0,170','255,170,0'];
@@ -84,10 +85,11 @@ let run=true;document.addEventListener('visibilitychange',()=>{run=!document.hid
 function loop(){if(!run)return;if(document.body.classList.contains('vplaying')){cx.clearRect(0,0,W,H);setTimeout(loop,500);return}step();requestAnimationFrame(loop)}
 if(reduce){for(let i=0;i<120;i++)step()}else loop();
 
+}
 /* --- Aparición suave al hacer scroll --- */
-if(!reduce&&'IntersectionObserver' in window){
+if(!reduce&&!small&&'IntersectionObserver' in window){
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-  const watch=()=>document.querySelectorAll('.deal:not(.rv),.vcard:not(.rv),.card:not(.rv),.srow:not(.rv),.cgrid a:not(.rv),.plan:not(.rv),.ad:not(.rv),section.band h2:not(.rv),.ph1:not(.rv)').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=`${(i%8)*40}ms`;io.observe(el)});
+  const watch=()=>document.querySelectorAll('.vcard:not(.rv),.card:not(.rv),.cgrid a:not(.rv),.plan:not(.rv),.ad:not(.rv),section.band h2:not(.rv),.ph1:not(.rv)').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=`${(i%8)*40}ms`;io.observe(el)});
   watch();new MutationObserver(watch).observe(document.body,{childList:true,subtree:true});
 }
 

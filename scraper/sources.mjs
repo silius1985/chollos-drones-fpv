@@ -313,3 +313,31 @@ export const SHIPS = {
   "iha-race.com": ["ES"],
   "rotorama.cz": ["CZ","SK","PL","DE","AT","HU","BE","DK","HR","LU","NL","EE","LT","LV","RO","SI","IT","FR","SE","ES","PT","FI","LI","GR"],
 };
+
+// Afinado de la subcategoría por el título: gafas y unidades de vídeo no son "Drones", y "Otros" se reparte.
+const CYR = /[\u0400-\u04FF]/;
+export const isForeignScript = (t) => CYR.test(String(t || ""));
+export function refineSub(title, sub) {
+  if (!["Drones", "Otros", "Vídeo y gafas", "Electrónica"].includes(sub)) return sub;
+  const t = ` ${String(title).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9.]+/g, " ")} `;
+  const h = (re) => re.test(t);
+  const set = h(/\b(bnf|rtf|pnp|combo|fly more|quadcopter|starter kit)\b/);
+  if (!set) {
+    if (h(/\b(mallette|hprc\d*|valise|koffer|case|hardcase|bag|cover|sticker|lanyard)\b/)) return "Otros";
+    if (h(/\b(lipo|lihv|li ion|batter(y|ie|ies|ia)|bateria|baterias|akku|\d+ ?mah)\b/) && !h(/\b(charger|charge|cargador|chargeur|ladegerat)\b/)) return "Baterías";
+    if (h(/\b(helices?|propellers?|props?|hqprop|gemfan|eliche|duct\w*)\b/)) return "Hélices";
+    if (h(/\b(motors?|moteurs?|motores|motoren)\b/) && h(/\d ?kv\b/)) return "Motores";
+    if (h(/\b(recepteur|receiver|receptor|ricevente|empfanger|emetteur|transmitter|radio drone controller)\b/) && !h(/\b(vtx|video)\b/)) return "Radios";
+    if (h(/\b(controleur de vol|flight controller|controladora|flugcontroller|stack|aio)\b/)) return "Controladoras de vuelo";
+    if (h(/\b(charger|charge rapide|cargador|chargeur|ladegerat)\b/)) return "Básicos para pilotos";
+  }
+  const whole = h(/\b(bnf|rtf|pnp|combo|fly more|quadcopter|quadricoptere|quad|starter kit|cinewhoop|whoop quadcopter|ready to fly)\b/) || (h(/\b(drone|dron|drohne)\b/) && !h(/\b(for|para|pour|fur|per|voor|pro) (\w+ ){0,2}(drone|dron|drohne)s?\b/));
+  if (h(/\b(canopy|haube|frame|rahmen|chasis|chassis|bras|brazos?|arms?|source one|telaio|carcasa|shell|coque)\b/) && !h(/\b(bnf|rtf|pnp)\b/)) return "Frames";
+  if (whole && sub !== "Vídeo y gafas") return "Drones";
+  if (whole && sub === "Vídeo y gafas" && h(/\b(bnf|rtf|pnp|elrs|tbs|gps|[2-8]s|fly more)\b/) && !h(/^ (dji )?goggles/)) return "Drones";
+  if (h(/\b(goggles?|gafas|brille|lunettes|gogle|air unit|vtx|unify|triumph|vista|runcam|caddx|foxeer|camera|kamera|camara|gopro|antenna|antenne|antena|lollipop|nd|filtre|filter|filtro|walksnail|hdzero|o3|o4)\b/)) return "Vídeo y gafas";
+  if (h(/\b(tango|mambo|gimbal|radio|transmitter|emisora|controller elrs|gx12|tx1[256]s?|tx16|boxer|zorro|pocket|receiver|receptor|crossfire|tracer|rc n3|motion)\b/)) return "Radios";
+  if (h(/\b(gps|glonass|flux|pcb|buzzer|esc|bec|pdb|capacitor|blackbox|receiver)\b/)) return "Electrónica";
+  if (h(/\b(soldering|solder|si012|ts101|charger|cargador|chargeur|ladegerat)\b/)) return "Básicos para pilotos";
+  return sub;
+}

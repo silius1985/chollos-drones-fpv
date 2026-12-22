@@ -1,50 +1,38 @@
-/* Ofertas: la página llega ya con las ofertas escritas (para Google) y aquí se añaden filtros
-   y se refrescan los datos en directo desde GitHub entre una publicación y otra. */
+/* Ofertas: la página llega con las 24 primeras ya escritas (rápida y legible para Google).
+   El resto se descarga en un archivo compacto y se va enseñando de 24 en 24. */
 {
-const DATA_URL="/data/deals.json";
-const CURATED_URL="/data/curated.json";
-const CFG=window.OF||{};                 // {sec, sub, links:{fpv:url,...}, counts:{fpv:n,...}}
-const SEC=CFG.secs||[["fpv","FPV y piezas","fpv"],["comercial","Drones con cámara","drones-con-camara"],["juguete","Drones de juguete","drones-de-juguete"]];
+const CFG=window.OF||{};                 // {sec, sub, v}
+const SEC=CFG.sec||'fpv',SUB=CFG.sub||'',PAGE=24;
 const EMPTY={fpv:"No hay ofertas FPV que coincidan con el filtro.",comercial:"Ahora mismo no hay rebajas reales de drones con cámara (DJI, Autel, Insta360…). En cuanto aparezca una, saldrá aquí.",juguete:"Ahora mismo no hay ofertas de drones de juguete con descuento real. En cuanto aparezca una, saldrá aquí."};
-const DRONE='<svg viewBox="0 0 64 40" width="84" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M14 12l12 8M50 12l-12 8M14 30l12-8M50 30l-12 8"/><rect x="24" y="15" width="16" height="12" rx="4" fill="#ff4d00" stroke="#ff4d00"/><ellipse cx="11" cy="10" rx="9" ry="2.5"/><ellipse cx="53" cy="10" rx="9" ry="2.5"/><ellipse cx="11" cy="32" rx="9" ry="2.5"/><ellipse cx="53" cy="32" rx="9" ry="2.5"/></g></svg>';
 const q$=s=>document.querySelector(s);
 const eur=n=>Number(n).toLocaleString("es-ES",{style:"currency",currency:"EUR"});
 const ago=iso=>{const m=Math.max(1,Math.round((Date.now()-new Date(iso))/6e4));return m<60?`hace ${m} min`:m<1440?`hace ${Math.round(m/60)} h`:`hace ${Math.round(m/1440)} días`};
-let RAW=[],all=[],sec=CFG.sec||"fpv",sub=CFG.sub||"",meta={};
-const card=d=>`<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow" data-fk="oferta:${esc(d.url)}" data-fkind="oferta" data-ft="${esc(d.title)}" data-fp="${d.price}" data-fu="${esc(d.url)}" data-fi="${esc(d.image||'')}" data-fs="${esc(d.store)}"><div class="ph${d.image?'':' no'}">${d.image?`<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" style="width:100%;height:100%;object-fit:contain">`:DRONE}<button class="fav" type="button" aria-label="Guardar en favoritos">♡</button><span class="off">-${esc(d.discount)}%</span>${d.lowest?'<span class="low">Mínimo</span>':''}${d.tag?`<span class="hot">${{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}[d.tag]}</span>`:''}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(tShip(d.shipping))}</div></div></a>`;
-function draw(){
-  if(!q$('#ofGrid'))return;
-  const fixed=!!CFG.sec,cnt=k=>{const n=all.filter(d=>d.section===k).length;return n||(CFG.counts||{})[k]||0};
-  q$('#ofTabs').innerHTML=SEC.map(([k,l,slug])=>fixed?`<a class="of-tab${k===sec?' on':''}" href="${(CFG.links||{})[k]||'#'}" style="display:inline-flex;align-items:center;text-decoration:none">${l}<small>${cnt(k)}</small></a>`:`<button class="of-tab${k===sec?' on':''}" data-sec="${k}" role="tab" aria-selected="${k===sec}">${l}<small>${cnt(k)}</small></button>`).join('');
-  const inS=all.filter(d=>d.section===sec),subs=[...new Set(inS.flatMap(d=>[d.sub,...(d.also||[])]))];
-  q$('#ofSubs').innerHTML=subs.length>1?[`<button class="chip${!sub?' on':''}" data-sub="">Todo</button>`,...subs.map(s=>`<button class="chip${s===sub?' on':''}" data-sub="${esc(s)}">${esc(tSub(s))}</button>`)].join(''):'';
-  const q=q$('#ofQ').value.trim().toLowerCase(),st=q$('#ofStore').value,so=q$('#ofSort').value;
-  const l=inS.filter(d=>(!sub||d.sub===sub||(d.also||[]).includes(sub))&&(!st||d.store===st)&&(!q||d.title.toLowerCase().includes(q)));
-  l.sort(so==='asc'?(a,b)=>a.price-b.price:so==='desc'?(a,b)=>b.price-a.price:so==='new'?(a,b)=>String(b.firstSeen).localeCompare(a.firstSeen):so==='discount'?(a,b)=>b.discount-a.discount:(a,b)=>(b.section==='fpv')-(a.section==='fpv')||(b.score||0)-(a.score||0)||b.discount-a.discount);
-  q$('#ofGrid').innerHTML=l.map(card).join('')||`<div class="of-empty">${EMPTY[sec]}</div>`;
+const thumb=u=>/cdn\.shopify\.com|\/cdn\/shop\//.test(u)?u+(u.includes('?')?'&':'?')+'width=480':u;
+const card=d=>`<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow" data-fk="oferta:${esc(d.url)}" data-fkind="oferta" data-ft="${esc(d.title)}" data-fp="${d.price}" data-fu="${esc(d.url)}" data-fi="${esc(d.image||'')}" data-fs="${esc(d.store)}"><div class="ph${d.image?'':' no'}">${d.image?`<img src="${esc(thumb(d.image))}" alt="${esc(d.title)}" loading="lazy" decoding="async" width="300" height="225">`:''}<button class="fav" type="button" aria-label="Guardar en favoritos">♡</button><span class="off">-${esc(d.discount)}%</span>${d.lowest?'<span class="low">Mínimo</span>':''}${d.tag?`<span class="hot">${{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}[d.tag]}</span>`:''}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b><s>${eur(d.was)}</s></div><div class="st">${esc(d.store)} · ${esc(tShip(d.shipping))}</div></div></a>`;
+let all=[],loaded=null,shown=PAGE;
+const grid=q$('#ofGrid'),more=q$('#ofMore');
+/* Descarga única por publicación: el nombre lleva la versión, así que el navegador la reutiliza entre páginas */
+function load(){return loaded||(loaded=fetch('/data/ofertas.json?v='+(CFG.v||'')).then(r=>r.json()).then(j=>{
+  all=j.d.map(a=>{const s=j.s[a[6]];return{title:a[0],url:a[1],image:a[2],price:a[3],was:a[4],discount:a[5],store:s[0],shipping:s[1],ships:s[2],section:j.k[a[7]][0],sub:j.k[a[7]][1],also:a[8]?['Básicos para pilotos']:[],lowest:!!a[9],tag:a[10]||'',firstSeen:a[11],score:a[12]}});
+  const st=q$('#ofStore');if(st)st.innerHTML='<option value="">Todas las tiendas</option>'+[...new Set(pool().map(d=>d.store))].sort((a,b)=>a.localeCompare(b)).map(s=>`<option>${esc(s)}</option>`).join('');
+  const up=q$('#ofUpd');if(up)up.textContent=`Actualizado ${ago(j.u)} · ${pool().length} ofertas`;
+}).catch(()=>{loaded=null}))}
+const pool=()=>all.filter(d=>d.section===SEC&&(!SUB||d.sub===SUB||d.also.includes(SUB))&&okShip(d.ships));
+function list(){
+  const q=(q$('#ofQ')?.value||'').trim().toLowerCase().split(/\s+/).filter(Boolean),st=q$('#ofStore')?.value||'',so=q$('#ofSort')?.value||'top';
+  const l=pool().filter(d=>(!st||d.store===st)&&q.every(w=>d.title.toLowerCase().includes(w)));
+  return l.sort(so==='asc'?(a,b)=>a.price-b.price:so==='desc'?(a,b)=>b.price-a.price:so==='new'?(a,b)=>String(b.firstSeen).localeCompare(a.firstSeen):so==='discount'?(a,b)=>b.discount-a.discount:(a,b)=>b.score-a.score||b.discount-a.discount);
 }
-function apply(j,c){
-  const seen=new Set();RAW=[...(j.deals||[]),...(c.deals||[])].filter(d=>d&&d.url&&!seen.has(d.url)&&seen.add(d.url));all=RAW.filter(d=>okShip(d.ships));
-  const upd=[j.updated,c.updated].filter(Boolean).sort().pop();
-  const set=(id,v)=>{const e=document.getElementById(id);if(e)e.textContent=v};
-  const ok=(j.stores||[]).filter(s=>s.ok).length;
-  set('ofUpd',`Actualizado ${ago(upd)} · ${all.length} ofertas`);
-  set('stDeals',all.length);set('stStores',ok||new Set(all.map(d=>d.store)).size);set('stTop',all.length?'-'+Math.max(...all.map(d=>d.discount))+'%':'—');set('stUpd',ago(upd).replace('hace ',''));
-  if(q$('#ofStore')){const v=q$('#ofStore').value;q$('#ofStore').innerHTML='<option value="">Todas las tiendas</option>'+[...new Set(all.filter(d=>d.section===sec).map(d=>d.store))].sort().map(s=>`<option${s===v?' selected':''}>${esc(s)}</option>`).join('')}
-  const td=document.getElementById('topDeals');
-  if(td){const sc=d=>(d.section==='fpv'?1000:0)+(d.score||0)*10+Math.min(d.was-d.price,150)*Math.sqrt(d.discount)/60;const top=all.filter(d=>d.price>=15).sort((a,b)=>sc(b)-sc(a)).slice(0,4);td.innerHTML=top.map(card).join('')}
-  draw();
+function draw(append){
+  if(!grid||!all.length)return;
+  const l=list(),from=append?grid.querySelectorAll('.deal').length:0;
+  const html=l.slice(from,shown).map(card).join('');
+  if(append)grid.insertAdjacentHTML('beforeend',html);else grid.innerHTML=html||`<div class="of-empty">${EMPTY[SEC]}</div>`;
+  if(more){const left=l.length-shown;more.hidden=left<=0;more.textContent=`Ver más ofertas (${left})`}
 }
-document.addEventListener('click',e=>{const t=e.target.closest('[data-sec]');if(t){sec=t.dataset.sec;sub='';apply(meta.j,meta.c)}const c=e.target.closest('[data-sub]');if(c&&c.closest('#ofSubs')){sub=c.dataset.sub;draw()}});
-['ofQ','ofSort','ofStore'].forEach(id=>{const e=document.getElementById(id);if(e)e.addEventListener('input',draw)});
-try{const emb=JSON.parse(document.getElementById('ofData').textContent);meta={j:emb.j,c:emb.c};apply(emb.j,emb.c)}catch{meta={j:{deals:[]},c:{deals:[]}}}
-async function load(){
-  try{
-    const t='?t='+Math.floor(Date.now()/3e5);
-    const [j,c]=await Promise.all([fetch(DATA_URL+t,{cache:'no-store'}).then(r=>r.json()),fetch(CURATED_URL+t,{cache:'no-store'}).then(r=>r.ok?r.json():{deals:[]}).catch(()=>({deals:[]}))]);
-    if(!meta.j.updated||j.updated>=meta.j.updated||(c.updated||'')>(meta.c.updated||'')){meta={j,c};apply(j,c)}
-  }catch(e){}
+if(more)more.onclick=async()=>{more.disabled=true;await load();shown+=PAGE;draw(true);more.disabled=false};
+let tm;['ofQ','ofSort','ofStore'].forEach(id=>{const e=document.getElementById(id);if(e){e.addEventListener('focus',load,{once:true});e.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(async()=>{await load();shown=PAGE;draw()},id==='ofQ'?180:0)})}});
+/* Con la página ya pintada, se prepara el resto sin estorbar */
+(window.requestIdleCallback||(f=>setTimeout(f,1500)))(async()=>{await load();if(SHIPTO!=='ES')draw()});
+SHIP_CBS.push(async()=>{await load();shown=PAGE;draw()});
 }
-load();setInterval(load,15*6e4);
-}
-SHIP_CBS.push(()=>apply(meta.j,meta.c));

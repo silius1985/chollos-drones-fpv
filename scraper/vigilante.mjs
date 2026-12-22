@@ -34,9 +34,9 @@ async function get(path) {
 
 // 1) Páginas clave
 const PAGES = [
-  ["/", /class="bticker"|id="ofGrid"/], ["/ofertas/fpv/", /id="ofGrid"/], ["/buscar/", /<form|id="q"/], ["/comunidad/", /id="chLog"/],
+  ["/", /id="ofGrid"/], ["/ofertas/fpv/", /id="ofGrid"/], ["/buscar/", /<form|id="q"/], ["/comunidad/", /id="chLog"/],
   ["/normativa/", /id="zmap"/], ["/noticias/", /class="n(feat|row)/], ["/spots/", /id="map"/], ["/privacidad/", /Responsable/],
-  ["/en/", /<html[^>]+lang="en"/], ["/sitemap.xml", /<urlset/], ["/robots.txt", /Sitemap:/], ["/data/deals.json", /"deals"/],
+  ["/en/", /<html[^>]+lang="en"/], ["/sitemap.xml", /<urlset/], ["/robots.txt", /Sitemap:/], ["/data/ofertas.json", /"u":/], ["/precio/dji-neo-2/", /class="srow/],
 ];
 let broken = 0;
 for (const [p, re] of PAGES) {
@@ -48,7 +48,7 @@ for (const [p, re] of PAGES) {
 
 // 2) Frescura de los datos
 let dealsAge = 99, newsAge = 99;
-try { const d = JSON.parse((await get("/data/deals.json")).text); dealsAge = ageH(d.updated); } catch {}
+try { const d = JSON.parse((await get("/data/ofertas.json")).text); dealsAge = ageH(d.u); } catch {}
 try { const n = await fetch(`https://raw.githubusercontent.com/${R}/main/data/noticias.json?v=${Date.now()}`).then((r) => r.json()); newsAge = ageH(n.updated || n.items?.[0]?.date || 0); } catch {}
 console.log(`Ofertas: hace ${dealsAge.toFixed(1)} h · Noticias: hace ${newsAge.toFixed(1)} h`);
 

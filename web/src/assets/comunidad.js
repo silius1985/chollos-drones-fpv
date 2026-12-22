@@ -15,6 +15,7 @@ load();
 /* Chats por zonas: Europa, España y cada comunidad autónoma (en directo) */
 {
 const log=$('#chLog'),sel=$('#chRoom');let room,msgs=[],chan=null,poll=null;
+if([...sel.options].some(o=>o.value==='espana'))sel.value='espana';
 try{const r=localStorage.getItem('rfRoom');if(r&&[...sel.options].some(o=>o.value===r))sel.value=r}catch{}
 const fmt=d=>new Date(d).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
 function draw(){const atEnd=log.scrollHeight-log.scrollTop-log.clientHeight<60;

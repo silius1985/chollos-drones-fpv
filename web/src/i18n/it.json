@@ -388,9 +388,97 @@
   "👥 Comunidad": "👥 Community",
   "Vídeo:": "Video:",
   "Digital (DJI, Walksnail, HDZero)": "Digitale (DJI, Walksnail, HDZero)",
-  "Analógico": "Analogico"
+  "Analógico": "Analogico",
+  "Montar": "Monta",
+  "Menú": "Menu",
+  "Menú principal": "Menu principale",
+  "Comprar": "Acquista",
+  "Cerrar": "Chiudi",
+  "♥ Mis favoritos": "♥ I miei preferiti",
+  "Empezar en el FPV": "Iniziare con l’FPV",
+  "Algunos enlaces de ofertas pueden ser de afiliado · 2026 ·": "Alcuni link delle offerte possono essere affiliati · 2026 ·",
+  "Envío a": "Spedizione verso",
+  "📦 Envío a": "📦 Spedizione verso",
+  "País de envío": "Paese di spedizione",
+  "Más barato hoy": "Più economico oggi",
+  "Precio habitual": "Prezzo abituale",
+  "Mínimo que hemos visto": "Minimo che abbiamo visto",
+  "tienda": "negozio",
+  "tiendas": "negozi",
+  "1 tienda": "1 negozio",
+  "Packs y combos": "Pacchetti e combo",
+  "Evolución del precio": "Andamento del prezzo",
+  "El precio más bajo de cada día en las tiendas que seguimos.": "Il prezzo più basso di ogni giorno nei negozi che seguiamo.",
+  "¿Hay que pagar aduanas?": "Bisogna pagare la dogana?",
+  "No. Todas las tiendas de esta página envían desde la Unión Europea y el precio ya incluye el IVA. Solo tienes que sumar los gastos de envío.": "No. Tutti i negozi di questa pagina spediscono dall’Unione Europea e il prezzo include già l’IVA. Devi solo aggiungere la spedizione.",
+  "Compara el precio de lo más buscado": "Confronta i prezzi dei più cercati",
+  "Emisoras y receptores": "Radio e riceventi",
+  "Motores, stacks y piezas": "Motori, stack e componenti",
+  "Rebajas reales sobre el precio habitual de cada tienda, con IVA y sin aduanas. ¿Has visto un chollo que no está? Súbelo y ganas 20 mAh.": "Sconti reali sul prezzo abituale di ogni negozio, IVA inclusa e senza dogana. Manca un affare? Pubblicalo e guadagni 20 mAh.",
+  "Compra y vende entre pilotos, comparte tus vuelos y encuentra dónde volar. Todo gratis.": "Compra e vendi tra piloti, condividi i tuoi voli e trova dove volare. Tutto gratis.",
+  "También puedes": "Puoi anche",
+  "Publicar un evento": "Pubblicare un evento",
+  "Anunciarte como piloto": "Proporti come pilota",
+  "Ofertas y precios de RadioMaster, BetaFPV, ExpressLRS, TBS, DJI, GEPRC, iFlight, SpeedyBee y de impresoras 3D Bambu Lab, Creality, ELEGOO, Anycubic y Prusa en tiendas de la UE.": "Offerte e prezzi di RadioMaster, BetaFPV, ExpressLRS, TBS, DJI, GEPRC, iFlight, SpeedyBee e stampanti 3D Bambu Lab, Creality, ELEGOO, Anycubic e Prusa nei negozi UE.",
+  "Elige chasis, motores, controladora, vídeo, receptor, hélices y baterías en tiendas de la UE, mira el precio total al momento y comprueba que todo encaja.": "Scegli telaio, motori, controllore, video, ricevente, eliche e batterie nei negozi UE, vedi subito il prezzo totale e controlla che tutto sia compatibile."
  },
  "patterns": [
+  [
+   "^desde (\\d[\\d.,]*\\s€)$",
+   "da {1}"
+  ],
+  [
+   "^(\\d+) tiendas$",
+   "{1} negozi"
+  ],
+  [
+   "^Ver más ofertas \\((\\d+)\\)$",
+   "Vedi altre offerte ({1})"
+  ],
+  [
+   "^(.+): precio más barato desde (.+) \\((\\d+) tiendas\\) · RadarFPV$",
+   "{1}: prezzo più basso da {2} ({3} negozi) · RadarFPV"
+  ],
+  [
+   "^(.+): precio más barato desde (.+) \\(1 tienda\\) · RadarFPV$",
+   "{1}: prezzo da {2} in Europa · RadarFPV"
+  ],
+  [
+   "^¿Cuánto cuesta el (.+)\\?$",
+   "Quanto costa {1}?"
+  ],
+  [
+   "^El (.+) cuesta hoy desde (.+) hasta (.+), según la tienda y lo que incluya\\. El precio más habitual ronda los (.+)\\.$",
+   "{1} costa oggi da {2} a {3}, a seconda del negozio e del contenuto. Il prezzo più comune è circa {4}."
+  ],
+  [
+   "^El (.+) cuesta hoy (\\d[\\d.,]*\\s€)\\.$",
+   "{1} costa oggi {2}."
+  ],
+  [
+   "^(.+): precio y disponibilidad · RadarFPV$",
+   "{1}: prezzo e disponibilità · RadarFPV"
+  ],
+  [
+   "^Ahora mismo no hay stock del (.+) en las tiendas que seguimos\\. El último precio que vimos fue (.+)\\. Lo revisamos cada 4 horas\\.$",
+   "{1} al momento non è disponibile nei negozi che seguiamo. L’ultimo prezzo visto è stato {2}. Controlliamo ogni 4 ore."
+  ],
+  [
+   "^(\\d+) ofertas de (.+) con precio final y sin aduanas en tiendas de España y Europa\\. Precios revisados cada 4 horas\\.$",
+   "{1} offerte {2|t} a prezzo finale e senza dogana in negozi di Spagna ed Europa. Prezzi controllati ogni 4 ore."
+  ],
+  [
+   "^(.+) · Envío desde (.+), sin aduanas$",
+   "{1} · Spedito da: {2|t}, senza dogana"
+  ],
+  [
+   "^(.+) · Envío desde ([^,(]+)$",
+   "{1} · Spedito da: {2|t}"
+  ],
+  [
+   "^(.+) · Almacén en la UE, sin aduanas$",
+   "{1} · Magazzino UE, senza dogana"
+  ],
   [
    "^(\\d+) ofertas de (.+) para drones FPV en tiendas de España y Europa, con precio final con IVA y sin aduanas\\. Se actualiza cada 4 horas\\.$",
    "{1} offerte di {2|tl} per droni FPV in negozi di Spagna ed Europa, prezzo finale IVA inclusa e senza dogana. Aggiornato ogni 4 ore."
@@ -498,6 +586,10 @@
   [
    "^Buscar más (.+) en el comparador$",
    "Trova altro {1|t} nel comparatore"
+  ],
+  [
+   "^(.+) · (\\d+) ofertas$",
+   "{1|t} · {2} offerte"
   ]
  ],
  "months": [
@@ -915,6 +1007,11 @@
   "'Tienes la cámara pero te falta el transmisor de vídeo (VTX).'": "'Hai la camera ma ti manca il trasmettitore video (VTX).'",
   "'Tienes el transmisor de vídeo pero te falta la cámara.'": "'Hai il trasmettitore video ma ti manca la camera.'",
   "'Cámara y transmisor analógicos: tienes las dos piezas. Valen casi todas las gafas analógicas.'": "'Camera e trasmettitore analogici: hai entrambi i pezzi. Vanno bene quasi tutti i visori analogici.'",
-  "'Cámara con VTX integrado: valen casi todas las gafas analógicas.'": "'Camera con VTX integrato: vanno bene quasi tutti i visori analogici.'"
+  "'Cámara con VTX integrado: valen casi todas las gafas analógicas.'": "'Camera con VTX integrato: vanno bene quasi tutti i visori analogici.'",
+  "Ver más ofertas (": "Vedi altre offerte (",
+  "Drones y chasis con ese producto": "Droni e telai con quel prodotto",
+  "Repuestos y accesorios": "Ricambi e accessori",
+  "Otros resultados": "Altri risultati",
+  "(mostramos los 80 primeros)": "(mostriamo i primi 80)"
  }
 }

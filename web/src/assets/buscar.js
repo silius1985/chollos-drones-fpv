@@ -18,22 +18,55 @@ async function load(){
     const q=new URLSearchParams(location.search).get('q');if(q){$('#sq').value=q;run()}
   }catch(e){info('El catálogo todavía no está disponible. Vuelve a probar en un rato.')}
 }
+/* Orden: 1) el producto buscado, 2) drones montados o preparados para él, 3) repuestos y accesorios; en cada grupo, de más barato a más caro.
+   Tres pistas: palabras de accesorio en varios idiomas, "para/for/für… <producto>", y el precio (algo mucho más barato que el producto real es un accesorio). */
+const ACC='etui futeral fixation piece helical sets correas brille-einsatz einsatz dioptrien akumuliatorius baterija chladice cable cables kabel cavo cablu antenna antennas antena antenas antenne mount montura soporte support supporto halter halterung uchwyt drzak holder bracket case cases estuche bag bolsa tasche pouch cover covers kryt kryty krytka funda housing shell shells carcasa custodia protector protection protezione guard guards filter filters filtre filtres filtro filtros filtri filtr filtru lens lente linse skin skins sticker stickers pegatina strap straps correa cinghia adapter adapters adaptador adaptateur adattatore plate plates plaque placa spacer screw screws tornillo tornillos schrauben replacement repuesto recambio ricambio ersatz ersatzteil vervangende sostituzione spare parts dily dil czesc heatsink heat disipador chladic radiator radiador cooling fan ventilador upgrade aggiornamento connector conector pigtail extension extender tpu printed canopy bumper damper dampers damping absorbing shock gummies rubber silicone foam padding pad pads polster sponge lanyard hood visera headstrap propeller propellers propellor props prop helice helices eliche luftschrauben gimbal gimbals gimbale gimbaly bell stick sticks buttons bottoni button joystick bec trainer modul care refresh plan rental wypozyczenie verleih battery batterie batteries bateria baterias batteria akku charger cargador chargeur ladegerat caricatore hub charging module sbus ends knob neck landing leg legs arm arms brazo brazos bras screen display glass tempered film faceplate decal wrap set service reparacion repair gyro swap components transceiver'.split(' ');
+const DRN=/\b(bnf|pnp|rtf|drone|drones|dron|drohne|quad|quadcopter|cinewhoop|whoop|frame|frames|chasis|chassis|cadre|rahmen|telaio|rama|nazgul|chimera|oasisfly\w*|flytimes|firefly|explorer|flylens|mobula ?\d*|meteor ?\d*|pavo ?\w*|cinelog ?\d*|manta ?\d*|defender ?\d*|volador|vapor|evoque|mark ?\d|mk\d|remas|ramas|deadcat|airframe)\b/;
+const FCR=/\b(goku|f4\d\d|f7\d\d|h743|aio|stack|flight controller|esc)\b/;
+const CYR=/[\u0400-\u04FF]/;
+/* Sinónimos: las tiendas escriben en su idioma, así que "gafas" también busca goggles, Brille, lunettes… */
+const SYN=['gafas goggles goggle gogle brille lunettes casque occhiali visore bryle oculos okulary','emisora transmitter radiocommande telecommande aparatura radiocomando fernsteuerung sender emissora controller','bateria baterias battery batteries batterie batteria akku lipo akumulator accu','helice helices prop props propeller propellers eliche luftschrauben','motor motores motors moteur moteurs motori motoren silnik','receptor receiver recepteur empfanger ricevente odbiornik ontvanger recetor rx','dron drone drones drohne quadcopter','camara camera kamera cam fotocamera','cargador charger chargeur ladegerat caricatore ladowarka carregador','chasis frame rahmen chassis telaio rama cadre','antena antenna antenne antennas','mochila backpack rucksack zaino plecak','impresora printer drucker imprimante stampante drukarka impressora','controladora fc controleur flugcontroller controllore'].map(g=>g.split(' '));
+const alts=t=>{const g=SYN.find(g=>g.includes(t));return g||[t]};
+let models=[];
+fetch('/data/modelos.json').then(r=>r.json()).then(j=>{models=j.map(m=>({n:m[0],sl:m[1],q:m[2],lo:m[3],shops:m[4],k:' '+norm(m[0]+' '+m[2].join(' '))+' '}));if($('#sq').value.trim()&&items.length)run()}).catch(()=>{});
+function rank(res,toks){
+  const tx=toks.flatMap(alts),words=ACC.filter(w=>!tx.some(t=>w.startsWith(t)||t.startsWith(w))),accRe=new RegExp('\\b('+words.join('|')+')\\b'),qDrone=tx.some(t=>DRN.test(t)),qFc=toks.some(t=>FCR.test(t)),wh=toks.map(t=>new RegExp('\\b('+alts(t).map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\b'));
+  const esc1=toks[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),forRe=new RegExp('\\b(for|para|pour|per|fur|voor|do|dla|pro|pentru|na|compatible|fits|z|zu)\\b(?: \\w+){0,4} '+esc1+'\\b');
+  /* un número de modelo va pegado a su nombre: "Avata 2", "Goggles 3" */
+  const nums=toks.map((t,i)=>i&&/^\d{1,2}$/.test(t)?new RegExp('\\b('+alts(toks[i-1]).join('|')+') ?'+t+'\\b'):null).filter(Boolean);
+  const accQ=tx.some(t=>ACC.includes(t)),hit=models.filter(m=>toks.every(t=>m.k.includes(' '+t)));
+  for(const it of res){const t=norm(it[0]);let k=0;
+    if(!accQ&&accRe.test(t)&&!/\b(combo|fly more|bnf|rtf|starter)\b/.test(t))k=2;
+    else if(!accQ&&forRe.test(t))k=/\b(frame|rahmen|chasis|telaio)\b/.test(t)?1:2;
+    else if(!qDrone&&!hit.some(m=>DRN.test(norm(m.n)))&&DRN.test(t))k=1;
+    if(!qFc&&k===0&&FCR.test(t)&&hit.length&&!hit.some(m=>FCR.test(norm(m.n))))k=2;
+    it._p=wh.every(r=>r.test(t))&&nums.every(r=>r.test(t))?0:1;
+    if(CYR.test(it[0]))k=3;
+    it._t=k}
+  /* palabra completa antes que a medias (Avata no es Avatar) */
+  if(res.filter(x=>!x._p).length>=3)for(const it of res)if(it._p)it._t=3;
+  /* pista del precio: con ficha de modelo se usa su precio real; si no, la mediana de lo que parece producto */
+  const main=res.filter(x=>x._t===0).map(fin).sort((a,b)=>a-b),med=main.length>4?main[main.length>>1]:0;
+  const ref=hit.length?Math.min(...hit.map(m=>m.lo)):0,cut=Math.max(ref*.6,(accQ||!hit.length&&toks.length<2&&alts(toks[0]).length<2)?0:med*.3);
+  if(cut)for(const it of res)if(it._t<2&&fin(it)<cut)it._t=2;
+  res.sort((a,b)=>(a._t-b._t)||fin(a)-fin(b));
+}
+/* Fichas de comparación que coinciden con lo buscado */
+function modelCards(toks){
+  const l=models.filter(m=>toks.every(t=>m.k.includes(' '+t))).sort((a,b)=>b.shops-a.shops).slice(0,4);
+  const up=BASE.replace(/data\/$/,'').replace(/^\.\.\/\.\.\//,'../');
+  return l.length?`<div class="pmini smodels">${l.map(m=>`<a href="${up}precio/${m.sl}/"><b>${esc(m.n)}</b><span>${eur(m.lo)}</span><small>${m.shops} 🏪</small></a>`).join('')}</div>`:'';
+}
+const HEADS={1:'Drones y chasis con ese producto',2:'Repuestos y accesorios',3:'Otros resultados'};
 function run(){
   const q=norm($('#sq').value);if(!q){$('#sRes').innerHTML='';return}
   if(!items.length){info('Cargando el catálogo…');return}
   const toks=q.split(' ').filter(Boolean);
-  const res=[];for(let i=0;i<items.length;i++){const t=idx[i];if(toks.every(k=>t.includes(k))&&okShip((meta.stores[items[i][2]]||[])[3]))res.push(items[i])}
-  /* Orden: 1) el producto buscado, 2) drones montados o preparados para él, 3) repuestos y accesorios; dentro de cada grupo, de más barato a más caro */
-  const ACC=['cable','cables','kabel','cavo','cablu','antenna','antennas','antena','antenas','antenne','mount','montura','soporte','support','supporto','halter','halterung','uchwyt','holder','bracket','case','estuche','bag','bolsa','tasche','cover','funda','housing','carcasa','shell','kryt','protector','protection','guard','filter','filters','filtro','filtros','lens','lente','optica','skin','sticker','stickers','strap','correa','adapter','adaptador','adaptateur','plate','plates','plaque','placa','spacer','screw','screws','tornillo','tornillos','replacement','repuesto','recambio','ricambio','ersatz','spare','heatsink','disipador','chladic','radiator','cooling','fan','ventilador','upgrade','aggiornamento','connector','conector','pigtail','extension','tpu','printed','canopy','bumper','dampers','gummies','mod','modulo de recambio','foam','padding','sponge','lanyard','hood','visera','strap','headstrap'].filter(w=>!toks.includes(w));
-  const accRe=new RegExp('\\b('+ACC.join('|')+')\\b');
-  const droneRe=/\b(bnf|pnp|rtf|drone|drones|dron|quad|quadcopter|cinewhoop|whoop|frame|chasis|cadre|rahmen|telaio|rama|frame kit)\b/;
-  const forRe=new RegExp('\\b(for|para|pour|per|fur|voor|do|pro|compatible|fits|z)\\b.*\\b'+toks[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b');
-  const tierOf=it=>{const t=norm(it[0]);if(toks.some(k=>droneRe.test(k)))return accRe.test(t)?2:0;if(accRe.test(t))return 2;if(droneRe.test(t))return 1;if(forRe.test(t))return 2;return 0};
-  for(const it of res)it._t=tierOf(it);
-  res.sort((a,b)=>(a._t-b._t)||fin(a)-fin(b));
+  const al=toks.map(alts),res=[];for(let i=0;i<items.length;i++){const t=idx[i];if(al.every(g=>g.some(k=>k.length<3||g.length>1?(' '+t+' ').includes(' '+k):t.includes(k)))&&okShip((meta.stores[items[i][2]]||[])[3]))res.push(items[i])}
+  rank(res,toks);
   try{history.replaceState(null,'','?q='+encodeURIComponent($('#sq').value.trim()))}catch{}
   const st=meta.stores,shown=res.slice(0,80);
-  $('#sRes').innerHTML=shown.length?`<p class="sample">${res.length} resultado${res.length>1?'s':''}${res.length>80?' (mostramos los 80 primeros)':''}${shown.some(far)?' · 🌍 = tienda de fuera de la UE: precio estimado con IVA de importación':''}</p>`+shown.map((it,n)=>`<a class="srow${n===0?' best':''}" href="${esc(it[3])}" target="_blank" rel="noopener sponsored nofollow" data-fk="comparador:${esc(it[3])}" data-fkind="comparador" data-ft="${esc(it[0])}" data-fp="${(+fin(it)).toFixed(2)}" data-fu="${esc(it[3])}" data-fs="${esc(st[it[2]][0])}"><span class="sp">${far(it)?'≈ ':''}${eur(fin(it))}${it[4]?`<small>-${esc(it[4])}%</small>`:''}</span><span class="st"><b>${esc(it[0])}</b><span>${esc(st[it[2]][0])} · ${esc(tShip(st[it[2]][1]))}</span>${far(it)?`<span class="farw">🌍 Fuera de la UE: ${eur(it[1])} en la tienda + IVA de importación incluido en el precio estimado. Puede haber aranceles, gastos de aduana y envío.</span>`:''}</span><button class="fav" type="button" aria-label="Guardar en favoritos">♡</button><span class="sgo">${n===0?'Más barato →':'Ver →'}</span></a>`).join(''):`<div class="of-empty">No hemos encontrado "${esc($('#sq').value)}" en las tiendas que comparamos. Prueba con menos palabras o con el modelo (por ejemplo "pocket" en vez de "radiomaster pocket elrs").</div>`;
+  $('#sRes').innerHTML=shown.length?modelCards(toks)+`<p class="sample">${res.length} resultado${res.length>1?'s':''}${res.length>80?' (mostramos los 80 primeros)':''}${shown.some(far)?' · 🌍 = tienda de fuera de la UE: precio estimado con IVA de importación':''}</p>`+shown.map((it,n)=>(n&&it._t!==shown[n-1]._t&&HEADS[it._t]?`<h2 class="ph2">${HEADS[it._t]}</h2>`:'')+`<a class="srow${n===0?' best':''}" href="${esc(it[3])}" target="_blank" rel="noopener sponsored nofollow" data-fk="comparador:${esc(it[3])}" data-fkind="comparador" data-ft="${esc(it[0])}" data-fp="${(+fin(it)).toFixed(2)}" data-fu="${esc(it[3])}" data-fs="${esc(st[it[2]][0])}"><span class="sp">${far(it)?'≈ ':''}${eur(fin(it))}${it[4]?`<small>-${esc(it[4])}%</small>`:''}</span><span class="st"><b>${esc(it[0])}</b><span>${esc(st[it[2]][0])} · ${esc(tShip(st[it[2]][1]))}</span>${far(it)?`<span class="farw">🌍 Fuera de la UE: ${eur(it[1])} en la tienda + IVA de importación incluido en el precio estimado. Puede haber aranceles, gastos de aduana y envío.</span>`:''}</span><button class="fav" type="button" aria-label="Guardar en favoritos">♡</button><span class="sgo">${n===0?'Más barato →':'Ver →'}</span></a>`).join(''):`<div class="of-empty">No hemos encontrado "${esc($('#sq').value)}" en las tiendas que comparamos. Prueba con menos palabras o con el modelo (por ejemplo "pocket" en vez de "radiomaster pocket elrs").</div>`;
 }
 $('#sForm').addEventListener('submit',e=>{e.preventDefault();run()});
 let tmr;$('#sq').addEventListener('input',()=>{clearTimeout(tmr);tmr=setTimeout(run,250)});

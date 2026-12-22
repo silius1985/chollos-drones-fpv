@@ -50,6 +50,12 @@ jobs:
           for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && break; sleep 5; done
       - name: Generar la web
         run: node scraper/build-site.mjs
+      - name: Guardar el historial de precios
+        continue-on-error: true
+        run: |
+          git add data/precios.json
+          git diff --cached --quiet || git commit -m "Historial de precios $(date -u +'%Y-%m-%d') UTC"
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && break; sleep 5; done
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site

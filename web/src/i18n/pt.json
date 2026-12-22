@@ -388,9 +388,97 @@
   "👥 Comunidad": "👥 Comunidade",
   "Vídeo:": "Vídeo:",
   "Digital (DJI, Walksnail, HDZero)": "Digital (DJI, Walksnail, HDZero)",
-  "Analógico": "Analógico"
+  "Analógico": "Analógico",
+  "Montar": "Montar",
+  "Menú": "Menu",
+  "Menú principal": "Menu principal",
+  "Comprar": "Comprar",
+  "Cerrar": "Fechar",
+  "♥ Mis favoritos": "♥ Os meus favoritos",
+  "Empezar en el FPV": "Começar no FPV",
+  "Algunos enlaces de ofertas pueden ser de afiliado · 2026 ·": "Alguns links de ofertas podem ser de afiliado · 2026 ·",
+  "Envío a": "Envio para",
+  "📦 Envío a": "📦 Envio para",
+  "País de envío": "País de envio",
+  "Más barato hoy": "Mais barato hoje",
+  "Precio habitual": "Preço habitual",
+  "Mínimo que hemos visto": "Mínimo que vimos",
+  "tienda": "loja",
+  "tiendas": "lojas",
+  "1 tienda": "1 loja",
+  "Packs y combos": "Packs e combos",
+  "Evolución del precio": "Evolução do preço",
+  "El precio más bajo de cada día en las tiendas que seguimos.": "O preço mais baixo de cada dia nas lojas que seguimos.",
+  "¿Hay que pagar aduanas?": "É preciso pagar alfândega?",
+  "No. Todas las tiendas de esta página envían desde la Unión Europea y el precio ya incluye el IVA. Solo tienes que sumar los gastos de envío.": "Não. Todas as lojas desta página enviam a partir da União Europeia e o preço já inclui o IVA. Só tens de somar o envio.",
+  "Compara el precio de lo más buscado": "Compara o preço dos mais procurados",
+  "Emisoras y receptores": "Rádios e recetores",
+  "Motores, stacks y piezas": "Motores, stacks e peças",
+  "Rebajas reales sobre el precio habitual de cada tienda, con IVA y sin aduanas. ¿Has visto un chollo que no está? Súbelo y ganas 20 mAh.": "Descontos reais sobre o preço habitual de cada loja, com IVA e sem alfândega. Falta alguma promoção? Publica-a e ganhas 20 mAh.",
+  "Compra y vende entre pilotos, comparte tus vuelos y encuentra dónde volar. Todo gratis.": "Compra e vende entre pilotos, partilha os teus voos e encontra onde voar. Tudo grátis.",
+  "También puedes": "Também podes",
+  "Publicar un evento": "Publicar um evento",
+  "Anunciarte como piloto": "Anunciar-te como piloto",
+  "Ofertas y precios de RadioMaster, BetaFPV, ExpressLRS, TBS, DJI, GEPRC, iFlight, SpeedyBee y de impresoras 3D Bambu Lab, Creality, ELEGOO, Anycubic y Prusa en tiendas de la UE.": "Ofertas e preços de RadioMaster, BetaFPV, ExpressLRS, TBS, DJI, GEPRC, iFlight, SpeedyBee e impressoras 3D Bambu Lab, Creality, ELEGOO, Anycubic e Prusa em lojas da UE.",
+  "Elige chasis, motores, controladora, vídeo, receptor, hélices y baterías en tiendas de la UE, mira el precio total al momento y comprueba que todo encaja.": "Escolhe chassi, motores, controladora, vídeo, recetor, hélices e baterias em lojas da UE, vê logo o preço total e confirma que tudo encaixa."
  },
  "patterns": [
+  [
+   "^desde (\\d[\\d.,]*\\s€)$",
+   "desde {1}"
+  ],
+  [
+   "^(\\d+) tiendas$",
+   "{1} lojas"
+  ],
+  [
+   "^Ver más ofertas \\((\\d+)\\)$",
+   "Ver mais ofertas ({1})"
+  ],
+  [
+   "^(.+): precio más barato desde (.+) \\((\\d+) tiendas\\) · RadarFPV$",
+   "{1}: melhor preço desde {2} ({3} lojas) · RadarFPV"
+  ],
+  [
+   "^(.+): precio más barato desde (.+) \\(1 tienda\\) · RadarFPV$",
+   "{1}: preço desde {2} na Europa · RadarFPV"
+  ],
+  [
+   "^¿Cuánto cuesta el (.+)\\?$",
+   "Quanto custa o {1}?"
+  ],
+  [
+   "^El (.+) cuesta hoy desde (.+) hasta (.+), según la tienda y lo que incluya\\. El precio más habitual ronda los (.+)\\.$",
+   "O {1} custa hoje de {2} a {3}, consoante a loja e o que inclui. O preço mais habitual ronda os {4}."
+  ],
+  [
+   "^El (.+) cuesta hoy (\\d[\\d.,]*\\s€)\\.$",
+   "O {1} custa hoje {2}."
+  ],
+  [
+   "^(.+): precio y disponibilidad · RadarFPV$",
+   "{1}: preço e disponibilidade · RadarFPV"
+  ],
+  [
+   "^Ahora mismo no hay stock del (.+) en las tiendas que seguimos\\. El último precio que vimos fue (.+)\\. Lo revisamos cada 4 horas\\.$",
+   "O {1} está sem stock nas lojas que seguimos. O último preço que vimos foi {2}. Verificamos a cada 4 horas."
+  ],
+  [
+   "^(\\d+) ofertas de (.+) con precio final y sin aduanas en tiendas de España y Europa\\. Precios revisados cada 4 horas\\.$",
+   "{1} ofertas de {2|t} com preço final e sem alfândega em lojas de Espanha e da Europa. Preços revistos a cada 4 horas."
+  ],
+  [
+   "^(.+) · Envío desde (.+), sin aduanas$",
+   "{1} · Envio desde {2|t}, sem alfândega"
+  ],
+  [
+   "^(.+) · Envío desde ([^,(]+)$",
+   "{1} · Envio desde {2|t}"
+  ],
+  [
+   "^(.+) · Almacén en la UE, sin aduanas$",
+   "{1} · Armazém na UE, sem alfândega"
+  ],
   [
    "^(\\d+) ofertas de (.+) para drones FPV en tiendas de España y Europa, con precio final con IVA y sin aduanas\\. Se actualiza cada 4 horas\\.$",
    "{1} promoções de {2|tl} para drones FPV em lojas de Espanha e da Europa, preço final com IVA e sem alfândega. Atualizado a cada 4 horas."
@@ -498,6 +586,10 @@
   [
    "^Buscar más (.+) en el comparador$",
    "Encontrar mais {1|t} no comparador"
+  ],
+  [
+   "^(.+) · (\\d+) ofertas$",
+   "{1|t} · {2} ofertas"
   ]
  ],
  "months": [
@@ -915,6 +1007,11 @@
   "'Tienes la cámara pero te falta el transmisor de vídeo (VTX).'": "'Tens a câmara mas falta o transmissor de vídeo (VTX).'",
   "'Tienes el transmisor de vídeo pero te falta la cámara.'": "'Tens o transmissor de vídeo mas falta a câmara.'",
   "'Cámara y transmisor analógicos: tienes las dos piezas. Valen casi todas las gafas analógicas.'": "'Câmara e transmissor analógicos: tens as duas peças. Servem quase todos os óculos analógicos.'",
-  "'Cámara con VTX integrado: valen casi todas las gafas analógicas.'": "'Câmara com VTX integrado: servem quase todos os óculos analógicos.'"
+  "'Cámara con VTX integrado: valen casi todas las gafas analógicas.'": "'Câmara com VTX integrado: servem quase todos os óculos analógicos.'",
+  "Ver más ofertas (": "Ver mais ofertas (",
+  "Drones y chasis con ese producto": "Drones e chassis com esse produto",
+  "Repuestos y accesorios": "Peças e acessórios",
+  "Otros resultados": "Outros resultados",
+  "(mostramos los 80 primeros)": "(mostramos os primeiros 80)"
  }
 }

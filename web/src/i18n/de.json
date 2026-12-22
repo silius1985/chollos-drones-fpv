@@ -331,7 +331,7 @@
   "Escríbenos a": "Schreib uns an",
   "y te añadimos.": "und wir nehmen dich auf.",
   "Escribe para comparar": "Tippen zum Vergleichen",
-  "Comparar": "Vergleichen",
+  "Comparar": "Vergleich",
   "Básicos para pilotos": "Grundausstattung für Piloten",
   "Chats": "Chats",
   "Elige un chat": "Chat wählen",
@@ -388,9 +388,97 @@
   "👥 Comunidad": "👥 Community",
   "Vídeo:": "Video:",
   "Digital (DJI, Walksnail, HDZero)": "Digital (DJI, Walksnail, HDZero)",
-  "Analógico": "Analog"
+  "Analógico": "Analog",
+  "Montar": "Bauen",
+  "Menú": "Menü",
+  "Menú principal": "Hauptmenü",
+  "Comprar": "Kaufen",
+  "Cerrar": "Schließen",
+  "♥ Mis favoritos": "♥ Meine Favoriten",
+  "Empezar en el FPV": "FPV-Einstieg",
+  "Algunos enlaces de ofertas pueden ser de afiliado · 2026 ·": "Einige Angebotslinks können Affiliate-Links sein · 2026 ·",
+  "Envío a": "Versand nach",
+  "📦 Envío a": "📦 Versand nach",
+  "País de envío": "Versandland",
+  "Más barato hoy": "Heute am günstigsten",
+  "Precio habitual": "Üblicher Preis",
+  "Mínimo que hemos visto": "Tiefster gesehener Preis",
+  "tienda": "Shop",
+  "tiendas": "Shops",
+  "1 tienda": "1 Shop",
+  "Packs y combos": "Sets und Combos",
+  "Evolución del precio": "Preisverlauf",
+  "El precio más bajo de cada día en las tiendas que seguimos.": "Der niedrigste Preis pro Tag in den Shops, die wir verfolgen.",
+  "¿Hay que pagar aduanas?": "Muss ich Zoll zahlen?",
+  "No. Todas las tiendas de esta página envían desde la Unión Europea y el precio ya incluye el IVA. Solo tienes que sumar los gastos de envío.": "Nein. Alle Shops auf dieser Seite versenden aus der Europäischen Union und die Preise enthalten bereits die MwSt. Dazu kommt nur der Versand.",
+  "Compara el precio de lo más buscado": "Preise der meistgesuchten Produkte",
+  "Emisoras y receptores": "Sender und Empfänger",
+  "Motores, stacks y piezas": "Motoren, Stacks und Teile",
+  "Rebajas reales sobre el precio habitual de cada tienda, con IVA y sin aduanas. ¿Has visto un chollo que no está? Súbelo y ganas 20 mAh.": "Echte Rabatte auf den üblichen Shoppreis, inkl. MwSt. und ohne Zoll. Fehlt ein Deal? Poste ihn und erhalte 20 mAh.",
+  "Compra y vende entre pilotos, comparte tus vuelos y encuentra dónde volar. Todo gratis.": "Kaufen und verkaufen unter Piloten, Flüge teilen und Spots finden. Alles kostenlos.",
+  "También puedes": "Du kannst auch",
+  "Publicar un evento": "Event veröffentlichen",
+  "Anunciarte como piloto": "Dich als Pilot eintragen",
+  "Ofertas y precios de RadioMaster, BetaFPV, ExpressLRS, TBS, DJI, GEPRC, iFlight, SpeedyBee y de impresoras 3D Bambu Lab, Creality, ELEGOO, Anycubic y Prusa en tiendas de la UE.": "Angebote und Preise von RadioMaster, BetaFPV, ExpressLRS, TBS, DJI, GEPRC, iFlight, SpeedyBee und 3D-Druckern von Bambu Lab, Creality, ELEGOO, Anycubic und Prusa in EU-Shops.",
+  "Elige chasis, motores, controladora, vídeo, receptor, hélices y baterías en tiendas de la UE, mira el precio total al momento y comprueba que todo encaja.": "Wähle Rahmen, Motoren, Flugcontroller, Video, Empfänger, Propeller und Akkus aus EU-Shops, sieh sofort den Gesamtpreis und prüfe, ob alles passt."
  },
  "patterns": [
+  [
+   "^desde (\\d[\\d.,]*\\s€)$",
+   "ab {1}"
+  ],
+  [
+   "^(\\d+) tiendas$",
+   "{1} Shops"
+  ],
+  [
+   "^Ver más ofertas \\((\\d+)\\)$",
+   "Mehr Angebote ({1})"
+  ],
+  [
+   "^(.+): precio más barato desde (.+) \\((\\d+) tiendas\\) · RadarFPV$",
+   "{1} Preis: günstigster ab {2} ({3} Shops) · RadarFPV"
+  ],
+  [
+   "^(.+): precio más barato desde (.+) \\(1 tienda\\) · RadarFPV$",
+   "{1} Preis: ab {2} in Europa · RadarFPV"
+  ],
+  [
+   "^¿Cuánto cuesta el (.+)\\?$",
+   "Was kostet die/der {1}?"
+  ],
+  [
+   "^El (.+) cuesta hoy desde (.+) hasta (.+), según la tienda y lo que incluya\\. El precio más habitual ronda los (.+)\\.$",
+   "{1} kostet heute zwischen {2} und {3}, je nach Shop und Lieferumfang. Der übliche Preis liegt bei etwa {4}."
+  ],
+  [
+   "^El (.+) cuesta hoy (\\d[\\d.,]*\\s€)\\.$",
+   "{1} kostet heute {2}."
+  ],
+  [
+   "^(.+): precio y disponibilidad · RadarFPV$",
+   "{1}: Preis und Verfügbarkeit · RadarFPV"
+  ],
+  [
+   "^Ahora mismo no hay stock del (.+) en las tiendas que seguimos\\. El último precio que vimos fue (.+)\\. Lo revisamos cada 4 horas\\.$",
+   "{1} ist in den Shops, die wir verfolgen, derzeit nicht verfügbar. Der letzte Preis war {2}. Wir prüfen alle 4 Stunden."
+  ],
+  [
+   "^(\\d+) ofertas de (.+) con precio final y sin aduanas en tiendas de España y Europa\\. Precios revisados cada 4 horas\\.$",
+   "{1} {2|t}-Angebote zum Endpreis und ohne Zoll in Shops in Spanien und Europa. Preise alle 4 Stunden geprüft."
+  ],
+  [
+   "^(.+) · Envío desde (.+), sin aduanas$",
+   "{1} · Versand aus {2|t}, ohne Zoll"
+  ],
+  [
+   "^(.+) · Envío desde ([^,(]+)$",
+   "{1} · Versand aus {2|t}"
+  ],
+  [
+   "^(.+) · Almacén en la UE, sin aduanas$",
+   "{1} · EU-Lager, ohne Zoll"
+  ],
   [
    "^(\\d+) ofertas de (.+) para drones FPV en tiendas de España y Europa, con precio final con IVA y sin aduanas\\. Se actualiza cada 4 horas\\.$",
    "{1} Angebote für FPV-{2|t} in Shops in Spanien und Europa, Endpreis inkl. MwSt. und ohne Zoll. Alle 4 Stunden aktualisiert."
@@ -498,6 +586,10 @@
   [
    "^Buscar más (.+) en el comparador$",
    "Mehr {1|t} im Preisvergleich finden"
+  ],
+  [
+   "^(.+) · (\\d+) ofertas$",
+   "{1|t} · {2} Angebote"
   ]
  ],
  "months": [
@@ -915,6 +1007,11 @@
   "'Tienes la cámara pero te falta el transmisor de vídeo (VTX).'": "'Du hast die Kamera, aber es fehlt der Videosender (VTX).'",
   "'Tienes el transmisor de vídeo pero te falta la cámara.'": "'Du hast den Videosender, aber es fehlt die Kamera.'",
   "'Cámara y transmisor analógicos: tienes las dos piezas. Valen casi todas las gafas analógicas.'": "'Analoge Kamera und Sender: du hast beide Teile. Fast jede analoge Brille passt.'",
-  "'Cámara con VTX integrado: valen casi todas las gafas analógicas.'": "'Kamera mit integriertem VTX: fast jede analoge Brille passt.'"
+  "'Cámara con VTX integrado: valen casi todas las gafas analógicas.'": "'Kamera mit integriertem VTX: fast jede analoge Brille passt.'",
+  "Ver más ofertas (": "Mehr Angebote (",
+  "Drones y chasis con ese producto": "Drohnen und Rahmen mit diesem Produkt",
+  "Repuestos y accesorios": "Ersatzteile und Zubehör",
+  "Otros resultados": "Weitere Ergebnisse",
+  "(mostramos los 80 primeros)": "(die ersten 80)"
  }
 }

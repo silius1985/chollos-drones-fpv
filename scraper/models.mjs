@@ -34,6 +34,8 @@ export const MODELS = [
   { d: true, n: "DJI Mini 4K", q: ["dji mini 4k"] },
   { d: true, n: "DJI Air 3S", q: ["air 3s"] },
   { d: true, n: "DJI Mavic 4 Pro", q: ["mavic 4 pro"] },
+  { n: "DJI O4 Air Unit Wide", q: ["o4 wide air unit", "o4 air unit wide", "dji o4 wide"], x: ["bnf", "pnp", "rtf", "drone", "frame", "nazgul", "cinewhoop", "flytimes", "firefly", "explorer", "flylens", "filtr", "uv"] },
+  { d: true, n: "DJI Avata 360", q: ["avata 360"] },
   { n: "DJI O4 Air Unit Pro", q: ["dji o4 pro", "o4 pro air unit", "o4 air unit pro"], x: ["bnf", "pnp", "rtf", "drone", "frame", "nazgul", "cinewhoop"] },
   { n: "DJI O4 Air Unit Lite", q: ["dji o4 lite", "o4 lite air unit", "o4 air unit lite"], x: ["bnf", "pnp", "rtf", "drone", "frame", "nazgul", "cinewhoop"] },
   { n: "DJI O4 Air Unit", q: ["o4 air unit"], x: ["bnf", "pnp", "rtf", "drone", "frame", "nazgul", "cinewhoop", "pro", "lite"] },

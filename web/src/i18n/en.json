@@ -388,9 +388,97 @@
   "👥 Comunidad": "👥 Community",
   "Vídeo:": "Video:",
   "Digital (DJI, Walksnail, HDZero)": "Digital (DJI, Walksnail, HDZero)",
-  "Analógico": "Analog"
+  "Analógico": "Analog",
+  "Montar": "Build",
+  "Menú": "Menu",
+  "Menú principal": "Main menu",
+  "Comprar": "Shop",
+  "Cerrar": "Close",
+  "♥ Mis favoritos": "♥ My favourites",
+  "Empezar en el FPV": "Getting started in FPV",
+  "Algunos enlaces de ofertas pueden ser de afiliado · 2026 ·": "Some deal links may be affiliate links · 2026 ·",
+  "Envío a": "Ship to",
+  "📦 Envío a": "📦 Ship to",
+  "País de envío": "Shipping country",
+  "Más barato hoy": "Cheapest today",
+  "Precio habitual": "Typical price",
+  "Mínimo que hemos visto": "Lowest we’ve seen",
+  "tienda": "shop",
+  "tiendas": "shops",
+  "1 tienda": "1 shop",
+  "Packs y combos": "Bundles and combos",
+  "Evolución del precio": "Price history",
+  "El precio más bajo de cada día en las tiendas que seguimos.": "The lowest price each day across the shops we follow.",
+  "¿Hay que pagar aduanas?": "Do I have to pay customs?",
+  "No. Todas las tiendas de esta página envían desde la Unión Europea y el precio ya incluye el IVA. Solo tienes que sumar los gastos de envío.": "No. Every shop on this page ships from the European Union and prices already include VAT. You only need to add shipping.",
+  "Compara el precio de lo más buscado": "Compare prices of the most searched",
+  "Emisoras y receptores": "Radios and receivers",
+  "Motores, stacks y piezas": "Motors, stacks and parts",
+  "Rebajas reales sobre el precio habitual de cada tienda, con IVA y sin aduanas. ¿Has visto un chollo que no está? Súbelo y ganas 20 mAh.": "Real discounts on each shop’s usual price, VAT included and no customs. Seen a deal that’s missing? Post it and earn 20 mAh.",
+  "Compra y vende entre pilotos, comparte tus vuelos y encuentra dónde volar. Todo gratis.": "Buy and sell between pilots, share your flights and find places to fly. All free.",
+  "También puedes": "You can also",
+  "Publicar un evento": "Post an event",
+  "Anunciarte como piloto": "List yourself as a pilot",
+  "Ofertas y precios de RadioMaster, BetaFPV, ExpressLRS, TBS, DJI, GEPRC, iFlight, SpeedyBee y de impresoras 3D Bambu Lab, Creality, ELEGOO, Anycubic y Prusa en tiendas de la UE.": "Deals and prices for RadioMaster, BetaFPV, ExpressLRS, TBS, DJI, GEPRC, iFlight, SpeedyBee and 3D printers from Bambu Lab, Creality, ELEGOO, Anycubic and Prusa in EU shops.",
+  "Elige chasis, motores, controladora, vídeo, receptor, hélices y baterías en tiendas de la UE, mira el precio total al momento y comprueba que todo encaja.": "Pick frame, motors, flight controller, video, receiver, props and batteries from EU shops, see the total price instantly and check that everything fits."
  },
  "patterns": [
+  [
+   "^desde (\\d[\\d.,]*\\s€)$",
+   "from {1}"
+  ],
+  [
+   "^(\\d+) tiendas$",
+   "{1} shops"
+  ],
+  [
+   "^Ver más ofertas \\((\\d+)\\)$",
+   "See more deals ({1})"
+  ],
+  [
+   "^(.+): precio más barato desde (.+) \\((\\d+) tiendas\\) · RadarFPV$",
+   "{1} price: cheapest from {2} ({3} shops) · RadarFPV"
+  ],
+  [
+   "^(.+): precio más barato desde (.+) \\(1 tienda\\) · RadarFPV$",
+   "{1} price: from {2} in Europe · RadarFPV"
+  ],
+  [
+   "^¿Cuánto cuesta el (.+)\\?$",
+   "How much does the {1} cost?"
+  ],
+  [
+   "^El (.+) cuesta hoy desde (.+) hasta (.+), según la tienda y lo que incluya\\. El precio más habitual ronda los (.+)\\.$",
+   "The {1} costs from {2} to {3} today, depending on the shop and what is included. The typical price is around {4}."
+  ],
+  [
+   "^El (.+) cuesta hoy (\\d[\\d.,]*\\s€)\\.$",
+   "The {1} costs {2} today."
+  ],
+  [
+   "^(.+): precio y disponibilidad · RadarFPV$",
+   "{1}: price and availability · RadarFPV"
+  ],
+  [
+   "^Ahora mismo no hay stock del (.+) en las tiendas que seguimos\\. El último precio que vimos fue (.+)\\. Lo revisamos cada 4 horas\\.$",
+   "The {1} is currently out of stock in the shops we follow. The last price we saw was {2}. We check every 4 hours."
+  ],
+  [
+   "^(\\d+) ofertas de (.+) con precio final y sin aduanas en tiendas de España y Europa\\. Precios revisados cada 4 horas\\.$",
+   "{1} {2|t} deals at final prices with no customs in shops across Spain and Europe. Prices checked every 4 hours."
+  ],
+  [
+   "^(.+) · Envío desde (.+), sin aduanas$",
+   "{1} · Ships from {2|t}, no customs"
+  ],
+  [
+   "^(.+) · Envío desde ([^,(]+)$",
+   "{1} · Ships from {2|t}"
+  ],
+  [
+   "^(.+) · Almacén en la UE, sin aduanas$",
+   "{1} · EU warehouse, no customs"
+  ],
   [
    "^(\\d+) ofertas de (.+) para drones FPV en tiendas de España y Europa, con precio final con IVA y sin aduanas\\. Se actualiza cada 4 horas\\.$",
    "{1} deals on FPV {2|tl} in shops across Spain and Europe, final price with VAT and no customs. Updated every 4 hours."
@@ -498,6 +586,10 @@
   [
    "^Buscar más (.+) en el comparador$",
    "Find more {1|t} in the price comparison"
+  ],
+  [
+   "^(.+) · (\\d+) ofertas$",
+   "{1|t} · {2} deals"
   ]
  ],
  "months": [
@@ -915,6 +1007,11 @@
   "'Tienes la cámara pero te falta el transmisor de vídeo (VTX).'": "'You have the camera but you still need the video transmitter (VTX).'",
   "'Tienes el transmisor de vídeo pero te falta la cámara.'": "'You have the video transmitter but you still need the camera.'",
   "'Cámara y transmisor analógicos: tienes las dos piezas. Valen casi todas las gafas analógicas.'": "'Analog camera and transmitter: you have both parts. Almost any analog goggles will work.'",
-  "'Cámara con VTX integrado: valen casi todas las gafas analógicas.'": "'Camera with built-in VTX: almost any analog goggles will work.'"
+  "'Cámara con VTX integrado: valen casi todas las gafas analógicas.'": "'Camera with built-in VTX: almost any analog goggles will work.'",
+  "Ver más ofertas (": "See more deals (",
+  "Drones y chasis con ese producto": "Drones and frames with that product",
+  "Repuestos y accesorios": "Spare parts and accessories",
+  "Otros resultados": "Other results",
+  "(mostramos los 80 primeros)": "(showing the first 80)"
  }
 }
