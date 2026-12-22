@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:40:20.665Z",
+ "updated": "2026-12-22T01:08:45.098Z",
  "items": [
   {
    "title": "DJI Osmo 360 II Approval Falls in the FCC's 30-Day Set-Aside Window",
@@ -33,6 +33,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El kit de DroneShield actualiza 10 detectores de drones RfPatrol a la vez, sin conexión"
+  },
+  {
+   "title": "I Made A $3 FPV Goggles That Actually Works! This is Game Changer!",
+   "url": "https://oscarliang.com/diy-fpv-goggles-phone/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-21T20:40:05.000Z",
+   "image": "https://oscarliang.com/wp-content/uploads/2026/12/Make-DIY-FPV-Goggles-cheapest-budget-android-phone-analog.jpg",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "¡He fabricado unas gafas FPV por 3 $ que realmente funcionan! ¡Esto cambia las reglas del juego!"
   },
   {
    "title": "Coventry Police's Week-Old $8,000 Drone Finds Missing Woman in Woods",
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Agentes federales: Los mensajes del caso de drogas de Reddit mencionan una entrega con dron en una cárcel del condado"
-  },
-  {
-   "title": "Spray Drone Pilot Hit 27,000 Acres and Is Still Waiting on the FAA",
-   "url": "https://dronexl.co/2026/12/15/pennsylvania-spray-drone-operator-27000-acres-faa-44807-delays/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-15T11:14:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-agras-spray-drone-cornfield-asdc.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "El piloto de un dron pulverizador ha cubierto 27 000 acres y sigue esperando la aprobación de la FAA"
   }
  ]
 }
