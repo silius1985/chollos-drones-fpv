@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-22T11:41:28.655Z",
+ "updated": "2026-12-22T12:08:20.228Z",
  "items": [
+  {
+   "title": "Army's First DZYNE Order Is Dronebusters, the Jammer Driscoll Mocked",
+   "url": "https://dronexl.co/2026/12/22/army-dzyne-dronebuster-500-million-counter-drone-idiq/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T11:33:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dzyne-dronebuster-us-army-soldier-palau.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El primer pedido del Ejército a DZYNE son los Dronebusters, los inhibidores de los que se burló Driscoll"
+  },
+  {
+   "title": "DroneXL Marketplace Passes 50 Drone Businesses in 12 Days",
+   "url": "https://dronexl.co/2026/12/22/dronexl-marketplace-50-drone-service-providers/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T11:18:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dronexl-drone-service-providers-map-52-providers.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "DroneXL Marketplace supera las 50 empresas de drones en 12 días"
+  },
+  {
+   "title": "Denton's September Drone Hub Rules Drew No Public Speakers",
+   "url": "https://dronexl.co/2026/12/22/denton-texas-drone-delivery-hub-rules-flytrex/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T11:02:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/07/flytrex-delivery-drone-cargo-box-2026-07-29.jpg",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Las normas de septiembre de Denton para el centro de drones no atrajeron a ningún orador público"
+  },
   {
    "title": "Ukrainian Ground Robot Fights Back, Nets Russian Fiber-Optic FPV Drone",
    "url": "https://dronexl.co/2026/12/22/ukraine-ground-robot-net-gun-fiber-optic-fpv-drone-signum/",
@@ -1619,39 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Dronetag afirma que los hackers robaron registros de propietarios y accedieron a documentos militares"
-  },
-  {
-   "title": "Sheep Followed a DJI Mini 4 Pro to Food, but Not Into a Pen",
-   "url": "https://dronexl.co/2026/12/15/sheep-follow-drone-food-swansea-study-dji-mini-4-pro/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-15T13:21:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/sheep-follow-drone-feeding-trough-swansea.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Unas ovejas siguieron a un DJI Mini 4 Pro hasta la comida, pero no hasta el corral"
-  },
-  {
-   "title": "Taiwan's $972M Drone Tender Bans Chinese Parts Down to the Brand Name",
-   "url": "https://dronexl.co/2026/12/15/taiwan-drone-tender-972-million-no-chinese-parts/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-15T12:50:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/taiwan-ncsist-chien-hsiang-loitering-munition.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La licitación de drones de Taiwán, por valor de 972 millones de dólares, prohíbe las piezas chinas hasta el nombre de la marca"
-  },
-  {
-   "title": "DOJ Says Trump's Arch Is Needed for 'Drone and Countersniper Fire'",
-   "url": "https://dronexl.co/2026/12/15/trump-arch-drone-counter-sniper-doj-dc-circuit-stay/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-15T12:31:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/memorial-circle-triumphal-arch-rendering.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Departamento de Justicia afirma que el arco de Trump es necesario para «los drones y los disparos de los francotiradores enemigos»"
   }
  ]
 }
