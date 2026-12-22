@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T10:32:06.058Z",
+ "updated": "2026-12-22T10:44:32.234Z",
  "items": [
+  {
+   "title": "Hillsborough Blood Drones Go Live, Covering 70 of 900 Square Miles",
+   "url": "https://dronexl.co/2026/12/22/hillsborough-blood-drones-live-december/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T10:02:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/hillsborough-blood-drone-tether-winch-payload-box.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los drones de transporte de sangre de Hillsborough entran en funcionamiento, cubriendo 70 de las 900 millas cuadradas"
+  },
   {
    "title": "Alejandro, combatiente español en Ucrania: “Vi un dron FPV delante de mí y me puse el arma debajo de la mandíbula; si me tiene que quitar la vida el dron, me la quito yo”",
    "url": "https://www.xataka.com/magnet/alejandro-combatiente-espanol-ucrania-vi-dron-fpv-delante-mi-me-puse-arma-debajo-mandibula-me-tiene-que-quitar-vida-dron-me-quito-yo",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Hermeus consigue un contrato récord de 1150 millones de dólares con la DIU, aunque aún no se ha anunciado quién será el comprador del servicio"
-  },
-  {
-   "title": "General Atomics Bets $600M on Reopening the Reaper Line It Shut",
-   "url": "https://dronexl.co/2026/12/15/general-atomics-600-million-restart-mq-9-reaper-production/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-15T11:56:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/general-atomics-mq-9a-block-5-reaper-in-flight.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "General Atomics apuesta 600 millones de dólares por la reapertura de la línea de producción de los Reaper que había cerrado"
   }
  ]
 }
