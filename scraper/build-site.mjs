@@ -194,7 +194,7 @@ function ofertasBlock({ path, sec, sub, list, h, lead, home }) {
     .replace('<div class="of-subs" id="ofSubs"></div>', subs ? `<div class="of-subs" id="ofSubs">${subs}</div>` : "")
     .replace('<div class="grid" id="ofGrid"></div>', `<div class="grid" id="ofGrid">${shown.slice(0, PAGE_N).map((d) => card(d)).join("") || `<div class="of-empty">${empty}</div>`}</div>`)
     .replace('<button type="button" class="btn p ofmore" id="ofMore">Ver más ofertas</button>', shown.length > PAGE_N ? `<button type="button" class="btn p ofmore" id="ofMore">Ver más ofertas (${shown.length - PAGE_N})</button>` : "")
-    .replace('<p class="sample" id="ofStores"></p>', `${home ? "" : P.adBanner}{{PRECIOS_${sub ? slug(sub) : sec}}}`)
+    .replace('<p class="sample" id="ofStores"></p>', home ? "" : `${P.adBanner}{{PRECIOS_${sub ? slug(sub) : sec}}}`)
     .replace(/<span id="ofUpd">[^<]*<\/span>/, `<span id="ofUpd">Actualizado hace ${agoTxt} · ${shown.length} ofertas</span>`);
   if (!home) html = html.replace(/<h2>Todas las ofertas<\/h2>\s*<p class="lead">[\s\S]*?<\/p>/, `${crumbs(sub ? [["ofertas/" + SECS.find((s) => s[0] === sec)[2], SECS.find((s) => s[0] === sec)[1]], [null, sub]] : [[null, SECS.find((s) => s[0] === sec)[1]]], L)}<h1 class="ph1">${esc(h)}</h1><p class="lead">${esc(lead)}</p>`);
   html += `\n<script>window.OF=${json({ sec, sub: sub || undefined, v: DEALS_V })}</script>`;
@@ -427,6 +427,8 @@ function pricesBlock(k, path) {
   const PARTE = /\b(arm|arms|brazo|brazos|replacement|repuesto|recambio|spare|ersatz|bras|case|funda|estuche|bag|bolsa|protector|guard|strap|correa|lanyard|sticker|pegatina|skin|screw|tornillo|cable|antenna strap|mount|soporte|lens|lente|film|canopy|bumper|stand|tpu|mod|upgrade kit|parts|pieza|piezas|sostituzione|ricambio)\b/;
   const PARA = /\b(for|pour|fur|fuer|para|per|voor|pro|do|na|til|for|fur|compatible|compatibles|kompatibel|compatibile|compativel|dla|pentru|za)\b/;
   const ACC = /\b(gimbal|gimbals|gimbaly|support|drapeau|flag|filter|filters|filtre|filtres|filtro|filtri|filtr|protection|protezione|schutz|presentoir|display|landing|atterrissage|sunnylife|startrc|battery|batterie|batteries|akku|bateria|baterias|batteria|batterij|charger|chargeur|ladegerat|cargador|caricatore|hub|propeller|propellers|props|helice|helices|eliche|hélices|guard|guards|skins?|stickers?|lanyard|sling|backpack|rucksack|mochila|tasche|valise|koffer|hardcase|neck|joystick|sticks?|ends|tpu|mount|holder|halter|lens|screen protector|tempered|glass|foam|insert|faceplate|antenna|antenne|antena|cover|cap|clip|strap|band|headstrap|adapter|adaptateur|adattatore|adaptador|ladeadapter|add on|module bay|supporto|tracolla|accu|care|refresh|plan|connector|connettore|conector|coassiale|coax|cavo|kabel|cooling|raffreddamento|nd|shell|upgrade|aggiornamento|replacement|mod|cocka|cocky|nahradni)\b/;
+  const NOTNEW = /\b(usato|used|occasion|gebraucht|refurbished|second hand|segunda mano|reacondicionad\w|reconditionne|uzywan\w|tweedehands)\b/;
+  const PIEZA2 = /\b(obiektyw|engine bell|motor bell|dzwonek|gimbale|transmission module|modul transmisji|module de transmission|modulo de transmision|modulo di trasmissione)\b/;
   const FRAME = /\b(frame|frames|telaio|chassis|rahmen|rama|ramka|remas|cuadro|marco|canopy|body kit|shell)\b/;
   const idx = CAT ? CAT.items.map((it) => nrm(it[0])) : [];
   const median = (a) => { const b = [...a].sort((x, y) => x - y); return b[Math.floor(b.length / 2)]; };
@@ -435,7 +437,7 @@ function pricesBlock(k, path) {
     const qs = m.q.map((q) => nrm(q).trim()), xs = (m.x || []).map((x) => nrm(x));
     let hits = [];
     CAT.items.forEach((it, i) => {
-      if (isForeignScript(it[0]) || /wypozyczen|rental|alquiler|verleih/.test(idx[i])) return;
+      if (isForeignScript(it[0]) || /wypozyczen|rental|alquiler|verleih/.test(idx[i]) || NOTNEW.test(idx[i]) || PIEZA2.test(idx[i])) return;
       const t = idx[i];
       const q = qs.find((q) => q.split(" ").every((w) => t.includes(` ${w} `)));
       if (!q || xs.some((x) => t.includes(x)) || PARTE.test(t)) return;
@@ -445,6 +447,9 @@ function pricesBlock(k, path) {
       const pos = t.indexOf(` ${q.split(" ")[0]} `), before = t.slice(0, pos);
       if (PARA.test(before)) return;
       if (!m.self && ACC.test(t) && !/\b(combo|bnf|rtf|pnp|fly more|kit completo|bundle)\b/.test(t)) return;
+      if (m.d && !m.p && /\b(motors?|moteurs?|motore|motoren)\b/.test(t) && !/\b(bnf|rtf|pnp|combo|kit)\b/.test(t)) return;
+      if (m.d && /^ (radiocommande|controller|remote|control remoto|fernsteuerung|radiocomando|aparatura) /.test(t) && !/radiomaster|tango|jumper/i.test(m.n)) return;
+      if (m.lo && it[1] < m.lo) return; // precio imposible para el producto completo: es un repuesto
       if (m.d && FRAME.test(t) && !/\b(bnf|rtf|pnp|combo)\b/.test(t)) return;
       hits.push(it);
     });
