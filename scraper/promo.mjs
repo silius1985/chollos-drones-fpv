@@ -85,4 +85,6 @@ export const PROMOS = {
   ariesrc_gr: { plat: "prestashop16", pages: 5, list: "https://www.ariesrc.gr/gr/specials" },
   premium_modellbau_de: { plat: "shopware", pages: 6, list: "https://www.premium-modellbau.de/sonderangebote/" },
   fpvcopter_de: { plat: "shopware", pages: 5, list: "https://fpvcopter.de/sale/" },
+  flashrc_com: { plat: "prestashop", pages: 8, list: "https://www.flashrc.com/fr/promotions" },
+  camforpro_com: { plat: "shopware", pages: 5, list: "https://www.camforpro.com/sale/" },
 };

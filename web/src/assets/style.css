@@ -520,3 +520,4 @@ a.btn{text-decoration:none}
 .deal .ph{overflow:hidden}.deal .ph img{position:absolute;inset:0}
 .bticker{margin-top:6px}
 @media (min-width:761px) and (max-width:1420px){.nav{flex-wrap:wrap;height:auto!important;padding-block:10px;gap:8px 14px}.logo{margin-right:auto}.nav .scroll{order:3;flex:1 0 100%}html{scroll-padding-top:130px}}
+.deal .ph.no{background:radial-gradient(circle at 50% 40%,#1c222b,#0f1217)}.noimg{font-size:54px;line-height:1;opacity:.9}.deal .mkv{font-size:13px;color:var(--lime)}

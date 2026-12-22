@@ -4,6 +4,7 @@ import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
 import { gunzipSync } from "node:zlib";
 import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD, MODERN, OUTDATED, TOOLS_KEEP, TOOLS_DROP, isEssential } from "./sources.mjs";
+import { PROMOS, readPromo } from "./promo.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
@@ -284,14 +285,18 @@ async function schema(src) {
       let html; try { html = await get(url); } catch { return; }
       fetched++;
       const r = parseProduct(html);
-      SC[url] = { t: now, r, v: SCHEMA_VER };
+      // Si la tienda baja el precio, guardamos el anterior: es una rebaja real aunque ella no la anuncie (dura 14 días)
+      const old = SC[url], keep = old?.drop && now - old.drop.t < 14 * 864e5 && r && r[1] < old.drop.was * 0.97 ? old.drop : null;
+      const drop = old?.r && r && old.r[3] === r[3] && r[1] <= old.r[1] * 0.9 && r[1] >= old.r[1] * 0.3 ? { was: old.r[1], t: now } : keep;
+      SC[url] = { t: now, r, v: SCHEMA_VER, ...(drop ? { drop } : {}) };
     }));
   }
   const out = []; let known = 0;
   for (const url of urls) {
     const c = SC[url]; if (!c || !c.r || now - c.t > SCHEMA_MAX_AGE) continue;
     known++;
-    const [title, price, was, currency, inStock, image, cats] = c.r;
+    let [title, price, was, currency, inStock, image, cats] = c.r;
+    if (!(was > price) && c.drop && now - c.drop.t < 14 * 864e5 && c.drop.was > price) was = c.drop.was;
     if (inStock) CATALOG.push({ src, title, url, price, was, currency, cats });
     if (was > price) out.push({ title, url, image, price, was, currency, inStock: !!inStock, cats });
   }
@@ -474,7 +479,23 @@ async function shopifyShips(src) {
 async function processSource(src) {
   try {
     src.ships = SHIPS[hostOf(src.base)] || null;
-    const items = await ADAPTERS[src.type](src);
+    // Además de los datos de cada producto, se lee la página de ofertas de la tienda (ahí sí viene el precio anterior)
+    let items = [], fallo = null;
+    try { items = await ADAPTERS[src.type](src); } catch (e) { fallo = e; }
+    if (PROMOS[src.id]) {
+      try {
+        const pr = await readPromo(PROMOS[src.id], get), have = new Set(items.map((x) => cleanUrl(x.url))), inCat = new Set(CATALOG.filter((c) => c.src === src).map((c) => cleanUrl(c.url)));
+        const imgs = new Map(Object.entries(SC).filter(([u]) => u.startsWith(src.base)).map(([u, c]) => [cleanUrl(u), c.r?.[5]]));
+        for (const x of pr) {
+          const cu = cleanUrl(x.url), cur = x.currency || src.currency || "EUR";
+          const it = { ...x, currency: cur, image: x.image || imgs.get(cu) || "" };
+          if (x.inStock && !inCat.has(cu)) CATALOG.push({ src, title: x.title, url: x.url, price: x.price, was: x.was, currency: cur, cats: "" });
+          if (!have.has(cu)) { have.add(cu); items.push(it); }
+        }
+        log.push(`    ${src.name}: ${pr.length} en su página de ofertas`);
+      } catch (e) { log.push(`    (página de ofertas de ${src.name}: ${e.message})`); }
+    }
+    if (fallo && !items.length) throw fallo;
     if (!src.ships && (src.type === "shopify" || src.detected === "shopify")) src.ships = await shopifyShips(src);
     let kept = 0;
     for (const it of src.world ? [] : items) { // las tiendas de fuera de la UE solo van al comparador
@@ -497,6 +518,7 @@ async function processSource(src) {
       const hotNow = TRENDING.some(([ws, w]) => w >= 25 && ws.some((x) => ` ${it.title.toLowerCase()} `.includes(` ${x} `)));
       if (discount < (hotNow ? 3 : MIN_DISCOUNT) || discount > 85) continue;
       // Nada de secciones de outlet, liquidación o fin de serie: suelen ser productos desfasados
+      if (/\b(open box|demo unit|demo-?ger|reconditionn|refurb|renewed|vystavn|rozbalen|powystaw|gebraucht|occasion|usato|used)/i.test(it.title)) continue;
       if (OUTLET.some((w) => ` ${it.title} ${it.cats} ${it.url} `.toLowerCase().includes(w))) continue;
       let cls = classify(it);
       if (!cls) continue;

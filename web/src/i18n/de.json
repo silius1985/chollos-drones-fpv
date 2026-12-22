@@ -424,6 +424,10 @@
  },
  "patterns": [
   [
+   "^en otras desde (.+)$",
+   "woanders ab {1}"
+  ],
+  [
    "^desde (\\d[\\d.,]*\\s€)$",
    "ab {1}"
   ],
@@ -1012,6 +1016,7 @@
   "Drones y chasis con ese producto": "Drohnen und Rahmen mit diesem Produkt",
   "Repuestos y accesorios": "Ersatzteile und Zubehör",
   "Otros resultados": "Weitere Ergebnisse",
-  "(mostramos los 80 primeros)": "(die ersten 80)"
+  "(mostramos los 80 primeros)": "(die ersten 80)",
+  "en otras desde ": "woanders ab "
  }
 }
