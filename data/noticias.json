@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:32:55.229Z",
+ "updated": "2026-12-22T14:41:44.848Z",
  "items": [
   {
    "title": "Best DJI G3 Analog Mod -- TinkerGlass? Or Visor! // HEAD TO HEAT SHOOTOUT",
@@ -11,7 +11,8 @@
    "tag": "DJI",
    "fpv": true,
    "hot": "Visor",
-   "video": true
+   "video": true,
+   "title_es": "El mejor mod analógico para la DJI G3: ¿TinkerGlass? ¡O Visor! // COMPARATIVA DE VISORES TÉRMICOS"
   },
   {
    "title": "CAA Lets FPV UK Members Fly Whoops Without a Spotter. US Rules Don't",
@@ -21,7 +22,8 @@
    "date": "2026-12-22T13:58:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/betafpv-meteor65-tiny-whoop-fpv-drone.webp",
    "tag": "Normativa",
-   "fpv": false
+   "fpv": false,
+   "title_es": "La CAA permite a los miembros de FPV UK volar «whoops» sin observador. La normativa estadounidense no lo permite"
   },
   {
    "title": "ACLED: Air and Drone Strikes Up 63% as Drones Spread to Gangs",
@@ -31,7 +33,8 @@
    "date": "2026-12-22T13:44:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukrainian-fpv-drone-operator-91st-anti-tank-battalion.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "ACLED: Los ataques aéreos y con drones aumentan un 63 % a medida que los drones se extienden entre las bandas"
   },
   {
    "title": "Eve Air Mobility completes full eVTOL transition to wing-borne flight",
@@ -41,7 +44,8 @@
    "date": "2026-12-22T13:40:39.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Eve Air Mobility completa la transición total del eVTOL al vuelo con alas"
   },
   {
    "title": "Canadian Gunners Test Low-Cost Drones From Five Firms to Aim Artillery",
