@@ -481,10 +481,12 @@ async function processSource(src) {
     src.ships = SHIPS[hostOf(src.base)] || null;
     // Además de los datos de cada producto, se lee la página de ofertas de la tienda (ahí sí viene el precio anterior)
     let items = [], fallo = null;
+    // (primero la página de ofertas: si se piden antes cientos de fichas, algunas tiendas cortan el acceso)
+    let pr = null; if (PROMOS[src.id]) { try { pr = await readPromo(PROMOS[src.id], get); } catch (e) { log.push(`    (página de ofertas de ${src.name}: ${e.message})`); } }
     try { items = await ADAPTERS[src.type](src); } catch (e) { fallo = e; }
-    if (PROMOS[src.id]) {
+    if (pr) {
       try {
-        const pr = await readPromo(PROMOS[src.id], get), have = new Set(items.map((x) => cleanUrl(x.url))), inCat = new Set(CATALOG.filter((c) => c.src === src).map((c) => cleanUrl(c.url)));
+        const have = new Set(items.map((x) => cleanUrl(x.url))), inCat = new Set(CATALOG.filter((c) => c.src === src).map((c) => cleanUrl(c.url)));
         const imgs = new Map(Object.entries(SC).filter(([u]) => u.startsWith(src.base)).map(([u, c]) => [cleanUrl(u), c.r?.[5]]));
         for (const x of pr) {
           const cu = cleanUrl(x.url), cur = x.currency || src.currency || "EUR";
@@ -518,6 +520,7 @@ async function processSource(src) {
       const hotNow = TRENDING.some(([ws, w]) => w >= 25 && ws.some((x) => ` ${it.title.toLowerCase()} `.includes(` ${x} `)));
       if (discount < (hotNow ? 3 : MIN_DISCOUNT) || discount > 85) continue;
       // Nada de secciones de outlet, liquidación o fin de serie: suelen ser productos desfasados
+      if (/\b(curso|cursos|carnet de dron|examen aesa|formaci[oó]n|schulung|lehrgang|szkolenie|kurz|corso)\b/i.test(it.title)) continue;
       if (/\b(open box|demo unit|demo-?ger|reconditionn|refurb|renewed|vystavn|rozbalen|powystaw|gebraucht|occasion|usato|used)/i.test(it.title)) continue;
       if (OUTLET.some((w) => ` ${it.title} ${it.cats} ${it.url} `.toLowerCase().includes(w))) continue;
       let cls = classify(it);

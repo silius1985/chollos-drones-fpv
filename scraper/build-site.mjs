@@ -28,12 +28,14 @@ for (const d of deals.deals || []) if (!d.also && d.section === "fpv" && d.sub !
 const curated = await readData("curated.json", { deals: [] });
 const norma = await readData("normativa.json", { guia: [], historial: [] });
 const seen = new Set();
-const dupKey = (d) => `${d.store}|${d.title.toLowerCase()}|${d.price}`;
+// la misma ficha en dos idiomas o repetida: misma tienda, mismos precios y mismo comienzo de nombre
+const dupKey = (d) => `${d.store}|${d.price}|${d.was}|${d.title.toLowerCase().split(/[^\p{L}\d]+/u).slice(0, 4).join(" ")}`;
 const ALL = [...(deals.deals || []), ...(curated.deals || [])]
-  .filter((d) => d && d.url && !isForeignScript(d.title) && !seen.has(d.url) && seen.add(d.url) && !seen.has(dupKey(d)) && seen.add(dupKey(d)));
+  .filter((d) => d && d.url && !isForeignScript(d.title) && !/\b(curso|cursos|carnet de dron|examen aesa)\b/i.test(d.title) && !seen.has(d.url) && seen.add(d.url) && !seen.has(dupKey(d)) && seen.add(dupKey(d)));
 // "Mínimo" solo si el precio ha bajado de verdad desde que lo seguimos (con un único precio visto no significa nada)
 const DHIST = await readData("history.json", {});
 for (const d of ALL) { const h = DHIST[d.id]?.prices || []; d.lowest = h.length > 1 && d.price <= Math.min(...h.map((x) => x.p)) && Math.max(...h.map((x) => x.p)) > d.price * 1.02; }
+for (const d of ALL) if (d.discount < 10) d.score = (d.score || 0) - 70; // las rebajas pequeñas, detrás de los chollos de verdad
 for (const d of ALL) if (d.section === "fpv") d.sub = refineSub(d.title, d.sub);
 const UPDATED = [deals.updated, curated.updated].filter(Boolean).sort().pop() || NOW.toISOString();
 const STORES_OK = (deals.stores || []).filter((s) => s.ok).length || new Set(ALL.map((d) => d.store)).size;
@@ -206,7 +208,7 @@ function pricesBlock(k, path) {
   const PARA = /\b(for|pour|fur|fuer|para|per|voor|pro|do|na|til|for|fur|compatible|compatibles|kompatibel|compatibile|compativel|dla|pentru|za)\b/;
   const ACC = /\b(gimbal|gimbals|gimbaly|support|drapeau|flag|filter|filters|filtre|filtres|filtro|filtri|filtr|protection|protezione|schutz|presentoir|display|landing|atterrissage|sunnylife|startrc|battery|batterie|batteries|akku|bateria|baterias|batteria|batterij|charger|chargeur|ladegerat|cargador|caricatore|hub|propeller|propellers|props|helice|helices|eliche|hélices|guard|guards|skins?|stickers?|lanyard|sling|backpack|rucksack|mochila|tasche|valise|koffer|hardcase|neck|joystick|sticks?|ends|tpu|mount|holder|halter|lens|screen protector|tempered|glass|foam|insert|faceplate|antenna|antenne|antena|cover|cap|clip|strap|band|headstrap|adapter|adaptateur|adattatore|adaptador|ladeadapter|add on|module bay|supporto|tracolla|accu|care|refresh|plan|connector|connettore|conector|coassiale|coax|cavo|kabel|cooling|raffreddamento|nd|shell|upgrade|aggiornamento|replacement|mod|cocka|cocky|nahradni)\b/;
   const NOTNEW = /\b(usato|used|occasion|gebraucht|refurbished|second hand|segunda mano|reacondicionad\w|reconditionne|uzywan\w|tweedehands)\b/;
-  const PIEZA2 = /\b(obiektyw|engine bell|motor bell|dzwonek|gimbale|transmission module|modul transmisji|module de transmission|modulo de transmision|modulo di trasmissione)\b/;
+  const PIEZA2 = /\b(obiektyw|engine bell|motor bell|dzwonek|gimbale|transmission module|modul transmisji|module de transmission|modulo de transmision|modulo di trasmissione|prenosovy modul|accessories|zubehor|accessoires|accesorios)\b/;
   const FRAME = /\b(frame|frames|telaio|chassis|rahmen|rama|ramka|remas|cuadro|marco|canopy|body kit|shell)\b/;
   const idx = CAT ? CAT.items.map((it) => nrm(it[0])) : [];
   const seen = new Set();
@@ -226,6 +228,8 @@ function pricesBlock(k, path) {
       if (!m.self && ACC.test(t) && !/\b(combo|bnf|rtf|pnp|fly more|kit completo|bundle)\b/.test(t)) return;
       if (m.d && !m.p && /\b(motors?|moteurs?|motore|motoren)\b/.test(t) && !/\b(bnf|rtf|pnp|combo|kit)\b/.test(t)) return;
       if (m.d && /^ (radiocommande|controller|remote|control remoto|fernsteuerung|radiocomando|aparatura) /.test(t) && !/radiomaster|tango|jumper/i.test(m.n)) return;
+      if (/\bo[34]\b|moonlight|goggles/i.test(m.n) && /\b(kamera|camera) $/.test(t)) return; // solo la cámara
+      if (m.p && /\bcamera\b/.test(t) && !/\bcombo\b/.test(t)) return;
       if (m.lo && it[1] < m.lo) return; // precio imposible para el producto completo: es un repuesto
       if (m.d && FRAME.test(t) && !/\b(bnf|rtf|pnp|combo)\b/.test(t)) return;
       hits.push(it);
@@ -246,7 +250,7 @@ function pricesBlock(k, path) {
 if (CAT) {
   const urls = new Set(ALL.map((d) => d.url)); let n = 0;
   for (const { m, sl, hits } of PRICE_PAGES) {
-    const solo = m.d ? hits.filter((h) => !PACK.test(h[0])) : hits, a = solo[0]; if (!a || a[1] < 20 || urls.has(a[3])) continue;
+    const solo = m.d ? hits.filter((h) => !PACK.test(h[0])) : hits, a = solo[0]; if (!a || a[1] < 20 || urls.has(a[3]) || /\b(paramotor\w*|rama|frame|rahmen|bausatz|modul\w*|kamera|camera|wtfpv|ohne|without|sin|bez)\b/i.test(a[0])) continue;
     const rest = solo.filter((h) => h[2] !== a[2]), b = rest[0], shops = new Set(solo.map((h) => h[2])).size;
     if (!b || shops < 4 || a[1] > b[1] * 0.9 || a[1] < b[1] * 0.6 || b[1] > median(solo.map((h) => h[1])) * 1.15) continue;
     const S = CAT.stores[a[2]] || [], com = /^DJI (Mini|Air|Mavic|Flip)/.test(m.n);
