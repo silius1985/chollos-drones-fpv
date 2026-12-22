@@ -570,6 +570,30 @@ async function processSource(src) {
 const queue = [...SOURCES, ...WORLD];
 await Promise.all(Array.from({ length: 8 }, async () => { while (queue.length) await processSource(queue.shift()); }));
 
+// ---------- Si una tienda falla hoy, se mantiene lo último que leímos (máximo 24 h) ----------
+// Algunas tiendas cortan de vez en cuando el acceso a la dirección que nos toca en GitHub; a la siguiente vuelta suelen ir bien.
+{
+  const KEEP = 24 * 36e5, LAST = new URL("../.cache/ultimo.json", import.meta.url), iso = now.toISOString();
+  let prev = { stores: [], deals: [] }, last = {};
+  try { prev = JSON.parse(await readFile(new URL("deals.json", DATA), "utf8")); } catch {}
+  try { last = JSON.parse(await readFile(LAST, "utf8")); } catch {}
+  const byName = new Map(prev.stores.map((x) => [x.name, x])), srcOf = new Map([...SOURCES, ...WORLD].map((x) => [x.name, x]));
+  const bySrc = {}; for (const c of CATALOG) (bySrc[c.src.id] ||= []).push([c.title, c.url, c.price, c.was, c.currency, c.cats]);
+  for (const st of stores) {
+    const src = srcOf.get(st.name), old = byName.get(st.name);
+    if (st.ok) { st.at = iso; if (src && bySrc[src.id]) last[src.id] = { t: Date.now(), c: bySrc[src.id] }; continue; }
+    const at = old?.ok ? old.at || prev.updated : null, L = src && last[src.id];
+    if (at && Date.now() - new Date(at) < KEEP) {
+      const mine = prev.deals.filter((d) => d.store === st.name); deals.push(...mine);
+      Object.assign(st, { ok: true, stale: true, at, items: old.items, deals: mine.length, ships: old.ships || null }); delete st.error;
+      console.log(`    ${st.name}: falla hoy, se mantienen ${mine.length} ofertas de ${at.slice(0, 16)}`);
+    }
+    if (L && Date.now() - L.t < KEEP && !bySrc[src.id]) for (const [title, url, price, was, currency, cats] of L.c) CATALOG.push({ src, title, url, price, was, currency, cats });
+  }
+  for (const k of Object.keys(last)) if (Date.now() - last[k].t > KEEP) delete last[k];
+  try { await mkdir(new URL("../.cache/", import.meta.url), { recursive: true }); await writeFile(LAST, JSON.stringify(last)); } catch {}
+}
+
 // Limpieza del histórico
 const cutoff = Date.now() - HISTORY_DAYS * 864e5;
 for (const [k, v] of Object.entries(history)) if (new Date(v.seen).getTime() < cutoff) delete history[k];
