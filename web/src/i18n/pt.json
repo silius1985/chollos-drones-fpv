@@ -184,7 +184,6 @@
   "Qué normas se aplican": "Que regras se aplicam",
   "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas": "RadarFPV · Promoções de drones e material FPV na Europa, a cada 4 horas",
   "RadarFPV, inicio": "RadarFPV, início",
-  "Rebajas reales de drones DJI, Autel, Insta360 y otras marcas buenas en El Corte Inglés, Fnac, PcComponentes, MediaMarkt, Amazon y más. Precio final, revisado cada 4 horas.": "Descontos reais em DJI, Autel, Insta360 e outras boas marcas no El Corte Inglés, Fnac, PcComponentes, MediaMarkt, Amazon e mais. Preço final, verificado a cada 4 horas.",
   "Recompensas": "Recompensas",
   "Recompensas: participa y gana visibilidad": "Recompensas: participa e ganha visibilidade",
   "Recompensas: participa y gana visibilidad · RadarFPV": "Recompensas: participa e ganha visibilidade · RadarFPV",
@@ -420,7 +419,12 @@
   "Publicar un evento": "Publicar um evento",
   "Anunciarte como piloto": "Anunciar-te como piloto",
   "Ofertas y precios de RadioMaster, BetaFPV, ExpressLRS, TBS, DJI, GEPRC, iFlight, SpeedyBee y de impresoras 3D Bambu Lab, Creality, ELEGOO, Anycubic y Prusa en tiendas de la UE.": "Ofertas e preços de RadioMaster, BetaFPV, ExpressLRS, TBS, DJI, GEPRC, iFlight, SpeedyBee e impressoras 3D Bambu Lab, Creality, ELEGOO, Anycubic e Prusa em lojas da UE.",
-  "Elige chasis, motores, controladora, vídeo, receptor, hélices y baterías en tiendas de la UE, mira el precio total al momento y comprueba que todo encaja.": "Escolhe chassi, motores, controladora, vídeo, recetor, hélices e baterias em lojas da UE, vê logo o preço total e confirma que tudo encaixa."
+  "Elige chasis, motores, controladora, vídeo, receptor, hélices y baterías en tiendas de la UE, mira el precio total al momento y comprueba que todo encaja.": "Escolhe chassi, motores, controladora, vídeo, recetor, hélices e baterias em lojas da UE, vê logo o preço total e confirma que tudo encaixa.",
+  "Cámaras de acción": "Câmaras de ação",
+  "Ofertas de cámaras de acción": "Ofertas de câmaras de ação",
+  "Rebajas reales en cámaras GoPro, Insta360 y DJI Osmo Action en MediaMarkt, tiendas de fotografía y tiendas de drones de España y Europa. Precio final, revisado cada 4 horas.": "Descontos reais em câmaras GoPro, Insta360 e DJI Osmo Action na MediaMarkt, lojas de fotografia e lojas de drones de Espanha e da Europa. Preço final, verificado a cada 4 horas.",
+  "Ahora mismo no hay rebajas reales de cámaras de acción. En cuanto aparezca una, saldrá aquí.": "De momento não há descontos reais em câmaras de ação. Assim que aparecer um, sai aqui.",
+  "Rebajas reales de drones DJI, Autel, HOVERAir, Potensic y otras marcas buenas en MediaMarkt, tiendas de fotografía y tiendas de drones de España y Europa. Precio final, revisado cada 4 horas.": "Descontos reais em drones DJI, Autel, HOVERAir, Potensic e outras boas marcas na MediaMarkt, lojas de fotografia e lojas de drones de Espanha e da Europa. Preço final, verificado a cada 4 horas."
  },
  "patterns": [
   [
@@ -1017,6 +1021,7 @@
   "Repuestos y accesorios": "Peças e acessórios",
   "Otros resultados": "Outros resultados",
   "(mostramos los 80 primeros)": "(mostramos os primeiros 80)",
-  "en otras desde ": "noutras desde "
+  "en otras desde ": "noutras desde ",
+  "accion:\"Ahora mismo no hay rebajas reales de cámaras de acción. En cuanto aparezca una, saldrá aquí.\"": "accion:\"De momento não há descontos reais em câmaras de ação. Assim que aparecer um, sai aqui.\""
  }
 }

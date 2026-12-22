@@ -3,12 +3,12 @@
 {
 const CFG=window.OF||{};                 // {sec, sub, v}
 const SEC=CFG.sec||'fpv',SUB=CFG.sub||'',PAGE=24;
-const EMPTY={fpv:"No hay ofertas FPV que coincidan con el filtro.",comercial:"Ahora mismo no hay rebajas reales de drones con cámara (DJI, Autel, Insta360…). En cuanto aparezca una, saldrá aquí.",juguete:"Ahora mismo no hay ofertas de drones de juguete con descuento real. En cuanto aparezca una, saldrá aquí."};
+const EMPTY={fpv:"No hay ofertas FPV que coincidan con el filtro.",comercial:"Ahora mismo no hay rebajas reales de drones con cámara (DJI, Autel, Insta360…). En cuanto aparezca una, saldrá aquí.",accion:"Ahora mismo no hay rebajas reales de cámaras de acción. En cuanto aparezca una, saldrá aquí.",juguete:"Ahora mismo no hay ofertas de drones de juguete con descuento real. En cuanto aparezca una, saldrá aquí."};
 const q$=s=>document.querySelector(s);
 const eur=n=>Number(n).toLocaleString("es-ES",{style:"currency",currency:"EUR"});
 const ago=iso=>{const m=Math.max(1,Math.round((Date.now()-new Date(iso))/6e4));return m<60?`hace ${m} min`:m<1440?`hace ${Math.round(m/60)} h`:`hace ${Math.round(m/1440)} días`};
 const thumb=u=>/cdn\.shopify\.com|\/cdn\/shop\//.test(u)?u+(u.includes('?')?'&':'?')+'width=480':u;
-const NOIMG = { "Baterías": "🔋", "Radios": "🎮", "Vídeo y gafas": "🥽", "Motores": "⚙️", "Hélices": "🌀", "Frames": "🧩", "Controladoras de vuelo": "🧠", "Electrónica": "🔌", "Aviones y alas": "✈️", "Básicos para pilotos": "🧰", "Drones con cámara": "📷" };
+const NOIMG = { "Cámaras de acción": "📷", "Baterías": "🔋", "Radios": "🎮", "Vídeo y gafas": "🥽", "Motores": "⚙️", "Hélices": "🌀", "Frames": "🧩", "Controladoras de vuelo": "🧠", "Electrónica": "🔌", "Aviones y alas": "✈️", "Básicos para pilotos": "🧰", "Drones con cámara": "📷" };
 const card=d=>`<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow" data-fk="oferta:${esc(d.url)}" data-fkind="oferta" data-ft="${esc(d.title)}" data-fp="${d.price}" data-fu="${esc(d.url)}" data-fi="${esc(d.image||'')}" data-fs="${esc(d.store)}"><div class="ph${d.image?'':' no'}">${d.image?`<img src="${esc(thumb(d.image))}" alt="${esc(d.title)}" loading="lazy" decoding="async" width="300" height="225">`:`<span class="noimg">${NOIMG[d.sub]||'🚁'}</span>`}<button class="fav" type="button" aria-label="Guardar en favoritos">♡</button><span class="off">-${esc(d.discount)}%</span>${d.lowest?'<span class="low">Mínimo</span>':''}${d.tag?`<span class="hot">${{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}[d.tag]}</span>`:''}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b>${d.mk?`<span class="mkv">en otras desde ${eur(d.was)}</span>`:`<s>${eur(d.was)}</s>`}</div><div class="st">${esc(d.store)} · ${esc(tShip(d.shipping))}</div></div></a>`;
 let all=[],loaded=null,shown=PAGE;
 const grid=q$('#ofGrid'),more=q$('#ofMore');

@@ -7,7 +7,7 @@ import * as __fs from "node:fs";
 const require_fs = () => __fs;
 import { buildLanguages } from "./i18n.mjs";
 import { MODELS } from "./models.mjs";
-import { FPV_BRANDS, COMMERCIAL_BRANDS, isEssential, TOOLS_DROP, isForeignScript, refineSub } from "./sources.mjs";
+import { FPV_BRANDS, COMMERCIAL_BRANDS, isEssential, TOOLS_DROP, isForeignScript, refineSub, isActionCam } from "./sources.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const SRC = new URL("web/src/", ROOT);
@@ -36,13 +36,15 @@ const ALL = [...(deals.deals || []), ...(curated.deals || [])]
 const DHIST = await readData("history.json", {});
 for (const d of ALL) { const h = DHIST[d.id]?.prices || []; d.lowest = h.length > 1 && d.price <= Math.min(...h.map((x) => x.p)) && Math.max(...h.map((x) => x.p)) > d.price * 1.02; }
 for (const d of ALL) if (d.discount < 10) d.score = (d.score || 0) - 70; // las rebajas pequeñas, detrás de los chollos de verdad
+for (const d of ALL) if (isActionCam(d.title, d.price)) { d.section = "accion"; d.sub = "Cámaras de acción"; }
 for (const d of ALL) if (d.section === "fpv") d.sub = refineSub(d.title, d.sub);
 const UPDATED = [deals.updated, curated.updated].filter(Boolean).sort().pop() || NOW.toISOString();
 const STORES_OK = (deals.stores || []).filter((s) => s.ok).length || new Set(ALL.map((d) => d.store)).size;
 
 const SECS = [
   ["fpv", "FPV y piezas", "fpv", "Ofertas de material FPV", "Drones FPV, motores, controladoras, gafas, radios, baterías y hélices con descuento en tiendas de España y Europa. Precio final con IVA y sin aduanas, actualizado cada 4 horas."],
-  ["comercial", "Drones con cámara", "drones-con-camara", "Ofertas de drones con cámara", "Rebajas reales de drones DJI, Autel, Insta360 y otras marcas buenas en El Corte Inglés, Fnac, PcComponentes, MediaMarkt, Amazon y más. Precio final, revisado cada 4 horas."],
+  ["comercial", "Drones con cámara", "drones-con-camara", "Ofertas de drones con cámara", "Rebajas reales de drones DJI, Autel, HOVERAir, Potensic y otras marcas buenas en MediaMarkt, tiendas de fotografía y tiendas de drones de España y Europa. Precio final, revisado cada 4 horas."],
+  ["accion", "Cámaras de acción", "camaras-de-accion", "Ofertas de cámaras de acción", "Rebajas reales en cámaras GoPro, Insta360 y DJI Osmo Action en MediaMarkt, tiendas de fotografía y tiendas de drones de España y Europa. Precio final, revisado cada 4 horas."],
   ["juguete", "Drones de juguete", "drones-de-juguete", "Ofertas de drones de juguete", "Drones para niños y de iniciación en oferta en jugueterías y grandes tiendas de España. Solo descuentos reales y precio final."],
 ];
 
@@ -113,7 +115,7 @@ function breadcrumbLd(trail) {
 }
 
 const cdnW = (u, w) => (/cdn\.shopify\.com|\/cdn\/shop\//.test(u) ? u + (u.includes("?") ? "&" : "?") + "width=" + w : u);
-const NOIMG = { "Baterías": "🔋", "Radios": "🎮", "Vídeo y gafas": "🥽", "Motores": "⚙️", "Hélices": "🌀", "Frames": "🧩", "Controladoras de vuelo": "🧠", "Electrónica": "🔌", "Aviones y alas": "✈️", "Básicos para pilotos": "🧰", "Drones con cámara": "📷" };
+const NOIMG = { "Cámaras de acción": "📷", "Baterías": "🔋", "Radios": "🎮", "Vídeo y gafas": "🥽", "Motores": "⚙️", "Hélices": "🌀", "Frames": "🧩", "Controladoras de vuelo": "🧠", "Electrónica": "🔌", "Aviones y alas": "✈️", "Básicos para pilotos": "🧰", "Drones con cámara": "📷" };
 function card(d, eager) {
   return `<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow" data-fk="oferta:${esc(d.url)}" data-fkind="oferta" data-ft="${esc(d.title)}" data-fp="${d.price}" data-fu="${esc(d.url)}" data-fi="${esc(d.image || "")}" data-fs="${esc(d.store)}"><div class="ph${d.image ? "" : " no"}">${d.image ? `<img src="${esc(cdnW(d.image, 480))}" alt="${esc(d.title)}" loading="${eager ? "eager" : "lazy"}" decoding="async" width="300" height="225">` : `<span class="noimg">${NOIMG[d.sub] || "🚁"}</span>`}<button class="fav" type="button" aria-label="Guardar en favoritos">♡</button><span class="off">-${esc(d.discount)}%</span>${d.lowest ? '<span class="low">Mínimo</span>' : ""}${d.tag ? `<span class="hot">${{ nuevo: "Novedad", top: "Top ventas", tendencia: "Tendencia" }[d.tag]}</span>` : ""}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b>${d.mk ? `<span class="mkv">en otras desde ${eur(d.was)}</span>` : `<s>${eur(d.was)}</s>`}</div><div class="st">${esc(d.store)} · ${esc(d.shipping)}</div></div></a>`;
 }
@@ -274,7 +276,7 @@ function ofertasBlock({ path, sec, sub, list, h, lead, home }) {
   const tabs = SECS.map(([k, label, s]) => `<a class="of-tab${k === sec ? " on" : ""}" href="${L(`ofertas/${s}`)}">${label}<small>${counts[k]}</small></a>`).join("");
   const subs = sec === "fpv" ? `<a class="chip${sub ? "" : " on"}" href="${L("ofertas/fpv")}">Todo</a>` + subsOf(sec).map(([x]) => `<a class="chip${x === sub ? " on" : ""}" href="${L(`ofertas/fpv/${slug(x)}`)}">${esc(x)}</a>`).join("") : "";
   const shown = list.filter((d) => d.section === sec && (!sub || d.sub === sub || (d.also || []).includes(sub))).sort(byDiscount);
-  const empty = { fpv: "No hay ofertas FPV ahora mismo.", comercial: "Ahora mismo no hay rebajas reales de drones con cámara. En cuanto aparezca una, saldrá aquí.", juguete: "Ahora mismo no hay ofertas de drones de juguete con descuento real. En cuanto aparezca una, saldrá aquí." }[sec];
+  const empty = { fpv: "No hay ofertas FPV ahora mismo.", comercial: "Ahora mismo no hay rebajas reales de drones con cámara. En cuanto aparezca una, saldrá aquí.", accion: "Ahora mismo no hay rebajas reales de cámaras de acción. En cuanto aparezca una, saldrá aquí.", juguete: "Ahora mismo no hay ofertas de drones de juguete con descuento real. En cuanto aparezca una, saldrá aquí." }[sec];
   let html = P.ofertas
     .replace('<div class="of-tabs" id="ofTabs" role="tablist"></div>', `<div class="of-tabs" id="ofTabs">${tabs}</div>`)
     .replace('<div class="of-subs" id="ofSubs"></div>', subs ? `<div class="of-subs" id="ofSubs">${subs}</div>` : "")

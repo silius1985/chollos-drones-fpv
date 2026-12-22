@@ -129,6 +129,13 @@ export const SOURCES = [
   { id: "speeddrones_nl", name: "speeddrones.nl", country: "NL", type: "auto", base: "https://www.speeddrones.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
   { id: "toemen_nl", name: "toemen.nl", country: "NL", type: "auto", base: "https://www.toemen.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
   { id: "toprc_nl", name: "toprc.nl", country: "NL", type: "auto", base: "https://www.toprc.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
+  // Marcas con almacén en la UE. Zeee tiene varios almacenes por producto: solo se lee la opción "EU"
+  { id: "zeee_eu", fpv: true, name: "Zeee (almacén UE)", country: "EU", type: "shopify", base: "https://zeeebattery.com", collection: "europe", variant: "^EU$", skip: "hard ?case|shorty|rc car", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "hoverair_eu", fpv: true, name: "HOVERAir (tienda UE)", country: "EU", type: "shopify", base: "https://eu.hoverair.com", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "telesin_eu", name: "Telesin (almacén UE)", country: "EU", type: "shopify", base: "https://www.telesinstore.com", collection: "eu-warehouse", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "neewer_eu", name: "Neewer (tienda UE)", country: "EU", type: "shopify", base: "https://eu.neewer.com", shipping: "Almacén en la UE, sin aduanas" },
+  // FNIRSI (soldadores, multímetros): siempre "a mitad de precio", así que solo cuenta para comparar, no como chollo
+  { id: "fnirsi_eu", fpv: true, soloCat: true, name: "FNIRSI (almacén UE)", country: "EU", type: "shopify", base: "https://www.fnirsi.com", collection: "in-stock-at-eu-warehouse", shipping: "Almacén en la UE, sin aduanas" },
   { id: "torvol", fpv: true, brand: "Torvol", cookie: "aelia_cs_selected_currency=EUR; aelia_customer_country=ES", name: "Torvol (tienda oficial)", country: "EU", type: "woo", base: "https://torvol.com", shipping: "Almacén en la UE, sin aduanas" },
   { id: "drone_parts_center_com", name: "drone-parts-center.com", country: "BE", type: "auto", base: "https://www.drone-parts-center.com", shipping: "Envío desde Bélgica, sin aduanas" },
   { id: "sastekwads_be", name: "sastekwads.be", country: "BE", type: "auto", base: "https://www.sastekwads.be", shipping: "Envío desde Bélgica, sin aduanas" },
@@ -236,6 +243,14 @@ export const WORLD = [
   W("w_unmanned", "Unmanned Tech", "GB", "https://www.unmannedtechshop.co.uk", "Reino Unido"),
   W("w_hobbyrc", "HobbyRC", "GB", "https://www.hobbyrc.co.uk", "Reino Unido"),
 ];
+
+// Cámaras de acción (la cámara, no sus accesorios)
+const CAMACC = /\b(for|para|pour|fur|per|voor|do|dla|pro insta360|mount|support|soporte|case|funda|carcasa|estuche|cage|jaula|filter|filters|filtro|filtros|filtre|filtres|nd\d*|bateria|battery|batterie|akku|cargador|charger|chargeur|lens|lente|protector|protecteur|protection|protege|cache|valise|cable|microfono|mic|selfie|stick|palo|tripode|tripod|adaptador|adapter|correa|strap|arnes|sujecion|montura|kit de accesorios|accessory|accesorios|accessories|lector|webcam|link|memoria|tarjeta|naked|mobile|gimbal|estabilizador|flow|remote|remoto|mando|remplacement|repuesto|cristal|tapa|bolsa|bag|mochila|ventosa|flotador|floaty|pole|monopie|grip|extension|luz|light|hub|dock|cap|guard|guards|cover|sticker|skin|holder|clip|clamp|suporte|hallter|halterung|schutz|tasche|pouch|handle|empunadura|modulo|module|antiempanamiento|anti|placa|protective|glass)\b/;
+const CAMRE = /\b(osmo ?(action|360|nano|pocket)|gopro|hero ?1[0-9]|insta360 ?(x\d|ace|go|one|luna)|action ?cam(era)?|camara de(portiva| accion)|akaso|sjcam|akcni kamera insta360)\b/;
+export function isActionCam(title, price) {
+  const t = String(title).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9.]+/g, " ").replace(/\b(dual|extra|[23]) batter(y|ies)\b/g, " ").trim();
+  return price >= 60 && CAMRE.test(t) && !CAMACC.test(t) && !/\b(dron|drone|drohne|antigravity|air unit|bnf|rtf|pnp)\b/.test(t);
+}
 
 export const COMMERCIAL_BRANDS = ["dji", "autel", "insta360", "antigravity", "hoverair", "potensic atom"];
 // Productos DJI que en realidad son FPV

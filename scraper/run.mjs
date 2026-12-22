@@ -3,8 +3,9 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
 import { gunzipSync } from "node:zlib";
-import { SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD, MODERN, OUTDATED, TOOLS_KEEP, TOOLS_DROP, isEssential } from "./sources.mjs";
+import { isActionCam, SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD, MODERN, OUTDATED, TOOLS_KEEP, TOOLS_DROP, isEssential } from "./sources.mjs";
 import { PROMOS, readPromo } from "./promo.mjs";
+import { GRANDES, readLists } from "./grandes.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const MIN_DISCOUNT = 10;          // % mínimo sobre el precio de antes
@@ -100,14 +101,17 @@ async function shopify(src) {
     const { products } = await get(`${src.base}${src.collection ? `/collections/${src.collection}` : ""}/products.json?limit=250&page=${page}`, true);
     if (!products?.length) break;
     for (const p of products) {
+      if (src.skip && new RegExp(src.skip, "i").test(p.title)) continue;
+      if (src.variant) p.variants = (p.variants || []).filter((x) => new RegExp(src.variant, "i").test(x.title)); // solo la opción que sale del almacén de la UE
+      const vq = (x) => (src.variant && x?.id ? `?variant=${x.id}` : "");
       const avail = (p.variants || []).filter((x) => x.available && +x.price > 0).sort((a, b) => +a.price - +b.price)[0];
       if (Date.now() - new Date(p.published_at || p.created_at || 0).getTime() < 45 * 864e5) NEWP.add(cleanUrl(`${src.base}/products/${p.handle}`));
       else if (p.published_at && Date.now() - new Date(p.published_at).getTime() > 730 * 864e5) OLDP.add(cleanUrl(`${src.base}/products/${p.handle}`));
-      if (avail) CATALOG.push({ src, title: decode(p.title), url: `${src.base}/products/${p.handle}`, price: +avail.price, was: +avail.compare_at_price || 0, currency, cats: `${p.product_type || ""} ${(p.tags || []).join(" ")} ${p.vendor || ""}` });
+      if (avail) CATALOG.push({ src, title: decode(p.title), url: `${src.base}/products/${p.handle}${vq(avail)}`, price: +avail.price, was: +avail.compare_at_price || 0, currency, cats: `${p.product_type || ""} ${(p.tags || []).join(" ")} ${p.vendor || ""}` });
       const v = p.variants?.find((x) => x.available && +x.compare_at_price > +x.price) || null;
       if (!v) continue;
       out.push({
-        title: decode(p.title), url: `${src.base}/products/${p.handle}`, image: p.images?.[0]?.src || "",
+        title: decode(p.title), url: `${src.base}/products/${p.handle}${vq(v)}`, image: p.images?.[0]?.src || "",
         price: +v.price, was: +v.compare_at_price, currency, inStock: true,
         cats: `${p.product_type || ""} ${(p.tags || []).join(" ")} ${p.vendor || ""}`,
       });
@@ -444,7 +448,23 @@ async function ldcollection(src) {
   return out;
 }
 
-const ADAPTERS = { woo, shopify, prestashop, auto, aliexpress, schema, feed, ldcollection };
+// Grandes tiendas: sus páginas de categoría. Si bajan un precio un 10 % o más respecto a lo que vimos, también es chollo
+async function listas(src) {
+  const out = [], t = Date.now();
+  for (const it of await readLists(src, get)) {
+    if (!it.inStock) continue;
+    const old = SC[it.url], keep = old?.drop && t - old.drop.t < 14 * 864e5 && it.price < old.drop.was * 0.97 ? old.drop : null;
+    const drop = old?.r && it.price <= old.r[1] * 0.9 && it.price >= old.r[1] * 0.3 ? { was: old.r[1], t } : keep;
+    SC[it.url] = { t, r: [it.title, it.price, it.was, it.currency, 1, it.image, ""], v: SCHEMA_VER, ...(drop ? { drop } : {}) };
+    if (!it.was && drop) it.was = drop.was;
+    CATALOG.push({ src, title: it.title, url: it.url, price: it.price, was: it.was, currency: it.currency, cats: "" });
+    if (it.was > it.price) out.push(it);
+  }
+  log.push(`    ${src.name}: ${src.lists.length} categorías leídas`);
+  return out;
+}
+
+const ADAPTERS = { listas, woo, shopify, prestashop, auto, aliexpress, schema, feed, ldcollection };
 
 // Cambio de divisa (BCE) para tiendas que no cobran en euros
 let FX = { EUR: 1 };
@@ -458,6 +478,7 @@ const has = (t, words) => words.some((w) => t.includes(w));
 function classify(item) {
   const t = ` ${item.title} ${item.cats} `.toLowerCase();
   if (has(t, EXCLUDE)) return null;
+  if (isActionCam(item.title, item.price)) return { section: "accion", sub: "Cámaras de acción" };
   if (has(t, TOY)) return { section: "juguete", sub: "Juguete" };
   if (has(t, STABILIZED) && !has(t, DJI_FPV)) {
     if (has(t, ACCESSORY) || !has(t, COMMERCIAL_BRANDS)) return null; // solo marcas buenas en "Drones con cámara"
@@ -483,7 +504,7 @@ async function shopifyShips(src) {
 }
 async function processSource(src) {
   try {
-    src.ships = SHIPS[hostOf(src.base)] || null;
+    src.ships = SHIPS[hostOf(src.base)] || src.ships || null;
     // Además de los datos de cada producto, se lee la página de ofertas de la tienda (ahí sí viene el precio anterior)
     let items = [], fallo = null;
     // (primero la página de ofertas: si se piden antes cientos de fichas, algunas tiendas cortan el acceso)
@@ -505,7 +526,7 @@ async function processSource(src) {
     if (fallo && !items.length) throw fallo;
     if (!src.ships && (src.type === "shopify" || src.detected === "shopify")) src.ships = await shopifyShips(src);
     let kept = 0;
-    for (const it of src.world ? [] : items) { // las tiendas de fuera de la UE solo van al comparador
+    for (const it of src.world || src.soloCat ? [] : items) { // las tiendas de fuera de la UE solo van al comparador
       const id = `${src.id}:${(it.key || it.url.replace(/^https?:\/\/[^/]+/, "")).replace(/[?#].*$/, "")}`;
       if (it.strict) {
         // AliExpress infla el "precio original": solo cuenta como chollo si baja respecto a lo que hemos visto nosotros
@@ -572,7 +593,7 @@ async function processSource(src) {
 }
 
 
-const queue = [...SOURCES, ...WORLD];
+const queue = [...GRANDES, ...SOURCES, ...WORLD];
 await Promise.all(Array.from({ length: 8 }, async () => { while (queue.length) await processSource(queue.shift()); }));
 
 // ---------- Si una tienda falla hoy, se mantiene lo último que leímos (máximo 24 h) ----------
@@ -582,7 +603,7 @@ await Promise.all(Array.from({ length: 8 }, async () => { while (queue.length) a
   let prev = { stores: [], deals: [] }, last = {};
   try { prev = JSON.parse(await readFile(new URL("deals.json", DATA), "utf8")); } catch {}
   try { last = JSON.parse(await readFile(LAST, "utf8")); } catch {}
-  const byName = new Map(prev.stores.map((x) => [x.name, x])), srcOf = new Map([...SOURCES, ...WORLD].map((x) => [x.name, x]));
+  const byName = new Map(prev.stores.map((x) => [x.name, x])), srcOf = new Map([...GRANDES, ...SOURCES, ...WORLD].map((x) => [x.name, x]));
   const bySrc = {}; for (const c of CATALOG) (bySrc[c.src.id] ||= []).push([c.title, c.url, c.price, c.was, c.currency, c.cats]);
   for (const st of stores) {
     const src = srcOf.get(st.name), old = byName.get(st.name);
