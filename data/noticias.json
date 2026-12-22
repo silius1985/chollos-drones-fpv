@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-22T02:53:36.720Z",
+ "updated": "2026-12-22T03:02:41.185Z",
  "items": [
+  {
+   "title": "Q&A Livestream - December 21, 2026",
+   "url": "https://www.youtube.com/watch?v=FSMXgUJ6Q8Q",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-22T03:00:09.000Z",
+   "image": "https://www.youtube.com/v/FSMXgUJ6Q8Q?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Sesión de preguntas y respuestas en directo - 21 de diciembre de 2026"
+  },
   {
    "title": "DJI Osmo 360 II Approval Falls in the FCC's 30-Day Set-Aside Window",
    "url": "https://dronexl.co/2026/12/21/dji-fcc-set-aside-approvals-30-day-window-osmo-360-ii/",
@@ -209,18 +221,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El Ayuntamiento de Montgomery, Alabama, consiguió un contrato de 11 años con Axon para el uso de drones en menos de una hora"
-  },
-  {
-   "title": "Soldering Iron with a space-ship dashboard: AlienTek T200",
-   "url": "https://www.youtube.com/watch?v=w6FHED_J2cA",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-21T14:00:10.000Z",
-   "image": "https://www.youtube.com/v/w6FHED_J2cA?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Soldador con panel de control de nave espacial: AlienTek T200"
   },
   {
    "title": "Cyberhawk Secures FAA Waiver to Fly Four Inspection Drones per Pilot",
