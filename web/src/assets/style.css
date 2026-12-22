@@ -517,3 +517,6 @@ footer .fcols a,footer p a{color:#aab0b9;text-decoration:none}.fcols a{padding:6
 @media (max-width:760px){.deal .low{top:6px;bottom:auto;right:6px}.deal .fav{top:auto!important;bottom:6px!important;right:6px!important;width:34px;height:34px}.wrap a.btn{white-space:normal;text-align:center;text-decoration:none}.srow .sgo{text-align:right}}
 a.btn{text-decoration:none}
 @media (max-width:760px){.totop{position:fixed!important;left:auto!important;right:14px!important}.srow{grid-template-columns:minmax(0,1fr) auto auto!important}.srow .st{grid-column:1/-1!important}.sres .srow:not(:has(.fav)){grid-template-columns:minmax(0,1fr) auto!important}}
+.deal .ph{overflow:hidden}.deal .ph img{position:absolute;inset:0}
+.bticker{margin-top:6px}
+@media (min-width:761px) and (max-width:1420px){.nav{flex-wrap:wrap;height:auto!important;padding-block:10px;gap:8px 14px}.logo{margin-right:auto}.nav .scroll{order:3;flex:1 0 100%}html{scroll-padding-top:130px}}
