@@ -129,7 +129,7 @@ export const SOURCES = [
   { id: "speeddrones_nl", name: "speeddrones.nl", country: "NL", type: "auto", base: "https://www.speeddrones.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
   { id: "toemen_nl", name: "toemen.nl", country: "NL", type: "auto", base: "https://www.toemen.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
   { id: "toprc_nl", name: "toprc.nl", country: "NL", type: "auto", base: "https://www.toprc.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
-  { id: "torvol", fpv: true, brand: "Torvol", name: "Torvol (tienda oficial)", country: "EU", type: "woo", base: "https://torvol.com", shipping: "Almacén en la UE, sin aduanas" },
+  { id: "torvol", fpv: true, brand: "Torvol", cookie: "aelia_cs_selected_currency=EUR; aelia_customer_country=ES", name: "Torvol (tienda oficial)", country: "EU", type: "woo", base: "https://torvol.com", shipping: "Almacén en la UE, sin aduanas" },
   { id: "drone_parts_center_com", name: "drone-parts-center.com", country: "BE", type: "auto", base: "https://www.drone-parts-center.com", shipping: "Envío desde Bélgica, sin aduanas" },
   { id: "sastekwads_be", name: "sastekwads.be", country: "BE", type: "auto", base: "https://www.sastekwads.be", shipping: "Envío desde Bélgica, sin aduanas" },
   { id: "der_schweighofer_at", name: "der-schweighofer.at", country: "AT", type: "auto", base: "https://www.der-schweighofer.at", shipping: "Envío desde Austria, sin aduanas" },

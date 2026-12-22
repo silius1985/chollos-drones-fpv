@@ -13,8 +13,11 @@ const UA = "Mozilla/5.0 (compatible; RadarFPVBot/1.0; +https://radarfpv.com/anun
 const now = new Date();
 const log = [];
 
+// Tiendas que cambian la moneda según el país: se les pide el precio en euros para España, como lo ve un comprador de aquí
+const COOKIES = Object.fromEntries(SOURCES.filter((s) => s.cookie).map((s) => [new URL(s.base).host, s.cookie]));
 async function get(url, asJson = false) {
-  const res = await fetch(url, { headers: { "User-Agent": UA, Accept: asJson ? "application/json" : "text/html" }, signal: AbortSignal.timeout(25000) });
+  const ck = COOKIES[new URL(url).host];
+  const res = await fetch(url, { headers: { "User-Agent": UA, Accept: asJson ? "application/json" : "text/html", ...(ck ? { Cookie: ck } : {}) }, signal: AbortSignal.timeout(25000) });
   if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
   return asJson ? res.json() : res.text();
 }
