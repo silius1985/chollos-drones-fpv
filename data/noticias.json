@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-22T14:04:04.682Z",
+ "updated": "2026-12-22T14:32:55.229Z",
  "items": [
+  {
+   "title": "Best DJI G3 Analog Mod -- TinkerGlass? Or Visor! // HEAD TO HEAT SHOOTOUT",
+   "url": "https://www.youtube.com/watch?v=rW5aUxrTZqU",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-22T14:00:22.000Z",
+   "image": "https://www.youtube.com/v/rW5aUxrTZqU?version=3",
+   "tag": "DJI",
+   "fpv": true,
+   "hot": "Visor",
+   "video": true
+  },
+  {
+   "title": "CAA Lets FPV UK Members Fly Whoops Without a Spotter. US Rules Don't",
+   "url": "https://dronexl.co/2026/12/22/caa-fpv-uk-tiny-whoop-no-spotter-under-50g/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T13:58:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/betafpv-meteor65-tiny-whoop-fpv-drone.webp",
+   "tag": "Normativa",
+   "fpv": false
+  },
+  {
+   "title": "ACLED: Air and Drone Strikes Up 63% as Drones Spread to Gangs",
+   "url": "https://dronexl.co/2026/12/22/acled-conflict-index-2026-air-drone-strikes-63-percent/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T13:44:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukrainian-fpv-drone-operator-91st-anti-tank-battalion.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Eve Air Mobility completes full eVTOL transition to wing-borne flight",
+   "url": "https://www.suasnews.com/2026/12/eve-air-mobility-completes-full-evtol-transition-to-wing-borne-flight/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-22T13:40:39.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "Canadian Gunners Test Low-Cost Drones From Five Firms to Aim Artillery",
    "url": "https://dronexl.co/2026/12/22/canada-minerva-true-north-precision-sandbox-petawawa/",
@@ -120,18 +162,6 @@
    "image": "https://i.blogs.es/e2b1e9/a_ukrainian_soldier_engages_operational_forces_during_security_operations_training_-2702535-/1024_2000.jpeg",
    "tag": "FPV",
    "fpv": false
-  },
-  {
-   "title": "Q&A Livestream - December 21, 2026",
-   "url": "https://www.youtube.com/watch?v=FSMXgUJ6Q8Q",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-22T03:00:09.000Z",
-   "image": "https://www.youtube.com/v/FSMXgUJ6Q8Q?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Sesión de preguntas y respuestas en directo - 21 de diciembre de 2026"
   },
   {
    "title": "DJI Osmo 360 II Approval Falls in the FCC's 30-Day Set-Aside Window",
@@ -1619,39 +1649,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Compendio de UAS de la FAA para 2026-2046: las importaciones se desploman un 75 %, mientras que las flotas de UAS de la Parte 107 y las flotas de UAS grandes aumentan"
-  },
-  {
-   "title": "Hegseth Unveils “Elite 8” Autonomous and Counter-UAS Pathways Under Drone Dominance",
-   "url": "https://www.suasnews.com/2026/12/hegseth-unveils-elite-8-autonomous-and-counter-uas-pathways-under-drone-dominance/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-15T19:41:49.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/04/drone-dominace-mil.jpg?fit=800%2C342&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Hegseth presenta las «Elite 8», vías autónomas y de lucha contra los UAS en un contexto de dominio de los drones"
-  },
-  {
-   "title": "Terra Drone Strengthens Domestic Production of Interceptor Drones by Localizing Critical Communications Equipment",
-   "url": "https://www.suasnews.com/2026/12/terra-drone-strengthens-domestic-production-of-interceptor-drones-by-localizing-critical-communications-equipment/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-15T19:18:13.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/terra-drone-link-one.webp?fit=600%2C315&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Terra Drone refuerza la producción nacional de drones interceptores al localizar equipos de comunicaciones críticos"
-  },
-  {
-   "title": "Zone 5 Technologies Hires Manufacturing Engineer in Paso Robles",
-   "url": "https://dronexl.co/2026/12/15/zone-5-technologies-hires-manufacturing-engineer-in-paso-robles/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-15T17:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-zone-5-technologies-manufacturing-engineer-i-20261215.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Zone 5 Technologies contrata a un ingeniero de producción en Paso Robles"
   }
  ]
 }
