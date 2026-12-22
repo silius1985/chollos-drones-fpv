@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-22T18:34:09.261Z",
+ "updated": "2026-12-22T19:02:42.050Z",
  "items": [
+  {
+   "title": "South Carolina Drone Law Starts Jan. 1 With 1,500-Foot Prison Buffer",
+   "url": "https://dronexl.co/2026/12/22/south-carolina-drone-law-act-150-january-1-penalties/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T18:28:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/south-carolina-state-house-columbia-drone-law.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "La ley de drones de Carolina del Sur entra en vigor el 1 de enero con una zona de exclusión de 457 metros alrededor de las cárceles"
+  },
+  {
+   "title": "Navy's MQ-25A Flies 875 Miles to Maryland With Its Crew Already There",
+   "url": "https://dronexl.co/2026/12/22/navy-mq-25a-stingray-first-ferry-flight-patuxent-river/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T18:14:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/navy-mq-25a-stingray-patuxent-river-landing.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El MQ-25A de la Armada vuela 1408 km hasta Maryland con su tripulación ya allí"
+  },
+  {
+   "title": "Nampa Freezes New Drone Hubs for 182 Days; Amazon Keeps Flying",
+   "url": "https://dronexl.co/2026/12/22/amazon-nampa-drone-moratorium-passes-unanimously/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T18:01:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drones-launch-pad-departure.webp",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Nampa congela los nuevos centros de drones durante 182 días; Amazon sigue volando"
+  },
+  {
+   "title": "Romania Leans on F-16s With Allied Drone Jammers Due in January",
+   "url": "https://dronexl.co/2026/12/22/romania-nato-counter-drone-jammers-interceptors-january/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T17:45:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/romanian-air-force-f-16-landing-borcea.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Rumanía confía en los F-16 con inhibidores de drones de los aliados, que llegarán en enero"
+  },
+  {
+   "title": "Daegu 'UFO' Video Fits an RQ-170 Better Than a B-2, Korean Paper Says",
+   "url": "https://dronexl.co/2026/12/22/daegu-mystery-aircraft-rq-170-stealth-drone-video/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T17:33:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/rq-170-sentinel-stealth-drone-underside-usaf.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Según un periódico coreano, el vídeo del «ovni» de Daegu se corresponde más con un RQ-170 que con un B-2"
+  },
   {
    "title": "Gather AI Is Hiring a Contract Deployment Technician",
    "url": "https://dronexl.co/2026/12/22/gather-ai-is-hiring-a-contract-deployment-technician/",
@@ -1598,61 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La entrega de la compra con drones de Tesco ahora depende del Ayuntamiento de Chorley, no de la CAA"
-  },
-  {
-   "title": "Pentagon Would Test Firefighting Drones on Bases Under FY27 NDAA",
-   "url": "https://dronexl.co/2026/12/16/ndaa-2027-pilot-unmanned-wildland-fire-aircraft-military-bases/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-16T13:30:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/autonomous-black-hawk-rain-wildfire-water-drop-california.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Pentágono probaría drones de extinción de incendios en bases en virtud de la NDAA del año fiscal 2027"
-  },
-  {
-   "title": "Amazon's Fort Wayne Drone Meeting Is a Video; Questions Closed Dec. 14",
-   "url": "https://dronexl.co/2026/12/16/amazon-prime-air-fort-wayne-indiana-drone-delivery/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-16T13:15:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drone-over-suburban-homes-dolton.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La reunión de Amazon sobre drones en Fort Wayne es un vídeo; las preguntas se cerraron el 14 de diciembre"
-  },
-  {
-   "title": "Hegseth's 'Elite 8' Prices Counter-Drone Above All Three Strike Lines",
-   "url": "https://dronexl.co/2026/12/16/hegseth-elite-8-drone-dominance-product-lines-counter-uas/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-16T13:06:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/hegseth-pentagon-drone-demonstration-flag-drone.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Los precios del «Elite 8» de Hegseth superan las tres líneas de ataque de los sistemas antidrones"
-  },
-  {
-   "title": "RadioMaster MT8 Looks Appealing at $40 or Less, Says Bardwell",
-   "url": "https://dronexl.co/2026/12/16/radiomaster-mt8-surface-radio-bardwell-40-dollar-test/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-16T12:52:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/radiomaster-mt8-surface-radio-bardwell-thumbnail.webp",
-   "tag": "FPV",
-   "fpv": false,
-   "title_es": "Bardwell afirma que el RadioMaster MT8 parece atractivo por 40 $ o menos"
-  },
-  {
-   "title": "DJI Flip Combo Is Still $545 on Amazon, but It Arrives Around Feb. 8",
-   "url": "https://dronexl.co/2026/12/16/dji-flip-fly-more-combo-545-amazon-ships-february-mic-2-129/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-16T12:36:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-rc-2-controller-hovering-snow-trail.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Flip Combo sigue costando 545 $ en Amazon, pero llegará hacia el 8 de febrero"
   }
  ]
 }
