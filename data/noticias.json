@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T10:44:32.234Z",
+ "updated": "2026-12-22T11:13:00.264Z",
  "items": [
+  {
+   "title": "Ukrainian Ground Robot Fights Back, Nets Russian Fiber-Optic FPV Drone",
+   "url": "https://dronexl.co/2026/12/22/ukraine-ground-robot-net-gun-fiber-optic-fpv-drone-signum/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T10:45:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/ukrainian-ugv-drone-carrier-with-quadcopter.webp",
+   "tag": "FPV",
+   "fpv": false,
+   "title_es": "Un robot terrestre ucraniano se defiende y atrapa un dron FPV ruso con fibra óptica"
+  },
   {
    "title": "Hillsborough Blood Drones Go Live, Covering 70 of 900 Square Miles",
    "url": "https://dronexl.co/2026/12/22/hillsborough-blood-drones-live-december/",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El Departamento de Justicia afirma que el arco de Trump es necesario para «los drones y los disparos de los francotiradores enemigos»"
-  },
-  {
-   "title": "Hermeus Wins Record $1.15B DIU Deal With No Service Buyer Named Yet",
-   "url": "https://dronexl.co/2026/12/15/hermeus-diu-1-15-billion-quarterhorse-strike/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-15T12:10:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/hermeus-quarterhorse-mk-2-1-side-profile.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Hermeus consigue un contrato récord de 1150 millones de dólares con la DIU, aunque aún no se ha anunciado quién será el comprador del servicio"
   }
  ]
 }
