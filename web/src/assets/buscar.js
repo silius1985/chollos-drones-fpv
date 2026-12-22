@@ -30,7 +30,7 @@ const SYN=['gafas,goggles,goggle,gogle,brille,lunettes,occhiali,visore,bryle,oku
 const NOTFOR={gafas:'antennes antene vtx patch air crosshair module modulo module bolle safety schutzbrille combo pack drone dron',emisora:'video flight vtx camera drone dron dji smart receiver',bateria:'bms monitor tester checker lader balance balancer equilibrage plugin pro',helice:'motor motors drone dron adapter guard',motor:'drone dron esc'};
 const alts=t=>{const g=SYN.find(g=>g.includes(t));return g||[t]};
 let models=[];
-fetch('/data/modelos.json').then(r=>r.json()).then(j=>{models=j.map(m=>({n:m[0],sl:m[1],q:m[2],lo:m[3],shops:m[4],k:' '+norm(m[0]+' '+m[2].join(' '))+' '}));if($('#sq').value.trim()&&items.length)run()}).catch(()=>{});
+fetch('/data/modelos.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{models=j.map(m=>({n:m[0],sl:m[1],q:m[2],lo:m[3],shops:m[4],k:' '+norm(m[0]+' '+m[2].join(' '))+' '}));if($('#sq').value.trim()&&items.length)run()}).catch(()=>{});
 function rank(res,toks){
   const tx=toks.flatMap(alts),words=ACC.filter(w=>!tx.some(t=>w.startsWith(t)||t.startsWith(w))),g0=toks.map(t=>(SYN.find(g=>g.includes(t))||[])[0]).find(x=>NOTFOR[x]),extra=g0&&!models.some(m=>toks.every(t=>m.k.includes(' '+t)))?NOTFOR[g0].split(' ').filter(w=>!tx.includes(w)):[],accRe=new RegExp('\\b('+words.concat(extra).join('|')+')\\b'),qDrone=tx.some(t=>DRN.test(t)),qFc=toks.some(t=>FCR.test(t)),wh=toks.map(t=>new RegExp('\\b('+alts(t).map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\b'));
   const esc1=toks[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),forRe=new RegExp('\\b(for|para|pour|per|fur|voor|do|dla|pro|pentru|na|compatible|fits|z|zu)\\b(?: \\w+){0,4} '+esc1+'\\b');

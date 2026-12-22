@@ -36,7 +36,7 @@ export const MODELS = [
   { d: true, n: "DJI Mavic 4 Pro", q: ["mavic 4 pro"] },
   { n: "DJI O4 Air Unit Wide", q: ["o4 wide air unit", "o4 air unit wide", "dji o4 wide"], x: ["bnf", "pnp", "rtf", "drone", "frame", "nazgul", "cinewhoop", "flytimes", "firefly", "explorer", "flylens", "filtr", "uv"] },
   { d: true, n: "DJI Avata 360", q: ["avata 360"] },
-  { lo: 190, n: "DJI O4 Air Unit Pro", q: ["dji o4 pro", "o4 pro air unit", "o4 air unit pro"], x: ["bnf", "pnp", "rtf", "drone", "frame", "nazgul", "cinewhoop"] },
+  { lo: 190, n: "DJI O4 Air Unit Pro", q: ["dji o4 pro", "o4 pro air unit", "o4 air unit pro"], x: ["wide", "mp66", "modul kamery", "camera module", "bnf", "pnp", "rtf", "drone", "frame", "nazgul", "cinewhoop"] },
   { n: "DJI O4 Air Unit Lite", q: ["dji o4 lite", "o4 lite air unit", "o4 air unit lite"], x: ["bnf", "pnp", "rtf", "drone", "frame", "nazgul", "cinewhoop"] },
   { n: "DJI O4 Air Unit", q: ["o4 air unit"], x: ["bnf", "pnp", "rtf", "drone", "frame", "nazgul", "cinewhoop", "pro", "lite"] },
   { n: "DJI O3 Air Unit", q: ["o3 air unit"], x: ["bnf", "pnp", "rtf", "drone", "frame", "nazgul", "cinewhoop"] },
