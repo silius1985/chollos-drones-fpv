@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:25:07.173Z",
+ "updated": "2026-12-22T21:53:32.617Z",
  "items": [
   {
    "title": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge",
@@ -397,6 +397,18 @@
    "image": "https://i.blogs.es/e2b1e9/a_ukrainian_soldier_engages_operational_forces_during_security_operations_training_-2702535-/1024_2000.jpeg",
    "tag": "FPV",
    "fpv": false
+  },
+  {
+   "title": "Retiring ci.betaflight.tech",
+   "url": "https://betaflight.com/blog/2026/12/22/retiring-ci-betaflight-tech",
+   "source": "Betaflight (blog)",
+   "lang": "en",
+   "date": "2026-12-22T00:00:00.000Z",
+   "image": "",
+   "tag": "FPV",
+   "fpv": true,
+   "hot": "Betaflight",
+   "title_es": "Retirada de ci.betaflight.tech"
   },
   {
    "title": "DJI Osmo 360 II Approval Falls in the FCC's 30-Day Set-Aside Window",
@@ -1642,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "A dónde va el dinero: lo que las inversiones en drones de diciembre nos dicen sobre 2027"
-  },
-  {
-   "title": "Google Patent Application Describes 3D Flight Maps Built From LiDAR Scans",
-   "url": "https://dronelife.com/2026/12/16/google-patent-application-describes-3d-flight-maps-built-from-lidar-scans/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-16T16:13:35.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/20260376468-figure-sheet05-w1024-e1797437603795.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Una solicitud de patente de Google describe mapas de vuelo en 3D creados a partir de escaneos LiDAR"
   }
  ]
 }
