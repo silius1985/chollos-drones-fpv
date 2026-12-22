@@ -208,7 +208,7 @@ function pricesBlock(k, path) {
   const PARA = /\b(for|pour|fur|fuer|para|per|voor|pro|do|na|til|for|fur|compatible|compatibles|kompatibel|compatibile|compativel|dla|pentru|za)\b/;
   const ACC = /\b(gimbal|gimbals|gimbaly|support|drapeau|flag|filter|filters|filtre|filtres|filtro|filtri|filtr|protection|protezione|schutz|presentoir|display|landing|atterrissage|sunnylife|startrc|battery|batterie|batteries|akku|bateria|baterias|batteria|batterij|charger|chargeur|ladegerat|cargador|caricatore|hub|propeller|propellers|props|helice|helices|eliche|hélices|guard|guards|skins?|stickers?|lanyard|sling|backpack|rucksack|mochila|tasche|valise|koffer|hardcase|neck|joystick|sticks?|ends|tpu|mount|holder|halter|lens|screen protector|tempered|glass|foam|insert|faceplate|antenna|antenne|antena|cover|cap|clip|strap|band|headstrap|adapter|adaptateur|adattatore|adaptador|ladeadapter|add on|module bay|supporto|tracolla|accu|care|refresh|plan|connector|connettore|conector|coassiale|coax|cavo|kabel|cooling|raffreddamento|nd|shell|upgrade|aggiornamento|replacement|mod|cocka|cocky|nahradni)\b/;
   const NOTNEW = /\b(usato|used|occasion|gebraucht|refurbished|second hand|segunda mano|reacondicionad\w|reconditionne|uzywan\w|tweedehands)\b/;
-  const PIEZA2 = /\b(obiektyw|engine bell|motor bell|dzwonek|gimbale|transmission module|modul transmisji|module de transmission|modulo de transmision|modulo di trasmissione|prenosovy modul|accessories|zubehor|accessoires|accesorios)\b/;
+  const PIEZA2 = /\b(dronavia|kronos|parachute|paracaidas|paracadute|fallschirm|obiektyw|engine bell|motor bell|dzwonek|gimbale|transmission module|modul transmisji|module de transmission|modulo de transmision|modulo di trasmissione|prenosovy modul|accessories|zubehor|accessoires|accesorios)\b/;
   const FRAME = /\b(frame|frames|telaio|chassis|rahmen|rama|ramka|remas|cuadro|marco|canopy|body kit|shell)\b/;
   const idx = CAT ? CAT.items.map((it) => nrm(it[0])) : [];
   const seen = new Set();
@@ -346,7 +346,7 @@ const pages = [];
     }
   }
   const body = bticker + hero + "{{PRECIOS_HOME}}" + hotBan + ofertasBlock({ path, sec: "fpv", list: ALL, home: true }) + shirt + cintro;
-  pages.push({ path, title: "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas", desc: `Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 150 tiendas. Ofertas de tiendas de la UE con IVA y sin aduanas, y comparador con tiendas de todo el mundo. ${ALL.length} ofertas activas ahora.`, body, scripts: ["ofertas", "chollos"],
+  pages.push({ path, title: "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas", desc: `Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 100 tiendas. Ofertas de tiendas de la UE con IVA y sin aduanas, y comparador con tiendas de todo el mundo. ${ALL.length} ofertas activas ahora.`, body, scripts: ["ofertas", "chollos"],
     ld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "RadarFPV", url: `${SITE_URL}/`, inLanguage: "es-ES", description: "Buscador de ofertas de drones y material FPV en tiendas europeas." }, { "@context": "https://schema.org", "@type": "Organization", name: "RadarFPV", url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/og.png` }, itemListLd(top.length ? [...ALL].sort(byDiscount) : [], "Mejores ofertas de drones y FPV")] });
 }
 // Categorías y subcategorías

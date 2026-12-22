@@ -39,6 +39,8 @@ const cleanUrl = (u) => String(u || "").replace(/[?#].*$/, "").replace(/\/$/, ""
 const MAX_CATALOG_PER_STORE = 5000;
 
 // ---------- Adaptadores por tipo de tienda ----------
+// Tiendas de una sola marca que no la ponen en el nombre del producto
+const conMarca = (src, t) => src.brand && !t.toLowerCase().includes(src.brand.toLowerCase()) ? `${src.brand} ${t}` : t;
 async function woo(src) {
   const out = [];
   await wooBest(src);
@@ -48,7 +50,7 @@ async function woo(src) {
     for (const p of list) {
       const d = 10 ** (p.prices?.currency_minor_unit ?? 2);
       out.push({
-        title: decode(p.name), url: p.permalink, image: p.images?.[0]?.src || "",
+        title: conMarca(src, decode(p.name)), url: p.permalink, image: p.images?.[0]?.src || "",
         price: +p.prices.price / d, was: +p.prices.regular_price / d, currency: p.prices.currency_code || "EUR",
         inStock: p.is_in_stock !== false, cats: (p.categories || []).map((c) => c.name).join(" "),
       });
@@ -73,7 +75,7 @@ async function wooCatalog(src) {
     for (const p of list) {
       const d = 10 ** (p.prices?.currency_minor_unit ?? 2);
       if (p.is_in_stock === false) continue;
-      CATALOG.push({ src, title: decode(p.name), url: p.permalink, price: +p.prices.price / d, was: +p.prices.regular_price / d, currency: p.prices.currency_code || "EUR", cats: (p.categories || []).map((c) => c.name).join(" ") });
+      CATALOG.push({ src, title: conMarca(src, decode(p.name)), url: p.permalink, price: +p.prices.price / d, was: +p.prices.regular_price / d, currency: p.prices.currency_code || "EUR", cats: (p.categories || []).map((c) => c.name).join(" ") });
       n++;
     }
     if (list.length < 100) break;

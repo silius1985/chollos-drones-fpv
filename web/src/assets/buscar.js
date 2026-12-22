@@ -22,13 +22,18 @@ async function load(){
    Tres pistas: palabras de accesorio en varios idiomas, "para/for/für… <producto>", y el precio (algo mucho más barato que el producto real es un accesorio). */
 const ACC='mallette valise sac sacoche ecran transport balanceador bilanciamento bilanciatore clip loopy antennes etui futeral fixation piece helical sets correas brille-einsatz einsatz dioptrien akumuliatorius baterija chladice cable cables kabel cavo cablu antenna antennas antena antenas antenne mount montura soporte support supporto halter halterung uchwyt drzak holder bracket case cases estuche bag bolsa tasche pouch cover covers kryt kryty krytka funda housing shell shells carcasa custodia protector protection protezione guard guards filter filters filtre filtres filtro filtros filtri filtr filtru lens lente linse skin skins sticker stickers pegatina strap straps correa cinghia adapter adapters adaptador adaptateur adattatore plate plates plaque placa spacer screw screws tornillo tornillos schrauben replacement repuesto recambio ricambio ersatz ersatzteil vervangende sostituzione spare parts dily dil czesc heatsink heat disipador chladic radiator radiador cooling fan ventilador upgrade aggiornamento connector conector pigtail extension extender tpu printed canopy bumper damper dampers damping absorbing shock gummies rubber silicone foam padding pad pads polster sponge lanyard hood visera headstrap propeller propellers propellor props prop helice helices eliche luftschrauben gimbal gimbals gimbale gimbaly bell stick sticks buttons bottoni button joystick bec trainer modul care refresh plan rental wypozyczenie verleih battery batterie batteries bateria baterias batteria akku charger cargador chargeur ladegerat caricatore hub charging module sbus ends knob neck landing leg legs arm arms brazo brazos bras screen display glass tempered film faceplate decal wrap set service reparacion repair gyro swap components transceiver'.split(' ');
 const DRN=/\b(bnf|pnp|rtf|drone|drones|dron|drohne|quad|quadcopter|cinewhoop|whoop|frame|frames|chasis|chassis|cadre|rahmen|telaio|rama|nazgul|chimera|oasisfly\w*|flytimes|firefly|explorer|flylens|mobula ?\d*|meteor ?\d*|pavo ?\w*|cinelog ?\d*|cineflow|roc \d|manta ?\d*|defender ?\d*|volador|vapor|evoque|mark ?\d|mk\d|remas|ramas|deadcat|airframe)\b/;
+/* modelos que son un dron: que el título diga "drone" no los aparta, un chasis suelto sí */
+const ISD=/^(dji (neo|avata|flip|mini|air|mavic|lito|inspire)|betafpv (meteor|air|pavo|aquila|cetus)|tbs chupito|iflight|geprc|flywoo (explorer|firefly|flylens)|happymodel mobula|speedybee bee|axisflying)\b/,FRM=/\b(frame|frames|chasis|chassis|cadre|rahmen|telaio|rama|remas|ramas|airframe|kit de marco)\b/;
+/* usados, reacondicionados y kits de terceros; y mandos sueltos al buscar un dron */
+const OLD=/\b(usato|usado|usada|used|occasion|gebraucht|uzywany|uzywana|pouzity|refurbished|reacondicionad[oa]|reconditionne|ricondizionato|open box|segunda mano|dronavia|kronos|parachute|paracaidas|paracadute|fallschirm|accessories|zubehor|accessoires|accessori)\b/,RCF=/^(dji )?(radiocommande|telecommande|radiocomando|remote|fernsteuerung|controller|emisora|mando|aparatura|rc n|rc 2|kontroler)\b/;
 const FCR=/\b(goku|f4\d\d|f7\d\d|h743|aio|stack|flight controller|esc)\b/;
 const CYR=/[\u0400-\u04FF]/;
 /* Sinónimos: las tiendas escriben en su idioma, así que "gafas" también busca goggles, Brille, lunettes… */
 const SYN=['gafas,goggles,goggle,gogle,brille,lunettes,occhiali,visore,bryle,okulary','emisora,radio controller,radio transmitter,rc transmitter,radiocommande,aparatura,radiocomando,fernsteuerung,handsender,radio elrs','bateria,baterias,battery,batteries,batterie,batterien,batteria,akku,lipo,akumulator,accu,baterie','helice,helices,prop,props,propeller,propellers,eliche,luftschrauben','motor,motores,motors,moteur,moteurs,motori,motoren,silnik','receptor,receiver,recepteur,empfanger,ricevente,odbiornik,ontvanger,recetor','dron,drone,drones,drohne,quadcopter','camara,camera,kamera,fotocamera','cargador,charger,chargeur,ladegerat,caricatore,ladowarka,carregador','chasis,frame,rahmen,chassis,telaio,rama,cadre','antena,antenas,antenna,antenne,antennas,antennes','mochila,backpack,rucksack,zaino,plecak','impresora,impresora 3d,3d printer,3d drucker,imprimante 3d,stampante 3d,drukarka 3d'].map(g=>g.split(','));
 /* palabras que delatan un accesorio solo cuando se busca eso en general */
 const NOTFOR={gafas:'antennes antene vtx patch air crosshair module modulo module bolle safety schutzbrille combo pack drone dron',emisora:'video flight vtx camera drone dron dji smart receiver',bateria:'bms monitor tester checker lader balance balancer equilibrage plugin pro',helice:'motor motors drone dron adapter guard',motor:'drone dron esc'};
-const alts=t=>{const g=SYN.find(g=>g.includes(t));return g||[t]};
+/* "mobula7" también encuentra "Mobula 7" */
+const alts=t=>{const g=SYN.find(g=>g.includes(t)),m=/^([a-z]{4,})(\d{1,3})$/.exec(t);return g||(m?[t,m[1]+' '+m[2]]:[t])};
 let models=[];
 fetch('/data/modelos.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{models=j.map(m=>({n:m[0],sl:m[1],q:m[2],lo:m[3],shops:m[4],k:' '+norm(m[0]+' '+m[2].join(' '))+' '}));if($('#sq').value.trim()&&items.length)run()}).catch(()=>{});
 function rank(res,toks){
@@ -37,10 +42,12 @@ function rank(res,toks){
   /* un número de modelo va pegado a su nombre: "Avata 2", "Goggles 3" */
   const nums=toks.map((t,i)=>i&&/^\d{1,2}$/.test(t)?new RegExp('\\b('+alts(toks[i-1]).join('|')+') ?'+t+'\\b'):null).filter(Boolean);
   const hit=models.filter(m=>toks.every(t=>m.k.includes(' '+t)));
+  const esDron=hit.length&&hit.every(m=>ISD.test(norm(m.n)));
   for(const it of res){const t=norm(it[0]);let k=0;
-    if(accRe.test(t)&&!/\b(combo|fly more|bnf|rtf|starter)\b/.test(t))k=2;
+    if(OLD.test(t)||(esDron&&RCF.test(t)))k=2;
+    else if(accRe.test(t)&&!/\b(combo|fly more|bnf|rtf|starter)\b/.test(t))k=2;
     else if(forRe.test(t))k=/\b(frame|rahmen|chasis|telaio)\b/.test(t)?1:2;
-    else if(!qDrone&&!hit.some(m=>DRN.test(norm(m.n)))&&DRN.test(t))k=1;
+    else if(esDron?FRM.test(t):!qDrone&&!hit.some(m=>DRN.test(norm(m.n)))&&DRN.test(t))k=1;
     if(!qFc&&k===0&&FCR.test(t)&&hit.length&&!hit.some(m=>FCR.test(norm(m.n))))k=2;
     it._p=wh.every(r=>r.test(t))&&nums.every(r=>r.test(t))?0:1;
     if(CYR.test(it[0]))k=3;

@@ -129,6 +129,7 @@ export const SOURCES = [
   { id: "speeddrones_nl", name: "speeddrones.nl", country: "NL", type: "auto", base: "https://www.speeddrones.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
   { id: "toemen_nl", name: "toemen.nl", country: "NL", type: "auto", base: "https://www.toemen.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
   { id: "toprc_nl", name: "toprc.nl", country: "NL", type: "auto", base: "https://www.toprc.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
+  { id: "torvol", fpv: true, brand: "Torvol", name: "Torvol (tienda oficial)", country: "EU", type: "woo", base: "https://torvol.com", shipping: "Almacén en la UE, sin aduanas" },
   { id: "drone_parts_center_com", name: "drone-parts-center.com", country: "BE", type: "auto", base: "https://www.drone-parts-center.com", shipping: "Envío desde Bélgica, sin aduanas" },
   { id: "sastekwads_be", name: "sastekwads.be", country: "BE", type: "auto", base: "https://www.sastekwads.be", shipping: "Envío desde Bélgica, sin aduanas" },
   { id: "der_schweighofer_at", name: "der-schweighofer.at", country: "AT", type: "auto", base: "https://www.der-schweighofer.at", shipping: "Envío desde Austria, sin aduanas" },
@@ -240,7 +241,7 @@ export const COMMERCIAL_BRANDS = ["dji", "autel", "insta360", "antigravity", "ho
 // Productos DJI que en realidad son FPV
 export const DJI_FPV = ["avata", "goggles", "gafas", "dji fpv", "o4", "o3", "air unit", "motion controller", "integra", "rc motion", "fpv remote"];
 // Productos que no son drones ni piezas (se descartan)
-export const EXCLUDE = ["kundenrückläufer","rückläufer","grade a","grade b","grade c","jaar garantie","luxe tas","als nieuw","comme neuf","wie neu","gebraucht","d'occasion","gebruikt","tweedehands","occasion","used ","usado","segunda mano","second hand","b-ware","refurbished","reacondicionado","zonder accu","zonder zender","niet geactiveerd","demo-","ex-demo","defect","averiado","para piezas"," coche","coches ","rc car"," car ","truck","camión","camion ","crawler","buggy","monster truck","1/5 ","1/6 ","1/7 ","1/8 ","1/10","1/12","1/14","1/16","1/18","1/24","1/28","1/32","traxxas","arrma","losi ","axial ","tamiya","hpi ","voiture","rc-auto","rc auto","auto rc","barco","boat","bateau","boot ","helicop","hélicop","hubschrauber","heli ","align t-rex","t-rex ","tank ","panzer","excavat","bagger","tractor","lkw","short course","rock racer","touring","rally","drift car","servo saver","diferencial","differential","amortiguador","shock absorber","neumático","neumaticos","tyre","tire ","pneu","reifen","llanta","wheel","osmo", "power 1000", "power 2000", "power auro", "om 8", "mobile", "rs 4", "ronin", "mic", "drift", "lexan", "carrosserie", "hobbywing xerun", "1/10", "crawler", "camiseta", "t-shirt", "sticker", "pegatina"];
+export const EXCLUDE = ["gift card","tarjeta regalo","kundenrückläufer","rückläufer","grade a","grade b","grade c","jaar garantie","luxe tas","als nieuw","comme neuf","wie neu","gebraucht","d'occasion","gebruikt","tweedehands","occasion","used ","usado","segunda mano","second hand","b-ware","refurbished","reacondicionado","zonder accu","zonder zender","niet geactiveerd","demo-","ex-demo","defect","averiado","para piezas"," coche","coches ","rc car"," car ","truck","camión","camion ","crawler","buggy","monster truck","1/5 ","1/6 ","1/7 ","1/8 ","1/10","1/12","1/14","1/16","1/18","1/24","1/28","1/32","traxxas","arrma","losi ","axial ","tamiya","hpi ","voiture","rc-auto","rc auto","auto rc","barco","boat","bateau","boot ","helicop","hélicop","hubschrauber","heli ","align t-rex","t-rex ","tank ","panzer","excavat","bagger","tractor","lkw","short course","rock racer","touring","rally","drift car","servo saver","diferencial","differential","amortiguador","shock absorber","neumático","neumaticos","tyre","tire ","pneu","reifen","llanta","wheel","osmo", "power 1000", "power 2000", "power auro", "om 8", "mobile", "rs 4", "ronin", "mic", "drift", "lexan", "carrosserie", "hobbywing xerun", "1/10", "crawler", "camiseta", "t-shirt", "sticker", "pegatina"];
 // Drones de juguete
 export const TOY = ["toy", "juguete", "niños", "kids", "holy stone hs2", "hs210", "potensic a2", "mini drone para", "eachine e0"];
 
@@ -321,6 +322,7 @@ export const SHIPS = {
   "emofpvdrones.com": ["FI"],
   "skanehobby.se": ["SE"],
   "iha-race.com": ["ES"],
+  "torvol.com": ["AT","BE","BG","HR","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","NL","PL","PT","RO","SK","SI","ES","SE","LI","NO","CH","GB"],
   "rotorama.cz": ["CZ","SK","PL","DE","AT","HU","BE","DK","HR","LU","NL","EE","LT","LV","RO","SI","IT","FR","SE","ES","PT","FI","LI","GR"],
 };
 
@@ -331,6 +333,7 @@ export function refineSub(title, sub) {
   if (!["Drones", "Otros", "Vídeo y gafas", "Electrónica"].includes(sub)) return sub;
   const t = ` ${String(title).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9.]+/g, " ")} `;
   const h = (re) => re.test(t);
+  if (h(/\b(race pack|race gates?|landing pad|backpack|sling bag|rucksack)\b/) && !h(/\b(bnf|rtf|pnp|combo|fly more|elrs)\b/)) return "Otros";
   const set = h(/\b(bnf|rtf|pnp|combo|fly more|quadcopter|starter kit)\b/);
   if (!set) {
     if (h(/\b(mallette|hprc\d*|valise|koffer|case|hardcase|bag|cover|sticker|lanyard)\b/)) return "Otros";
