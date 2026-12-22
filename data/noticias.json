@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-22T13:35:28.457Z",
+ "updated": "2026-12-22T14:04:04.682Z",
  "items": [
+  {
+   "title": "Canadian Gunners Test Low-Cost Drones From Five Firms to Aim Artillery",
+   "url": "https://dronexl.co/2026/12/22/canada-minerva-true-north-precision-sandbox-petawawa/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T13:29:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Artilleros canadienses prueban drones de bajo coste de cinco empresas para apuntar la artillería"
+  },
+  {
+   "title": "Colombia Orders More Troops to Catatumbo After Drones Wound Two Minors",
+   "url": "https://dronexl.co/2026/12/22/colombia-catatumbo-drone-attacks-tibu-el-tarra-troops/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T13:16:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/colombian-army-soldiers-tolemaida-training.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Colombia envía más tropas al Catatumbo tras herir drones a dos menores"
+  },
+  {
+   "title": "T-Motor's $177 Motor-and-ESC Unit Comes With a US Sanctions Question",
+   "url": "https://dronexl.co/2026/12/22/t-motor-m-series-motor-esc-us-sanctions/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-22T13:02:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/t-motor-m4-integrated-motor-esc.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La unidad de motor y ESC de T-Motor, que cuesta 177 $, plantea una cuestión sobre las sanciones de EE. UU."
+  },
   {
    "title": "Quantum Systems raises additional capital to accelerate global growth and become the global leader in hardware, software and AI for unmanned systems.",
    "url": "https://www.suasnews.com/2026/12/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/",
@@ -1619,39 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Zone 5 Technologies contrata a un ingeniero de producción en Paso Robles"
-  },
-  {
-   "title": "While Part 108 Waits, the FAA’s BVLOS Waiver Strategy Is Paying Off",
-   "url": "https://dronelife.com/2026/12/15/faa-bvlos-waivers-utility-drone-operations/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-15T16:15:10.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Drone-Inspecting-Power-Lines.png",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Mientras se espera la Parte 108, la estrategia de exenciones para operaciones BVLOS de la FAA está dando sus frutos"
-  },
-  {
-   "title": "Commerce Opens Drone Tariff Relief Program to Encourage U.S. Manufacturing",
-   "url": "https://dronelife.com/2026/12/15/drone-tariff-relief-us-manufacturing/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-15T15:54:13.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Drone-Assembly-Line-with-American-Flag.png",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Departamento de Comercio pone en marcha un programa de reducción de aranceles a los drones para fomentar la fabricación en EE. UU."
-  },
-  {
-   "title": "Pentagon Objections Could Push Final BVLOS Drone Rule Into 2027",
-   "url": "https://dronelife.com/2026/12/15/pentagon-objections-could-push-final-bvlos-drone-rule-into-2027/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-15T15:28:08.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Pentagon_satellite_image.jpg",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Las objeciones del Pentágono podrían retrasar la normativa definitiva sobre drones BVLOS hasta 2027"
   }
  ]
 }
