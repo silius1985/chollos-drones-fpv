@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-22T13:06:55.539Z",
+ "updated": "2026-12-22T13:35:28.457Z",
  "items": [
+  {
+   "title": "Quantum Systems raises additional capital to accelerate global growth and become the global leader in hardware, software and AI for unmanned systems.",
+   "url": "https://www.suasnews.com/2026/12/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-22T12:56:16.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Quantum Systems recauda capital adicional para acelerar su crecimiento internacional y convertirse en el líder mundial en hardware, software e IA para sistemas no tripulados."
+  },
+  {
+   "title": "UAShield Expands Commercial Early Access Ahead of January Launch",
+   "url": "https://www.suasnews.com/2026/12/uashield-expands-commercial-early-access-ahead-of-january-launch/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-22T12:48:47.000Z",
+   "image": "",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "UAShield amplía el acceso anticipado comercial antes del lanzamiento de enero"
+  },
   {
    "title": "Army's First DZYNE Order Is Dronebusters, the Jammer Driscoll Mocked",
    "url": "https://dronexl.co/2026/12/22/army-dzyne-dronebuster-500-million-counter-drone-idiq/",
@@ -1630,28 +1652,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Las objeciones del Pentágono podrían retrasar la normativa definitiva sobre drones BVLOS hasta 2027"
-  },
-  {
-   "title": "Amazon Tells Suffolk, Va. a Drone Delivery Sounds Like a Passing Car",
-   "url": "https://dronexl.co/2026/12/15/amazon-prime-air-suffolk-virginia-drone-delivery-2027/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-15T14:08:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-prime-air-mk30-drones-launch-pad-one-flying.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Amazon le dice a Suffolk, Virginia, que el ruido de un dron de reparto es como el de un coche que pasa"
-  },
-  {
-   "title": "Dronetag Says Hackers Stole Owner Records, Reached Military Documents",
-   "url": "https://dronexl.co/2026/12/15/dronetag-cyberattack-data-theft-military-documents-signing-keys/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-15T13:41:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dronetag-remote-id-modules-cyberattack.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Dronetag afirma que los hackers robaron registros de propietarios y accedieron a documentos militares"
   }
  ]
 }
