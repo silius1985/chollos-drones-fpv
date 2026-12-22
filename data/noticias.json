@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T15:58:01.526Z",
+ "updated": "2026-12-22T16:10:47.431Z",
  "items": [
+  {
+   "title": "How Solar Technology Is Extending Drone Flight Endurance: Ascent Solar Technologies on the Drone Radio Show",
+   "url": "https://dronelife.com/2026/12/22/solar-powered-drones-flight-endurance/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-22T15:55:28.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/sf-no-background-1.png.jpeg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Cómo la tecnología solar está aumentando la autonomía de vuelo de los drones: Ascent Solar Technologies en el programa de radio Drone Radio Show"
+  },
   {
    "title": "Takis Take Flight: What People Ordered by Drone in 2026",
    "url": "https://dronelife.com/2026/12/22/wing-drone-delivery-2026-most-popular-items/",
@@ -21,7 +32,7 @@
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/chainsmokers-drew-taggart-performing-veld.webp",
    "tag": "Drones",
    "fpv": false,
-   "title_es": "Un dron golpea a Drew Taggart de Chainsmokers; el festival afirma que no era de su equipo"
+   "title_es": "Un dron golpea a Drew Taggart, de The Chainsmokers; el festival afirma que no era de su equipo"
   },
   {
    "title": "Britain’s 1,000-Day Defense Challenge: Can Drones Close the Readiness Gap? DRONELIFE Exclusive Op-Ed",
@@ -43,7 +54,7 @@
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/noaa-saildrone-explorer-hurricane-wing.webp",
    "tag": "Drones",
    "fpv": false,
-   "title_es": "La NOAA selecciona a siete empresas para competir por 74,9 millones de dólares en proyectos de drones oceánicos"
+   "title_es": "La NOAA selecciona siete empresas para competir por 74,9 millones de dólares en proyectos de drones oceánicos"
   },
   {
    "title": "Birmingham Police Put Drones in Patrol SUVs, Staff Crime Center 24/7",
@@ -514,7 +525,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-21T11:01:22.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/raf-head.webp?fit=600%2C337&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Defensa del Reino Unido: lo peor está reservado para el próximo año"
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un ataque con drones en Colombia dirigido contra la policía hiere a 60 personas en una fiesta popular"
-  },
-  {
-   "title": "Grand Forks Man Gets Prison, $17,139 Bill for Smashing BRINC Drone",
-   "url": "https://dronexl.co/2026/12/16/grand-forks-man-sentenced-destroying-sheriff-brinc-lemur-2-drone/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-16T11:43:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/brinc-lemur-2-sheriff-drone-front.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un hombre de Grand Forks es condenado a prisión y a pagar 17 139 $ por destrozar un dron BRINC"
   }
  ]
 }
