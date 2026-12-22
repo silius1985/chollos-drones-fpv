@@ -12,7 +12,7 @@ export const money = (s) => {
 const cur = (s) => (/€|&euro;|EUR/i.test(s) ? "EUR" : /zł|z&#322;|PLN/i.test(s) ? "PLN" : /Kč|K&#269;|CZK/i.test(s) ? "CZK" : /\blei\b|RON/i.test(s) ? "RON" : /£|GBP/.test(s) ? "GBP" : /\bkr\b|DKK|SEK/i.test(s) ? null : null);
 // Cada plataforma: dónde empieza un producto, precio viejo, precio nuevo y cómo es la página siguiente
 const PLAT = {
-  prestashop: { item: /<(?:article|div|li)[^>]*class="[^"]*(?:product-miniature|ajax_block_product|product-container)[^"]*"/gi, old: /class="[^"]*(?:regular-price|old-price)[^"]*"[^>]*>([\s\S]*?)<\/span>/i, now: [/class="(?![^"]*(?:regular-price|old-price|discount-percentage))[^"]*\b(?:price|current-price-discount)\b[^"]*"[^>]*>\s*([^<]*\d[^<]*)</i, /itemprop="price"[^>]*content="([\d.,]+)"/i], next: (u, n) => u + (u.includes("?") ? "&" : "?") + "page=" + n },
+  prestashop: { item: /<(?:article|div|li|a)[^>]*class="(?:[^"]*\s)?(?:js-product-miniature|product-miniature|ajax_block_product|product-container)(?:\s[^"]*)?"/gi, old: /class="[^"]*(?:regular-price|old-price)[^"]*"[^>]*>([\s\S]*?)<\/span>/i, now: [/class="(?![^"]*(?:regular-price|old-price|discount-percentage))[^"]*\b(?:price|current-price-discount)\b[^"]*"[^>]*>\s*([^<]*\d[^<]*)</i, /itemprop="price"[^>]*content="([\d.,]+)"/i], next: (u, n) => u + (u.includes("?") ? "&" : "?") + "page=" + n },
   prestashop16: { item: /<(?:div|li)[^>]*class="[^"]*(?:ajax_block_product|product-container)[^"]*"/gi, old: /class="[^"]*old-price[^"]*"[^>]*>([\s\S]*?)<\/span>/i, now: [/itemprop="price"[^>]*>([\s\S]*?)<\/span>/i, /class="price product-price"[^>]*>([\s\S]*?)<\/span>/i], next: (u, n) => u + "?p=" + n },
   shoptet: { item: /<div[^>]*class="[^"]*\bproduct\b(?!-|s)[^"]*"/gi, old: /class="price-standard"[^>]*>([\s\S]*?<\/span>)/i, now: [/class="price price-final"[^>]*>([\s\S]*?)<\/(?:strong|div)>/i, /class="price-final"[^>]*>([\s\S]*?)<\/(?:strong|div)>/i, /class="price-final-holder"[^>]*>([\s\S]*?)<\/span>/i], next: (u, n) => u.replace(/\/$/, "") + `/strana-${n}/` },
   shopware: { item: /<div[^>]*class="[^"]*(?:product--box|product-box)[^"]*"/gi, old: /class="price--discount[^"]*"[^>]*>([\s\S]*?)<\/span>|class="list-price-price"[^>]*>([\s\S]*?)<\/span>/i, now: [/class="price--default[^"]*"[^>]*>([\s\S]*?)<\/span>/i, /class="product-price[^"]*"[^>]*>([\s\S]*?)<(?:span|\/span)/i], next: (u, n) => u + "?p=" + n },
@@ -37,14 +37,15 @@ export function parseList(html, plat, base) {
     if (!(price > 0) || !(price < was)) continue;
     const as = links(b, base).filter((l) => !/cart|basket|kosik|koszyk|login|wishlist|compare|quick|#|javascript|\/s=|add=1/i.test(l.u));
     const pool = plat === "shopgold" ? as.slice(-6) : as;
-    const score = (l) => { const t = ENT(l.in); return t.length > 8 ? t.length : 0; };
+    const nm = (l) => { const t = ENT(l.in), a = ENT((l.at.match(/title="([^"]+)"/) || [])[1]); return (/\.\.\.$|…$/.test(t) || !/\p{L}{3}/u.test(t) || /^[\d\s.,]+(?:Kč|€|zł)/.test(t)) && a.length > 5 ? a : t; };
+    const score = (l) => { const t = nm(l); return t.length > 8 && /\p{L}{3}/u.test(t) && !/^[-–\d\s.,%]+(?:Kč|€|zł|%)/.test(t) ? Math.min(t.length, 160) : 0; };
     const best = [...pool].sort((a, c) => score(c) - score(a))[0]; if (!best) continue;
-    const img = (b.match(/<img[^>]*\b(?:data-src|data-original|data-full-size-image-url|data-srcset|srcset)="([^"\s]+)/i) || b.match(/<img[^>]*\bsrc="(?!data:)([^"]+)"/i) || [])[1];
-    const title = ENT(best.in).length > 8 ? ENT(best.in) : ENT((best.at.match(/title="([^"]+)"/) || b.match(/<img[^>]*alt="([^"]{8,})"/i) || [])[1]);
+    const img = [...b.matchAll(/<(?:img|source)\b[^>]*>/gi)].flatMap((m) => [...m[0].matchAll(/(?:src|srcset|data-[\w-]+)="([^"\s,]+\.(?:jpe?g|png|webp)[^"\s,]*)/gi)].map((x) => x[1])).find((x) => !/loader|blank|placeholder|spacer|logo|flag|icon|lazy/i.test(x));
+    let title = nm(best); if (score(best) === 0 || title.length > 160) title = ENT((b.match(/class="[^"]*(?:product-miniature-title|product-title|name)[^"]*"[^>]*>([\s\S]*?)<\/(?:h\d|a|span|div)>/i) || b.match(/<img[^>]*alt="([^"]{8,})"/i) || [])[1]);
     if (!title || title.length < 6 || seen.has(best.u)) continue; seen.add(best.u);
     let image = ""; try { image = img ? new URL(img.replace(/&amp;/g, "&"), base).href : ""; } catch {}
     const soldOut = /out of stock|rupture|ausverkauft|vypredan|vyprodán|niedostęp|brak w magazynie|agotado|esaurito|εξαντλ/i.test(ENT(b));
-    items.push({ title: title.slice(0, 200), url: best.u.replace(/[?&](?:utm_[^&]+|variantId=\d+)/g, ""), image, price, was, currency: cur(nowTxt + " " + oldTxt), inStock: !soldOut, cats: "" });
+    items.push({ title: title.slice(0, 200), url: best.u.replace(/[?&](?:utm_[^&]+|variantId=\d+|c=\d+)/g, ""), image, price, was, currency: cur(nowTxt + " " + oldTxt), inStock: !soldOut, cats: "" });
   }
   return items;
 }
@@ -77,8 +78,6 @@ export const PROMOS = {
   dronexpert_eu: { plat: "shopgold", pages: 12, list: "https://dronexpert.eu/promocje.html" },
   hobbydrone_cz: { plat: "shoptet", pages: 6, list: ["https://www.hobbydrone.cz/sale/", "https://www.hobbydrone.cz/sale-djidrones/", "https://www.hobbydrone.cz/sale-fpv-drones/"] },
   "6sfull_cz": { plat: "shoptet", pages: 6, list: "https://www.6sfull.cz/akce/" },
-  n4q_cz: { plat: "shoptet", pages: 4, list: "https://www.n4q.cz/akce/" },
-  koptery_cz: { plat: "shoptet", pages: 4, list: "https://www.koptery.cz/akce/" },
   dfr: { plat: "prestashop", pages: 10, list: "https://www.drone-fpv-racer.com/promotions" },
   drone_doctors_fr: { plat: "prestashop", pages: 8, list: "https://www.drone-doctors.fr/promotions" },
   dronavista_pl: { plat: "prestashop", pages: 8, list: "https://dronavista.pl/promocje" },
@@ -86,6 +85,4 @@ export const PROMOS = {
   ariesrc_gr: { plat: "prestashop16", pages: 5, list: "https://www.ariesrc.gr/gr/specials" },
   premium_modellbau_de: { plat: "shopware", pages: 6, list: "https://www.premium-modellbau.de/sonderangebote/" },
   fpvcopter_de: { plat: "shopware", pages: 5, list: "https://fpvcopter.de/sale/" },
-  lindinger_at: { plat: "shopware", pages: 5, list: "https://www.lindinger.at/de/SALE/Helikopter-Drohnen/" },
-  copterfarm_de: { plat: "shopware", pages: 3, list: "https://www.copterfarm.de/" },
 };
