@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T19:23:27.383Z",
+ "updated": "2026-12-23T19:51:54.229Z",
  "items": [
+  {
+   "title": "Drone safety reporting: Here’s how you can make the skies safer",
+   "url": "https://www.suasnews.com/2026/12/drone-safety-reporting-heres-how-you-can-make-the-skies-safer/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-23T18:53:48.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Informes de seguridad de drones: He aquí cómo puedes hacer que los cielos sean más seguros"
+  },
   {
    "title": "USDOT Opens $9M Drone Inspection Grants: Up To 15 Awards, No DJI",
    "url": "https://dronexl.co/2026/12/23/usdot-diig-drone-inspection-grants-open-15-awards-february-2027/",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "K-State ofrecerá la primera opción de grado de 3 años del estado"
-  },
-  {
-   "title": "AeroLookout adds FAA airspace to its free traffic app for drone and RC pilots",
-   "url": "https://www.suasnews.com/2026/12/aerolookout-adds-faa-airspace-to-its-free-traffic-app-for-drone-and-rc-pilots/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-18T06:53:45.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/aerolookout-new-york.webp?fit=300%2C649&#038;ssl=1",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "AeroLookout añade el espacio aéreo de la FAA a su aplicación gratuita de tráfico para pilotos de drones y de modelos a radiocontrol"
   }
  ]
 }
