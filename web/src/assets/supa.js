@@ -100,7 +100,7 @@ const FAV={local(){try{return JSON.parse(localStorage.getItem('rf_favs')||'{}')}
       const {data}=await RF.sb.from('favorites').select('key,kind,title,price,url,image,store,created_at').order('created_at',{ascending:false}).limit(500);
       FAV.items=Object.fromEntries((data||[]).map(x=>[x.key,x]))}else FAV.items=FAV.local();
     FAV.keys=new Set(Object.keys(FAV.items));FAV.paint();document.dispatchEvent(new Event('rf-favs'))},
-  paint(){document.querySelectorAll('[data-fk]').forEach(el=>{const b=el.querySelector('.fav');if(b){const on=FAV.keys.has(el.dataset.fk),t=on?'♥':'♡';b.classList.toggle('on',on);if(b.textContent!==t)b.textContent=t;b.title=on?'Quitar de favoritos':'Guardar en favoritos'}});
+  paint(){document.querySelectorAll('[data-fk]').forEach(el=>{const b=el.querySelector('.fav');if(b){const on=FAV.keys.has(el.dataset.fk),t=b.dataset.on?(on?b.dataset.on:b.dataset.off):on?'♥':'♡';b.classList.toggle('on',on);if(b.textContent!==t)b.textContent=t;b.title=on?'Quitar de favoritos':'Guardar en favoritos'}});
     const c=document.getElementById('favCount'),n=String(FAV.keys.size||'');if(c&&c.textContent!==n)c.textContent=n},
   async toggle(el){const k=el.dataset.fk,d=el.dataset,it={kind:d.fkind,title:(d.ft||'').slice(0,200),price:d.fp?+d.fp:null,url:d.fu||null,image:d.fi||null,store:d.fs||null};
     const on=FAV.keys.has(k);
@@ -119,3 +119,9 @@ RF.ready.then(sb=>{if(!sb)FAV.load()});
 {const b=document.createElement('button');b.className='totop';b.type='button';b.setAttribute('aria-label','Volver arriba');b.title='Volver arriba';b.textContent='↑';
  b.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});document.body.appendChild(b);
  const f=()=>b.classList.toggle('show',window.scrollY>900);addEventListener('scroll',f,{passive:true});f()}
+/* Precios que sigues: si una ficha guardada ha bajado desde que la guardaste, te lo decimos al entrar */
+document.addEventListener('rf-favs',async()=>{const L=Object.entries(FAV.items||{}).filter(([k])=>k.startsWith('modelo:'));if(!L.length||window.RFMOD)return;
+  try{window.RFMOD=await fetch('/data/modelos.json').then(r=>r.json())}catch{return}
+  document.dispatchEvent(new Event('rf-mod'));
+  if(sessionStorage.getItem('rf_baj'))return;const eu=n=>Number(n).toLocaleString('es-ES',{style:'currency',currency:'EUR'});
+  for(const [k,v] of L){const m=RFMOD.find(x=>x[1]===k.slice(7));if(m&&v.price&&m[3]<v.price*0.985){sessionStorage.setItem('rf_baj','1');toast(`¡Ha bajado! ${m[0]}: ${eu(m[3])} (antes ${eu(v.price)})`);break}}});

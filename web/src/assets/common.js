@@ -63,3 +63,9 @@ sh?.addEventListener('click',e=>{if(e.target===sh||e.target.id==='sheetX'||e.tar
 document.addEventListener('keydown',e=>{if(e.key==='Escape')open(false)});
 document.addEventListener('click',e=>{if(e.target.closest('[data-ship]')){if(mob.matches)open(true);sel?.focus();try{sel?.showPicker()}catch{}}});
 }
+
+/* Foto que no carga: icono en su lugar, nunca un hueco roto */
+const NOI='<span class="noimg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/></svg></span>';
+const badImg=i=>{const p=i.closest('.deal .ph');if(p&&!p.classList.contains('no')){p.classList.add('no');i.outerHTML=NOI}};
+document.addEventListener('error',e=>{if(e.target.tagName==='IMG')badImg(e.target)},true);
+document.querySelectorAll('.deal .ph img').forEach(i=>{if(i.complete&&i.getAttribute('src')&&!i.naturalWidth)badImg(i)});

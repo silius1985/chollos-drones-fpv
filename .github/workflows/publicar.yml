@@ -4,7 +4,7 @@ name: Publicar la web (rápido)
 on:
   push:
     branches: [main]
-    paths: ["web/src/**", "scraper/build-site.mjs", "scraper/i18n.mjs", "data/articulos.json"]
+    paths: ["web/src/**", "scraper/build-site.mjs", "scraper/i18n.mjs", "scraper/thumbs.mjs", "scraper/models.mjs", "data/articulos.json", "data/fichas.json", "data/comparativas.json"]
   workflow_dispatch:
 
 permissions:
@@ -28,6 +28,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Recuperar las miniaturas de las fotos
+        uses: actions/cache/restore@v4
+        with:
+          path: .thumbs
+          key: thumbs-ninguna
+          restore-keys: thumbs-
       - name: Generar la web
         run: node scraper/build-site.mjs
       - uses: actions/upload-pages-artifact@v4

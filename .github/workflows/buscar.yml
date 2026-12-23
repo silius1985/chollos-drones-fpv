@@ -33,6 +33,12 @@ jobs:
           path: .cache
           key: fichas-${{ github.run_id }}
           restore-keys: fichas-
+      - name: Caché de miniaturas (fotos ligeras de las ofertas)
+        uses: actions/cache@v4
+        with:
+          path: .thumbs
+          key: thumbs-${{ github.run_id }}
+          restore-keys: thumbs-
       - name: Buscar ofertas y catálogo
         run: node --max-old-space-size=8192 scraper/run.mjs
         env:
@@ -48,8 +54,13 @@ jobs:
           git add data/
           git diff --cached --quiet || git commit -m "Ofertas actualizadas $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && break; sleep 5; done
+      - name: Preparar el conversor de fotos
+        continue-on-error: true
+        run: npm i --no-save --no-package-lock --no-audit --no-fund sharp@0.34
       - name: Generar la web
         run: node scraper/build-site.mjs
+        env:
+          THUMBS: 9   # minutos como máximo para crear miniaturas nuevas
       - name: Guardar el historial de precios
         continue-on-error: true
         run: |

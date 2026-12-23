@@ -3,7 +3,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHmac } from "node:crypto";
 import { gunzipSync } from "node:zlib";
-import { isActionCam, SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD, MODERN, OUTDATED, TOOLS_KEEP, TOOLS_DROP, isEssential } from "./sources.mjs";
+import { isActionCam, isCamAccessory, SOURCES, COMMERCIAL_BRANDS, DJI_FPV, EXCLUDE, TOY, FPV_SUB, DRONE_CTX, OBSOLETE, STABILIZED, ACCESSORY, OUTLET, TRENDING, FPV_BRANDS, SHIPS, WORLD, MODERN, OUTDATED, TOOLS_KEEP, TOOLS_DROP, isEssential } from "./sources.mjs";
 import { PROMOS, readPromo } from "./promo.mjs";
 import { GRANDES, readLists } from "./grandes.mjs";
 
@@ -79,7 +79,7 @@ async function wooCatalog(src) {
     for (const p of list) {
       const d = 10 ** (p.prices?.currency_minor_unit ?? 2);
       if (p.is_in_stock === false) continue;
-      CATALOG.push({ src, title: conMarca(src, decode(p.name)), url: p.permalink, price: +p.prices.price / d, was: +p.prices.regular_price / d, currency: p.prices.currency_code || "EUR", cats: (p.categories || []).map((c) => c.name).join(" ") });
+      CATALOG.push({ src, title: conMarca(src, decode(p.name)), url: p.permalink, price: +p.prices.price / d, was: +p.prices.regular_price / d, currency: p.prices.currency_code || "EUR", cats: (p.categories || []).map((c) => c.name).join(" "), image: p.images?.[0]?.src || "" });
       n++;
     }
     if (list.length < 100) break;
@@ -107,7 +107,7 @@ async function shopify(src) {
       const avail = (p.variants || []).filter((x) => x.available && +x.price > 0).sort((a, b) => +a.price - +b.price)[0];
       if (Date.now() - new Date(p.published_at || p.created_at || 0).getTime() < 45 * 864e5) NEWP.add(cleanUrl(`${src.base}/products/${p.handle}`));
       else if (p.published_at && Date.now() - new Date(p.published_at).getTime() > 730 * 864e5) OLDP.add(cleanUrl(`${src.base}/products/${p.handle}`));
-      if (avail) CATALOG.push({ src, title: decode(p.title), url: `${src.base}/products/${p.handle}${vq(avail)}`, price: +avail.price, was: +avail.compare_at_price || 0, currency, cats: `${p.product_type || ""} ${(p.tags || []).join(" ")} ${p.vendor || ""}` });
+      if (avail) CATALOG.push({ src, title: decode(p.title), url: `${src.base}/products/${p.handle}${vq(avail)}`, price: +avail.price, was: +avail.compare_at_price || 0, currency, cats: `${p.product_type || ""} ${(p.tags || []).join(" ")} ${p.vendor || ""}`, image: p.images?.[0]?.src || "" });
       const v = p.variants?.find((x) => x.available && +x.compare_at_price > +x.price) || null;
       if (!v) continue;
       out.push({
@@ -306,7 +306,7 @@ async function schema(src) {
     known++;
     let [title, price, was, currency, inStock, image, cats] = c.r;
     if (!(was > price) && c.drop && now - c.drop.t < 14 * 864e5 && c.drop.was > price) was = c.drop.was;
-    if (inStock) CATALOG.push({ src, title, url, price, was, currency, cats });
+    if (inStock) CATALOG.push({ src, title, url, price, was, currency, cats, image });
     if (was > price) out.push({ title, url, image, price, was, currency, inStock: !!inStock, cats });
   }
   if (!known && !fetched) throw new Error("sin datos de producto legibles");
@@ -405,7 +405,7 @@ async function feed(src) {
     if (!(price > 0)) continue;
     const was = sale > 0 && sale < base ? base : 0;
     const cats = `${r.product_type || ""} ${r.google_product_category || ""} ${r.brand || ""}`;
-    CATALOG.push({ src, title: r.title, url: r.link, price, was, currency: cur, cats });
+    CATALOG.push({ src, title: r.title, url: r.link, price, was, currency: cur, cats, image: r.image_link || "" });
     if (was) out.push({ title: r.title, url: r.link, image: r.image_link || "", price, was, currency: cur, inStock: true, cats });
   }
   if (!rows.length) throw new Error("el feed no tiene productos legibles");
@@ -441,7 +441,7 @@ async function ldcollection(src) {
     if (!was && ps && +ps.price > price) was = +ps.price;
     const title = decode(String(prod.name || ""));
     const image = [prod.image].flat()[0]?.url || [prod.image].flat()[0] || "";
-    CATALOG.push({ src, title, url, price, was, currency, cats: `${prod.category || ""} ${prod.brand?.name || ""}` });
+    CATALOG.push({ src, title, url, price, was, currency, cats: `${prod.category || ""} ${prod.brand?.name || ""}`, image: typeof image === "string" ? image : "" });
     if (was > price) out.push({ title, url, image: typeof image === "string" ? image : "", price, was, currency, inStock: true, cats: prod.brand?.name || "" });
     await new Promise((r) => setTimeout(r, 400));
   }
@@ -457,7 +457,7 @@ async function listas(src) {
     const drop = old?.r && it.price <= old.r[1] * 0.9 && it.price >= old.r[1] * 0.3 ? { was: old.r[1], t } : keep;
     SC[it.url] = { t, r: [it.title, it.price, it.was, it.currency, 1, it.image, ""], v: SCHEMA_VER, ...(drop ? { drop } : {}) };
     if (!it.was && drop) it.was = drop.was;
-    CATALOG.push({ src, title: it.title, url: it.url, price: it.price, was: it.was, currency: it.currency, cats: "" });
+    CATALOG.push({ src, title: it.title, url: it.url, price: it.price, was: it.was, currency: it.currency, cats: "", image: it.image || "" });
     if (it.was > it.price) out.push(it);
   }
   log.push(`    ${src.name}: ${src.lists.length} categorías leídas`);
@@ -479,6 +479,7 @@ function classify(item) {
   const t = ` ${item.title} ${item.cats} `.toLowerCase();
   if (has(t, EXCLUDE)) return null;
   if (isActionCam(item.title, item.price)) return { section: "accion", sub: "Cámaras de acción" };
+  if (isCamAccessory(item.title, item.price)) return null;
   if (has(t, TOY)) return { section: "juguete", sub: "Juguete" };
   if (has(t, STABILIZED) && !has(t, DJI_FPV)) {
     if (has(t, ACCESSORY) || !has(t, COMMERCIAL_BRANDS)) return null; // solo marcas buenas en "Drones con cámara"
@@ -517,7 +518,7 @@ async function processSource(src) {
         for (const x of pr) {
           const cu = cleanUrl(x.url), cur = x.currency || src.currency || "EUR";
           const it = { ...x, currency: cur, image: x.image || imgs.get(cu) || "" };
-          if (x.inStock && !inCat.has(cu)) CATALOG.push({ src, title: x.title, url: x.url, price: x.price, was: x.was, currency: cur, cats: "" });
+          if (x.inStock && !inCat.has(cu)) CATALOG.push({ src, title: x.title, url: x.url, price: x.price, was: x.was, currency: cur, cats: "", image: x.image || "" });
           if (!have.has(cu)) { have.add(cu); items.push(it); }
         }
         log.push(`    ${src.name}: ${pr.length} en su página de ofertas`);
@@ -668,7 +669,7 @@ await writeFile(new URL("history.json", DATA), JSON.stringify(history));
 try { await mkdir(new URL("../.cache/", import.meta.url), { recursive: true }); await writeFile(CACHE_FILE, JSON.stringify(SC)); } catch (e) { console.log("Sin caché:", e.message); }
 // ---------- Catálogo para el comparador ----------
 {
-  const storeIdx = new Map(), storesOut = [], items = [];
+  const storeIdx = new Map(), storesOut = [], items = [], imgs = {};
   const seenUrl = new Set();
   for (const c of CATALOG) {
     if (seenUrl.has(c.url)) continue;
@@ -679,11 +680,12 @@ try { await mkdir(new URL("../.cache/", import.meta.url), { recursive: true }); 
     if (EXCLUDE.some((w) => t.includes(w)) || OUTLET.some((w) => `${t} ${c.url}`.toLowerCase().includes(w)) || OBSOLETE.some((w) => ` ${c.title.toLowerCase()} `.includes(w))) continue;
     if (!c.src.fpv && !DRONE_CTX.some((w) => t.includes(w)) && !FPV_BRANDS.some((b) => t.includes(b))) continue;
     if (!storeIdx.has(c.src.id)) { storeIdx.set(c.src.id, storesOut.length); storesOut.push([c.src.name, c.src.shipping, c.src.country, c.src.ships || null, c.src.world ? 1 : 0]); }
-    seenUrl.add(c.url);
+    seenUrl.add(c.url); if (c.image) imgs[c.url] = c.image;
     items.push([c.title.slice(0, 140), +price.toFixed(2), storeIdx.get(c.src.id), c.url, was > price ? Math.round((1 - price / was) * 100) : 0]);
   }
   await mkdir(new URL("../build/", import.meta.url), { recursive: true });
   await writeFile(new URL("../build/catalog.json", import.meta.url), JSON.stringify({ updated: now.toISOString(), stores: storesOut, items }));
+  await writeFile(new URL("../build/catimg.json", import.meta.url), JSON.stringify(imgs)); // fotos para las fichas de precio (no se publica)
   log.push(`Catálogo del comparador: ${items.length} productos de ${storesOut.length} tiendas`);
 }
 console.log(log.join("\n"));

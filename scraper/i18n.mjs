@@ -13,6 +13,9 @@ const ES_MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio
 const unesc = (s) => s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 const escH = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+// Trozos propios de un idioma: <!--L:it-->…<!--/L--> solo queda en la versión italiana
+const pickLang = (h, lang) => h.replace(/<!--L:([a-z]{2})-->([\s\S]*?)<!--\/L-->/g, (_, l, t) => (l === lang ? t : ""));
+
 async function walk(dir, base = dir) {
   const out = [];
   for (const e of await readdir(dir, { withFileTypes: true })) {
@@ -65,7 +68,7 @@ function translateHtml(html, tr) {
     keep.push(m);
     return `\u0000${keep.length - 1}\u0000`;
   });
-  html = html.replace(/(placeholder|aria-label|title|alt|content)="([^"]*)"/g, (m, a, v) => (a === "content" && !/[a-záéíóúñ]{3,} /i.test(v) && !/[a-záéíóúñ]{4,}/i.test(v) ? m : `${a}="${escH(tr(unesc(v)))}"`));
+  html = html.replace(/(placeholder|aria-label|title|alt|content|data-on|data-off)="([^"]*)"/g, (m, a, v) => (a === "content" && !/[a-záéíóúñ]{3,} /i.test(v) && !/[a-záéíóúñ]{4,}/i.test(v) ? m : `${a}="${escH(tr(unesc(v)))}"`));
   html = html.replace(/>([^<>\u0000]+)</g, (m, t) => (/[A-Za-zÁÉÍÓÚáéíóúñ]/.test(t) ? `>${escH(tr(unesc(t)))}<` : m));
   return html.replace(/\u0000(\d+)\u0000/g, (_, i) => keep[+i]);
 }
@@ -111,14 +114,15 @@ export async function buildLanguages({ OUT, SRC, SITE_URL, PREVIEW }) {
     const L = new URL(`${lang}/`, OUT);
     await mkdir(L, { recursive: true });
     for (const f of files) {
-      if (f.startsWith("data/")) continue; // el catálogo se comparte
+      if (f.startsWith("data/") || f.startsWith("t/") || f === "app.webmanifest" || f === "assets/style.css" || /^assets\/[^/]+\.png$|\.woff2$/.test(f)) continue; // el catálogo se comparte
       const src = new URL(f, OUT), dst = new URL(f, L);
       await mkdir(new URL("./", dst), { recursive: true });
       if (f.endsWith(".html")) {
         let h = await readFile(src, "utf8");
         // quitar el selector/hreflang de la versión española antes de traducir
-        h = h.replace(/<details class="langsel">[\s\S]*?<\/details>/, "").replace(/(<link rel="alternate" hreflang[^>]*>)+/, "");
+        h = pickLang(h, lang).replace(/<details class="langsel">[\s\S]*?<\/details>/, "").replace(/(<link rel="alternate" hreflang[^>]*>)+/, "");
         h = translateHtml(h, tr).replace('<html lang="es">', `<html lang="${lang}">`)
+          .replace(/(data-fu="https:\/\/radarfpv\.com\/)(precio\/)/g, `$1${lang}/$2`)
           .replace(/(rel="canonical" href="|property="og:url" content=")([^"]+)"/g, (m, a, url) => onlyEs(f) ? m : `${a}${url.replace(SITE_URL + "/", `${SITE_URL}/${lang}/`)}"`)
           .replace('content="es_ES"', `content="${LANGS[lang][1].replace("-", "_")}"`)
           .replace(/<script>window\.OF=/, `<script>window.LANG="${lang}";window.OF=`);
@@ -134,7 +138,7 @@ export async function buildLanguages({ OUT, SRC, SITE_URL, PREVIEW }) {
   // La versión en español se remata al final: los otros idiomas se traducen desde el texto completo
   for (const f of htmlFiles) {
     const u = new URL(f, OUT);
-    await writeFile(u, inject(await readFile(u, "utf8"), f, "es"));
+    await writeFile(u, inject(pickLang(await readFile(u, "utf8"), "es"), f, "es"));
   }
   // Sitemap con todos los idiomas
   try {

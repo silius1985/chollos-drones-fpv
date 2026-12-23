@@ -1,4 +1,4 @@
-/* Efectos: estelas LED de drones en el fondo, aparición al hacer scroll y contadores animados */
+/* Efectos: estelas LED de drones en el fondo (solo en ordenador, y siempre después de que la página esté lista) */
 {
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,small=innerWidth<=760;
 
@@ -59,7 +59,7 @@ function fly(t){
 }
 function trail(){const c=COLS[Math.floor(Math.random()*COLS.length)];const t={s:rnd(20,29),c,x:rnd(.1,.9)*W,y:rnd(.15,.85)*H,a:rnd(0,Math.PI*2),v:rnd(2,3.2),w:rnd(1.2,2.4),pts:[],life:0,max:rnd(700,1200)};t.m=newMan(t);return t}
 const PASSES=innerWidth<700?[[0,.14,3.2],[0,.85,1]]:[[8,.12,3.5],[0,.85,1]];
-const trails=Array.from({length:innerWidth<700?3:Math.min(5,Math.round(innerWidth/300))},trail);
+const trails=Array.from({length:innerWidth<700?3:Math.min(3,Math.round(innerWidth/420))},trail);
 function step(){
   cx.clearRect(0,0,W,H);cx.globalCompositeOperation='lighter';
   for(let i=0;i<trails.length;i++){
@@ -80,22 +80,10 @@ function step(){
   }
   cx.shadowBlur=0;cx.globalCompositeOperation='source-over';
 }
-let run=true;document.addEventListener('visibilitychange',()=>{run=!document.hidden;if(run)loop()});
+let run=true,alt=0;document.addEventListener('visibilitychange',()=>{run=!document.hidden;if(run)loop()});
 /* mientras se reproduce un vídeo se para el fondo animado para que el vídeo vaya fluido */
-function loop(){if(!run)return;if(document.body.classList.contains('vplaying')){cx.clearRect(0,0,W,H);setTimeout(loop,500);return}step();requestAnimationFrame(loop)}
-if(reduce){for(let i=0;i<120;i++)step()}else loop();
+function loop(){if(!run)return;if(document.body.classList.contains('vplaying')){cx.clearRect(0,0,W,H);setTimeout(loop,500);return}if(alt^=1)step();requestAnimationFrame(loop)}
+const go=()=>{if(reduce){for(let i=0;i<120;i++)step()}else loop()};if(document.readyState==='complete')setTimeout(go,1200);else addEventListener('load',()=>setTimeout(go,1200));
 
 }
-/* --- Aparición suave al hacer scroll --- */
-if(!reduce&&!small&&'IntersectionObserver' in window){
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-  const watch=()=>document.querySelectorAll('.vcard:not(.rv),.card:not(.rv),.cgrid a:not(.rv),.plan:not(.rv),.ad:not(.rv),section.band h2:not(.rv),.ph1:not(.rv)').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=`${(i%8)*40}ms`;io.observe(el)});
-  watch();new MutationObserver(watch).observe(document.body,{childList:true,subtree:true});
-}
-
-/* --- Contadores del marcador --- */
-document.querySelectorAll('.hstats b').forEach(b=>{
-  const m=b.textContent.match(/^(-?)(\d+)(.*)$/);if(!m||reduce)return;const end=+m[2],t0=performance.now();
-  const tick=now=>{const p=Math.min(1,(now-t0)/1200),e=1-(1-p)**3;b.textContent=m[1]+Math.round(end*e)+m[3];if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);
-});
 }

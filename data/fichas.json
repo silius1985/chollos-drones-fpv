@@ -1,0 +1,180 @@
+{
+ "dji-neo-2": {
+  "peso": "151 g",
+  "clase": "C0",
+  "vuelo": "19 min",
+  "sensor": "1/2\" · 12 MP",
+  "video": "4K/60 (4K/100)",
+  "gimbal": "2 ejes",
+  "obst": "Omnidireccional + LiDAR",
+  "mem": "49 GB"
+ },
+ "dji-neo": {
+  "peso": "135 g",
+  "clase": "C0",
+  "vuelo": "18 min",
+  "sensor": "1/2\" · 12 MP",
+  "video": "4K/30",
+  "gimbal": "1 eje",
+  "obst": "No",
+  "mem": "22 GB"
+ },
+ "dji-flip": {
+  "peso": "249 g",
+  "clase": "C0",
+  "vuelo": "31 min",
+  "sensor": "1/1.3\" · 48 MP",
+  "video": "4K/60 HDR (4K/100)",
+  "gimbal": "3 ejes",
+  "obst": "Frontal e inferior",
+  "mem": "2 GB + microSD"
+ },
+ "dji-mini-4k": {
+  "peso": "249 g",
+  "clase": "C0",
+  "vuelo": "31 min",
+  "sensor": "1/2.3\" · 12 MP",
+  "video": "4K/30",
+  "gimbal": "3 ejes",
+  "obst": "Solo inferior",
+  "mem": "microSD"
+ },
+ "dji-lito-1": {
+  "peso": "249 g",
+  "clase": "C0",
+  "vuelo": "36 min",
+  "sensor": "1/2\" · 48 MP",
+  "video": "4K/60 (4K/100)",
+  "obst": "Omnidireccional",
+  "mem": "microSD"
+ },
+ "dji-lito-x1": {
+  "peso": "249 g",
+  "clase": "C0",
+  "vuelo": "36 min",
+  "sensor": "1/1.3\" · 48 MP",
+  "video": "4K/60 HDR (4K/100)",
+  "obst": "Omnidireccional + LiDAR",
+  "mem": "microSD"
+ },
+ "dji-mini-4-pro": {
+  "peso": "249 g",
+  "clase": "C0",
+  "vuelo": "34 min",
+  "sensor": "1/1.3\" · 48 MP",
+  "video": "4K/60 HDR (4K/100)",
+  "gimbal": "3 ejes",
+  "obst": "Omnidireccional",
+  "mem": "2 GB + microSD"
+ },
+ "dji-mini-5-pro": {
+  "peso": "249,9 g",
+  "clase": "C0",
+  "vuelo": "36 min",
+  "sensor": "1\" · 50 MP",
+  "video": "4K/60 HDR (4K/120)",
+  "gimbal": "3 ejes",
+  "obst": "Omnidireccional + LiDAR",
+  "mem": "42 GB"
+ },
+ "dji-air-3s": {
+  "peso": "724 g",
+  "clase": "C1",
+  "vuelo": "45 min",
+  "sensor": "1\" · 50 MP + 1/1.3\" · 48 MP (tele 3x)",
+  "video": "4K/60 HDR (4K/120)",
+  "gimbal": "3 ejes",
+  "obst": "Omnidireccional + LiDAR",
+  "mem": "42 GB"
+ },
+ "dji-mavic-4-pro": {
+  "peso": "1.063 g",
+  "clase": "C2",
+  "vuelo": "51 min",
+  "sensor": "4/3\" · 100 MP + 2 tele",
+  "video": "6K/60 HDR",
+  "gimbal": "3 ejes",
+  "obst": "Omnidireccional + LiDAR",
+  "mem": "64 GB"
+ },
+ "dji-avata-2": {
+  "peso": "377 g",
+  "clase": "C1",
+  "vuelo": "23 min",
+  "sensor": "1/1.3\" · 12 MP",
+  "video": "4K/60 HDR",
+  "gimbal": "1 eje",
+  "obst": "Trasera e inferior",
+  "mem": "46 GB"
+ },
+ "dji-avata-360": {
+  "peso": "455 g",
+  "clase": "C1",
+  "vuelo": "23 min",
+  "sensor": "2 × 1/1.1\" · 64 MP",
+  "video": "8K/60 (360°)",
+  "obst": "Omnidireccional + LiDAR",
+  "mem": "42 GB"
+ },
+ "dji-goggles-3": {
+  "pesog": "470 g",
+  "pantalla": "2 × Micro-OLED 0,49\" · 1080p",
+  "hz": "100 Hz",
+  "fov": "44°",
+  "diop": "De −6 a +2, ajustables",
+  "bateria": "3 h"
+ },
+ "dji-goggles-n3": {
+  "pesog": "536 g",
+  "pantalla": "1 × LCD 3,5\" · 1080p",
+  "hz": "60 Hz",
+  "fov": "54°",
+  "diop": "No, pero caben tus gafas",
+  "bateria": "2,7 h"
+ },
+ "dji-o4-air-unit": {
+  "peso": "8,2 g",
+  "sensor": "1/2\"",
+  "video": "4K/60",
+  "fov": "117,6°",
+  "mem": "23 GB"
+ },
+ "dji-o4-air-unit-pro": {
+  "peso": "32 g",
+  "sensor": "1/1.3\"",
+  "video": "4K/120",
+  "fov": "155°",
+  "mem": "4 GB + microSD"
+ },
+ "dji-o3-air-unit": {
+  "peso": "36,4 g",
+  "sensor": "1/1.7\" · 48 MP",
+  "video": "4K/120",
+  "fov": "155°",
+  "mem": "20 GB + microSD"
+ },
+ "radiomaster-pocket": {
+  "pesos": "288 g",
+  "pantalla": "Monocroma 128×64",
+  "sticks": "Hall",
+  "soft": "EdgeTX",
+  "radio": "ELRS 2,4 GHz o CC2500",
+  "pilas": "2 × 18650 (no incluidas)"
+ },
+ "radiomaster-boxer": {
+  "pesos": "532 g",
+  "pantalla": "Monocroma 128×64",
+  "sticks": "Hall, tamaño completo",
+  "soft": "EdgeTX",
+  "radio": "ELRS 2,4 GHz, CC2500 o 4 en 1",
+  "pilas": "2 × 18650 o LiPo 2S (no incluidas)"
+ },
+ "radiomaster-tx15": {
+  "pesos": "605 g",
+  "pantalla": "Táctil a color de 3,5\"",
+  "sticks": "Hall, tamaño completo",
+  "soft": "EdgeTX",
+  "radio": "ELRS",
+  "pilas": "2 × 18650, 21700 o LiPo 2S (no incluidas)"
+ }
+}

@@ -136,6 +136,8 @@ export const SOURCES = [
   { id: "neewer_eu", name: "Neewer (tienda UE)", country: "EU", type: "shopify", base: "https://eu.neewer.com", shipping: "Almacén en la UE, sin aduanas" },
   // FNIRSI (soldadores, multímetros): siempre "a mitad de precio", así que solo cuenta para comparar, no como chollo
   { id: "fnirsi_eu", fpv: true, soloCat: true, name: "FNIRSI (almacén UE)", country: "EU", type: "shopify", base: "https://www.fnirsi.com", collection: "in-stock-at-eu-warehouse", shipping: "Almacén en la UE, sin aduanas" },
+  // Pidieron salir ellos mismos (19/12/2026). Envían a Países Bajos y Bélgica
+  { id: "fpvshop_nl", fpv: true, name: "FPVshop.nl", country: "NL", type: "woo", base: "https://www.fpvshop.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
   { id: "torvol", fpv: true, brand: "Torvol", cookie: "aelia_cs_selected_currency=EUR; aelia_customer_country=ES", name: "Torvol (tienda oficial)", country: "EU", type: "woo", base: "https://torvol.com", shipping: "Almacén en la UE, sin aduanas" },
   { id: "drone_parts_center_com", name: "drone-parts-center.com", country: "BE", type: "auto", base: "https://www.drone-parts-center.com", shipping: "Envío desde Bélgica, sin aduanas" },
   { id: "sastekwads_be", name: "sastekwads.be", country: "BE", type: "auto", base: "https://www.sastekwads.be", shipping: "Envío desde Bélgica, sin aduanas" },
@@ -252,11 +254,12 @@ export function isActionCam(title, price) {
   return price >= 60 && CAMRE.test(t) && !CAMACC.test(t) && !/\b(dron|drone|drohne|antigravity|air unit|bnf|rtf|pnp)\b/.test(t);
 }
 
+export const isCamAccessory = (title, price) => { const t = String(title).toLowerCase(); return /\bosmo\b|insta360|gopro/.test(t) && !/\bfpv\b|drone|dron\b|tpu|naked|antigravity/.test(t) && !isActionCam(title, price); };
 export const COMMERCIAL_BRANDS = ["dji", "autel", "insta360", "antigravity", "hoverair", "potensic atom"];
 // Productos DJI que en realidad son FPV
 export const DJI_FPV = ["avata", "goggles", "gafas", "dji fpv", "o4", "o3", "air unit", "motion controller", "integra", "rc motion", "fpv remote"];
 // Productos que no son drones ni piezas (se descartan)
-export const EXCLUDE = ["gift card","tarjeta regalo","kundenrückläufer","rückläufer","grade a","grade b","grade c","jaar garantie","luxe tas","als nieuw","comme neuf","wie neu","gebraucht","d'occasion","gebruikt","tweedehands","occasion","used ","usado","segunda mano","second hand","b-ware","refurbished","reacondicionado","zonder accu","zonder zender","niet geactiveerd","demo-","ex-demo","defect","averiado","para piezas"," coche","coches ","rc car"," car ","truck","camión","camion ","crawler","buggy","monster truck","1/5 ","1/6 ","1/7 ","1/8 ","1/10","1/12","1/14","1/16","1/18","1/24","1/28","1/32","traxxas","arrma","losi ","axial ","tamiya","hpi ","voiture","rc-auto","rc auto","auto rc","barco","boat","bateau","boot ","helicop","hélicop","hubschrauber","heli ","align t-rex","t-rex ","tank ","panzer","excavat","bagger","tractor","lkw","short course","rock racer","touring","rally","drift car","servo saver","diferencial","differential","amortiguador","shock absorber","neumático","neumaticos","tyre","tire ","pneu","reifen","llanta","wheel","osmo", "power 1000", "power 2000", "power auro", "om 8", "mobile", "rs 4", "ronin", "mic", "drift", "lexan", "carrosserie", "hobbywing xerun", "1/10", "crawler", "camiseta", "t-shirt", "sticker", "pegatina"];
+export const EXCLUDE = ["gift card","tarjeta regalo","kundenrückläufer","rückläufer"," grade a"," grade b"," grade c"," grade a+","jaar garantie","luxe tas","als nieuw","comme neuf","wie neu","gebraucht","d'occasion","gebruikt","tweedehands","occasion","used ","usado","segunda mano","second hand","b-ware","refurbished","reacondicionado","zonder accu","zonder zender","niet geactiveerd","demo-","ex-demo","defect","averiado","para piezas"," coche","coches ","rc car"," car ","truck","camión","camion ","crawler","buggy","monster truck","1/5 ","1/6 ","1/7 ","1/8 ","1/10","1/12","1/14","1/16","1/18","1/24","1/28","1/32","traxxas","arrma","losi ","axial ","tamiya","hpi ","voiture","rc-auto","rc auto","auto rc","barco","boat","bateau","boot ","helicop","hélicop","hubschrauber","heli ","align t-rex","t-rex ","tank ","panzer","excavat","bagger","tractor","lkw","short course","rock racer","touring","rally","drift car","servo saver","diferencial","differential","amortiguador","shock absorber","neumático","neumaticos","tyre"," tire ","pneu","reifen","llanta","wheel","power 1000", "power 2000", "power auro", "om 8", "mobile", "rs 4", "ronin", " mic ", "dji mic", "micrófono", "microfono", "microphone", "mikrofon", " mic2", "wireless mic", "osmo mobile", "drift", "lexan", "carrosserie", "hobbywing xerun", "1/10", "crawler", "camiseta", "t-shirt", "sticker", "pegatina"];
 // Drones de juguete
 export const TOY = ["toy", "juguete", "niños", "kids", "holy stone hs2", "hs210", "potensic a2", "mini drone para", "eachine e0"];
 
@@ -337,6 +340,7 @@ export const SHIPS = {
   "emofpvdrones.com": ["FI"],
   "skanehobby.se": ["SE"],
   "iha-race.com": ["ES"],
+  "fpvshop.nl": ["NL","BE"],
   "torvol.com": ["AT","BE","BG","HR","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","NL","PL","PT","RO","SK","SI","ES","SE","LI","NO","CH","GB"],
   "rotorama.cz": ["CZ","SK","PL","DE","AT","HU","BE","DK","HR","LU","NL","EE","LT","LV","RO","SI","IT","FR","SE","ES","PT","FI","LI","GR"],
 };
