@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-23T18:26:30.956Z",
+ "updated": "2026-12-23T18:54:56.688Z",
  "items": [
+  {
+   "title": "USDOT Opens $9M Drone Inspection Grants: Up To 15 Awards, No DJI",
+   "url": "https://dronexl.co/2026/12/23/usdot-diig-drone-inspection-grants-open-15-awards-february-2027/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T18:28:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/skydio-x10-power-line-inspection.jpg",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El Departamento de Transporte de EE. UU. abre convocatorias de subvenciones de 9 millones de dólares para inspecciones con drones: hasta 15 adjudicaciones, sin DJI"
+  },
+  {
+   "title": "Nvidia Robot Chips Found in Iranian Drones Aimed at U.S. Forces: NYT",
+   "url": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T18:15:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/nvidia-jetson-agx-thor-iranian-drones-cover.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Se han encontrado chips para robots de Nvidia en drones iraníes dirigidos contra las fuerzas estadounidenses: NYT"
+  },
+  {
+   "title": "FCC Orders End to Sales of 9 DJI-Linked Brands and XAG, Citing DroneXL",
+   "url": "https://dronexl.co/2026/12/23/fcc-bans-dji-white-label-drones-xag-imports/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T17:59:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2025/11/DSCF2901.jpg",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La FCC ordena el cese de las ventas de 9 marcas vinculadas a DJI y de XAG, según DroneXL"
+  },
+  {
+   "title": "Serbia Blast That Killed 20 Tied to Suspected GRU Drone Attack: NYT",
+   "url": "https://dronexl.co/2026/12/23/serbia-prva-iskra-explosion-drone-attack-russia-gru-nyt/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T17:45:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/baric-serbia-explosives-plant-sava-aerial.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La explosión en Serbia que mató a 20 personas está relacionada con un presunto ataque con drones del GRU: NYT"
+  },
+  {
+   "title": "DJI Mavic 4 Pro Kits Cost More, and Only One Arrives by Christmas",
+   "url": "https://dronexl.co/2026/12/23/dji-mavic-4-pro-amazon-christmas-fly-more-combo-2830-creator-3679/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T17:33:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mavic-4-pro-hovering-pine-forest-triple-camera.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "Los kits del DJI Mavic 4 Pro cuestan más y solo uno llegará para Navidad"
+  },
   {
    "title": "Anduril Is Hiring a Radar Engineer for Air Defense in Irvine",
    "url": "https://dronexl.co/2026/12/23/anduril-is-hiring-a-radar-engineer-for-air-defense-in-irvine/",
@@ -1597,62 +1652,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "AeroLookout añade el espacio aéreo de la FAA a su aplicación gratuita de tráfico para pilotos de drones y de modelos a radiocontrol"
-  },
-  {
-   "title": "KrateoSky Emerges from Stealth to Build the American Leader in Autonomous Aerial Robotics",
-   "url": "https://www.suasnews.com/2026/12/krateosky-emerges-from-stealth-to-build-the-american-leader-in-autonomous-aerial-robotics/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-18T06:47:54.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/kratosky.webp?fit=600%2C233&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "KrateoSky sale a la luz para convertirse en el líder estadounidense en robótica aérea autónoma"
-  },
-  {
-   "title": "Expression of Interest UK – UAS Operator",
-   "url": "https://www.suasnews.com/2026/12/expression-of-interest-uk-uas-operator/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-18T06:43:00.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/airpelego.webp?fit=1200%2C800&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Manifestación de interés en el Reino Unido – Operador de UAS"
-  },
-  {
-   "title": "Some sunsets are not just seen, they are felt! Kolamb Beach, Malvan❤️🌊🌴✨#malvan #kokan #sunset",
-   "url": "https://www.youtube.com/shorts/DW7tWKFarHk",
-   "source": "Mads Tech",
-   "lang": "en",
-   "date": "2026-12-18T06:30:17.000Z",
-   "image": "https://www.youtube.com/v/DW7tWKFarHk?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "¡Algunas puestas de sol no solo se ven, sino que se sienten! Playa de Kolamb, Malvan❤️🌊🌴✨#malvan #kokan #puestadesol"
-  },
-  {
-   "title": "Government of Canada to acquire and test 840 Canadian-made drones for the Canadian Armed Forces",
-   "url": "https://www.suasnews.com/2026/12/government-of-canada-to-acquire-and-test-840-canadian-made-drones-for-the-canadian-armed-forces/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-18T06:09:37.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/02/avss-snow.webp?fit=1200%2C800&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Gobierno de Canadá va a adquirir y probar 840 drones de fabricación canadiense para las Fuerzas Armadas Canadienses"
-  },
-  {
-   "title": "DJI Osmo Mobile 9 Drops the 8P's Remote and Undercuts It by 200 Yuan",
-   "url": "https://dronexl.co/2026/12/17/dji-osmo-mobile-9-china-launch/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T03:31:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-osmo-mobile-9-tripod-tracking.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Osmo Mobile 9 prescinde del mando a distancia del 8P y baja su precio 200 yuanes"
   }
  ]
 }
