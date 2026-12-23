@@ -564,7 +564,9 @@
   "¿Está en Google Play o en la App Store?": "È su Google Play o sull'App Store?",
   "Todavía no. Se instala desde esta página y se actualiza sola, sin descargar nada más.": "Non ancora. Si installa da questa pagina e si aggiorna da sola, senza scaricare altro.",
   "¿Ocupa mucho o pide permisos?": "Occupa spazio o chiede permessi?",
-  "Casi nada, porque usa la propia web. Al instalarla no pide ningún permiso.": "Quasi niente, perché usa il sito stesso. All'installazione non chiede permessi."
+  "Casi nada, porque usa la propia web. Al instalarla no pide ningún permiso.": "Quasi niente, perché usa il sito stesso. All'installazione non chiede permessi.",
+  "Pulsa el botón Instalar ahora de esta página y acepta.": "Tocca il pulsante Installa ora di questa pagina e accetta.",
+  "Si no te sale, pulsa el menú de los tres puntos y elige «Añadir a pantalla de inicio».": "Se non compare, tocca il menu con i tre puntini e scegli «Aggiungi a schermata Home»."
  },
  "patterns": [
   [
@@ -1350,6 +1352,20 @@
   "m<60?'hace '+Math.max(1,Math.round(m))+' min':m<1440?'hace '+Math.round(m/60)+' h':m<2880?'ayer':'hace '+Math.round(m/1440)+' días'": "m<60?''+Math.max(1,Math.round(m))+' min fa':m<1440?''+Math.round(m/60)+' h fa':m<2880?'ieri':''+Math.round(m/1440)+' giorni fa'",
   "🌍 Fuera de la UE: ${eur(it[1])} en la tienda + IVA de importación incluido en el precio estimado. Puede haber aranceles, gastos de aduana y envío.": "🌍 Fuori UE: ${eur(it[1])} nel negozio + IVA di importazione inclusa nel prezzo stimato. Possibili dazi, spese doganali e spedizione.",
   "Ya la tienes instalada: la estás usando ahora mismo.": "Ce l'hai già: la stai usando adesso.",
-  "App instalada: búscala en tu pantalla de inicio": "App installata: la trovi nella schermata Home"
+  "App instalada: búscala en tu pantalla de inicio": "App installata: la trovi nella schermata Home",
+  "Instalar en dos toques": "Installa in due tocchi",
+  "Pulsa el botón Compartir": "Tocca il pulsante Condividi",
+  "Si no lo ves, está dentro del menú de los tres puntos.": "Se non lo vedi, è dentro il menu con i tre puntini.",
+  "Elige «Añadir a pantalla de inicio»": "Scegli «Aggiungi alla schermata Home»",
+  ">Entendido<": ">Ho capito<",
+  "'Ya la tienes instalada'": "'Ce l’hai già'",
+  "Búscala en tu pantalla de inicio o en la lista de aplicaciones.": "Cercala nella schermata Home o nell'elenco delle app.",
+  "'Instalar RadarFPV'": "'Installa RadarFPV'",
+  "Estás dentro de otra aplicación. Ábrela en Chrome y pulsa otra vez Instalar.": "Sei dentro un'altra app. Apri la pagina in Chrome e tocca di nuovo Installa.",
+  "Abrir en Chrome": "Apri in Chrome",
+  "Preparando la instalación…": "Preparazione dell'installazione…",
+  "Chrome tarda hasta 30 segundos la primera vez. No cierres esta ventana.": "La prima volta Chrome può impiegare fino a 30 secondi. Non chiudere questa finestra.",
+  "También puedes hacerlo a mano: menú de los tres puntos → «Añadir a pantalla de inicio».": "Puoi farlo anche a mano: menu con i tre puntini → «Aggiungi a schermata Home».",
+  "'Instalar ahora'": "'Installa ora'"
  }
 }

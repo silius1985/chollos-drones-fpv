@@ -79,8 +79,22 @@ else{
   let no=false;try{no=localStorage.getItem('rf_app')==='0'}catch{}
   if(cd&&!no&&matchMedia('(max-width:760px)').matches)cd.hidden=false;
   const x=document.getElementById('appCardX');if(x)x.onclick=()=>{cd.hidden=true;try{localStorage.setItem('rf_app','0')}catch{}};
-  document.addEventListener('click',e=>{if(window.RFI&&e.target.closest('[data-inst]')){e.preventDefault();inst()}});
-  if(ab){const show=()=>{ab.hidden=false};if(window.RFI)show();addEventListener('beforeinstallprompt',show);ab.onclick=inst}
+  /* iPhone y iPad: Apple no deja abrir la instalación desde un botón, así que se enseñan los dos toques en la misma pantalla */
+  const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  const SHR='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M7 11H5v10h14V11h-2"/></svg>';
+  const andr=/Android/.test(navigator.userAgent),otra=/; wv\)|FBAN|FBAV|Instagram|TikTok|Telegram/.test(navigator.userAgent)||/^android-app:/.test(document.referrer);
+  const hoja=(t,cuerpo)=>{document.querySelector('.iosg')?.remove();const d=document.createElement('div');d.className='iosg';d.innerHTML=`<div role="dialog" aria-modal="true"><b>${t}</b>${cuerpo}<button type="button" class="btn" data-x>Entendido</button></div>`;document.body.appendChild(d);d.onclick=e=>{if(e.target===d||e.target.closest('[data-x]'))d.remove()};d.querySelector('button').focus();return d};
+  const guia=()=>hoja('Instalar en dos toques',`<p><i>1</i><span>Pulsa el botón Compartir</span>${SHR}</p><small>Si no lo ves, está dentro del menú de los tres puntos.</small><p><i>2</i><span>Elige «Añadir a pantalla de inicio»</span></p>`);
+  /* Android: se espera a que Chrome tenga lista la instalación y el propio botón la abre, sin salir de la página */
+  const chrome=async()=>{let ya=[];try{ya=await navigator.getInstalledRelatedApps?.()||[]}catch{}
+    if(ya.length){hoja('Ya la tienes instalada','<p><span>Búscala en tu pantalla de inicio o en la lista de aplicaciones.</span></p>');return}
+    const d=hoja('Instalar RadarFPV',(otra?`<p><span>Estás dentro de otra aplicación. Ábrela en Chrome y pulsa otra vez Instalar.</span></p><a class="btn p" href="intent://${location.host}/app/#Intent;scheme=https;package=com.android.chrome;end">Abrir en Chrome</a>`:`<button type="button" class="btn p" data-ya disabled>Preparando la instalación…</button><small class="iw">Chrome tarda hasta 30 segundos la primera vez. No cierres esta ventana.</small>`)+'<small class="iw">También puedes hacerlo a mano: menú de los tres puntos → «Añadir a pantalla de inicio».</small>');
+    const b=d.querySelector('[data-ya]');if(!b)return;
+    const listo=()=>{b.disabled=false;b.textContent='Instalar ahora';d.querySelector('.iw')?.remove();b.onclick=()=>{d.remove();inst()}};
+    if(window.RFI)listo();else addEventListener('beforeinstallprompt',()=>setTimeout(listo),{once:true})};
+  document.addEventListener('click',e=>{if(!e.target.closest('[data-inst]'))return;if(window.RFI){e.preventDefault();inst()}else if(ios){e.preventDefault();guia()}else if(andr){e.preventDefault();chrome()}});
+  if(ab&&(ios||andr)){ab.hidden=false;ab.dataset.inst=''}
+  if(ab){const show=()=>{ab.hidden=false};if(window.RFI)show();addEventListener('beforeinstallprompt',show);if(!ios&&!andr)ab.onclick=inst}
   addEventListener('appinstalled',()=>{if(cd)cd.hidden=true;try{localStorage.setItem('rf_app','0')}catch{}toast('App instalada: búscala en tu pantalla de inicio')});
 }
 }

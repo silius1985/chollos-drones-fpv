@@ -564,7 +564,9 @@
   "¿Está en Google Play o en la App Store?": "Está no Google Play ou na App Store?",
   "Todavía no. Se instala desde esta página y se actualiza sola, sin descargar nada más.": "Ainda não. Instala-se a partir desta página e atualiza-se sozinha, sem mais nada para descarregar.",
   "¿Ocupa mucho o pide permisos?": "Ocupa muito espaço ou pede permissões?",
-  "Casi nada, porque usa la propia web. Al instalarla no pide ningún permiso.": "Quase nada, porque usa o próprio site. Ao instalar não pede nenhuma permissão."
+  "Casi nada, porque usa la propia web. Al instalarla no pide ningún permiso.": "Quase nada, porque usa o próprio site. Ao instalar não pede nenhuma permissão.",
+  "Pulsa el botón Instalar ahora de esta página y acepta.": "Toca no botão Instalar agora desta página e aceita.",
+  "Si no te sale, pulsa el menú de los tres puntos y elige «Añadir a pantalla de inicio».": "Se não aparecer, toca no menu dos três pontos e escolhe «Adicionar ao ecrã principal»."
  },
  "patterns": [
   [
@@ -1350,6 +1352,20 @@
   "m<60?'hace '+Math.max(1,Math.round(m))+' min':m<1440?'hace '+Math.round(m/60)+' h':m<2880?'ayer':'hace '+Math.round(m/1440)+' días'": "m<60?'há '+Math.max(1,Math.round(m))+' min':m<1440?'há '+Math.round(m/60)+' h':m<2880?'ontem':'há '+Math.round(m/1440)+' dias'",
   "🌍 Fuera de la UE: ${eur(it[1])} en la tienda + IVA de importación incluido en el precio estimado. Puede haber aranceles, gastos de aduana y envío.": "🌍 Fora da UE: ${eur(it[1])} na loja + IVA de importação incluído no preço estimado. Pode haver taxas, despesas alfandegárias e portes.",
   "Ya la tienes instalada: la estás usando ahora mismo.": "Já a tens instalada: estás a usá-la agora mesmo.",
-  "App instalada: búscala en tu pantalla de inicio": "App instalada: procura-a no ecrã principal"
+  "App instalada: búscala en tu pantalla de inicio": "App instalada: procura-a no ecrã principal",
+  "Instalar en dos toques": "Instalar em dois toques",
+  "Pulsa el botón Compartir": "Toca no botão Partilhar",
+  "Si no lo ves, está dentro del menú de los tres puntos.": "Se não o vês, está dentro do menu dos três pontos.",
+  "Elige «Añadir a pantalla de inicio»": "Escolhe «Adicionar ao ecrã principal»",
+  ">Entendido<": ">Percebido<",
+  "'Ya la tienes instalada'": "'Já a tens instalada'",
+  "Búscala en tu pantalla de inicio o en la lista de aplicaciones.": "Procura-a no ecrã principal ou na lista de aplicações.",
+  "'Instalar RadarFPV'": "'Instalar RadarFPV'",
+  "Estás dentro de otra aplicación. Ábrela en Chrome y pulsa otra vez Instalar.": "Estás dentro de outra aplicação. Abre a página no Chrome e toca outra vez em Instalar.",
+  "Abrir en Chrome": "Abrir no Chrome",
+  "Preparando la instalación…": "A preparar a instalação…",
+  "Chrome tarda hasta 30 segundos la primera vez. No cierres esta ventana.": "Na primeira vez o Chrome pode demorar até 30 segundos. Não feches esta janela.",
+  "También puedes hacerlo a mano: menú de los tres puntos → «Añadir a pantalla de inicio».": "Também podes fazê-lo à mão: menu dos três pontos → «Adicionar ao ecrã principal».",
+  "'Instalar ahora'": "'Instalar agora'"
  }
 }
