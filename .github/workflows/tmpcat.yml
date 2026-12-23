@@ -1,0 +1,17 @@
+name: Copia temporal del catálogo
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node -e '
+          const fs=require("fs");(async()=>{const b="https://radarfpv.com/data/";const m=await (await fetch(b+"catalogo-meta.json")).json();fs.mkdirSync("/tmp/c",{recursive:true});fs.writeFileSync("/tmp/c/catalogo-meta.json",JSON.stringify(m));console.log(JSON.stringify(m).slice(0,600));
+          for(let i=0;i<m.shards;i++){fs.writeFileSync("/tmp/c/catalogo-"+i+".json",await (await fetch(b+"catalogo-"+i+".json")).text());}
+          for(const f of ["ofertas.json","modelos.json"]){fs.writeFileSync("/tmp/c/"+f,await (await fetch(b+f)).text())}
+          for(const f of ["","en/","precio/dji-neo-2/","sitemap.xml"]){fs.writeFileSync("/tmp/c/"+(f.replace(/\W/g,"_")||"home")+".html",await (await fetch("https://radarfpv.com/"+f)).text())}
+          })()'
+          ls -la /tmp/c; git checkout --orphan tmp-catalogo; git rm -rfq .; cp /tmp/c/* .; git config user.name bot; git config user.email noreply@github.com; git add -A; git commit -qm tmp; git push -f origin tmp-catalogo
