@@ -440,7 +440,7 @@ async function ldcollection(src) {
     const ps = [best.priceSpecification].flat().find((x) => x && /Strikethrough|ListPrice/i.test(x.priceType || ""));
     if (!was && ps && +ps.price > price) was = +ps.price;
     const title = decode(String(prod.name || ""));
-    const image = [prod.image].flat()[0]?.url || [prod.image].flat()[0] || "";
+    const image = [prod.image].flat()[0]?.url || [prod.image].flat()[0] || [(prod.hasVariant || [])[0]?.image].flat()[0] || (page.match(/<meta[^>]+property="og:image"[^>]+content="([^"]+)"/i) || page.match(/<meta[^>]+content="([^"]+)"[^>]+property="og:image"/i) || [])[1] || "";
     CATALOG.push({ src, title, url, price, was, currency, cats: `${prod.category || ""} ${prod.brand?.name || ""}`, image: typeof image === "string" ? image : "" });
     if (was > price) out.push({ title, url, image: typeof image === "string" ? image : "", price, was, currency, inStock: true, cats: prod.brand?.name || "" });
     await new Promise((r) => setTimeout(r, 400));

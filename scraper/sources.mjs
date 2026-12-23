@@ -137,7 +137,7 @@ export const SOURCES = [
   // FNIRSI (soldadores, multímetros): siempre "a mitad de precio", así que solo cuenta para comparar, no como chollo
   { id: "fnirsi_eu", fpv: true, soloCat: true, name: "FNIRSI (almacén UE)", country: "EU", type: "shopify", base: "https://www.fnirsi.com", collection: "in-stock-at-eu-warehouse", shipping: "Almacén en la UE, sin aduanas" },
   // Pidieron salir ellos mismos (19/12/2026). Envían a Países Bajos y Bélgica
-  { id: "fpvshop_nl", fpv: true, name: "FPVshop.nl", country: "NL", type: "woo", base: "https://www.fpvshop.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
+  { id: "fpvshop_nl", fpv: true, name: "FPVshop.nl", country: "NL", type: "woo", base: "https://fpvshop.nl", shipping: "Envío desde Países Bajos, sin aduanas" },
   { id: "torvol", fpv: true, brand: "Torvol", cookie: "aelia_cs_selected_currency=EUR; aelia_customer_country=ES", name: "Torvol (tienda oficial)", country: "EU", type: "woo", base: "https://torvol.com", shipping: "Almacén en la UE, sin aduanas" },
   { id: "drone_parts_center_com", name: "drone-parts-center.com", country: "BE", type: "auto", base: "https://www.drone-parts-center.com", shipping: "Envío desde Bélgica, sin aduanas" },
   { id: "sastekwads_be", name: "sastekwads.be", country: "BE", type: "auto", base: "https://www.sastekwads.be", shipping: "Envío desde Bélgica, sin aduanas" },
@@ -279,7 +279,7 @@ export function isEssential(title) {
 }
 export const FPV_SUB = [
   ["Básicos para pilotos", ["impresora 3d","impresoras 3d","3d printer","3d-drucker","imprimante 3d","stampante 3d","drukarka 3d","bambu lab","prusa","creality","elegoo","anycubic","qidi","flashforge","filament","filamento","soldering","soldador","soldadura","estaño","lötkolben","fer à souder","saldatore","multimeter","multímetro","smoke stopper","pinecil","ts101","ts80","backpack","mochila","rucksack","sac à dos","zaino","plecak","batoh"]],
-  ["Aviones y alas", ["flying wing","fixed wing","ala volante","ala fija","avión","avion ","aviones","airplane"," plane","aile volante","flugzeug","nurflügel","glider","planeador","velero rc","warbird","wingspan","envergadura"," wing "]],
+  ["Aviones y alas", ["mojito","chupito","caipirinha","flying wing","fixed wing","ala volante","ala fija","avión","avion ","aviones","airplane"," plane","aile volante","flugzeug","nurflügel","glider","planeador","velero rc","warbird","wingspan","envergadura"," wing "]],
   ["Drones", ["bnf", "pnp", "rtf", "drone", "dron ", "whoop", "cinewhoop", "toothpick", "avata", "cuadricóptero"]],
   ["Controladoras de vuelo", ["flight controller", "flightcontroller", "controladora", "contrôleur de vol", "controleur de vol", "flugcontroller", "flugsteuerung", "controllore di volo", "kontroler lotu", "letový kontrolér", " fc ", "stack", " aio", "f405", "f722", "f745", "f7 ", "h743", "h7 ", "g473", "at32f435", "kakute", "matek h7", "matek f4", "matek f7"]],
   ["Electrónica", ["stack", "aio", " esc", "flight controller", "contrôleur", "controlador", " f7", " h7", " f4", "f722", "4-in-1", "4in1"]],

@@ -525,7 +525,6 @@
   "ExpressLRS (ELRS) es el enlace de radio de código abierto que se ha convertido en el estándar del FPV: largo alcance, latencia mínima y receptores diminutos. Aquí tienes emisoras, receptores y módulos ELRS en oferta.": "ExpressLRS (ELRS) ist die Open-Source-Funkstrecke, die zum FPV-Standard geworden ist: große Reichweite, minimale Latenz und winzige Empfänger. Hier findest du ELRS-Sender, -Empfänger und -Module im Angebot.",
   "iFlight es conocida por los Nazgul, los Chimera de largo alcance, los Defender y los motores XING.": "iFlight ist bekannt für Nazgul, die Long-Range-Chimera, Defender und die XING-Motoren.",
   "Foxeer es una referencia en cámaras analógicas, antenas Lollipop, GPS y controladoras.": "Foxeer ist eine feste Größe bei analogen Kameras, Lollipop-Antennen, GPS und Flugcontrollern.",
-  "Team BlackSheep (TBS) está detrás de Crossfire, Tracer, las emisoras Tango 2 y Mambo, los VTX Unify y drones como el Chupito y el Mojito.": "Team BlackSheep (TBS) steckt hinter Crossfire, Tracer, den Sendern Tango 2 und Mambo, den Unify-VTX und Drohnen wie Chupito und Mojito.",
   "ELEGOO fabrica las impresoras Neptune y la Centauri Carbon, con muy buena relación calidad-precio.": "ELEGOO baut die Neptune-Drucker und den Centauri Carbon mit sehr gutem Preis-Leistungs-Verhältnis.",
   "HDZero es el sistema de vídeo digital de latencia mínima favorito de las carreras: gafas, VTX y cámaras.": "HDZero ist das digitale Videosystem mit minimaler Latenz und der Favorit im Racing: Brillen, VTX und Kameras.",
   "Creality es la marca de las Ender y de las K1 y K2 de alta velocidad, unas de las impresoras 3D más populares para hacerte tus piezas FPV.": "Creality steht für die Ender und die schnellen K1 und K2, einige der beliebtesten 3D-Drucker für eigene FPV-Teile.",
@@ -536,7 +535,8 @@
   "Más": "Mehr",
   "Busca cualquier producto FPV y compara su precio en más de 100 tiendas europeas, del más barato al más caro. Precio final con IVA y sin aduanas.": "Suche jedes FPV-Produkt und vergleiche den Preis in über 100 europäischen Shops, günstigste zuerst. Endpreis mit MwSt., ohne Zoll.",
   "Normativa de drones explicada claro: registro, examen A1/A3, seguro, Remote ID y vuelo con gafas FPV. Con el mapa de zonas de cada país europeo.": "Drohnenregeln klar erklärt: Registrierung, A1/A3-Prüfung, Versicherung, Remote ID und Fliegen mit FPV-Brille. Mit Zonenkarten für ganz Europa.",
-  "Últimas noticias de drones y FPV: lanzamientos, novedades de DJI, BetaFPV y otras marcas, y cambios de normativa. Se actualiza varias veces al día.": "Aktuelle Drohnen- und FPV-News: Neuheiten von DJI, BetaFPV und anderen Marken sowie Regeländerungen. Mehrmals täglich aktualisiert."
+  "Últimas noticias de drones y FPV: lanzamientos, novedades de DJI, BetaFPV y otras marcas, y cambios de normativa. Se actualiza varias veces al día.": "Aktuelle Drohnen- und FPV-News: Neuheiten von DJI, BetaFPV und anderen Marken sowie Regeländerungen. Mehrmals täglich aktualisiert.",
+  "Team BlackSheep (TBS) está detrás de Crossfire, Tracer, las emisoras Tango 2 y Mambo, los VTX Unify y alas FPV como la Chupito y la Mojito.": "Team BlackSheep (TBS) steckt hinter Crossfire, Tracer, den Sendern Tango 2 und Mambo, den Unify-VTX und FPV-Nurflüglern wie Chupito und Mojito."
  },
  "patterns": [
   [

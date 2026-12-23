@@ -41,7 +41,7 @@ export async function buildThumbs({ urls = [], models = [], budget = 0 }) {
   await mkdir(DIR, { recursive: true });
   const idx = await readJson("idx.json"), mod = await readJson("modelos.json"), now = Date.now(), stop = now + budget;
   if (budget) { try { sharp = (await import("sharp")).default; sharp.concurrency(1); } catch { console.log("Miniaturas: sin sharp, se usan las que ya hay"); } }
-  let made = 0, bad = 0;
+  let made = 0, bad = 0; const why = {};
   if (sharp && budget) {
     // Modelos primero: es la foto grande de las fichas de precio
     const mq = models.filter((m) => m.cands.length && !(mod[m.sl] && now - mod[m.sl].t < 45 * DAY)); // cada 45 días se vuelve a elegir
@@ -56,7 +56,7 @@ export async function buildThumbs({ urls = [], models = [], budget = 0 }) {
       const i = todo.findIndex((u) => (busy.get(new URL(u).host) || 0) < 4); if (i < 0) { await new Promise((r) => setTimeout(r, 120)); continue; }
       const u = todo.splice(i, 1)[0], h = new URL(u).host, k = key(u); busy.set(h, (busy.get(h) || 0) + 1);
       try { const c = await clean(await down(u)), o = await sharp(c.buf).resize(380, 300, { fit: "inside", withoutEnlargement: true }).webp({ quality: 70 }).toBuffer({ resolveWithObject: true }); await writeFile(new URL(k + ".webp", DIR), o.data); idx[k] = { t: now, w: o.info.width, h: o.info.height }; made++; }
-      catch (e) { idx[k] = { t: now, e: (idx[k]?.e || 0) + 1 }; bad++; }
+      catch (e) { idx[k] = { t: now, e: (idx[k]?.e || 0) + 1 }; bad++; const w = `${h} ${String(e.message).slice(0, 40)}`; why[w] = (why[w] || 0) + 1; }
       busy.set(h, busy.get(h) - 1);
     } }));
   }
@@ -64,7 +64,7 @@ export async function buildThumbs({ urls = [], models = [], budget = 0 }) {
   const have = new Set(await readdir(DIR));
   if (budget) { await writeFile(new URL("idx.json", DIR), JSON.stringify(idx)); await writeFile(new URL("modelos.json", DIR), JSON.stringify(mod)); }
   const files = [...have].filter((f) => f.endsWith(".webp") && (/^[ms]-/.test(f) || used.has(f.slice(0, -5))));
-  console.log(`Miniaturas: ${files.length} listas, ${made} nuevas, ${bad} con error`);
+  console.log(`Miniaturas: ${files.length} listas, ${made} nuevas, ${bad} con error`); if (bad) console.log("  fallos: " + Object.entries(why).sort((a, b) => b[1] - a[1]).slice(0, 12).map(([k, n]) => `${k} ×${n}`).join(" · "));
   return {
     dir: DIR, files,
     get: (u) => { const k = u && key(u), e = k && idx[k]; return e && !e.e && have.has(k + ".webp") ? { src: `/t/${k}.webp`, w: e.w, h: e.h } : null; },
