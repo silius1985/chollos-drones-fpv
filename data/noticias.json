@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T17:01:19.668Z",
+ "updated": "2026-12-23T17:29:43.036Z",
  "items": [
+  {
+   "title": "Anduril Is Hiring a Radar Engineer for Air Defense in Irvine",
+   "url": "https://dronexl.co/2026/12/23/anduril-is-hiring-a-radar-engineer-for-air-defense-in-irvine/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-anduril-industries-radar-engineer-air-defense-20261223.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Anduril busca un ingeniero de radares para defensa aérea en Irvine"
+  },
   {
    "title": "Idaho City Halts New Drone Delivery Facilities as Local Concerns Mount",
    "url": "https://dronelife.com/2026/12/23/nampa-drone-delivery-moratorium/",
@@ -1642,17 +1653,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "El DJI Osmo Mobile 9 prescinde del mando a distancia del 8P y baja su precio 200 yuanes"
-  },
-  {
-   "title": "Air Force Plans Drone Defense Crews of Up to 26 Airmen at 52 Bases",
-   "url": "https://dronexl.co/2026/12/17/air-force-point-defense-52-bases-counter-drone-teams/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T22:20:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/air-force-point-defense-battle-lab-grand-forks-drone-operator.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La Fuerza Aérea planea crear equipos de defensa de drones de hasta 26 aviadores en 52 bases"
   }
  ]
 }
