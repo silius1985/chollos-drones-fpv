@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-23T08:23:36.944Z",
+ "updated": "2026-12-23T08:52:16.350Z",
  "items": [
+  {
+   "title": "Ukrainian Heavy-Lifter Goes Stateside: Vampire K2 Wins Pentagon’s Gauntlet 2.5, Production Headed to Michigan",
+   "url": "https://www.suasnews.com/2026/12/ukrainian-heavy-lifter-goes-stateside-vampire-k2-wins-pentagons-gauntlet-2-5-production-headed-to-michigan/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-23T08:10:54.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El dron ucraniano de carga pesada llega a Estados Unidos: el Vampire K2 supera la prueba Gauntlet 2.5 del Pentágono y su producción se trasladará a Míchigan"
+  },
+  {
+   "title": "Trump’s Transportation Department Launches Drone Program to Modernize Infrastructure Inspections",
+   "url": "https://www.suasnews.com/2026/12/trumps-transportation-department-launches-drone-program-to-modernize-infrastructure-inspections/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-23T07:54:45.000Z",
+   "image": "",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "El Departamento de Transporte de Trump lanza un programa de drones para modernizar las inspecciones de infraestructuras"
+  },
   {
    "title": "FCC Prohibits Importation and Marketing of Nine “DJI White-Label” Entities and XAG Drones",
    "url": "https://www.suasnews.com/2026/12/fcc-prohibits-importation-and-marketing-of-nine-dji-white-label-entities-and-xag-drones/",
@@ -339,7 +361,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-22T12:48:47.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/uashield.webp?fit=192%2C192&#038;ssl=1&#038;w=144",
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "UAShield amplía el acceso anticipado comercial antes del lanzamiento de enero"
@@ -1632,28 +1654,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Echodyne y Airwise firman un acuerdo de colaboración estratégica para el conocimiento del espacio aéreo"
-  },
-  {
-   "title": "Wing partners with Tesco for drone delivery trial in Chorley",
-   "url": "https://www.suasnews.com/2026/12/wing-partners-with-tesco-for-drone-delivery-trial-in-chorley/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-16T16:55:19.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/wing-tesco.jpeg?fit=275%2C183&#038;ssl=1&#038;w=144",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Wing se asocia con Tesco para probar las entregas con drones en Chorley"
-  },
-  {
-   "title": "ePropelled Appoints Paul Ginsburg as Vice President of Customer Success to Lead New Rapid Prototyping and Customer Engineering Initiatives",
-   "url": "https://www.suasnews.com/2026/12/epropelled-appoints-paul-ginsburg-as-vice-president-of-customer-success-to-lead-new-rapid-prototyping-and-customer-engineering-initiatives/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-16T16:51:01.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/pail-ginsburg.jpg?fit=1200%2C1200&#038;ssl=1",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "ePropelled nombra a Paul Ginsburg vicepresidente de Éxito del Cliente para dirigir las nuevas iniciativas de prototipado rápido e ingeniería orientada al cliente"
   }
  ]
 }
