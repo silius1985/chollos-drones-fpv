@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T14:47:22.419Z",
+ "updated": "2026-12-23T15:15:49.193Z",
  "items": [
+  {
+   "title": "FCC Bans Sales and Imports of XAG Agricultural Drones, Rebranded DJI Products",
+   "url": "https://dronelife.com/2026/12/23/fcc-agricultural-drone-ban-xag/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-23T14:57:16.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2020/05/XAG-rice-e1590702548426.jpg",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La FCC prohíbe la venta y la importación de los drones agrícolas XAG, productos de DJI con otra marca"
+  },
   {
    "title": "I fixed the most ANNOYING thing Betaflight ever did",
    "url": "https://www.youtube.com/watch?v=UaUzgOzHiwE",
@@ -1642,17 +1653,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "El plan de observadores de FPV de la CASA acercaría a Australia a las normas estadounidenses"
-  },
-  {
-   "title": "Australia Drops About 100 Drones From a C-130J to Test Its Defenses",
-   "url": "https://dronexl.co/2026/12/17/australia-c-130j-100-drone-swarm-southern-arrow-26/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T14:05:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/southern-arrow-26-target-drone-launch-shoalwater-bay.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Australia lanza unos 100 drones desde un C-130J para probar sus defensas"
   }
  ]
 }
