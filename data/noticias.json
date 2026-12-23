@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T12:53:25.241Z",
+ "updated": "2026-12-23T13:22:02.325Z",
  "items": [
+  {
+   "title": "Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology",
+   "url": "https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-23T13:00:19.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/MiYalet3-scaled-e1797958410358.png",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Investigadores checos prueban con éxito la tecnología de drones autónomos de ala basculante"
+  },
   {
    "title": "BRINC promises 96% uptime with new Responder drone upgrade",
    "url": "https://dronedj.com/2026/12/23/brinc-battery-swapping-dfr-drone/",
@@ -449,7 +460,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-22T12:56:16.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/11-billion.jpg?fit=1120%2C785&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Quantum Systems recauda capital adicional para acelerar su crecimiento internacional y convertirse en el líder mundial en hardware, software e IA para sistemas no tripulados."
@@ -1642,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Rajant afirma que un operador hizo volar 71 drones a la vez en Kentucky"
-  },
-  {
-   "title": "FAA Lets Four Utilities Fly Four Drones Per Pilot Without Part 108",
-   "url": "https://dronexl.co/2026/12/17/faa-waivers-four-utilities-four-drones-one-pilot-bvlos/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T12:32:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/06/DE108175_DroneHero_Christian-Espina.jpg",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "La FAA permite a cuatro empresas de servicios públicos volar cuatro drones por piloto sin la Parte 108"
   }
  ]
 }
