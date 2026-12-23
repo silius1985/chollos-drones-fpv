@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-23T15:15:49.193Z",
+ "updated": "2026-12-23T15:44:22.321Z",
  "items": [
+  {
+   "title": "Idaho City Halts New Drone Delivery Facilities as Local Concerns Mount",
+   "url": "https://dronelife.com/2026/12/23/nampa-drone-delivery-moratorium/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-23T15:29:34.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2023/10/Amazon-drone-delivery-5-scaled.jpg",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Idaho City detiene las nuevas instalaciones de entrega con drones ante el aumento de las preocupaciones locales"
+  },
+  {
+   "title": "Montgomery, Ala. Council Pushes $56.5M Axon Drone Vote Past Jan. 1",
+   "url": "https://dronexl.co/2026/12/23/montgomery-alabama-axon-drone-vote-delayed-january/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T15:28:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/montgomery-city-council-axon-drone-vote-delayed-january.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Ayuntamiento de Montgomery, Alabama, impulsa la votación de 56,5 millones de dólares para drones de Axon después del 1 de enero"
+  },
+  {
+   "title": "Army Wants Drones That Lift 300 Pounds and a Monthly Production Plan",
+   "url": "https://dronexl.co/2026/12/23/army-jtaars-autonomous-resupply-drones-300-pound-payload/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T15:15:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-trv-150-resupply-drone-mres-fort-drum.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Ejército quiere drones que levanten 136 kg y un plan de producción mensual"
+  },
+  {
+   "title": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
+   "url": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-23T15:14:08.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2020/10/Skydiobridgeinspection1-e1675963771710.png",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "El Departamento de Transporte de EE. UU. lanza un programa de subvenciones de 9 millones de dólares para la inspección de infraestructuras con drones"
+  },
+  {
+   "title": "Ukraine Says It Contracted Five Times as Many Interceptor Drones",
+   "url": "https://dronexl.co/2026/12/23/ukraine-interceptor-drone-contracts-fivefold-2026/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T14:59:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukraine-soldier-heavy-multirotor-drone-snow.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Ucrania afirma que ha contratado cinco veces más drones interceptores"
+  },
   {
    "title": "FCC Bans Sales and Imports of XAG Agricultural Drones, Rebranded DJI Products",
    "url": "https://dronelife.com/2026/12/23/fcc-agricultural-drone-ban-xag/",
@@ -11,6 +66,28 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "La FCC prohíbe la venta y la importación de los drones agrícolas XAG, productos de DJI con otra marca"
+  },
+  {
+   "title": "Killeen Police Launch Rooftop DFR Jan. 1 With a Public Flight Map",
+   "url": "https://dronexl.co/2026/12/23/killeen-police-drone-first-responder-january-2027/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T14:46:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/killeen-police-drone-transparency-portal-flight-map.webp",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "La Policía de Killeen lanza el 1 de enero un DFR desde azoteas con un mapa de vuelos público"
+  },
+  {
+   "title": "Warren Police Drone Finds Stabbing Suspect Hiding Under a Deck",
+   "url": "https://dronexl.co/2026/12/23/warren-police-drone-thermal-stabbing-suspect-deck/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T14:32:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/knoxville-police-skydio-dock-x10-dfr.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un dron de la Policía de Warren localiza a un sospechoso de apuñalamiento escondido bajo una tarima"
   },
   {
    "title": "I fixed the most ANNOYING thing Betaflight ever did",
@@ -493,7 +570,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-22T13:40:39.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/eve-forward-flight.webp?fit=600%2C319&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Eve Air Mobility completa la transición total del eVTOL al vuelo con alas"
@@ -1576,83 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La Fuerza Aérea planea crear equipos de defensa de drones de hasta 26 aviadores en 52 bases"
-  },
-  {
-   "title": "NATO Trial Lead Says Arctic Cold Cuts Drone Battery Life to a Third",
-   "url": "https://dronexl.co/2026/12/17/nato-task-force-x-arctic-drone-network-norway/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T22:03:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/nato-task-force-x-arctic-maritime-robotics-usv.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El responsable de las pruebas de la OTAN afirma que el frío del Ártico reduce a un tercio la duración de la batería de los drones"
-  },
-  {
-   "title": "UK CAA Opens Drone Permission Hub While US BVLOS Waits on Part 108",
-   "url": "https://dronexl.co/2026/12/17/uk-caa-specific-category-hub-uas-calculator-sora/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T21:34:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/uk-caa-specific-category-hub-uas-calculator.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La CAA del Reino Unido abre un centro de permisos para drones mientras el BVLOS de EE. UU. espera la Parte 108"
-  },
-  {
-   "title": "Airspace Link Is Hiring an Enterprise Account Manager",
-   "url": "https://dronexl.co/2026/12/17/airspace-link-is-hiring-an-enterprise-account-manager/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T19:01:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-airspace-link-enterprise-account-manager-medical-device-20261217.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Airspace Link busca un gestor de cuentas empresariales"
-  },
-  {
-   "title": "Russian Clip Claims Intercept of Schmidt's Hornet Drone on a Balloon",
-   "url": "https://dronexl.co/2026/12/17/russia-intercepts-hornet-drone-starlink-balloon/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T15:29:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/us-army-hornet-strike-drone-saber-junction-26.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un vídeo ruso afirma haber interceptado el dron Hornet de Schmidt en un globo"
-  },
-  {
-   "title": "Red Cat's Quaze Wins $150,000 Army Prize for Backpack Drone Charger",
-   "url": "https://dronexl.co/2026/12/17/red-cat-quaze-fox-army-xtech-kinetic-reach-wireless-charging/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T15:15:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/quaze-fox-soldier-drone-recovery-dusk.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Quaze de Red Cat gana un premio del Ejército de 150 000 $ por su cargador de dron para mochila"
-  },
-  {
-   "title": "Joliet Approves $2.2M Axon Drone Program 8-1 Over Surveillance Fears",
-   "url": "https://dronexl.co/2026/12/17/joliet-axon-drone-first-responder-8-1-vote-manteca-decatur/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T14:56:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-x10-dock-rooftop-launch.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Joliet aprueba el programa de drones de Axon por valor de 2,2 millones de dólares por 8 votos a favor y 1 en contra, a pesar de los temores relacionados con la vigilancia"
-  },
-  {
-   "title": "CASA's FPV Spotter Plan Would Bring Australia Close to US Rules",
-   "url": "https://dronexl.co/2026/12/17/casa-avlos-fpv-visual-observer-proposal-australia/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T14:35:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2025/12/Antigravity-A1-World-First-8K-360-Drone-First-Impressions-0033.jpg",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "El plan de observadores de FPV de la CASA acercaría a Australia a las normas estadounidenses"
   }
  ]
 }
