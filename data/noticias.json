@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T22:01:34.971Z",
+ "updated": "2026-12-23T22:29:59.989Z",
  "items": [
+  {
+   "title": "Dutch Province Caps New Drone Airport at 357 Flights a Year",
+   "url": "https://dronexl.co/2026/12/23/dutch-drone-airport-katwijk-357-flights-bvlos-north-sea/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T21:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/01/Dutch-Beach-Rescue-Brigades-Adopt-DJI-Drones-for-Summer-2026-Following-Australias-Proven-Model-Orange-DJI-M30.jpeg",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Una provincia neerlandesa limita el nuevo aeropuerto de drones a 357 vuelos al año"
+  },
   {
    "title": "IRGC Claims 13th US MQM-170 Drone, Its Eighth for the Aerospace Force",
    "url": "https://dronexl.co/2026/12/23/irgc-claims-13th-us-mqm-170-drone-qeshm/",
@@ -1641,17 +1652,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "El DJI Flip vuelve a costar 269 $, pero la fecha estimada de entrega de Amazon no llega a Navidad"
-  },
-  {
-   "title": "Russia's Quiet Ring-Wing KVS FPV Drones Hit Zaporizhzhia",
-   "url": "https://dronexl.co/2026/12/18/russia-kvs-ring-wing-fpv-drones-zaporizhzhia/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T11:17:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
-   "tag": "FPV",
-   "fpv": false,
-   "title_es": "Los silenciosos drones FPV KVS de ala anular de Rusia atacan Zaporiyia"
   }
  ]
 }
