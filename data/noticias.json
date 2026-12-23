@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:56:31.497Z",
+ "updated": "2026-12-23T12:25:10.040Z",
  "items": [
   {
    "title": "Quantum Systems Hits $11 Billion Valuation, Keeps Round Size Quiet",
@@ -487,6 +487,17 @@
    "fpv": false
   },
   {
+   "title": "Cyberhawk wins FAA waiver to fly four inspection drones per pilot",
+   "url": "https://dronedj.com/2026/12/21/cyberhawk-drone-inspection-faa-waiver/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-22T07:48:44.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/cyberhawk-drone-inspection-faa-waiver.jpg?quality=82&#038;strip=all&#038;w=1247",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Cyberhawk obtiene una exención de la FAA para volar cuatro drones de inspección por piloto"
+  },
+  {
    "title": "Best SD Cards for FPV Drones, Action Cameras, Goggles, Radios and Blackbox",
    "url": "https://oscarliang.com/sd-cards-fpv/",
    "source": "Oscar Liang",
@@ -596,17 +607,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "AVSS cierra un contrato de 7,6 millones de dólares para el sistema de drones militares canadiense"
-  },
-  {
-   "title": "Cyberhawk wins FAA waiver to fly four inspection drones per pilot",
-   "url": "https://dronedj.com/2026/12/21/cyberhawk-drone-inspection-faa-waiver/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-21T18:48:44.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/cyberhawk-drone-inspection-faa-waiver.jpg?quality=82&#038;strip=all&#038;w=1247",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Cyberhawk obtiene una exención de la FAA para volar cuatro drones de inspección por piloto"
   },
   {
    "title": "Amazon partners with Zipline to bring drone deliveries nationwide",
