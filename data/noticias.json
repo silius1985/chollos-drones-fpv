@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:47:49.268Z",
+ "updated": "2026-12-23T00:16:04.948Z",
  "items": [
   {
    "title": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge",
@@ -399,6 +399,17 @@
    "fpv": false
   },
   {
+   "title": "Best SD Cards for FPV Drones, Action Cameras, Goggles, Radios and Blackbox",
+   "url": "https://oscarliang.com/sd-cards-fpv/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-22T00:00:16.000Z",
+   "image": "",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "Las mejores tarjetas SD para drones FPV, cámaras de acción, gafas, emisoras y Blackbox"
+  },
+  {
    "title": "Retiring ci.betaflight.tech",
    "url": "https://betaflight.com/blog/2026/12/22/retiring-ci-betaflight-tech",
    "source": "Betaflight (blog)",
@@ -669,7 +680,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-21T12:43:08.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/cubepilot-30k-herelink-units-geelong.webp?fit=600%2C338&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "CubePilot celebra la fabricación de 30 000 sistemas de radio Herelink en Geelong, Australia"
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Global Ordnance Holdings adquiere AG3 Labs"
-  },
-  {
-   "title": "Where the Money Is Going: What December’s Drone Investments Tell Us About 2027",
-   "url": "https://dronelife.com/2026/12/16/drone-industry-investment-outlook-2027/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-16T16:25:18.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/morpheus-website-012.jpeg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "A dónde va el dinero: lo que las inversiones en drones de diciembre nos dicen sobre 2027"
   }
  ]
 }
