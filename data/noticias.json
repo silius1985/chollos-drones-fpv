@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-23T12:25:10.040Z",
+ "updated": "2026-12-23T12:53:25.241Z",
  "items": [
+  {
+   "title": "BRINC promises 96% uptime with new Responder drone upgrade",
+   "url": "https://dronedj.com/2026/12/23/brinc-battery-swapping-dfr-drone/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-23T12:31:20.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/08/brinc-echodyne.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "BRINC promete un tiempo de actividad del 96 % con la nueva actualización del dron Responder"
+  },
+  {
+   "title": "DJI Neo Is Back at $139 on Amazon, but It Arrives After Christmas",
+   "url": "https://dronexl.co/2026/12/23/dji-neo-139-amazon-again-mini-5-pro-bundle-deals-end/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T12:28:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-neo-palm-forest-trail-139-black-friday.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El DJI Neo vuelve a estar a 139 $ en Amazon, pero no llegará hasta después de Navidad"
+  },
+  {
+   "title": "Secret Service Reviews Doral Drone Report on G20 Ban's Last Day",
+   "url": "https://dronexl.co/2026/12/23/secret-service-doral-drone-day-after-g20-tfr/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T12:14:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/secret-service-vehicle-inspection-team-truck.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "El Servicio Secreto revisa el informe sobre el dron de Doral en el último día de la prohibición del G20"
+  },
+  {
+   "title": "Skydio CEO Says Drone Protesters Have a Point, and Some Facts Wrong",
+   "url": "https://dronexl.co/2026/12/23/skydio-adam-bry-san-mateo-protest-ice-israel-flock/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T11:59:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-docks-rooftop-three-units.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El director ejecutivo de Skydio afirma que los manifestantes contra los drones tienen razón en algunas cosas, pero se equivocan en otras"
+  },
   {
    "title": "Quantum Systems Hits $11 Billion Valuation, Keeps Round Size Quiet",
    "url": "https://dronexl.co/2026/12/23/quantum-systems-11-billion-valuation-series-d-extension/",
@@ -1609,50 +1653,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "La FAA permite a cuatro empresas de servicios públicos volar cuatro drones por piloto sin la Parte 108"
-  },
-  {
-   "title": "Pima County Calls FAA's Zipline Drone Review 'Wholly Inadequate'",
-   "url": "https://dronexl.co/2026/12/17/pima-county-opposes-zipline-tucson-drone-delivery-birds-bats-zoning/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T12:07:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/zipline-platform-2-drone-pod-tether-sky-2026.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "El condado de Pima califica de «totalmente inadecuada» la revisión de los drones Zipline por parte de la FAA"
-  },
-  {
-   "title": "AeroVironment Says Army-Hired Tester Verified P550 Open Architecture",
-   "url": "https://dronexl.co/2026/12/17/aerovironment-p550-mosa-verification-army-long-range-reconnaissance/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T11:50:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/aerovironment-p550-mosa-verification-army-lrr.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "AeroVironment afirma que un probador contratado por el Ejército ha verificado la arquitectura abierta del P550"
-  },
-  {
-   "title": "AEye Stock Jumps 83% on Anduril Lidar Deal With No Dollar Figure",
-   "url": "https://dronexl.co/2026/12/17/aeye-anduril-apollo-lidar-deal-stock/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T11:24:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/aeye-apollo-lidar-sensor-anduril.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Las acciones de AEye suben un 83 % tras el acuerdo de Anduril Lidar, sin que se haya revelado la cifra en dólares"
-  },
-  {
-   "title": "DJI Flip Combo at $545 Now Arrives Before Christmas, the Neo Doesn't",
-   "url": "https://dronexl.co/2026/12/17/dji-flip-fly-more-combo-545-amazon-christmas-rc-2-449/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T11:06:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-rc-2-controller-pilot-drone-in-flight.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Flip Combo, ahora a 545 $, llegará antes de Navidad, pero el Neo no"
   }
  ]
 }
