@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-23T13:50:44.556Z",
+ "updated": "2026-12-23T14:19:05.779Z",
  "items": [
+  {
+   "title": "I fixed the most ANNOYING thing Betaflight ever did",
+   "url": "https://www.youtube.com/watch?v=UaUzgOzHiwE",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-23T14:00:33.000Z",
+   "image": "https://www.youtube.com/v/UaUzgOzHiwE?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "hot": "Betaflight",
+   "video": true,
+   "title_es": "He solucionado lo más MOLESTO que ha hecho Betaflight nunca"
+  },
+  {
+   "title": "FAA Has No Plans for the Zipline Meeting a Phoenix Councilwoman Wants",
+   "url": "https://dronexl.co/2026/12/23/phoenix-councilwoman-pastor-zipline-faa-public-meeting/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T13:58:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/zipline-p2-drone-over-texas-suburb-skyline.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "La FAA no tiene previsto celebrar la reunión sobre la tirolina que desea una concejala de Phoenix"
+  },
+  {
+   "title": "Dubuque Approves Axon Drone Deal 4-3 the Night Ankeny Said No",
+   "url": "https://dronexl.co/2026/12/23/dubuque-axon-drone-contract-4-3-vote-ankeny/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T13:44:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-dock-x10-rooftop-dfr.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Dubuque aprueba el acuerdo de drones de Axon por 4 votos a 3 la noche en que Ankeny dijo que no"
+  },
   {
    "title": "DJI Osmo Mobile 9 takes smartphone tracking to another level",
    "url": "https://dronedj.com/2026/12/23/dji-osmo-mobile-9-price/",
@@ -9,7 +44,41 @@
    "date": "2026-12-23T13:30:51.000Z",
    "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-osmo-mobile-9-gimbal-buy-price.jpg?quality=82&#038;strip=all&#038;w=1200",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El DJI Osmo Mobile 9 lleva el seguimiento con el teléfono móvil a otro nivel"
+  },
+  {
+   "title": "Ankeny, Iowa Votes 5-0 Against $10.4M Axon Deal That Bundled Drones",
+   "url": "https://dronexl.co/2026/12/23/ankeny-iowa-rejects-10-4m-axon-drone-first-responder-deal/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T13:29:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-operator-radio-drone-feed.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Ankeny, Iowa, vota 5-0 en contra del acuerdo de 10,4 millones de dólares con Axon que incluía drones"
+  },
+  {
+   "title": "Amazon Prime Air Reaches Richmond a Day After Nampa Froze New Hubs",
+   "url": "https://dronexl.co/2026/12/23/amazon-prime-air-richmond-virginia-drone-delivery-launch/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T13:15:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/amazon-prime-air-mk30-launch-site-takeoff.webp",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Amazon Prime Air llega a Richmond un día después de que Nampa congelara los nuevos centros"
+  },
+  {
+   "title": "U.S. Weighs Hitting Cuba's Reported Russian and Iranian Drones",
+   "url": "https://dronexl.co/2026/12/23/us-cuba-strike-planning-drones-russia-iran-nyt/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T13:02:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/marines-m240b-live-fire-guantanamo-bay-cuba.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Estados Unidos baraja la posibilidad de atacar los drones rusos e iraníes que, según se informa, hay en Cuba"
   },
   {
    "title": "Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology",
@@ -384,19 +453,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "El plan de drones del sheriff de Palm Desert descarta el uso de armas y las tareas relacionadas con la inmigración"
-  },
-  {
-   "title": "Best DJI G3 Analog Mod -- TinkerGlass? Or Visor! // HEAD TO HEAD SHOOTOUT",
-   "url": "https://www.youtube.com/watch?v=rW5aUxrTZqU",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-22T14:00:22.000Z",
-   "image": "https://www.youtube.com/v/rW5aUxrTZqU?version=3",
-   "tag": "DJI",
-   "fpv": true,
-   "hot": "Visor",
-   "video": true,
-   "title_es": "El mejor mod analógico para la DJI G3: ¿TinkerGlass? ¡O Visor! // COMPARATIVA DE VISORES TÉRMICOS"
   },
   {
    "title": "CAA Lets FPV UK Members Fly Whoops Without a Spotter. US Rules Don't",
@@ -1597,61 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Australia lanza unos 100 drones desde un C-130J para probar sus defensas"
-  },
-  {
-   "title": "State Department's $61.5M Quantum Systems Drone Deal Reaches Pakistan",
-   "url": "https://dronexl.co/2026/12/17/state-department-quantum-systems-vector-drones-pakistan-inl/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T13:52:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/quantum-systems-vector-drones-parked-airfield.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El acuerdo de 61,5 millones de dólares del Departamento de Estado para drones de Quantum Systems llega a Pakistán"
-  },
-  {
-   "title": "Airspace Security as a Service: Hidden Level Expands Into Industrial Infrastructure",
-   "url": "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-17T13:41:41.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Industrial-Campus-at-Dusk.png",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "La seguridad del espacio aéreo como servicio: Hidden Level se expande a las infraestructuras industriales"
-  },
-  {
-   "title": "Federal Funding Targets Faster, Lower-Cost American Drone Manufacturing",
-   "url": "https://dronelife.com/2026/12/17/american-drone-manufacturing-aevex-mississippi-state/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-17T13:29:50.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/msstateopa_211304957198158_6728330401709211640_ACI-Sunset-Photo.png",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La financiación federal se centra en una fabricación de drones estadounidense más rápida y de menor coste"
-  },
-  {
-   "title": "If a Drone Is Spying on YOU, Here’s What To Do!",
-   "url": "https://dronexl.co/2026/12/17/drone-spying-on-you-what-to-do-federal-crime-to-shoot-down/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-17T13:27:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-spying-what-to-do-51-drones-cover.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Si un dron te está espiando, ¡esto es lo que debes hacer!"
-  },
-  {
-   "title": "Congress Passes ROTOR Act: What New Aviation Safety Requirements Mean for Drone Integration",
-   "url": "https://dronelife.com/2026/12/17/rotor-act-drone-integration-aviation-safety/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-17T13:19:47.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Dark-Blue-Utility-Helicopter-in-Flight.png",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "El Congreso aprueba la Ley ROTOR: qué implican los nuevos requisitos de seguridad aérea para la integración de los drones"
   }
  ]
 }
