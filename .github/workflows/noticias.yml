@@ -40,6 +40,13 @@ jobs:
           git add data/noticias.json
           git commit -m "Noticias $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && break; sleep 5; done
+      - name: Recuperar las miniaturas de las fotos
+        if: steps.leer.outputs.cambios == 'si'
+        uses: actions/cache/restore@v4
+        with:
+          path: .thumbs
+          key: thumbs-ninguna
+          restore-keys: thumbs-
       - name: Generar la web
         if: steps.leer.outputs.cambios == 'si'
         run: node scraper/build-site.mjs
