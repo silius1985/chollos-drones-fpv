@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-23T10:59:27.274Z",
+ "updated": "2026-12-23T11:27:39.878Z",
  "items": [
+  {
+   "title": "Quantum Systems Hits $11 Billion Valuation, Keeps Round Size Quiet",
+   "url": "https://dronexl.co/2026/12/23/quantum-systems-11-billion-valuation-series-d-extension/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T10:58:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/quantum-systems-vector-ai-test-flight.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Quantum Systems alcanza una valoración de 11 000 millones de dólares y no revela el importe de la ronda de financiación"
+  },
+  {
+   "title": "Wing Asks FCC to Keep Drone Self-Certification and Allow Airborne UWB",
+   "url": "https://dronexl.co/2026/12/23/wing-fcc-carr-meeting-uwb-drones-sdoc-certification/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T10:44:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-drone-walmart-box-overcast-sky.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Wing pide a la FCC que mantenga la autocertificación de los drones y permita la banda ultraancha (UWB) en vuelo"
+  },
+  {
+   "title": "Virginia State Police Ask Drone Pilots to Stay Clear of I-64 Rockslide",
+   "url": "https://dronexl.co/2026/12/23/virginia-state-police-drone-warning-i-64-rockslide/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T10:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/i-64-afton-mountain-rockslide-debris.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La Policía Estatal de Virginia pide a los pilotos de drones que se mantengan alejados del desprendimiento de rocas de la I-64"
+  },
+  {
+   "title": "Poland Buys 2,000 Interceptor Drones Sentries Can Launch by Hand",
+   "url": "https://dronexl.co/2026/12/23/poland-maly-lowik-k-crusher-hand-launched-interceptor-order/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T10:16:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/poland-k-crusher-interceptor-drone-rifle.webp",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Polonia compra 2000 drones interceptores que los centinelas pueden lanzar a mano"
+  },
+  {
+   "title": "Ukraine's F-16s Fly Through the Debris of the Drones They Kill",
+   "url": "https://dronexl.co/2026/12/23/ukraine-f-16-drone-debris-damage-belgium-sabena/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T10:02:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukrainian-air-force-f-16am-takeoff.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los F-16 de Ucrania vuelan entre los restos de los drones que derriban"
+  },
   {
    "title": "Ukrainian Heavy-Lifter Goes Stateside: Vampire K2 Wins Pentagon’s Gauntlet 2.5, Production Headed to Michigan",
    "url": "https://www.suasnews.com/2026/12/ukrainian-heavy-lifter-goes-stateside-vampire-k2-wins-pentagons-gauntlet-2-5-production-headed-to-michigan/",
@@ -1598,62 +1653,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "El DJI Flip Combo, ahora a 545 $, llegará antes de Navidad, pero el Neo no"
-  },
-  {
-   "title": "Tinkerglass: FREE Analog FPV Mod for DJI Goggles 3 – Better Than Visor?",
-   "url": "https://oscarliang.com/tinkerglass-mod-dji-goggles-3/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-17T00:00:25.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/12/tinkerglass-dji-goggles-3-mod-vs-visor-which-is-better.png",
-   "tag": "FPV",
-   "fpv": true,
-   "hot": "Visor",
-   "title_es": "Tinkerglass: Mod FPV analógico GRATUITO para DJI Goggles 3 – ¿Mejor que Visor?"
-  },
-  {
-   "title": "BRINC Announces RoboSwap Nest for Responder Drone, Removing the Need to Charge your DFR Drone",
-   "url": "https://www.suasnews.com/2026/12/brinc-announces-roboswap-nest-for-responder-drone-removing-the-need-to-charge-your-dfr-drone/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-16T18:33:55.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/brinc-charge-doc.webp?fit=600%2C222&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "BRINC presenta RoboSwap Nest para el dron Responder, que elimina la necesidad de cargar tu dron DFR"
-  },
-  {
-   "title": "WINFLY introduces STR 17 heavy quadcopter with 3 km working altitude and Starlink control",
-   "url": "https://www.suasnews.com/2026/12/winfly-introduces-str-17-heavy-quadcopter-with-3-km-working-altitude-and-starlink-control/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-16T17:36:33.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/winfly-str-17.webp?fit=600%2C420&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "WINFLY presenta el cuadricóptero pesado STR 17 con 3 km de altitud de trabajo y control Starlink"
-  },
-  {
-   "title": "Shield AI Is Hiring a Senior Engineer for AI Governance",
-   "url": "https://dronexl.co/2026/12/16/shield-ai-is-hiring-a-senior-engineer-for-ai-governance/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-16T17:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-shield-ai-senior-engineer-ai-governance-and-operations-20261216.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Shield AI busca un ingeniero sénior para gobernanza de la IA"
-  },
-  {
-   "title": "Echodyne and Airwise Sign Strategic Collaboration Agreement for Airspace Awareness",
-   "url": "https://www.suasnews.com/2026/12/echodyne-and-airwise-sign-strategic-collaboration-agreement-for-airspace-awareness/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-16T16:59:14.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/echodyne-cuas.webp?fit=600%2C363&#038;ssl=1",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Echodyne y Airwise firman un acuerdo de colaboración estratégica para el conocimiento del espacio aéreo"
   }
  ]
 }
