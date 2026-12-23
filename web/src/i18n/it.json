@@ -566,7 +566,15 @@
   "¿Ocupa mucho o pide permisos?": "Occupa spazio o chiede permessi?",
   "Casi nada, porque usa la propia web. Al instalarla no pide ningún permiso.": "Quasi niente, perché usa il sito stesso. All'installazione non chiede permessi.",
   "Pulsa el botón Instalar ahora de esta página y acepta.": "Tocca il pulsante Installa ora di questa pagina e accetta.",
-  "Si no te sale, pulsa el menú de los tres puntos y elige «Añadir a pantalla de inicio».": "Se non compare, tocca il menu con i tre puntini e scegli «Aggiungi a schermata Home»."
+  "Si no te sale, pulsa el menú de los tres puntos y elige «Añadir a pantalla de inicio».": "Se non compare, tocca il menu con i tre puntini e scegli «Aggiungi a schermata Home».",
+  "Los chollos, el comparador y los precios que sigues, a un toque y a pantalla completa. Es gratis y casi no ocupa.": "Le offerte, il comparatore e i prezzi che segui, a un tocco e a schermo intero. È gratis e non occupa quasi spazio.",
+  "Escanéalo con el móvil": "Scansionalo col telefono",
+  "Código QR para abrir la app en el móvil": "Codice QR per aprire l'app sul telefono",
+  "App de RadarFPV": "App di RadarFPV",
+  "Los chollos, en tu móvil": "Le offerte sul telefono",
+  "Instala la app de RadarFPV y mira las rebajas de hoy de un toque.": "Installa l'app di RadarFPV e guarda le offerte di oggi con un tocco.",
+  "Instalar gratis": "Installa gratis",
+  "¿Esperas a que baje? Pulsa «Seguir precio» y míralo desde el móvil de un toque.": "Aspetti che scenda? Tocca «Segui prezzo» e controllalo dal telefono con un tocco."
  },
  "patterns": [
   [

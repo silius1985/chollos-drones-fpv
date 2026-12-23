@@ -74,7 +74,9 @@ document.querySelectorAll('.deal .ph img').forEach(i=>{if(i.complete&&i.getAttri
 {
 const isApp=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,cd=document.getElementById('appCard'),ab=document.getElementById('appBtn'),am=document.getElementById('appMsg');
 const inst=async()=>{const e=window.RFI;if(!e)return false;window.RFI=null;e.prompt();const r=await e.userChoice.catch(()=>({}));if(r.outcome!=='accepted')window.RFI=e;return true};
-if(isApp){document.querySelectorAll('[data-inst]').forEach(x=>{x.hidden=true});if(am){am.textContent='Ya la tienes instalada: la estás usando ahora mismo.';am.hidden=false}}
+let yaApp=isApp;try{yaApp=yaApp||localStorage.getItem('rf_inst')==='1'}catch{}
+const sinAnuncio=()=>document.querySelectorAll('[data-appad]').forEach(x=>{x.hidden=true});if(yaApp)sinAnuncio();
+if(isApp){try{localStorage.setItem('rf_inst','1')}catch{}document.querySelectorAll('[data-inst]').forEach(x=>{x.hidden=true});if(am){am.textContent='Ya la tienes instalada: la estás usando ahora mismo.';am.hidden=false}}
 else{
   let no=false;try{no=localStorage.getItem('rf_app')==='0'}catch{}
   if(cd&&!no&&matchMedia('(max-width:760px)').matches)cd.hidden=false;
@@ -95,6 +97,7 @@ else{
   document.addEventListener('click',e=>{if(!e.target.closest('[data-inst]'))return;if(window.RFI){e.preventDefault();inst()}else if(ios){e.preventDefault();guia()}else if(andr){e.preventDefault();chrome()}});
   if(ab&&(ios||andr)){ab.hidden=false;ab.dataset.inst=''}
   if(ab){const show=()=>{ab.hidden=false};if(window.RFI)show();addEventListener('beforeinstallprompt',show);if(!ios&&!andr)ab.onclick=inst}
-  addEventListener('appinstalled',()=>{if(cd)cd.hidden=true;try{localStorage.setItem('rf_app','0')}catch{}toast('App instalada: búscala en tu pantalla de inicio')});
+  addEventListener('beforeinstallprompt',()=>{try{localStorage.removeItem('rf_inst')}catch{}});
+  addEventListener('appinstalled',()=>{if(cd)cd.hidden=true;sinAnuncio();try{localStorage.setItem('rf_app','0');localStorage.setItem('rf_inst','1')}catch{}toast('App instalada: búscala en tu pantalla de inicio')});
 }
 }

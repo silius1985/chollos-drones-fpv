@@ -566,7 +566,15 @@
   "¿Ocupa mucho o pide permisos?": "Prend-elle de la place ou demande-t-elle des autorisations ?",
   "Casi nada, porque usa la propia web. Al instalarla no pide ningún permiso.": "Presque rien, car elle utilise le site lui-même. Elle ne demande aucune autorisation à l'installation.",
   "Pulsa el botón Instalar ahora de esta página y acepta.": "Touchez le bouton Installer maintenant de cette page et acceptez.",
-  "Si no te sale, pulsa el menú de los tres puntos y elige «Añadir a pantalla de inicio».": "S'il n'apparaît pas, touchez le menu à trois points et choisissez « Ajouter à l'écran d'accueil »."
+  "Si no te sale, pulsa el menú de los tres puntos y elige «Añadir a pantalla de inicio».": "S'il n'apparaît pas, touchez le menu à trois points et choisissez « Ajouter à l'écran d'accueil ».",
+  "Los chollos, el comparador y los precios que sigues, a un toque y a pantalla completa. Es gratis y casi no ocupa.": "Les bons plans, le comparateur et les prix que vous suivez, à portée de doigt et en plein écran. C'est gratuit et presque sans espace occupé.",
+  "Escanéalo con el móvil": "Scannez-le avec le téléphone",
+  "Código QR para abrir la app en el móvil": "Code QR pour ouvrir l'app sur le téléphone",
+  "App de RadarFPV": "App RadarFPV",
+  "Los chollos, en tu móvil": "Les bons plans sur votre téléphone",
+  "Instala la app de RadarFPV y mira las rebajas de hoy de un toque.": "Installez l'app RadarFPV et voyez les promos du jour d'un geste.",
+  "Instalar gratis": "Installer gratuitement",
+  "¿Esperas a que baje? Pulsa «Seguir precio» y míralo desde el móvil de un toque.": "Vous attendez une baisse ? Touchez « Suivre le prix » et vérifiez-le d'un geste sur votre téléphone."
  },
  "patterns": [
   [

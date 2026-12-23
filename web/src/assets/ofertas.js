@@ -12,6 +12,7 @@ const NOIMG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 const card=d=>`<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow" data-fk="oferta:${esc(d.url)}" data-fkind="oferta" data-ft="${esc(d.title)}" data-fp="${d.price}" data-fu="${esc(d.url)}" data-fi="${esc(d.image||'')}" data-fs="${esc(d.store)}"><div class="ph${d.image?'':' no'}">${d.image?`<img src="${esc(thumb(d.image))}" alt="${esc(d.title)}" loading="lazy" decoding="async" width="300" height="225">`:`<span class="noimg">${NOIMG}</span>`}<button class="fav" type="button" aria-label="Guardar en favoritos">♡</button><span class="off">-${esc(d.discount)}%</span>${d.lowest?'<span class="low">Mínimo</span>':''}${d.tag?`<span class="hot">${{nuevo:'Novedad',top:'Top ventas',tendencia:'Tendencia'}[d.tag]}</span>`:''}</div><div class="bd"><h3>${esc(d.title)}</h3><div class="pr"><b>${eur(d.price)}</b>${d.mk?`<span class="mkv">en otras desde ${eur(d.was)}</span>`:`<s>${eur(d.was)}</s>`}</div><div class="st">${esc(d.store)} · ${esc(tShip(d.shipping))}</div></div></a>`;
 let all=[],loaded=null,shown=PAGE;
 const grid=q$('#ofGrid'),more=q$('#ofMore');
+const AP=grid?.querySelector('.apcell'),apN=()=>AP&&!AP.hidden?1:0;   // anuncio de nuestra app: ocupa el sitio de una oferta
 /* Descarga única por publicación: el nombre lleva la versión, así que el navegador la reutiliza entre páginas */
 function load(){return loaded||(loaded=fetch('/data/ofertas.json?v='+(CFG.v||'')).then(r=>r.json()).then(j=>{
   all=j.d.map(a=>{const s=j.s[a[6]];return{title:a[0],url:a[1],image:a[2],price:a[3],was:a[4],discount:a[5],store:s[0],shipping:s[1],ships:s[2],section:j.k[a[7]][0],sub:j.k[a[7]][1],also:a[8]?['Básicos para pilotos']:[],lowest:!!a[9],tag:a[10]||'',firstSeen:a[11],score:a[12],mk:a[13]}});
@@ -28,9 +29,9 @@ function list(){
 function draw(append){
   if(!grid||!all.length)return;
   const l=list(),from=append?grid.querySelectorAll('.deal').length:0;
-  const html=l.slice(from,shown).map(card).join('');
-  if(append)grid.insertAdjacentHTML('beforeend',html);else grid.innerHTML=html||`<div class="of-empty">${EMPTY[SEC]}</div>`;
-  if(more){const left=l.length-shown;more.hidden=left<=0;more.textContent=`Ver más ofertas (${left})`}
+  const hasta=shown-apN(),html=l.slice(from,hasta).map(card).join('');
+  if(append)grid.insertAdjacentHTML('beforeend',html);else{grid.innerHTML=html||`<div class="of-empty">${EMPTY[SEC]}</div>`;const c=grid.querySelectorAll('.deal');if(AP&&c.length>6)c[6].after(AP)}
+  if(more){const left=l.length-hasta;more.hidden=left<=0;more.textContent=`Ver más ofertas (${left})`}
 }
 if(more)more.onclick=async()=>{more.disabled=true;await load();shown+=PAGE;draw(true);more.disabled=false};
 let tm;['ofQ','ofSort','ofStore'].forEach(id=>{const e=document.getElementById(id);if(e){e.addEventListener('focus',load,{once:true});e.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(async()=>{await load();shown=PAGE;draw()},id==='ofQ'?180:0)})}});

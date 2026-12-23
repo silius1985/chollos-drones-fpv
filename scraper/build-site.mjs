@@ -121,6 +121,15 @@ function footer(L) {
 <p>Los mejores chollos de drones y FPV de Europa, y la comunidad de pilotos de España y Europa.</p><p>Algunos enlaces de ofertas pueden ser de afiliado · 2026 · <a href="mailto:info@radarfpv.com">info@radarfpv.com</a></p>`;
   return footerRaw.replace(/<footer class="band"><div class="wrap">[\s\S]*?<\/div><\/footer>/, `<footer class="band"><div class="wrap">${f}</div></footer>`);
 }
+// Publicidad de nuestra propia app. No sale a quien ya la tiene instalada (common.js) ni en las páginas legales
+const NO_APPAD = /^(app|admin|aviso-legal|privacidad|cookies|anunciate|favoritos|recompensas)$/;
+const appMock = '<span class="apm" aria-hidden="true"><img src="/assets/app-movil.webp" alt="" width="390" height="800" loading="lazy" decoding="async"></span>';
+function appBand(path, L) {
+  if (NO_APPAD.test(path)) return "";
+  return `<aside class="apwrap" data-appad aria-label="App de RadarFPV"><div class="apband">${appMock}<div class="apt"><b>Lleva RadarFPV en el móvil</b><p>Los chollos, el comparador y los precios que sigues, a un toque y a pantalla completa. Es gratis y casi no ocupa.</p><a class="btn p" href="${L("app")}" data-inst>Instalar gratis</a></div><a class="apq" href="${L("app")}"><img src="/assets/qr-app.svg" alt="Código QR para abrir la app en el móvil" width="116" height="116" loading="lazy"><span>Escanéalo con el móvil</span></a></div></aside>`;
+}
+const appCell = (L) => `<a class="apcell" href="${L("app")}" data-inst data-appad>${appMock}<span class="apx"><b>Los chollos, en tu móvil</b><small>Instala la app de RadarFPV y mira las rebajas de hoy de un toque.</small><i>Instalar gratis</i></span></a>`;
+const appLine = (L, t) => `<a class="apline" href="${L("app")}" data-inst data-appad><img src="/assets/icon-192.png" alt="" width="38" height="38" loading="lazy"><span>${t}</span><i>Instalar la app</i></a>`;
 function crumbs(trail, L) {
   return `<nav class="crumbs" aria-label="Migas de pan"><a href="${L("")}">Inicio</a>${trail.map(([p, t]) => ` › ${p == null ? esc(t) : `<a href="${L(p)}">${esc(t)}</a>`}`).join("")}</nav>`;
 }
@@ -186,6 +195,7 @@ ${head}${ld.map((o) => `<script type="application/ld+json">${json(o)}</script>`)
 ${nav(path, L)}
 <main>
 ${body}
+${appBand(path, L)}
 </main>
 ${footer(L)}
 ${tabbar(path, L)}
@@ -225,12 +235,12 @@ function pricesBlock(k, path) {
   return home ? `<div class="wrap pblock">${inner}</div>` : `<div class="pblock">${inner}</div>`;
 }
 {
-  const nrm = (t) => ` ${String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9.]+/g, " ").trim()} `;
+  const nrm = (t) => ` ${String(t).toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9.]+/g, " ").trim()} `;
   const PARTE = /\b(arm|arms|brazo|brazos|replacement|repuesto|recambio|spare|ersatz|bras|case|funda|estuche|bag|bolsa|protector|guard|strap|correa|lanyard|sticker|pegatina|skin|screw|tornillo|cable|antenna strap|mount|soporte|lens|lente|film|canopy|bumper|stand|tpu|mod|upgrade kit|parts|pieza|piezas|sostituzione|ricambio)\b/;
   const PARA = /\b(for|pour|fur|fuer|para|per|voor|pro|do|na|til|for|fur|compatible|compatibles|kompatibel|compatibile|compativel|dla|pentru|za)\b/;
   const ACC = /\b(gimbal|gimbals|gimbaly|support|drapeau|flag|filter|filters|filtre|filtres|filtro|filtri|filtr|protection|protezione|schutz|presentoir|display|landing|atterrissage|sunnylife|startrc|battery|batterie|batteries|akku|bateria|baterias|batteria|batterij|charger|chargeur|ladegerat|cargador|caricatore|hub|propeller|propellers|props|helice|helices|eliche|hélices|guard|guards|skins?|stickers?|lanyard|sling|backpack|rucksack|mochila|tasche|valise|koffer|hardcase|neck|joystick|sticks?|ends|tpu|mount|holder|halter|lens|screen protector|tempered|glass|foam|insert|faceplate|antenna|antenne|antena|cover|cap|clip|strap|band|headstrap|adapter|adaptateur|adattatore|adaptador|ladeadapter|add on|module bay|supporto|tracolla|accu|care|refresh|plan|connector|connettore|conector|coassiale|coax|cavo|kabel|cooling|raffreddamento|nd|shell|upgrade|aggiornamento|replacement|mod|cocka|cocky|nahradni)\b/;
   const NOTNEW = /\b(bazar|b ware|bware|vorfuhr\w*|aussteller|ausstellungsstuck|ekspozicin\w*|demo unit|open box|usato|used|occasion|gebraucht|refurbished|second hand|segunda mano|reacondicionad\w|reconditionne|uzywan\w|tweedehands)\b/;
-  const PIEZA2 = /\b(paramotor\w*|modification|fixation|tactique|motherboard|proximity probe|netzkabel|headband|kopfband|dronavia|kronos|parachute|paracaidas|paracadute|fallschirm|obiektyw|engine bell|motor bell|dzwonek|gimbale|transmission module|modul transmisji|module de transmission|modulo de transmision|modulo di trasmissione|prenosovy modul|accessories|zubehor|accessoires|accesorios)\b/;
+  const PIEZA2 = /\b(modul kamery|kamera modul|kameramodul|camera module|paramotor\w*|modification|fixation|tactique|motherboard|proximity probe|netzkabel|headband|kopfband|dronavia|kronos|parachute|paracaidas|paracadute|fallschirm|obiektyw|engine bell|motor bell|dzwonek|gimbale|transmission module|modul transmisji|module de transmission|modulo de transmision|modulo di trasmissione|prenosovy modul|accessories|zubehor|accessoires|accesorios)\b/;
   const FRAME = /\b(frame|frames|telaio|chassis|rahmen|rama|ramka|remas|cuadro|marco|canopy|body kit|shell)\b/;
   const idx = CAT ? CAT.items.map((it) => nrm(it[0])) : [];
   const seen = new Set();
@@ -278,7 +288,7 @@ function pricesBlock(k, path) {
 if (CAT) {
   const urls = new Set(ALL.map((d) => d.url)); let n = 0;
   for (const { m, sl, solo } of PRICE_PAGES) {
-    const a = solo[0]; if (!a || a[1] < 20 || urls.has(a[3]) || /\b(paramotor\w*|rama|frame|rahmen|bausatz|modul\w*|kamera|camera|wtfpv|ohne|without|sin|bez)\b/i.test(a[0])) continue;
+    const a = solo[0]; if (!a || a[1] < 20 || urls.has(a[3]) || /\b(paramotor\w*|rama|frame|rahmen|bausatz|modul\w*|kamera|camera|wtfpv|ohne|without|sin|bez)\b/i.test(a[0].replace(/ł/g, "l"))) continue;
     const rest = solo.filter((h) => h[2] !== a[2]), b = rest[0], shops = new Set(solo.map((h) => h[2])).size;
     if (!b || shops < 4 || a[1] > b[1] * 0.9 || a[1] < b[1] * 0.6 || b[1] > median(solo.map((h) => h[1])) * 1.15) continue;
     const S = CAT.stores[a[2]] || [], com = /^(DJI (Mini|Air|Mavic|Flip|Lito)|Antigravity|HOVERAir|Potensic)/.test(m.n), cam = !!m.c;
@@ -314,8 +324,8 @@ function ofertasBlock({ path, sec, sub, list, h, lead, home, skip }) {
   let html = P.ofertas
     .replace('<div class="of-tabs" id="ofTabs" role="tablist"></div>', `<div class="of-tabs" id="ofTabs">${tabs}</div>`)
     .replace('<div class="of-subs" id="ofSubs"></div>', subs ? `<div class="of-subs" id="ofSubs">${subs}</div>` : "")
-    .replace('<div class="grid" id="ofGrid"></div>', `<div class="grid" id="ofGrid">${shown.slice(0, PAGE_N).map((d) => card(d)).join("") || `<div class="of-empty">${empty}</div>`}</div>`)
-    .replace('<button type="button" class="btn p ofmore" id="ofMore">Ver más ofertas</button>', shown.length > PAGE_N ? `<button type="button" class="btn p ofmore" id="ofMore">Ver más ofertas (${shown.length - PAGE_N})</button>` : "")
+    .replace('<div class="grid" id="ofGrid"></div>', `<div class="grid" id="ofGrid">${shown.length > 7 ? shown.slice(0, PAGE_N - 1).map((d, i) => card(d) + (i === 6 ? appCell(L) : "")).join("") : shown.map((d) => card(d)).join("") || `<div class="of-empty">${empty}</div>`}</div>`)
+    .replace('<button type="button" class="btn p ofmore" id="ofMore">Ver más ofertas</button>', shown.length > PAGE_N - 1 ? `<button type="button" class="btn p ofmore" id="ofMore">Ver más ofertas (${shown.length - PAGE_N + 1})</button>` : "")
     .replace('<p class="sample" id="ofStores"></p>', home ? "" : `${P.adBanner}{{PRECIOS_${sub ? slug(sub) : sec}}}`)
     .replace(/<span id="ofUpd">[^<]*<\/span>/, `<span id="ofUpd">Actualizado hace ${agoTxt} · ${shown.length} ofertas</span>`);
   if (!home) html = html.replace(/<h2>Todas las ofertas<\/h2>\s*<p class="lead">[\s\S]*?<\/p>/, `${crumbs(sub ? [["ofertas/" + SECS.find((s) => s[0] === sec)[2], SECS.find((s) => s[0] === sec)[1]], [null, sub]] : [[null, SECS.find((s) => s[0] === sec)[1]]], L)}<h1 class="ph1">${esc(h)}</h1><p class="lead">${esc(lead)}</p>`);
@@ -613,6 +623,7 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
   ${fold(rows, 8, true)}
   ${packs.length ? `<h2 class="ph2">Packs y combos</h2>${fold(prow, 6)}` : ""}
   <p class="sample">Antes de comprar, comprueba en la tienda el precio final y los gastos de envío a tu país.</p>
+  ${appLine(L, "¿Esperas a que baje? Pulsa «Seguir precio» y míralo desde el móvil de un toque.")}
   <p><a class="btn" href="${L("buscar")}?q=${encodeURIComponent(m.n)}">Ver también accesorios y repuestos</a></p>
   ${chart(hist) ? `<h2 class="ph2">Evolución del precio</h2><p class="sample">El precio más bajo de cada día en las tiendas que seguimos.</p>${chart(hist)}` : ""}
   ${F ? `<h2 class="ph2">Ficha técnica del ${esc(m.n)}</h2>${specTable([{ n: m.n, f: F }])}` : ""}
