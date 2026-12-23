@@ -27,6 +27,16 @@ const L = [
   [c.camisetas, "camiseta nueva que enviar", "camisetas nuevas que enviar", "", ""],
 ].filter(([n]) => n > 0).map(([n, s, p, ss, pp]) => `• ${n} ${n === 1 ? s : p}${(n === 1 ? ss : pp) ? " " + (n === 1 ? ss : pp) : ""}`);
 
+// Al lanzarlo a mano se comprueba que la contraseña del correo vale, sin enviar nada
+if (process.env.GITHUB_EVENT_NAME === "workflow_dispatch") {
+  if (!process.env.SMTP_PASS) console.log("Prueba del correo: falta el secreto SMTP_PASS");
+  else try {
+    const { default: nodemailer } = await import("nodemailer");
+    await nodemailer.createTransport({ host: "smtp.dondominio.com", port: 587, secure: false, auth: { user: "info@radarfpv.com", pass: process.env.SMTP_PASS } }).verify();
+    console.log("Prueba del correo: la contraseña es correcta");
+  } catch (e) { console.log("Prueba del correo: FALLA:", e.message); process.exitCode = 1; }
+}
+
 if (!L.length) { console.log("Nada nuevo desde", since); }
 else {
   const text = `🛰️ RadarFPV: novedades en el panel\n${L.join("\n")}\n\nRevísalo en https://radarfpv.com/admin/`;
