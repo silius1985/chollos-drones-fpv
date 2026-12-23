@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-23T20:48:41.817Z",
+ "updated": "2026-12-23T21:17:18.774Z",
  "items": [
+  {
+   "title": "IRGC Claims 13th US MQM-170 Drone, Its Eighth for the Aerospace Force",
+   "url": "https://dronexl.co/2026/12/23/irgc-claims-13th-us-mqm-170-drone-qeshm/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T20:58:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/griffon-mqm-170-outlaw-target-drone-launcher-arctic-edge.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Tennessee Bill Would Make Prison Drone Flights a Felony",
+   "url": "https://dronexl.co/2026/12/23/tennessee-sb-33-prison-drone-felony-hatcher/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-23T20:45:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/tennessee-state-capitol-nashville-sb-33-prison-drone-bill.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "Germany Holds 2 Latvians In Alleged Arson Plot On Drone Parts Maker",
    "url": "https://dronexl.co/2026/12/23/germany-latvians-arrested-arson-plot-drone-parts-firm/",
@@ -1630,28 +1650,6 @@
    "tag": "FPV",
    "fpv": false,
    "title_es": "Los silenciosos drones FPV KVS de ala anular de Rusia atacan Zaporiyia"
-  },
-  {
-   "title": "ROTOR Act Fixes Military ADS-B, Not Drones' Blind Spot for Helicopters",
-   "url": "https://dronexl.co/2026/12/18/rotor-act-passes-congress-ads-b-in-2031-drones/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T11:05:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/rotor-act-ads-b-in-cover.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La Ley ROTOR soluciona el problema del ADS-B militar, pero no el del ángulo muerto de los drones para los helicópteros"
-  },
-  {
-   "title": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
-   "url": "https://www.suasnews.com/2026/12/mq-9b-completes-first-flight-with-block-30-ground-control-station/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-18T08:10:44.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2015/09/MQ9trainer.jpg?fit=534%2C401&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El MQ-9B completa su primer vuelo con la estación de control en tierra Block 30"
   }
  ]
 }
