@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T05:32:51.893Z",
+ "updated": "2026-12-23T06:01:14.216Z",
  "items": [
+  {
+   "title": "FCC Prohibits Importation and Marketing of Nine “DJI White-Label” Entities and XAG Drones",
+   "url": "https://www.suasnews.com/2026/12/fcc-prohibits-importation-and-marketing-of-nine-dji-white-label-entities-and-xag-drones/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-23T05:19:25.000Z",
+   "image": "",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La FCC prohíbe la importación y la comercialización de nueve entidades «DJI White-Label» y de los drones XAG"
+  },
   {
    "title": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge",
    "url": "https://dronexl.co/2026/12/22/jiatf-401-counter-drone-fundamentals-handbook/",
@@ -1643,17 +1654,6 @@
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "ePropelled nombra a Paul Ginsburg vicepresidente de Éxito del Cliente para dirigir las nuevas iniciativas de prototipado rápido e ingeniería orientada al cliente"
-  },
-  {
-   "title": "Global Ordnance Holdings Acquires AG3 Labs",
-   "url": "https://dronelife.com/2026/12/16/global-ordnance-holdings-acquires-ag3-labs/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-16T16:29:47.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-9.53.04-AM-e1797437988372.png",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Global Ordnance Holdings adquiere AG3 Labs"
   }
  ]
 }
