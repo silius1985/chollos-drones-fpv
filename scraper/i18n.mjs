@@ -114,7 +114,7 @@ export async function buildLanguages({ OUT, SRC, SITE_URL, PREVIEW }) {
     const L = new URL(`${lang}/`, OUT);
     await mkdir(L, { recursive: true });
     for (const f of files) {
-      if (f.startsWith("data/") || f.startsWith("t/") || f === "app.webmanifest" || f === "assets/style.css" || /^assets\/[^/]+\.png$|\.woff2$/.test(f)) continue; // el catálogo se comparte
+      if (f.startsWith("data/") || f.startsWith("t/") || /^app(-[a-z]{2})?\.webmanifest$/.test(f) || f === "assets/style.css" || /^assets\/[^/]+\.png$|\.woff2$/.test(f)) continue; // el catálogo se comparte
       const src = new URL(f, OUT), dst = new URL(f, L);
       await mkdir(new URL("./", dst), { recursive: true });
       if (f.endsWith(".html")) {
@@ -124,6 +124,7 @@ export async function buildLanguages({ OUT, SRC, SITE_URL, PREVIEW }) {
         h = translateHtml(h, tr).replace('<html lang="es">', `<html lang="${lang}">`)
           .replace(/(data-fu="https:\/\/radarfpv\.com\/)(precio\/)/g, `$1${lang}/$2`)
           .replace(/(rel="canonical" href="|property="og:url" content=")([^"]+)"/g, (m, a, url) => onlyEs(f) ? m : `${a}${url.replace(SITE_URL + "/", `${SITE_URL}/${lang}/`)}"`)
+          .replace('href="/app.webmanifest"', `href="/app-${lang}.webmanifest"`)
           .replace('content="es_ES"', `content="${LANGS[lang][1].replace("-", "_")}"`)
           .replace(/<script>window\.OF=/, `<script>window.LANG="${lang}";window.OF=`);
         await writeFile(dst, inject(h, f, lang));

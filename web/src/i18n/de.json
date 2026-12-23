@@ -536,7 +536,35 @@
   "Busca cualquier producto FPV y compara su precio en más de 100 tiendas europeas, del más barato al más caro. Precio final con IVA y sin aduanas.": "Suche jedes FPV-Produkt und vergleiche den Preis in über 100 europäischen Shops, günstigste zuerst. Endpreis mit MwSt., ohne Zoll.",
   "Normativa de drones explicada claro: registro, examen A1/A3, seguro, Remote ID y vuelo con gafas FPV. Con el mapa de zonas de cada país europeo.": "Drohnenregeln klar erklärt: Registrierung, A1/A3-Prüfung, Versicherung, Remote ID und Fliegen mit FPV-Brille. Mit Zonenkarten für ganz Europa.",
   "Últimas noticias de drones y FPV: lanzamientos, novedades de DJI, BetaFPV y otras marcas, y cambios de normativa. Se actualiza varias veces al día.": "Aktuelle Drohnen- und FPV-News: Neuheiten von DJI, BetaFPV und anderen Marken sowie Regeländerungen. Mehrmals täglich aktualisiert.",
-  "Team BlackSheep (TBS) está detrás de Crossfire, Tracer, las emisoras Tango 2 y Mambo, los VTX Unify y alas FPV como la Chupito y la Mojito.": "Team BlackSheep (TBS) steckt hinter Crossfire, Tracer, den Sendern Tango 2 und Mambo, den Unify-VTX und FPV-Nurflüglern wie Chupito und Mojito."
+  "Team BlackSheep (TBS) está detrás de Crossfire, Tracer, las emisoras Tango 2 y Mambo, los VTX Unify y alas FPV como la Chupito y la Mojito.": "Team BlackSheep (TBS) steckt hinter Crossfire, Tracer, den Sendern Tango 2 und Mambo, den Unify-VTX und FPV-Nurflüglern wie Chupito und Mojito.",
+  "Instalar la app": "App installieren",
+  "App para el móvil": "Handy-App",
+  "Lleva RadarFPV en el móvil": "RadarFPV auf dem Handy",
+  "Gratis y sin pasar por la tienda de apps": "Kostenlos und ohne App-Store",
+  "Instalar": "Installieren",
+  "Instalar ahora": "Jetzt installieren",
+  "App de RadarFPV: chollos de drones y FPV en tu móvil · RadarFPV": "RadarFPV-App: Drohnen- und FPV-Angebote am Handy · RadarFPV",
+  "App de RadarFPV: chollos de drones y FPV en tu móvil": "RadarFPV-App: Drohnen- und FPV-Angebote am Handy",
+  "Instala gratis RadarFPV en tu Android, iPhone u ordenador: ofertas de drones y FPV, comparador de precios y aviso cuando baja lo que sigues.": "Installiere RadarFPV kostenlos auf Android, iPhone oder PC: Drohnen- und FPV-Angebote, Preisvergleich und Hinweis, wenn ein gemerkter Preis fällt.",
+  "RadarFPV en tu móvil, como una app": "RadarFPV auf dem Handy, wie eine App",
+  "Icono de RadarFPV": "RadarFPV-Symbol",
+  "Ofertas, comparador y tus precios guardados a un toque, a pantalla completa y sin barra del navegador.": "Angebote, Preisvergleich und gemerkte Preise mit einem Tipp, im Vollbild und ohne Browserleiste.",
+  "iPhone y iPad": "iPhone und iPad",
+  "Ordenador": "Computer",
+  "Abre esta página en Chrome.": "Öffne diese Seite in Chrome.",
+  "Pulsa el menú de los tres puntos, arriba a la derecha.": "Tippe oben rechts auf das Drei-Punkte-Menü.",
+  "Elige «Añadir a pantalla de inicio» y después «Instalar».": "Wähle „Zum Startbildschirm hinzufügen“ und dann „Installieren“.",
+  "Abre esta página en Safari.": "Öffne diese Seite in Safari.",
+  "Pulsa el botón Compartir (el cuadrado con la flecha hacia arriba).": "Tippe auf „Teilen“ (das Quadrat mit dem Pfeil nach oben).",
+  "Elige «Añadir a pantalla de inicio» y pulsa «Añadir».": "Wähle „Zum Home-Bildschirm“ und tippe auf „Hinzufügen“.",
+  "Abre esta página en Chrome o Edge.": "Öffne diese Seite in Chrome oder Edge.",
+  "Pulsa el icono de instalar, a la derecha de la barra de direcciones.": "Klicke auf das Installationssymbol rechts in der Adressleiste.",
+  "¿Cuesta algo?": "Kostet das etwas?",
+  "No. Es gratis y no lleva compras dentro.": "Nein. Sie ist kostenlos und ohne In-App-Käufe.",
+  "¿Está en Google Play o en la App Store?": "Gibt es sie bei Google Play oder im App Store?",
+  "Todavía no. Se instala desde esta página y se actualiza sola, sin descargar nada más.": "Noch nicht. Du installierst sie über diese Seite, und sie aktualisiert sich von selbst.",
+  "¿Ocupa mucho o pide permisos?": "Braucht sie viel Speicher oder Berechtigungen?",
+  "Casi nada, porque usa la propia web. Al instalarla no pide ningún permiso.": "Kaum, denn sie nutzt die Website selbst. Bei der Installation verlangt sie keine Berechtigungen."
  },
  "patterns": [
   [
@@ -1320,6 +1348,8 @@
   "Tu sesión ha caducado. Vuelve a entrar.": "Deine Sitzung ist abgelaufen. Melde dich erneut an.",
   "← Todas las noticias": "← Alle News",
   "m<60?'hace '+Math.max(1,Math.round(m))+' min':m<1440?'hace '+Math.round(m/60)+' h':m<2880?'ayer':'hace '+Math.round(m/1440)+' días'": "m<60?'vor '+Math.max(1,Math.round(m))+' Min.':m<1440?'vor '+Math.round(m/60)+' Std.':m<2880?'gestern':'vor '+Math.round(m/1440)+' Tagen'",
-  "🌍 Fuera de la UE: ${eur(it[1])} en la tienda + IVA de importación incluido en el precio estimado. Puede haber aranceles, gastos de aduana y envío.": "🌍 Außerhalb der EU: ${eur(it[1])} im Shop + Einfuhrumsatzsteuer im geschätzten Preis enthalten. Zoll, Abwicklung und Versand können dazukommen."
+  "🌍 Fuera de la UE: ${eur(it[1])} en la tienda + IVA de importación incluido en el precio estimado. Puede haber aranceles, gastos de aduana y envío.": "🌍 Außerhalb der EU: ${eur(it[1])} im Shop + Einfuhrumsatzsteuer im geschätzten Preis enthalten. Zoll, Abwicklung und Versand können dazukommen.",
+  "Ya la tienes instalada: la estás usando ahora mismo.": "Schon installiert: Du nutzt sie gerade.",
+  "App instalada: búscala en tu pantalla de inicio": "App installiert: Du findest sie auf dem Startbildschirm"
  }
 }

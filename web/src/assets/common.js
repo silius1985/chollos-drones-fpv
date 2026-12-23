@@ -69,3 +69,18 @@ const NOI='<span class="noimg"><svg viewBox="0 0 24 24" fill="none" stroke="curr
 const badImg=i=>{const p=i.closest('.deal .ph');if(p&&!p.classList.contains('no')){p.classList.add('no');i.outerHTML=NOI}};
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG')badImg(e.target)},true);
 document.querySelectorAll('.deal .ph img').forEach(i=>{if(i.complete&&i.getAttribute('src')&&!i.naturalWidth)badImg(i)});
+
+/* App: instalar desde la propia web. Si el navegador lo permite sale su ventana; si no, la página /app/ explica cómo */
+{
+const isApp=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,cd=document.getElementById('appCard'),ab=document.getElementById('appBtn'),am=document.getElementById('appMsg');
+const inst=async()=>{const e=window.RFI;if(!e)return false;window.RFI=null;e.prompt();const r=await e.userChoice.catch(()=>({}));if(r.outcome!=='accepted')window.RFI=e;return true};
+if(isApp){document.querySelectorAll('[data-inst]').forEach(x=>{x.hidden=true});if(am){am.textContent='Ya la tienes instalada: la estás usando ahora mismo.';am.hidden=false}}
+else{
+  let no=false;try{no=localStorage.getItem('rf_app')==='0'}catch{}
+  if(cd&&!no&&matchMedia('(max-width:760px)').matches)cd.hidden=false;
+  const x=document.getElementById('appCardX');if(x)x.onclick=()=>{cd.hidden=true;try{localStorage.setItem('rf_app','0')}catch{}};
+  document.addEventListener('click',e=>{if(window.RFI&&e.target.closest('[data-inst]')){e.preventDefault();inst()}});
+  if(ab){const show=()=>{ab.hidden=false};if(window.RFI)show();addEventListener('beforeinstallprompt',show);ab.onclick=inst}
+  addEventListener('appinstalled',()=>{if(cd)cd.hidden=true;try{localStorage.setItem('rf_app','0')}catch{}toast('App instalada: búscala en tu pantalla de inicio')});
+}
+}

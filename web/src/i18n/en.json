@@ -536,7 +536,35 @@
   "Busca cualquier producto FPV y compara su precio en más de 100 tiendas europeas, del más barato al más caro. Precio final con IVA y sin aduanas.": "Search any FPV product and compare its price in more than 100 European shops, cheapest first. Final price with VAT and no customs.",
   "Normativa de drones explicada claro: registro, examen A1/A3, seguro, Remote ID y vuelo con gafas FPV. Con el mapa de zonas de cada país europeo.": "Drone rules explained clearly: registration, A1/A3 exam, insurance, Remote ID and flying with FPV goggles. With the zone map of each European country.",
   "Últimas noticias de drones y FPV: lanzamientos, novedades de DJI, BetaFPV y otras marcas, y cambios de normativa. Se actualiza varias veces al día.": "Latest drone and FPV news: launches, updates from DJI, BetaFPV and other brands, and rule changes. Updated several times a day.",
-  "Team BlackSheep (TBS) está detrás de Crossfire, Tracer, las emisoras Tango 2 y Mambo, los VTX Unify y alas FPV como la Chupito y la Mojito.": "Team BlackSheep (TBS) is behind Crossfire, Tracer, the Tango 2 and Mambo radios, Unify VTXs and FPV wings such as the Chupito and Mojito."
+  "Team BlackSheep (TBS) está detrás de Crossfire, Tracer, las emisoras Tango 2 y Mambo, los VTX Unify y alas FPV como la Chupito y la Mojito.": "Team BlackSheep (TBS) is behind Crossfire, Tracer, the Tango 2 and Mambo radios, Unify VTXs and FPV wings such as the Chupito and Mojito.",
+  "Instalar la app": "Install the app",
+  "App para el móvil": "Mobile app",
+  "Lleva RadarFPV en el móvil": "Take RadarFPV with you",
+  "Gratis y sin pasar por la tienda de apps": "Free, no app store needed",
+  "Instalar": "Install",
+  "Instalar ahora": "Install now",
+  "App de RadarFPV: chollos de drones y FPV en tu móvil · RadarFPV": "RadarFPV app: drone and FPV deals on your phone · RadarFPV",
+  "App de RadarFPV: chollos de drones y FPV en tu móvil": "RadarFPV app: drone and FPV deals on your phone",
+  "Instala gratis RadarFPV en tu Android, iPhone u ordenador: ofertas de drones y FPV, comparador de precios y aviso cuando baja lo que sigues.": "Install RadarFPV free on Android, iPhone or computer: drone and FPV deals, price comparison and an alert when a price you track drops.",
+  "RadarFPV en tu móvil, como una app": "RadarFPV on your phone, like an app",
+  "Icono de RadarFPV": "RadarFPV icon",
+  "Ofertas, comparador y tus precios guardados a un toque, a pantalla completa y sin barra del navegador.": "Deals, price comparison and your tracked prices one tap away, full screen and with no browser bar.",
+  "iPhone y iPad": "iPhone and iPad",
+  "Ordenador": "Computer",
+  "Abre esta página en Chrome.": "Open this page in Chrome.",
+  "Pulsa el menú de los tres puntos, arriba a la derecha.": "Tap the three-dot menu at the top right.",
+  "Elige «Añadir a pantalla de inicio» y después «Instalar».": "Choose “Add to Home screen”, then “Install”.",
+  "Abre esta página en Safari.": "Open this page in Safari.",
+  "Pulsa el botón Compartir (el cuadrado con la flecha hacia arriba).": "Tap the Share button (the square with the arrow pointing up).",
+  "Elige «Añadir a pantalla de inicio» y pulsa «Añadir».": "Choose “Add to Home Screen” and tap “Add”.",
+  "Abre esta página en Chrome o Edge.": "Open this page in Chrome or Edge.",
+  "Pulsa el icono de instalar, a la derecha de la barra de direcciones.": "Click the install icon on the right of the address bar.",
+  "¿Cuesta algo?": "Does it cost anything?",
+  "No. Es gratis y no lleva compras dentro.": "No. It's free and has no in-app purchases.",
+  "¿Está en Google Play o en la App Store?": "Is it on Google Play or the App Store?",
+  "Todavía no. Se instala desde esta página y se actualiza sola, sin descargar nada más.": "Not yet. You install it from this page and it updates itself, with nothing else to download.",
+  "¿Ocupa mucho o pide permisos?": "Does it take up space or ask for permissions?",
+  "Casi nada, porque usa la propia web. Al instalarla no pide ningún permiso.": "Hardly any, because it uses the website itself. It asks for no permissions when installed."
  },
  "patterns": [
   [
@@ -1320,6 +1348,8 @@
   "Tu sesión ha caducado. Vuelve a entrar.": "Your session has expired. Sign in again.",
   "← Todas las noticias": "← All news",
   "m<60?'hace '+Math.max(1,Math.round(m))+' min':m<1440?'hace '+Math.round(m/60)+' h':m<2880?'ayer':'hace '+Math.round(m/1440)+' días'": "m<60?''+Math.max(1,Math.round(m))+' min ago':m<1440?''+Math.round(m/60)+' h ago':m<2880?'yesterday':''+Math.round(m/1440)+' days ago'",
-  "🌍 Fuera de la UE: ${eur(it[1])} en la tienda + IVA de importación incluido en el precio estimado. Puede haber aranceles, gastos de aduana y envío.": "🌍 Outside the EU: ${eur(it[1])} in the shop + import VAT included in the estimated price. Duties, customs handling and shipping may apply."
+  "🌍 Fuera de la UE: ${eur(it[1])} en la tienda + IVA de importación incluido en el precio estimado. Puede haber aranceles, gastos de aduana y envío.": "🌍 Outside the EU: ${eur(it[1])} in the shop + import VAT included in the estimated price. Duties, customs handling and shipping may apply.",
+  "Ya la tienes instalada: la estás usando ahora mismo.": "You already have it: you're using it right now.",
+  "App instalada: búscala en tu pantalla de inicio": "App installed: look for it on your home screen"
  }
 }

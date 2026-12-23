@@ -567,3 +567,10 @@ a.btn{text-decoration:none}
 .pmini a{align-content:center}/*pm*/
 .favrow em{display:block;margin-top:2px}
 .pimg{position:relative}.pimg img{position:absolute;inset:18px;width:calc(100% - 36px);height:calc(100% - 36px)}@media(max-width:760px){.pimg img{inset:12px;width:calc(100% - 24px);height:calc(100% - 24px)}}
+
+/* App para el móvil */
+.appcard{display:flex;align-items:center;gap:12px;border:1px solid #333944;border-radius:14px;background:#14181e;padding:12px 14px;margin:0 0 22px;position:relative}.appcard[hidden]{display:none}.appcard img{border-radius:12px;flex:none}.appcard div{flex:1;min-width:0;display:grid;gap:2px}.appcard b{font-size:15.5px;line-height:1.25}.appcard span{font-size:13px;color:var(--mut);line-height:1.35}.appcard .btn{padding:0 14px;min-height:42px;display:inline-grid;place-items:center}.appcard button{position:absolute;top:-10px;right:-6px;width:30px;height:30px;border-radius:50%;border:1px solid #3a414c;background:#1a1f27;color:#e9ecf1;font-size:18px;line-height:1;cursor:pointer}
+.instapp{width:100%;text-align:center;display:grid!important;place-items:center;min-height:48px}.instapp[hidden]{display:none!important}
+.apphero{display:flex;gap:28px;align-items:center;margin:16px 0 10px}.apphero img{border-radius:28px;flex:none}.apphero .btn[hidden]{display:none}
+.appsts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0}.appst{border:1px solid #252a33;border-radius:14px;background:#14181e;padding:4px 18px 16px}.appst .ph2{margin:14px 0 8px;font-size:19px}.appst ol{margin:0;padding-left:20px;display:grid;gap:8px;color:#c9ced6}
+@media(max-width:760px){.apphero{gap:16px;align-items:flex-start}.apphero img{width:76px;height:76px;border-radius:18px}.appsts{grid-template-columns:1fr}}

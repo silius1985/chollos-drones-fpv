@@ -113,11 +113,11 @@ function tabbar(path, L) {
   const t = (p, k, label, on) => `<a href="${L(p)}"${on ? ' aria-current="page"' : ""}>${ico(k)}<span>${label}</span></a>`;
   const li = ([p, label]) => `<a href="${L(p)}"${p === cur ? ' aria-current="page"' : ""}>${label}</a>`;
   return `<div class="tabbar" role="navigation" aria-label="Menú principal">${t("", "tag", "Ofertas", cur === "")}${t("buscar", "search", "Comparar", cur === "buscar" || cur === "precio")}${t("configurador", "quad", "Montar", cur === "configurador")}${t("segunda-mano", "users", "Comunidad", com)}<button type="button" id="menuBtn" aria-expanded="false" aria-controls="sheet">${ico("menu")}<span>Menú</span></button></div>
-<div class="sheet" id="sheet" hidden><div class="shbox"><div class="shgrid"><div><b>Chollos</b>${[...NAV_SHOP, ...NAV_MORE].map(li).join("")}</div><div><b>Comunidad</b>${NAV_COM.map(li).join("")}</div></div><div class="shrow"><span>Envío a</span><span id="shipSlot"></span></div><div class="shrow"><a href="${L("favoritos")}">♥ Mis favoritos</a><a href="${L("noticias/como-empezar-en-el-fpv")}">Empezar en el FPV</a></div><button type="button" class="btn" id="sheetX">Cerrar</button></div></div>`;
+<div class="sheet" id="sheet" hidden><div class="shbox"><div class="shgrid"><div><b>Chollos</b>${[...NAV_SHOP, ...NAV_MORE].map(li).join("")}</div><div><b>Comunidad</b>${NAV_COM.map(li).join("")}</div></div><div class="shrow"><span>Envío a</span><span id="shipSlot"></span></div><div class="shrow"><a href="${L("favoritos")}">♥ Mis favoritos</a><a href="${L("noticias/como-empezar-en-el-fpv")}">Empezar en el FPV</a></div><a class="btn p instapp" href="${L("app")}" data-inst>Instalar la app</a><button type="button" class="btn" id="sheetX">Cerrar</button></div></div>`;
 }
 function footer(L) {
   const col = (t, items) => `<div><b>${t}</b>${items.map(([p, label]) => `<a href="${L(p)}">${label}</a>`).join("")}</div>`;
-  const f = `<div class="fcols">${col("Comprar", [...NAV_SHOP.slice(1), ...NAV_MORE, ...SECS.map(([, label, sl]) => [`ofertas/${sl}`, label])])}${col("Comunidad", [...NAV_COM, ["recompensas", "Recompensas"]])}${col("RadarFPV", [["noticias/como-empezar-en-el-fpv", "Empezar en el FPV"], ["anunciate", "Anúnciate"], ["aviso-legal", "Aviso legal"], ["privacidad", "Privacidad"], ["cookies", "Cookies"]])}</div>
+  const f = `<div class="fcols">${col("Comprar", [...NAV_SHOP.slice(1), ...NAV_MORE, ...SECS.map(([, label, sl]) => [`ofertas/${sl}`, label])])}${col("Comunidad", [...NAV_COM, ["recompensas", "Recompensas"]])}${col("RadarFPV", [["noticias/como-empezar-en-el-fpv", "Empezar en el FPV"], ["app", "App para el móvil"], ["anunciate", "Anúnciate"], ["aviso-legal", "Aviso legal"], ["privacidad", "Privacidad"], ["cookies", "Cookies"]])}</div>
 <p>Los mejores chollos de drones y FPV de Europa, y la comunidad de pilotos de España y Europa.</p><p>Algunos enlaces de ofertas pueden ser de afiliado · 2026 · <a href="mailto:info@radarfpv.com">info@radarfpv.com</a></p>`;
   return footerRaw.replace(/<footer class="band"><div class="wrap">[\s\S]*?<\/div><\/footer>/, `<footer class="band"><div class="wrap">${f}</div></footer>`);
 }
@@ -178,7 +178,7 @@ ${og ? `<meta property="og:image" content="${SITE_URL}${og}">` : `<meta property
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/chakra-petch-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="manifest" href="/app.webmanifest"><link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/app.webmanifest"><script>addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.RFI=e})</script><link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="stylesheet" href="/assets/style.css?v=${cssV}">
 ${head}${ld.map((o) => `<script type="application/ld+json">${json(o)}</script>`).join("\n")}
 </head>
@@ -340,7 +340,7 @@ const pages = [];
     take((d) => d.section === "accion", 1); take(F("Drones", 70), 1); take((d) => d.section === "comercial" && d.sub === "Drones" && d.price >= 150, 1); take(F("Baterías", 25), 1);
     take(() => true, 8 - top.length);
   }
-  const doors = `<div class="doors"><div class="door"><a class="dh" href="#ofertas"><small>Radar de chollos</small><b>Compra tu material más barato</b></a><div class="dl"><a href="#ofertas">Ofertas</a><a href="${L("buscar")}">Comparador</a><a href="${L("precio")}">Precios</a><a href="${L("comparativas")}">Comparativas</a><a href="${L("configurador")}">Configurador</a><a href="${L("ofertas/fpv/basicos-para-pilotos")}">Básicos</a></div></div><div class="door"><a class="dh" href="${L("comunidad")}"><small>Comunidad FPV</small><b>Vuela con otros pilotos</b></a><div class="dl"><a href="${L("spots")}">Spots</a><a href="${L("videos")}">Vídeos</a><a href="${L("comunidad")}">Chats</a><a href="${L("segunda-mano")}">Segunda mano</a><a href="${L("normativa")}">Normativa</a></div></div></div>`;
+  const doors = `<div class="doors"><div class="door"><a class="dh" href="#ofertas"><small>Radar de chollos</small><b>Compra tu material más barato</b></a><div class="dl"><a href="#ofertas">Ofertas</a><a href="${L("buscar")}">Comparador</a><a href="${L("precio")}">Precios</a><a href="${L("comparativas")}">Comparativas</a><a href="${L("configurador")}">Configurador</a><a href="${L("ofertas/fpv/basicos-para-pilotos")}">Básicos</a></div></div><div class="door"><a class="dh" href="${L("comunidad")}"><small>Comunidad FPV</small><b>Vuela con otros pilotos</b></a><div class="dl"><a href="${L("spots")}">Spots</a><a href="${L("videos")}">Vídeos</a><a href="${L("comunidad")}">Chats</a><a href="${L("segunda-mano")}">Segunda mano</a><a href="${L("normativa")}">Normativa</a></div></div></div><div class="appcard" id="appCard" hidden><img src="/assets/icon-192.png" alt="" width="52" height="52" loading="lazy"><div><b>Lleva RadarFPV en el móvil</b><span>Gratis y sin pasar por la tienda de apps</span></div><a class="btn p" href="${L("app")}" data-inst>Instalar</a><button type="button" id="appCardX" aria-label="Cerrar">×</button></div>`;
   let hero = P.hero.replace("{{DOORS}}", doors).replace("{{TOPQ}}", pick(7, (o) => o.shops > 1).map((o) => `<a href="${L(`precio/${o.sl}`)}">${esc(o.m.n)}</a>`).join("")).replace("{{AD_BANNER}}", P.adBanner).replace("{{BUSCAR}}", L("buscar").replace(/index\.html$/, ""))
     .replace('<div class="topdeals" id="topDeals"></div>', `<div class="topdeals" id="topDeals">${top.map((d, i) => card(d, i < 2)).join("")}</div>`)
     .replace('<b id="stDeals">…</b>', `<b id="stDeals">${ALL.length}</b>`).replace('<b id="stStores">…</b>', `<b id="stStores">${CAT ? new Set(CAT.items.map((i) => i[2])).size : STORES_OK}</b>`)
@@ -730,6 +730,18 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
   console.log(`Páginas de marca: ${made.length}`);
 }
 
+// ---------- App para el móvil: se instala desde la propia web ----------
+{
+  const path = "app", L = linker(path);
+  const st = (t, l) => `<div class="appst"><h2 class="ph2">${t}</h2><ol>${l.map((x) => `<li>${x}</li>`).join("")}</ol></div>`;
+  const faq = [["¿Cuesta algo?", "No. Es gratis y no lleva compras dentro."], ["¿Está en Google Play o en la App Store?", "Todavía no. Se instala desde esta página y se actualiza sola, sin descargar nada más."], ["¿Ocupa mucho o pide permisos?", "Casi nada, porque usa la propia web. Al instalarla no pide ningún permiso."]];
+  pages.push({ path, title: "App de RadarFPV: chollos de drones y FPV en tu móvil · RadarFPV", desc: "Instala gratis RadarFPV en tu Android, iPhone u ordenador: ofertas de drones y FPV, comparador de precios y aviso cuando baja lo que sigues.", scripts: [],
+    ld: [breadcrumbLd([[null, "App para el móvil"]]), { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }],
+    body: `<section class="band"><div class="wrap">${crumbs([[null, "App para el móvil"]], L)}<div class="apphero"><img src="/assets/icon-512.png" alt="Icono de RadarFPV" width="132" height="132"><div><h1 class="ph1">RadarFPV en tu móvil, como una app</h1><p class="lead">Ofertas, comparador y tus precios guardados a un toque, a pantalla completa y sin barra del navegador.</p><p id="appBtnP"><button type="button" class="btn p" id="appBtn" hidden>Instalar ahora</button></p><p class="sample" id="appMsg" hidden></p></div></div>
+<div class="appsts">${st("Android", ["Abre esta página en Chrome.", "Pulsa el menú de los tres puntos, arriba a la derecha.", "Elige «Añadir a pantalla de inicio» y después «Instalar»."])}${st("iPhone y iPad", ["Abre esta página en Safari.", "Pulsa el botón Compartir (el cuadrado con la flecha hacia arriba).", "Elige «Añadir a pantalla de inicio» y pulsa «Añadir»."])}${st("Ordenador", ["Abre esta página en Chrome o Edge.", "Pulsa el icono de instalar, a la derecha de la barra de direcciones."])}</div>
+<div class="pfaq">${faq.map(([q, a]) => `<h2 class="ph2">${esc(q)}</h2><p>${esc(a)}</p>`).join("")}</div></div></section>` });
+}
+
 // ---------- Tiendas que seguimos: quiénes son, desde dónde envían y cómo leemos los precios ----------
 if (CAT) {
   const path = "tiendas", L = linker(path), nd = {}, np = {};
@@ -751,7 +763,15 @@ await mkdir(OUT, { recursive: true });
 await cp(new URL("assets/", SRC), new URL("assets/", OUT), { recursive: true });
 if (T.files.length) { await mkdir(new URL("t/", OUT), { recursive: true }); for (const f of T.files) { try { await cp(new URL(f, T.dir), new URL(`t/${f}`, OUT)); } catch {} } }
 await cp(new URL("assets/icon-192.png", SRC), new URL("favicon.ico", OUT));
-await writeFile(new URL("app.webmanifest", OUT), JSON.stringify({ id: "/", name: "RadarFPV: chollos de drones y FPV", short_name: "RadarFPV", description: "Ofertas y precios de drones y material FPV en más de 100 tiendas de Europa.", start_url: "/?app=1", scope: "/", display: "standalone", background_color: "#0a0c10", theme_color: "#121418", lang: "es", categories: ["shopping"], icons: [192, 512].map((n) => ({ src: `/assets/icon-${n}.png`, sizes: `${n}x${n}`, type: "image/png", purpose: "any" })).concat([{ src: "/assets/icon-mask.png", sizes: "512x512", type: "image/png", purpose: "maskable" }]), shortcuts: [["Ofertas", "/#ofertas"], ["Comparar precios", "/buscar/"], ["Mis favoritos", "/favoritos/"]].map(([name, url]) => ({ name, url })) }));
+const MANI = (lg, name, description, sc) => { const pre = lg === "es" ? "/" : `/${lg}/`; return JSON.stringify({ id: "/", name, short_name: "RadarFPV", description, start_url: `${pre}?app=1`, scope: "/", display: "standalone", background_color: "#0a0c10", theme_color: "#121418", lang: lg, categories: ["shopping"], icons: [192, 512].map((n) => ({ src: `/assets/icon-${n}.png`, sizes: `${n}x${n}`, type: "image/png", purpose: "any" })).concat([{ src: "/assets/icon-mask.png", sizes: "512x512", type: "image/png", purpose: "maskable" }]), shortcuts: [[sc[0], `${pre}#ofertas`], [sc[1], `${pre}buscar/`], [sc[2], `${pre}favoritos/`]].map(([name, url]) => ({ name, url })) }); };
+for (const [lg, ...x] of [
+  ["es", "RadarFPV: chollos de drones y FPV", "Ofertas y precios de drones y material FPV en más de 100 tiendas de Europa.", ["Ofertas", "Comparar precios", "Mis favoritos"]],
+  ["en", "RadarFPV: drone and FPV deals", "Drone and FPV deals and prices in more than 100 European shops.", ["Deals", "Compare prices", "My favourites"]],
+  ["fr", "RadarFPV : bons plans drones et FPV", "Offres et prix drones et FPV dans plus de 100 boutiques européennes.", ["Offres", "Comparer les prix", "Mes favoris"]],
+  ["de", "RadarFPV: Drohnen- und FPV-Angebote", "Angebote und Preise für Drohnen und FPV in über 100 europäischen Shops.", ["Angebote", "Preise vergleichen", "Meine Favoriten"]],
+  ["it", "RadarFPV: offerte droni e FPV", "Offerte e prezzi di droni e FPV in oltre 100 negozi europei.", ["Offerte", "Confronta prezzi", "I miei preferiti"]],
+  ["pt", "RadarFPV: promoções de drones e FPV", "Promoções e preços de drones e FPV em mais de 100 lojas europeias.", ["Promoções", "Comparar preços", "Os meus favoritos"]],
+]) await writeFile(new URL(lg === "es" ? "app.webmanifest" : `app-${lg}.webmanifest`, OUT), MANI(lg, ...x));
 // Direcciones antiguas que Google aún visita: llevan a la página que las sustituye
 const REDIR = { "ofertas/fpv/cargadores-y-taller": "ofertas/fpv/basicos-para-pilotos", "precio/happymodel-ep2-elrs": "precio/happymodel-ep1-elrs", "precio/toolkitrc-m6ac": "precio/toolkitrc-m7", "precio/qidi-plus4": "precio/qidi-q2", "precio/tattu-r-line-v5-1400mah-6s": "precio/tattu-r-line-1400mah-6s", "precio/qidi-x-max-3": "precio/qidi-q2" };
 for (const [de, a] of Object.entries(REDIR)) {
