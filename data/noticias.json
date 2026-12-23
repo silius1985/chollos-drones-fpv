@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:17:18.774Z",
+ "updated": "2026-12-23T21:33:27.944Z",
  "items": [
   {
    "title": "IRGC Claims 13th US MQM-170 Drone, Its Eighth for the Aerospace Force",
@@ -9,7 +9,8 @@
    "date": "2026-12-23T20:58:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/griffon-mqm-170-outlaw-target-drone-launcher-arctic-edge.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El CGRI se atribuye el derribo del decimotercer dron MQM-170 estadounidense, el octavo para la Fuerza Aeroespacial"
   },
   {
    "title": "Tennessee Bill Would Make Prison Drone Flights a Felony",
@@ -19,7 +20,8 @@
    "date": "2026-12-23T20:45:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/tennessee-state-capitol-nashville-sb-33-prison-drone-bill.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Un proyecto de ley de Tennessee tipificaría como delito grave los vuelos de drones en prisiones"
   },
   {
    "title": "Germany Holds 2 Latvians In Alleged Arson Plot On Drone Parts Maker",
