@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-24T16:54:15.955Z",
+ "updated": "2026-12-24T17:23:09.209Z",
  "items": [
+  {
+   "title": "FPV SUCKS VOL: 4",
+   "url": "https://www.youtube.com/watch?v=rebvJKMl8OQ",
+   "source": "Botgrinder",
+   "lang": "en",
+   "date": "2026-12-24T17:00:09.000Z",
+   "image": "https://www.youtube.com/v/rebvJKMl8OQ?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true
+  },
+  {
+   "title": "Scout AI Is Hiring a Test Program Manager in Sunnyvale",
+   "url": "https://dronexl.co/2026/12/24/scout-ai-is-hiring-a-test-program-manager-in-sunnyvale/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-scout-ai-senior-technical-program-manager-test-engineering-20261224.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "Iraq Says Anti-Drone System Passed Trials as Drones Hit Tankers",
    "url": "https://dronexl.co/2026/12/24/iraq-tests-anti-drone-system-defence-industries-commission/",
@@ -198,18 +219,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La policía dispara mortalmente a un hombre armado tras apuntar con un rifle a un dron del Departamento de Bomberos de Colorado Springs"
-  },
-  {
-   "title": "Q&A Livestream - December 21, 2026",
-   "url": "https://www.youtube.com/watch?v=crKSUsZMaaE",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-24T05:21:57.000Z",
-   "image": "https://www.youtube.com/v/crKSUsZMaaE?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Sesión de preguntas y respuestas en directo - 21 de diciembre de 2026"
   },
   {
    "title": "Buying A New Radio? Maybe You Should Wait! BetaFPV NexRadio 14 Sneaky Peek",
@@ -1640,17 +1649,6 @@
    "tag": "FPV",
    "fpv": true,
    "title_es": "Comparativa de todos los módulos analógicos para DJI Goggles (G3, N3, G2 e Integra): ¿cuál deberías elegir?"
-  },
-  {
-   "title": "Christmas Sale 2026: Top Discounted FPV Products on Banggood",
-   "url": "https://oscarliang.com/december-sale-banggood-2026/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-19T00:00:14.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/12/banggood-banner-261912.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Rebajas de Navidad de 2026: los mejores productos FPV rebajados en Banggood"
   }
  ]
 }
