@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T12:33:28.692Z",
+ "updated": "2026-12-24T13:02:07.241Z",
  "items": [
+  {
+   "title": "DJI Mic Mini Is $45 on Amazon, but Check Which Receiver You Get",
+   "url": "https://dronexl.co/2026/12/24/dji-mic-mini-45-amazon-mic-2-osmo-mobile-8-mini-3-355/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T12:28:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/dji-mic-mini-charging-case-hand.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El DJI Mic Mini cuesta 45 $ en Amazon, pero comprueba qué receptor te llevas"
+  },
   {
    "title": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
    "url": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/",
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Los residentes de Arvada quieren congelar el centro de drones antes de la próxima solicitud de Walmart"
-  },
-  {
-   "title": "FAA Gives Contractor Cyberhawk a Four-Drone, One-Pilot BVLOS Waiver",
-   "url": "https://dronexl.co/2026/12/18/cyberhawk-faa-waiver-four-drones-per-pilot-nationwide/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T12:59:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/cyberhawk-four-drone-bvlos-waiver-transmission-towers.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "La FAA concede al contratista Cyberhawk una exención BVLOS de cuatro drones y un piloto"
   }
  ]
 }
