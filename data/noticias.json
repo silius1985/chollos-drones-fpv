@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T06:36:50.343Z",
+ "updated": "2026-12-24T07:05:19.292Z",
  "items": [
+  {
+   "title": "Armed Man Fatally Shot by Police After Aiming Rifle at Colorado Springs DFR Drone",
+   "url": "https://www.suasnews.com/2026/12/armed-man-fatally-shot-by-police-after-aiming-rifle-at-colorado-springs-dfr-drone/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-24T06:38:13.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La policía dispara mortalmente a un hombre armado tras apuntar con un rifle a un dron del Departamento de Bomberos de Colorado Springs"
+  },
   {
    "title": "Q&A Livestream - December 21, 2026",
    "url": "https://www.youtube.com/watch?v=crKSUsZMaaE",
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Compra récord de drones de prueba en Canadá: 840 FPV de un fabricante de paracaídas para drones"
-  },
-  {
-   "title": "Tesco's Chorley Drone Base Welcomed, With Noise and Privacy Caveats",
-   "url": "https://dronexl.co/2026/12/18/tesco-chorley-drone-delivery-chamber-of-commerce-noise-privacy/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T11:43:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/wing-drone-tesco-extra-chorley-test-flight.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La base de drones de Tesco en Chorley es bien recibida, con reservas por el ruido y la privacidad"
   }
  ]
 }
