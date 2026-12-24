@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-24T20:42:13.770Z",
+ "updated": "2026-12-24T21:10:42.564Z",
  "items": [
+  {
+   "title": "Vigilant's Spaceport Drone Software Now Warns When a Radar Goes Dark",
+   "url": "https://dronexl.co/2026/12/24/vigilant-aerospace-flighthorizon-tempo-3-0-oklahoma-infinity-one-spaceport/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T20:57:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/vigilant-flighthorizon-tempo-3-0-airspace-display.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El software para drones de Vigilant para espaciopuertos ahora avisa cuando un radar deja de funcionar"
+  },
+  {
+   "title": "DJI Osmo Pocket 4P Firmware: Instant D-Log Switching, 18x Zoom",
+   "url": "https://dronexl.co/2026/12/24/dji-osmo-pocket-4p-firmware-d-log-18x-zoom-mihail-svilenov/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T20:44:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/osmo-pocket-4p-firmware-update-mihail-svilenov-cover.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "Firmware de la DJI Osmo Pocket 4P: cambio instantáneo a D-Log, zoom 18x"
+  },
+  {
+   "title": "DJI's Push to Force FCC Ruling Gets Urgent February Slot in Court",
+   "url": "https://dronexl.co/2026/12/24/dji-ninth-circuit-stays-lawsuit-expedites-mandamus-february-2027/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T20:31:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-mini-3-pro-front-cameras-close-up.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La presión de DJI para que se aplique la sentencia de la FCC consigue una fecha urgente en los tribunales para febrero"
+  },
+  {
+   "title": "Part 108 Drone Rule Clears White House With Changes Not Yet Public",
+   "url": "https://dronexl.co/2026/12/24/part-108-clears-white-house-review-with-changes/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T20:17:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2020/04/FAA-building-Washington-DC.jpg",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "La norma sobre drones de la Parte 108 recibe el visto bueno de la Casa Blanca con cambios aún no publicados"
+  },
+  {
+   "title": "Colorado DOT and CAIC Watch a Drone Avalanche Demo at A-Basin",
+   "url": "https://dronexl.co/2026/12/24/colorado-dot-caic-drone-avalanche-mitigation-demo-arapahoe-basin/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T20:03:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Departamento de Transporte de Colorado y el CAIC asisten a una demostración de avalanchas con drones en A-Basin"
+  },
   {
    "title": "Air Force Drone Cell Gets Budget Role, Acquisition Link 'Complicated'",
    "url": "https://dronexl.co/2026/12/24/air-force-autonomous-warfare-integration-cell-awic-drone-robotics/",
@@ -1596,61 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Alemania mantiene la subvención de 3000 € para drones de rescate de cervatillos y recorta el presupuesto de 2027 a 1,8 millones de euros"
-  },
-  {
-   "title": "Proposed Nampa Drone Freeze Leaves Amazon Flying, Covers Expansion",
-   "url": "https://dronexl.co/2026/12/19/amazon-nampa-drone-moratorium-182-days-council-vote/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-19T14:35:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-prime-air-mk30-drone-lowering-package-nampa.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La propuesta de prohibición de drones en Nampa deja a Amazon en el aire y frena su expansión"
-  },
-  {
-   "title": "Swiss SORA 2.5 Approval Lets Vertical Master Train FlyCart 100 Pilots",
-   "url": "https://dronexl.co/2026/12/19/vertical-master-flycart-100-sora-lodrino/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-19T13:56:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-flycart-100-mountain-flight.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La aprobación suiza SORA 2.5 permite a Vertical Master formar a pilotos del FlyCart 100"
-  },
-  {
-   "title": "Ammo Maker First Breach Plans Drone Battery Packs in Maryland",
-   "url": "https://dronexl.co/2026/12/19/first-breach-drone-battery-packs-maryland/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-19T13:50:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/first-breach-drone-prototypes-hagerstown.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un fabricante de munición es el primero en incumplir los planes de baterías de drones en Maryland"
-  },
-  {
-   "title": "DJI Christmas Giveaway Hits 5,000 Reposts, Adds a Second Osmo 360 II",
-   "url": "https://dronexl.co/2026/12/19/dji-osmo-360-ii-christmas-giveaway-x/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-19T13:44:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-osmo-360-ii-christmas-giveaway-tiny-planet.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El sorteo de Navidad de DJI alcanza las 5000 republicaciones y añade una segunda Osmo 360 II"
-  },
-  {
-   "title": "Manna Paused Its First Tulsa Base on Oct. 21 for Emergency Helicopters",
-   "url": "https://dronexl.co/2026/12/19/manna-pauses-tulsa-cherry-street-base-emergency-helicopters/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-19T13:40:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/manna-drone-tether-delivery-residential-street.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Manna suspendió su primera base de Tulsa el 21 de octubre para dar paso a los helicópteros de emergencia"
   }
  ]
 }
