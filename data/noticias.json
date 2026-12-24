@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T22:01:20.996Z",
+ "updated": "2026-12-24T22:30:05.292Z",
  "items": [
+  {
+   "title": "Sheriff: 300 Amazon Drone Flights a Day Expected, Complaints to FAA",
+   "url": "https://dronexl.co/2026/12/24/amazon-drones-hanover-county-sheriff-300-flights-a-day-faa/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T22:14:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drone-over-suburban-homes-dolton.webp",
+   "tag": "Normativa",
+   "fpv": false
+  },
   {
    "title": "Vigilant's Spaceport Drone Software Now Warns When a Radar Goes Dark",
    "url": "https://dronexl.co/2026/12/24/vigilant-aerospace-flighthorizon-tempo-3-0-oklahoma-infinity-one-spaceport/",
@@ -1640,17 +1650,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "El pack DJI Mini 5 Pro cuesta menos que el kit estándar y llegará antes de Navidad"
-  },
-  {
-   "title": "Germany Keeps €3,000 Fawn-Rescue Drone Grant, Cuts 2027 Pot to €1.8M",
-   "url": "https://dronexl.co/2026/12/19/germany-thermal-drone-fawn-rescue-subsidy-2027/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-19T14:47:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/rescuer-lifts-newborn-fawn-meadow-thermal-drone-rescue.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Alemania mantiene la subvención de 3000 € para drones de rescate de cervatillos y recorta el presupuesto de 2027 a 1,8 millones de euros"
   }
  ]
 }
