@@ -1,0 +1,11 @@
+name: Prueba promociones
+on: { push: { branches: [tmp-promos] } }
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scraper/promociones.mjs --ver
