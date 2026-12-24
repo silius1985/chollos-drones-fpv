@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T01:20:25.012Z",
+ "updated": "2026-12-24T01:48:46.811Z",
  "items": [
+  {
+   "title": "Buying A New Radio? Maybe You Should Wait! BetaFPV NexRadio 14 Sneaky Peek",
+   "url": "https://oscarliang.com/betafpv-nexradio-14/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-24T00:00:39.000Z",
+   "image": "",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "¿Vas a comprar una emisora nueva? ¡Quizá deberías esperar! Un vistazo furtivo a la BetaFPV NexRadio 14"
+  },
   {
    "title": "Dutch Province Caps New Drone Airport at 357 Flights a Year",
    "url": "https://dronexl.co/2026/12/23/dutch-drone-airport-katwijk-357-flights-bvlos-north-sea/",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La base de drones de Tesco en Chorley es bien recibida, con reservas por el ruido y la privacidad"
-  },
-  {
-   "title": "DJI Flip Is $269 Again, but Amazon's Estimate Misses Christmas",
-   "url": "https://dronexl.co/2026/12/18/dji-flip-269-amazon-misses-christmas-pocket-3-creator-combo-495/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T11:32:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-quickshot-boy-dog-no-controller.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Flip vuelve a costar 269 $, pero la fecha estimada de entrega de Amazon no llega a Navidad"
   }
  ]
 }
