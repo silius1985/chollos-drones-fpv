@@ -82,15 +82,15 @@ async function giftRules(j, html, prev) {
   for (const p of pr) {
     let h; try { h = (await get(p.permalink, undefined, j.cookie)).txt; } catch { continue; }
     await new Promise((r) => setTimeout(r, 900));
-    // solo cuenta si la propia ficha ofrece «View Gifts»; la primera ventana es la suya (las siguientes son de productos relacionados)
-    const main = h.split(/class="[^"]*(?:related|upsells|cross-sells)[^"]*"/)[0], w = main.search(/>\s*(?:View Gifts?|Ver regalos?)\s*</i); if (w < 0) continue;
-    const id = (h.match(/fgf-eligible-gifts-modal-(\d+)/) || [])[1]; if (!id) continue;
-    const box = h.slice(h.indexOf(`id="fgf-eligible-gifts-modal-${id}"`)).split(/id="fgf-eligible-gifts-modal-(?!holder)\d+"/).slice(0, 2).join(" ").slice(0, 14000);
-    const gifts = [...new Set([...box.matchAll(/fgf-gift-products-grid-item"[\s\S]*?<h5[^>]*>([\s\S]*?)<\/h5>/g)].map((m) => clean(m[1])))].filter(Boolean).slice(0, 8);
+    // solo cuenta si la propia ficha ofrece «View Gifts» (no los productos relacionados), con la frase y la lista de ese regalo
+    const tr = h.match(/<a[^>]*fgf-eligible-gifts-popup-trigger[^>]*href=["']#fgf-eligible-gifts-modal-(\d+)["']/); if (!tr || tr.index > h.search(/class="[^"]*related-and-upsells|class="[^"]*\brelated products/) && h.search(/class="[^"]*related-and-upsells|class="[^"]*\brelated products/) > 0) continue;
+    const id = tr[1], say = clean(h.slice(Math.max(0, tr.index - 700), tr.index).replace(/^[\s\S]*<p\b[^>]*>/, "")).replace(/[\s—–-]+$/, "");
+    const at = h.search(new RegExp(`id=["']fgf-eligible-gifts-modal-${id}["']`)), rest = at < 0 ? "" : h.slice(at + 40), next = rest.search(/id=["']fgf-eligible-gifts-modal-\d+["']/), box = next > 0 ? rest.slice(0, next) : rest.slice(0, 16000);
+    const gifts = [...new Set([...box.matchAll(/<h5[^>]*>([\s\S]*?)<\/h5>/g)].map((m) => clean(m[1])))].filter((g) => g.length > 2 && g.length < 70).slice(0, 8);
     if (gifts.length < 1) continue;
-    const g = rules.get(id) || { gifts, buy: [] }; g.buy.push([clean(p.name), +p.prices.price / 100, p.permalink]); rules.set(id, g);
+    const g = rules.get(id) || { gifts, buy: [], say }; g.buy.push([clean(p.name), +p.prices.price / 100, p.permalink]); rules.set(id, g);
   }
-  return [...rules.values()].map((g) => ({ store: j.name, country: j.country, home: j.url, kind: "regalo", text: `${g.buy.map((b) => b[0]).join(", ")} → ${g.gifts.join(" / ")}`, url: g.buy[0][2], z: 1, buy: g.buy, gifts: g.gifts, deep: NOW.toISOString() }));
+  return [...rules.values()].map((g) => ({ store: j.name, country: j.country, home: j.url, kind: "regalo", text: g.say.length > 15 && g.say.length < 230 ? g.say : `${g.buy.map((b) => b[0]).join(", ")} → ${g.gifts.join(" / ")}`, url: g.buy[0][2], z: 1, buy: g.buy, gifts: g.gifts, deep: NOW.toISOString() }));
 }
 let old = { items: [] }; try { old = JSON.parse(await readFile(OUT, "utf8")); } catch {}
 const oldBy = (st, f = () => true) => old.items.filter((x) => x.store === st && f(x));
