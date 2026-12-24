@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-24T11:07:53.172Z",
+ "updated": "2026-12-24T11:36:30.368Z",
  "items": [
+  {
+   "title": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
+   "url": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T10:58:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/skyfall-shrike-selena-drone-snow-hover.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "SkyFall quiere sustituir los DJI Mavic de Ucrania por un dron de 4300 $"
+  },
+  {
+   "title": "IDC: DJI Takes 73% of Handheld Cameras as Gimbals Surge 150%",
+   "url": "https://dronexl.co/2026/12/24/dji-73-percent-handheld-camera-market-idc-q3-2026/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T10:45:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-osmo-pocket-4p-wide-and-tele-cameras.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "IDC: DJI se hace con el 73 % del mercado de las cámaras portátiles, mientras que los «gimbals» crecen un 150 %"
+  },
+  {
+   "title": "CES 2027 Drones: Voice Missions, Rescue Swarms and a New Controller",
+   "url": "https://dronexl.co/2026/12/24/ces-2027-drones-preview-innovation-awards-schaeffler/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T10:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ecofetch-drone-ces-2027-innovation-award.webp",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Drones en el CES 2027: misiones por voz, enjambres de rescate y un nuevo mando"
+  },
+  {
+   "title": "Denton's Figures Put All Three Drone Hubs Within 300 Feet of Housing",
+   "url": "https://dronexl.co/2026/12/24/denton-drone-hubs-closer-than-300-foot-rule/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T10:17:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-drone-walmart-box-overcast-sky.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Según los datos de Denton, los tres centros de drones se encuentran a menos de 91 metros de las viviendas."
+  },
+  {
+   "title": "Litchi Returns With 3D Planning for Mini 5 Pro and Mavic 4 Pro",
+   "url": "https://dronexl.co/2026/12/24/litchi-hub-relaunch-plans/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T10:03:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/litchi-hub-3d-area-mapping-chateau.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Litchi vuelve con la planificación 3D para el Mini 5 Pro y el Mavic 4 Pro"
+  },
   {
    "title": "Armed Man Fatally Shot by Police After Aiming Rifle at Colorado Springs DFR Drone",
    "url": "https://www.suasnews.com/2026/12/armed-man-fatally-shot-by-police-after-aiming-rifle-at-colorado-springs-dfr-drone/",
@@ -1596,61 +1651,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "La FAA concede al contratista Cyberhawk una exención BVLOS de cuatro drones y un piloto"
-  },
-  {
-   "title": "FAA UAS Forecast, Media Sue FAA Over Border Ban, Sheriff Drone Smasher",
-   "url": "https://dronexl.co/2026/12/18/pilot-institute-faa-uas-forecast-media-outlets-sue-faa-border-drone-ban-sheriff-drone-smashed/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T12:43:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pilot-institute-news-update-week-396-faa-uas-forecast.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Previsiones de la FAA sobre los SANT, los medios demandan a la FAA por la prohibición de cruzar fronteras, el «destructor de drones» del sheriff"
-  },
-  {
-   "title": "Iraq's 181 Seized Drones Include 70 Meraj-532s and Jet Hadid-110s",
-   "url": "https://dronexl.co/2026/12/18/iraq-cts-181-drones-meraj-532-shahed-hadid-110-baghdad/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T12:32:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/iraq-cts-seized-drones-baghdad-cover.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Entre los 181 drones incautados en Irak hay 70 Meraj-532 y Jet Hadid-110"
-  },
-  {
-   "title": "Baton Rouge Residents Say Amazon's Drone Changes Moved the Noise",
-   "url": "https://dronexl.co/2026/12/18/amazon-baton-rouge-residents-drone-changes-moved-noise/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T12:21:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drone-over-suburban-homes-dolton.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Los residentes de Baton Rouge dicen que los cambios en los drones de Amazon han reducido el ruido"
-  },
-  {
-   "title": "Fulton Jail's Dedrone Flagged a Drone; Warrant Lists No Contraband",
-   "url": "https://dronexl.co/2026/12/18/fulton-county-jail-dedrone-drone-arrests/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T12:09:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dedrone-drone-over-prison-fence.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El sistema Dedrone de la cárcel de Fulton detectó un dron; la orden no menciona ningún objeto de contrabando"
-  },
-  {
-   "title": "Canada's Record Drone Test Buy: 840 FPVs From a Drone Parachute Maker",
-   "url": "https://dronexl.co/2026/12/18/canada-avss-840-fpv-drones-flying-beehive/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T11:57:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/avss-fpv-drones-canadian-armed-forces-ottawa.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Compra récord de drones de prueba en Canadá: 840 FPV de un fabricante de paracaídas para drones"
   }
  ]
 }
