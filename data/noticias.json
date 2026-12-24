@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-24T13:59:21.947Z",
+ "updated": "2026-12-24T14:27:41.550Z",
  "items": [
+  {
+   "title": "Christmas Comes Early for the Drone Industry: Part 108 Clears White House Review",
+   "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-24T13:58:02.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2022/08/White_House_Washington-1-scaled-e1659548056737.jpg",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "La Navidad llega pronto para el sector de los drones: la Parte 108 supera la revisión de la Casa Blanca"
+  },
+  {
+   "title": "Finnish F/A-18 Downs Drone or Missile, Minister Won't Rule Anyone Out",
+   "url": "https://dronexl.co/2026/12/24/finland-f-18-hornet-shoots-down-drone-or-missile/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T13:58:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/finnish-air-force-f-18c-hornet-hn-435-flight.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Un F/A-18 finlandés derriba un dron o un misil; el ministro no descarta a nadie"
+  },
+  {
+   "title": "Iraq Couldn't Export Oil, Official Says, After Drones Attack 3 Tankers",
+   "url": "https://dronexl.co/2026/12/24/drones-hit-three-tankers-basra-iraq-halts-oil-exports/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T13:45:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/basra-oil-terminal-tanker-loading.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Irak no ha podido exportar petróleo, según un funcionario, tras el ataque de drones a 3 petroleros"
+  },
+  {
+   "title": "Neros Says Bandit Interceptor Is Shipping to Ukraine, SOCOM, Marines",
+   "url": "https://dronexl.co/2026/12/24/neros-bandit-interceptor-shipping-ukraine-socom-marines/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T13:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/neros-bandit-interceptor-desert-flight.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Neros afirma que el Bandit Interceptor se enviará a Ucrania, al SOCOM y a los marines"
+  },
   {
    "title": "UK Bans Drones Over 155 More Bases, but the Takedown Law Isn't Live",
    "url": "https://dronexl.co/2026/12/24/uk-no-drone-zones-155-bases-takedown-power/",
@@ -9,7 +53,8 @@
    "date": "2026-12-24T13:16:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/raf-feltwell-security-forces-airman-binoculars.webp",
    "tag": "Normativa",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El Reino Unido prohíbe los drones sobre 155 bases más, pero la ley que permite derribarlos aún no está en vigor"
   },
   {
    "title": "Pentagon Will Score Jet-Drone Interceptors on Cost Per Kill",
@@ -19,7 +64,8 @@
    "date": "2026-12-24T13:02:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/diu-high-speed-intercept-coyote-block-2c-launch-al-tanf.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El Pentágono evaluará los aviones interceptores de drones en función del coste por derribo"
   },
   {
    "title": "DJI Mic Mini Is $45 on Amazon, but Check Which Receiver You Get",
@@ -611,7 +657,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-22T18:46:04.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2019/04/CAA-you-have-control.png?fit=1024%2C702&#038;ssl=1",
    "tag": "Normativa",
    "fpv": false,
    "title_es": "SOLO DRONES – Espacio aéreo restringido adicional – Ley de Seguridad Nacional (lugares prohibidos), en vigor a partir del 24 de diciembre de 2026"
@@ -1605,50 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Amazon firma un acuerdo con Zipline para las entregas con drones mientras vuela su propio MK30"
-  },
-  {
-   "title": "Pyka Is Hiring a Logistics Coordinator in Alameda, California",
-   "url": "https://dronexl.co/2026/12/18/pyka-is-hiring-a-logistics-coordinator-in-alameda-california/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T17:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-pyka-logistics-coordinator-material-handler-20261218.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Pyka busca un coordinador de logística en Alameda, California"
-  },
-  {
-   "title": "Start-Up Uses Next-Generation Tech to Make Safer Drone Batteries",
-   "url": "https://dronelife.com/2026/12/18/start-up-uses-next-generation-tech-to-make-safer-drone-batteries/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-18T15:37:25.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Voltwing-scaled-e1797608082946.jpeg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Una «start-up» utiliza tecnología de última generación para fabricar baterías de drones más seguras"
-  },
-  {
-   "title": "TSA Awards AI Coding Startup Cognition $10M No-Bid Counter-Drone Deal",
-   "url": "https://dronexl.co/2026/12/18/tsa-cognition-ai-no-bid-counter-drone-contract/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T14:51:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/federal-air-marshal-service-operations-center-dhs.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La TSA concede a la «startup» de programación de IA Cognition un contrato de 10 millones de dólares para la lucha contra los drones sin licitación"
-  },
-  {
-   "title": "Walmart Drone Deliveries Doubled to 2 Million, and Switches Fly High",
-   "url": "https://dronexl.co/2026/12/18/walmart-2-million-drone-deliveries-nintendo-switch-airpods/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T14:07:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-delivery-drone-walmart-pickup-close.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Las entregas con drones de Walmart se han duplicado hasta alcanzar los 2 millones, y Switches Fly High"
   }
  ]
 }
