@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24T05:11:40.163Z",
+ "updated": "2026-12-24T05:39:56.640Z",
  "items": [
+  {
+   "title": "Q&A Livestream - December 21, 2026",
+   "url": "https://www.youtube.com/watch?v=crKSUsZMaaE",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-24T05:21:57.000Z",
+   "image": "https://www.youtube.com/v/crKSUsZMaaE?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Sesión de preguntas y respuestas en directo - 21 de diciembre de 2026"
+  },
   {
    "title": "Buying A New Radio? Maybe You Should Wait! BetaFPV NexRadio 14 Sneaky Peek",
    "url": "https://oscarliang.com/betafpv-nexradio-14/",
@@ -231,19 +243,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un dron de la Policía de Warren encuentra a un sospechoso de apuñalamiento escondido bajo una terraza"
-  },
-  {
-   "title": "I fixed the most ANNOYING thing Betaflight ever did",
-   "url": "https://www.youtube.com/watch?v=UaUzgOzHiwE",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-23T14:00:33.000Z",
-   "image": "https://www.youtube.com/v/UaUzgOzHiwE?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "hot": "Betaflight",
-   "video": true,
-   "title_es": "He solucionado lo más MOLESTO que ha hecho Betaflight nunca"
   },
   {
    "title": "FAA Has No Plans for the Zipline Meeting a Phoenix Councilwoman Wants",
