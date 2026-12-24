@@ -88,7 +88,7 @@ const EMPTY_SEC = new Set();
 if (!(await hasRows("events?select=id&status=eq.publicado"))) EMPTY_SEC.add("eventos");
 if (!(await hasRows("profiles?select=id&pilot_listed=eq.true"))) EMPTY_SEC.add("pilotos");
 const NAV_SHOP = [["", "Ofertas"], ["buscar", "Comparador"], ["precio", "Precios"], ["configurador", "Configurador"], ["marcas", "Marcas"]];
-const NAV_MORE = [["comparativas", "Comparativas"], ["tiendas", "Tiendas que seguimos"]];
+const NAV_MORE = [["promociones", "Promociones y códigos"], ["comparativas", "Comparativas"], ["tiendas", "Tiendas que seguimos"]];
 const NAV_COM = [["segunda-mano", "Segunda mano"], ["videos", "Vídeos"], ["spots", "Spots"], ["comunidad", "Chats"], ["eventos", "Eventos"], ["pilotos", "Pilotos"], ["noticias", "Noticias"], ["normativa", "Normativa"]].filter(([p]) => !EMPTY_SEC.has(p));
 
 const curOf = (path) => (path.startsWith("ofertas") || path === "" ? "" : path.startsWith("comparativas") ? "precio" : path.split("/")[0]);
@@ -130,6 +130,35 @@ function appBand(path, L) {
 }
 const appCell = (L) => `<a class="apcell" href="${L("app")}" data-inst data-appad>${appMock}<span class="apx"><b>Los chollos, en tu móvil</b><small>Instala la app de RadarFPV y mira las rebajas de hoy de un toque.</small><i>Instalar gratis</i></span></a>`;
 const appLine = (L, t) => `<a class="apline" href="${L("app")}" data-inst data-appad><img src="/assets/icon-192.png" alt="" width="38" height="38" loading="lazy"><span>${t}</span><i>Instalar la app</i></a>`;
+// Tiendas que solo envían a unos pocos países: se avisa a cada idioma si no llegan al suyo
+const NOSHIP = { es: ["ES", "No envía a España"], en: ["IE", "Ships to a few countries only"], fr: ["FR", "Ne livre pas en France"], de: ["DE", "Kein Versand nach Deutschland"], it: ["IT", "Non spedisce in Italia"], pt: ["PT", "Não envia para Portugal"] };
+const noShip = (S) => (S[3] || []).length ? Object.entries(NOSHIP).map(([lg, [c, t]]) => (S[3].includes(c) ? "" : `<!--L:${lg}--><em>${t}</em><!--/L-->`)).join("") : "";
+// ---------- Promociones que anuncian las propias tiendas (scraper/promociones.mjs) ----------
+const PROMO = await readData("promociones.json", { items: [] });
+PROMO.items = (PROMO.items || []).filter((x) => NOW - new Date(x.seen) < 3 * 864e5 && /^https?:/.test(x.url));
+const LG6 = ["es", "en", "fr", "de", "it", "pt"], byLang = (f) => LG6.map((l) => `<!--L:${l}-->${f(l)}<!--/L-->`).join("");
+const PTX = {
+  es: { ev: { navidad: "Rebajas de Navidad", black: "Black Friday", cyber: "Cyber Monday", nuevo: "Rebajas de Año Nuevo" }, off: (n, u) => (u ? `hasta un ${n} % menos` : `${n} % menos`), code: (c) => `con el código ${c}`, gift: "Regalo con tu compra", pick: "Regalo a elegir con tu compra", ship: (m) => (m ? `Envío gratis desde ${m}` : "Envío gratis"), pack: "Compra varios y ahorra", buy: "Con", one: "Eliges uno", go: "Ver en la tienda →", copy: "Copiar" },
+  en: { ev: { navidad: "Christmas sale", black: "Black Friday", cyber: "Cyber Monday", nuevo: "New Year sale" }, off: (n, u) => (u ? `up to ${n}% off` : `${n}% off`), code: (c) => `with code ${c}`, gift: "Free gift with your order", pick: "Pick a free gift with your order", ship: (m) => (m ? `Free shipping from ${m}` : "Free shipping"), pack: "Buy more, save more", buy: "With", one: "Pick one", go: "See it in the shop →", copy: "Copy" },
+  fr: { ev: { navidad: "Promos de Noël", black: "Black Friday", cyber: "Cyber Monday", nuevo: "Promos du Nouvel An" }, off: (n, u) => (u ? `jusqu'à −${n} %` : `−${n} %`), code: (c) => `avec le code ${c}`, gift: "Cadeau pour votre achat", pick: "Cadeau au choix pour votre achat", ship: (m) => (m ? `Livraison gratuite dès ${m}` : "Livraison gratuite"), pack: "Achetez-en plusieurs, payez moins", buy: "Avec", one: "Un au choix", go: "Voir en boutique →", copy: "Copier" },
+  de: { ev: { navidad: "Weihnachtsangebote", black: "Black Friday", cyber: "Cyber Monday", nuevo: "Neujahrsangebote" }, off: (n, u) => (u ? `bis zu ${n} % Rabatt` : `${n} % Rabatt`), code: (c) => `mit dem Code ${c}`, gift: "Geschenk zum Einkauf", pick: "Geschenk nach Wahl zum Einkauf", ship: (m) => (m ? `Gratisversand ab ${m}` : "Gratisversand"), pack: "Mehr kaufen, mehr sparen", buy: "Mit", one: "Eins zur Wahl", go: "Im Shop ansehen →", copy: "Kopieren" },
+  it: { ev: { navidad: "Sconti di Natale", black: "Black Friday", cyber: "Cyber Monday", nuevo: "Sconti di Capodanno" }, off: (n, u) => (u ? `fino al ${n}% in meno` : `${n}% in meno`), code: (c) => `con il codice ${c}`, gift: "Regalo con l'acquisto", pick: "Regalo a scelta con l'acquisto", ship: (m) => (m ? `Spedizione gratis da ${m}` : "Spedizione gratis"), pack: "Compra di più e risparmia", buy: "Con", one: "Uno a scelta", go: "Vedi nel negozio →", copy: "Copia" },
+  pt: { ev: { navidad: "Promoções de Natal", black: "Black Friday", cyber: "Cyber Monday", nuevo: "Promoções de Ano Novo" }, off: (n, u) => (u ? `até ${n}% de desconto` : `${n}% de desconto`), code: (c) => `com o código ${c}`, gift: "Oferta com a tua compra", pick: "Oferta à escolha com a tua compra", ship: (m) => (m ? `Envio grátis a partir de ${m}` : "Envio grátis"), pack: "Compra vários e poupa", buy: "Com", one: "Escolhes um", go: "Ver na loja →", copy: "Copiar" },
+};
+const promoTitle = (x, l) => {
+  const t = PTX[l], m = x.min ? (x.cur === "$" || x.cur === "£" ? (l === "en" ? `${x.cur}${x.min}` : `${x.min} ${x.cur}`) : l === "en" && x.cur === "€" ? `€${x.min}` : `${x.min} ${x.cur}`) : "", up = (v) => v[0].toUpperCase() + v.slice(1);
+  if (x.kind === "regalo") return x.gifts ? t.pick : t.gift;
+  if (x.kind === "envio") return t.ship(m) + (x.code ? " " + t.code(x.code) : "");
+  if (x.kind === "pack") return t.pack;
+  const off = x.pct ? t.off(x.pct, x.upto) : m, base = x.kind === "codigo" && x.code ? `${off} ${t.code(x.code)}` : off;
+  return x.ev && x.kind !== "codigo" ? `${t.ev[x.ev]}: ${base}` : up(base);
+};
+const unCaps = (t) => String(t).replace(/\p{L}{3,}/gu, (w) => (!/^(FPV|DJI|USB|LED|TBS|GPS|NEO)$/.test(w) && w.replace(/[^\p{Lu}]/gu, "").length > w.length * 0.6 ? w[0].toUpperCase() + w.slice(1).toLowerCase() : w));
+const promoCard = (x) => {
+  const plain = (v) => esc(String(v || "").replace(/\p{Extended_Pictographic}|\ufe0f/gu, "").replace(/\s*>\s*/g, " ").trim());
+  const say = byLang((l) => (l === "es" && x.es ? plain(x.es) : plain(x.text)));
+  return `<article class="pmo k-${x.kind}"><small>${esc(x.store)}</small><h3>${byLang((l) => esc(promoTitle(x, l)))}</h3><p>«${say}»</p>${x.gifts ? `<p class="pmg"><b>${byLang((l) => PTX[l].buy)}:</b> ${x.buy.map((b) => `<a href="${esc(b[2])}" target="_blank" rel="noopener nofollow">${esc(unCaps(b[0]))}</a>`).join(", ")}</p><p class="pmg"><b>${byLang((l) => PTX[l].one)}:</b> ${esc(x.gifts.map(unCaps).join(", "))}</p>` : ""}${noShip([0, 0, 0, x.ships])}<div class="pmf">${x.code ? `<button type="button" class="pmc" data-copy="${esc(x.code)}"><code>${esc(x.code)}</code><span>${byLang((l) => PTX[l].copy)}</span></button>` : ""}<a class="pmv" href="${esc(x.url)}" target="_blank" rel="noopener nofollow">${byLang((l) => PTX[l].go)}</a></div></article>`;
+};
 function crumbs(trail, L) {
   return `<nav class="crumbs" aria-label="Migas de pan"><a href="${L("")}">Inicio</a>${trail.map(([p, t]) => ` › ${p == null ? esc(t) : `<a href="${L(p)}">${esc(t)}</a>`}`).join("")}</nav>`;
 }
@@ -323,7 +352,7 @@ const subsOf = (sec) => { const c = {}; for (const d of ALL) if (d.section === s
 const DEALS_V = UPDATED.replace(/\D/g, "").slice(0, 12);
 function ofertasBlock({ path, sec, sub, list, h, lead, home, skip, aparte = 0 }) {
   const L = linker(path);
-  const tabs = SECS.map(([k, label, s]) => `<a class="of-tab${k === sec ? " on" : ""}" href="${L(`ofertas/${s}`)}">${label}<small>${counts[k]}</small></a>`).join("");
+  const tabs = SECS.map(([k, label, s]) => `<a class="of-tab${k === sec ? " on" : ""}" href="${L(`ofertas/${s}`)}">${label}<small>${counts[k]}</small></a>`).join("") + (PROMO.items.length ? `<a class="of-tab" href="${L("promociones")}">Promociones<small>${PROMO.items.length}</small></a>` : "");
   const sb = `ofertas/${SECS.find((x) => x[0] === sec)[2]}`, subs = subsOf(sec).length > 1 ? `<a class="chip${sub ? "" : " on"}" href="${L(sb)}">Todo</a>` + subsOf(sec).map(([x]) => `<a class="chip${x === sub ? " on" : ""}" href="${L(`${sb}/${slug(x)}`)}">${esc(x)}</a>`).join("") : "";
   const shown = list.filter((d) => d.section === sec && (!sub || d.sub === sub || (d.also || []).includes(sub)) && !(skip && skip.has(d.url)) && aES(d)).sort(byDiscount);
   const empty = { fpv: "No hay ofertas FPV ahora mismo.", comercial: "Ahora mismo no hay rebajas reales de drones con cámara. En cuanto aparezca una, saldrá aquí.", accion: "Ahora mismo no hay rebajas reales de cámaras de acción. En cuanto aparezca una, saldrá aquí.", juguete: "Ahora mismo no hay ofertas de drones de juguete con descuento real. En cuanto aparezca una, saldrá aquí." }[sec];
@@ -412,7 +441,10 @@ const pages = [];
 </div></div>`;
     }
   }
-  const body = bticker + hero + "{{PRECIOS_HOME}}" + hotBan + ofertasBlock({ path, sec: "fpv", list: ALL, home: true, skip: used, aparte: ALL.filter((d) => d.section === "fpv" && used.has(d.url) && !top.includes(d)).length }) + shirt + cintro;
+  // Regalos, códigos y rebajas que anuncian las tiendas: una por tienda y solo si envían a España
+  const pmS = new Set(), pm = [...PROMO.items].sort((a, b) => !!b.gifts - !!a.gifts).filter((x) => x.kind !== "envio" && aES(x) && !pmS.has(x.store) && pmS.add(x.store)).slice(0, 6);
+  const promos = pm.length >= 3 ? `<section class="band pmhome"><div class="wrap"><div class="pmh"><h2 class="ph2">Regalos y códigos de las tiendas</h2><a href="${L("promociones")}">Ver todas →</a></div><div class="pmgrid">${pm.map(promoCard).join("")}</div></div></section>` : "";
+  const body = bticker + hero + promos + "{{PRECIOS_HOME}}" + hotBan + ofertasBlock({ path, sec: "fpv", list: ALL, home: true, skip: used, aparte: ALL.filter((d) => d.section === "fpv" && used.has(d.url) && !top.includes(d)).length }) + shirt + cintro;
   pages.push({ path, title: "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas", desc: `Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 100 tiendas. Ofertas de tiendas de la UE con IVA y sin aduanas, y comparador con tiendas de todo el mundo. ${ALL.length} ofertas activas ahora.`, body, scripts: ["ofertas", "chollos"],
     ld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "RadarFPV", url: `${SITE_URL}/`, inLanguage: "es-ES", description: "Buscador de ofertas de drones y material FPV en tiendas europeas." }, { "@context": "https://schema.org", "@type": "Organization", name: "RadarFPV", url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/og.png` }, itemListLd(top.length ? [...ALL].sort(byDiscount) : [], "Mejores ofertas de drones y FPV")] });
 }
@@ -593,9 +625,6 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
   const cleanT = (t, shop) => { const b = String(shop).replace(/\s*\(.*$/, "").replace(/\.[a-z]{2,3}(\.[a-z]{2})?$/i, ""), rx = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); return t.replace(new RegExp(`\\s*[|–-]\\s*(${rx(shop)}|${rx(b)}|${rx(b.replace(/-/g, " "))})\\s*$`, "i"), "").trim() || t; };
   const byShop = (list, home) => { const g = new Map(); for (const h of list) { const e = g.get(h[2]); if (!e) g.set(h[2], { h, n: 1 }); else { e.n++; if (PRE.test(e.h[0]) && !PRE.test(h[0]) && h[1] <= e.h[1] * 1.02) e.h = h; } } return [...g.values()].sort((a, b) => a.h[1] - b.h[1] || (home.includes(CAT.stores[b.h[2]][2]) ? 1 : 0) - (home.includes(CAT.stores[a.h[2]][2]) ? 1 : 0)); };
   // País de cada idioma: en la página italiana se destaca la tienda italiana más barata, en la alemana la alemana…
-  // Tiendas que solo envían a unos pocos países: se avisa a cada idioma si no llegan al suyo
-  const NOSHIP = { es: ["ES", "No envía a España"], en: ["IE", "Ships to a few countries only"], fr: ["FR", "Ne livre pas en France"], de: ["DE", "Kein Versand nach Deutschland"], it: ["IT", "Non spedisce in Italia"], pt: ["PT", "Não envia para Portugal"] };
-  const noShip = (S) => (S[3] || []).length ? Object.entries(NOSHIP).map(([lg, [c, t]]) => (S[3].includes(c) ? "" : `<!--L:${lg}--><em>${t}</em><!--/L-->`)).join("") : "";
   const HOME = { es: [["ES"], "España"], fr: [["FR"], "Francia"], de: [["DE", "AT"], "Alemania o Austria"], it: [["IT"], "Italia"], pt: [["PT"], "Portugal"] };
   const specTable = (cols) => { const ks = Object.keys(SPEC).filter((k) => cols.some((c) => c.f?.[k])); return `<div class="tscroll"><table class="spec">${cols.length > 1 ? `<thead><tr><td></td>${cols.map((c) => `<th scope="col">${esc(c.n)}</th>`).join("")}</tr></thead>` : ""}<tbody>${ks.map((k) => `<tr><th scope="row">${SPEC[k]}</th>${cols.map((c) => `<td>${esc(c.f?.[k] || "—")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`; };
   const CLASE = {
@@ -768,6 +797,15 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
 <div class="pfaq">${faq.map(([q, a]) => `<h2 class="ph2">${esc(q)}</h2><p>${esc(a)}</p>`).join("")}</div></div></section>` });
 }
 
+// ---------- Promociones de las tiendas ----------
+{
+  const path = "promociones", L = linker(path), H = { regalo: "Regalos con la compra", codigo: "Códigos de descuento", pack: "Compra varios y ahorra", rebaja: "Rebajas que anuncian las tiendas", envio: "Envío gratis" };
+  const up = PROMO.updated ? Math.max(1, Math.round((NOW - new Date(PROMO.updated)) / 36e5)) : 0;
+  const secs = Object.entries(H).map(([k, h]) => { const l = PROMO.items.filter((x) => x.kind === k).sort((a, b) => aES(b) - aES(a) || !!b.gifts - !!a.gifts); return l.length ? `<h2 class="ph2">${h}</h2><div class="pmgrid">${l.map(promoCard).join("")}</div>` : ""; }).join("");
+  pages.push({ path, title: "Códigos descuento y promociones de drones y FPV hoy · RadarFPV", desc: "Regalos por compra, códigos de descuento, rebajas de Navidad y envío gratis en tiendas de drones, FPV e impresoras 3D de Europa. Leídos hoy en la web de cada tienda.", scripts: [], ld: [breadcrumbLd([[null, "Promociones"]])],
+    body: `<section class="band"><div class="wrap">${crumbs([[null, "Promociones"]], L)}<h1 class="ph1">Regalos, códigos y promociones de las tiendas</h1><p class="lead">Lo que cada tienda anuncia hoy en su propia web. Antes de pagar, comprueba allí las condiciones y la fecha de fin.</p>${up ? `<p class="sample">Leído hace ${up} h</p>` : ""}${secs || "<p>Ahora mismo no hay ninguna promoción activa. En cuanto aparezca una, saldrá aquí.</p>"}<h2 class="ph2">¿Has visto otra promoción?</h2><p>Escríbenos a info@radarfpv.com con el enlace y la añadimos.</p></div></section>` });
+}
+
 // ---------- Tiendas que seguimos: quiénes son, desde dónde envían y cómo leemos los precios ----------
 if (CAT) {
   const path = "tiendas", L = linker(path), nd = {}, np = {};
@@ -778,7 +816,7 @@ if (CAT) {
   const ord = ["ES", ...Object.keys(g).filter((k) => !["ES", "EU", "W"].includes(k)).sort((a, b) => g[b].length - g[a].length), "EU", "W"].filter((k) => g[k]), tot = Object.values(g).flat().length;
   pages.push({ path, title: `Tiendas de drones y FPV en Europa: las ${tot} que comparamos · RadarFPV`, desc: `Lista de las ${tot} tiendas de drones y FPV que RadarFPV revisa cada 4 horas, por país, con su número de productos y de rebajas. Y cómo leemos los precios.`, scripts: [], ld: [breadcrumbLd([[null, "Tiendas"]])],
     body: `<section class="band"><div class="wrap">${crumbs([[null, "Tiendas"]], L)}<h1 class="ph1">Las ${tot} tiendas que comparamos</h1><p class="lead">Todas se revisan cada 4 horas. No cobramos por aparecer ni por subir puestos: el orden lo decide el precio.</p>
-${ord.map((k) => `<h2 class="ph2">${k === "W" ? "Fuera de la UE (con aviso de aduanas)" : CN[k]}</h2><div class="tlist">${g[k].sort((a, b) => np[b[1]] - np[a[1]]).map(([n, i]) => `<a href="${esc(host[i] || "#")}" target="_blank" rel="noopener nofollow"><b>${esc(n)}</b><span>${np[i]} productos</span>${nd[n] ? `<em>${nd[n]} en oferta</em>` : ""}</a>`).join("")}</div>`).join("")}
+${ord.map((k) => `<h2 class="ph2">${k === "W" ? "Fuera de la UE (con aviso de aduanas)" : CN[k]}</h2><div class="tlist">${g[k].sort((a, b) => np[b[1]] - np[a[1]]).map(([n, i]) => `<a href="${esc(host[i] || "#")}" target="_blank" rel="noopener nofollow"><b>${esc(n)}</b><span>${np[i]} productos</span>${nd[n] ? `<em>${nd[n]} en oferta</em>` : ""}${(() => { const x = PROMO.items.find((x) => x.store === n); return x ? `<i>${byLang((l) => esc(promoTitle(x, l)))}</i>` : ""; })()}</a>`).join("")}</div>`).join("")}
 <h2 class="ph2">Cómo leemos los precios</h2><p>Un programa visita cada tienda varias veces al día, solo en las páginas que la propia tienda permite leer, y guarda el precio final con IVA. Descartamos productos usados, reacondicionados, sin stock y repuestos que se hacen pasar por el producto completo.</p>
 <h2 class="ph2">¿Tienes una tienda de drones?</h2><p>Aparecer es gratis. Escríbenos a info@radarfpv.com con la dirección de tu web y la añadimos.</p></div></section>` });
 }

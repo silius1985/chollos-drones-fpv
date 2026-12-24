@@ -574,9 +574,28 @@
   "Los chollos, en tu móvil": "As promoções no telemóvel",
   "Instala la app de RadarFPV y mira las rebajas de hoy de un toque.": "Instala a app do RadarFPV e vê as promoções de hoje com um toque.",
   "Instalar gratis": "Instalar grátis",
-  "¿Esperas a que baje? Pulsa «Seguir precio» y míralo desde el móvil de un toque.": "À espera que baixe? Toca em «Seguir preço» e vê-o no telemóvel com um toque."
+  "¿Esperas a que baje? Pulsa «Seguir precio» y míralo desde el móvil de un toque.": "À espera que baixe? Toca em «Seguir preço» e vê-o no telemóvel com um toque.",
+  "Promociones y códigos": "Promoções e códigos",
+  "Promociones": "Promoções",
+  "Regalos y códigos de las tiendas": "Ofertas e códigos das lojas",
+  "Regalos con la compra": "Ofertas com a compra",
+  "Códigos de descuento": "Códigos de desconto",
+  "Compra varios y ahorra": "Compra vários e poupa",
+  "Envío gratis": "Envio grátis",
+  "Códigos descuento y promociones de drones y FPV hoy · RadarFPV": "Códigos de desconto de drones e FPV hoje · RadarFPV",
+  "Regalos por compra, códigos de descuento, rebajas de Navidad y envío gratis en tiendas de drones, FPV e impresoras 3D de Europa. Leídos hoy en la web de cada tienda.": "Ofertas, códigos de desconto, promoções e envio grátis em lojas europeias de drones, FPV e impressoras 3D. Lidos hoje no site de cada loja.",
+  "Regalos, códigos y promociones de las tiendas": "Ofertas, códigos e promoções das lojas",
+  "Lo que cada tienda anuncia hoy en su propia web. Antes de pagar, comprueba allí las condiciones y la fecha de fin.": "O que cada loja anuncia hoje no seu site. Antes de pagar, confirma lá as condições e a data de fim.",
+  "Ahora mismo no hay ninguna promoción activa. En cuanto aparezca una, saldrá aquí.": "De momento não há promoções ativas. Assim que surgir uma, aparece aqui.",
+  "¿Has visto otra promoción?": "Viste outra promoção?",
+  "Escríbenos a info@radarfpv.com con el enlace y la añadimos.": "Envia o link para info@radarfpv.com e nós adicionamos.",
+  "Rebajas que anuncian las tiendas": "Promoções anunciadas pelas lojas"
  },
  "patterns": [
+  [
+   "^Leído hace (\\d+) h$",
+   "Lido há {1} h"
+  ],
   [
    "^(.+) \\((?:tienda|almacén) (?:UE|España|oficial)\\)$",
    "{1} (loja UE)"

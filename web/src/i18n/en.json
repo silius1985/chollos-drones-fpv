@@ -574,9 +574,28 @@
   "Los chollos, en tu móvil": "Deals on your phone",
   "Instala la app de RadarFPV y mira las rebajas de hoy de un toque.": "Install the RadarFPV app and see today's deals with one tap.",
   "Instalar gratis": "Install free",
-  "¿Esperas a que baje? Pulsa «Seguir precio» y míralo desde el móvil de un toque.": "Waiting for it to drop? Tap “Track price” and check it from your phone in one tap."
+  "¿Esperas a que baje? Pulsa «Seguir precio» y míralo desde el móvil de un toque.": "Waiting for it to drop? Tap “Track price” and check it from your phone in one tap.",
+  "Promociones y códigos": "Promotions and codes",
+  "Promociones": "Promotions",
+  "Regalos y códigos de las tiendas": "Shop gifts and codes",
+  "Regalos con la compra": "Gifts with your order",
+  "Códigos de descuento": "Discount codes",
+  "Compra varios y ahorra": "Buy more, save more",
+  "Envío gratis": "Free shipping",
+  "Códigos descuento y promociones de drones y FPV hoy · RadarFPV": "Drone and FPV discount codes and promotions today · RadarFPV",
+  "Regalos por compra, códigos de descuento, rebajas de Navidad y envío gratis en tiendas de drones, FPV e impresoras 3D de Europa. Leídos hoy en la web de cada tienda.": "Gifts with purchase, discount codes, sales and free shipping in European drone, FPV and 3D printer shops. Read today on each shop's website.",
+  "Regalos, códigos y promociones de las tiendas": "Gifts, codes and promotions from the shops",
+  "Lo que cada tienda anuncia hoy en su propia web. Antes de pagar, comprueba allí las condiciones y la fecha de fin.": "What each shop is advertising on its own website today. Before you pay, check the terms and end date there.",
+  "Ahora mismo no hay ninguna promoción activa. En cuanto aparezca una, saldrá aquí.": "There are no active promotions right now. As soon as one appears, it will show up here.",
+  "¿Has visto otra promoción?": "Seen another promotion?",
+  "Escríbenos a info@radarfpv.com con el enlace y la añadimos.": "Email the link to info@radarfpv.com and we'll add it.",
+  "Rebajas que anuncian las tiendas": "Sales advertised by the shops"
  },
  "patterns": [
+  [
+   "^Leído hace (\\d+) h$",
+   "Read {1} h ago"
+  ],
   [
    "^(.+) \\((?:tienda|almacén) (?:UE|España|oficial)\\)$",
    "{1} (EU shop)"

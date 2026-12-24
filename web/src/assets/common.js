@@ -101,3 +101,6 @@ else{
   addEventListener('appinstalled',()=>{if(cd)cd.hidden=true;sinAnuncio();try{localStorage.setItem('rf_app','0');localStorage.setItem('rf_inst','1')}catch{}toast('App instalada: búscala en tu pantalla de inicio')});
 }
 }
+
+/* Copiar un código de descuento */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;navigator.clipboard?.writeText(b.dataset.copy).then(()=>toast('Código copiado'),()=>toast(b.dataset.copy))});

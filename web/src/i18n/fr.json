@@ -574,9 +574,28 @@
   "Los chollos, en tu móvil": "Les bons plans sur votre téléphone",
   "Instala la app de RadarFPV y mira las rebajas de hoy de un toque.": "Installez l'app RadarFPV et voyez les promos du jour d'un geste.",
   "Instalar gratis": "Installer gratuitement",
-  "¿Esperas a que baje? Pulsa «Seguir precio» y míralo desde el móvil de un toque.": "Vous attendez une baisse ? Touchez « Suivre le prix » et vérifiez-le d'un geste sur votre téléphone."
+  "¿Esperas a que baje? Pulsa «Seguir precio» y míralo desde el móvil de un toque.": "Vous attendez une baisse ? Touchez « Suivre le prix » et vérifiez-le d'un geste sur votre téléphone.",
+  "Promociones y códigos": "Promos et codes",
+  "Promociones": "Promos",
+  "Regalos y códigos de las tiendas": "Cadeaux et codes des boutiques",
+  "Regalos con la compra": "Cadeaux pour un achat",
+  "Códigos de descuento": "Codes promo",
+  "Compra varios y ahorra": "Achetez-en plusieurs, payez moins",
+  "Envío gratis": "Livraison gratuite",
+  "Códigos descuento y promociones de drones y FPV hoy · RadarFPV": "Codes promo drones et FPV du jour · RadarFPV",
+  "Regalos por compra, códigos de descuento, rebajas de Navidad y envío gratis en tiendas de drones, FPV e impresoras 3D de Europa. Leídos hoy en la web de cada tienda.": "Cadeaux, codes promo, soldes et livraison gratuite dans les boutiques européennes de drones, FPV et imprimantes 3D. Lus aujourd'hui sur chaque site.",
+  "Regalos, códigos y promociones de las tiendas": "Cadeaux, codes et promos des boutiques",
+  "Lo que cada tienda anuncia hoy en su propia web. Antes de pagar, comprueba allí las condiciones y la fecha de fin.": "Ce que chaque boutique annonce aujourd'hui sur son site. Avant de payer, vérifiez-y les conditions et la date de fin.",
+  "Ahora mismo no hay ninguna promoción activa. En cuanto aparezca una, saldrá aquí.": "Aucune promo active pour le moment. Dès qu'il y en a une, elle s'affiche ici.",
+  "¿Has visto otra promoción?": "Vous avez vu une autre promo ?",
+  "Escríbenos a info@radarfpv.com con el enlace y la añadimos.": "Envoyez le lien à info@radarfpv.com et nous l'ajoutons.",
+  "Rebajas que anuncian las tiendas": "Promos annoncées par les boutiques"
  },
  "patterns": [
+  [
+   "^Leído hace (\\d+) h$",
+   "Lu il y a {1} h"
+  ],
   [
    "^(.+) \\((?:tienda|almacén) (?:UE|España|oficial)\\)$",
    "{1} (boutique UE)"

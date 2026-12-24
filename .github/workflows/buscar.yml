@@ -47,6 +47,10 @@ jobs:
           ALIEXPRESS_TRACKING_ID: ${{ secrets.ALIEXPRESS_TRACKING_ID }}
       - name: Noticias de drones
         run: node scraper/news.mjs || true
+      - name: Promociones de las tiendas (regalos, códigos, envío gratis)
+        timeout-minutes: 8
+        continue-on-error: true
+        run: node scraper/promociones.mjs
       - name: Guardar ofertas
         run: |
           git config user.name "radarfpv-bot"
