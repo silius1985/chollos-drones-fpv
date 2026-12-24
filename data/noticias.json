@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-24T14:56:09.782Z",
+ "updated": "2026-12-24T15:24:54.037Z",
  "items": [
+  {
+   "title": "Poland to Send Ukraine Two MiG-29s After Drone Swap Stalled",
+   "url": "https://dronexl.co/2026/12/24/poland-mig-29-ukraine-early-2027-drone-defense/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T15:14:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/poland-mig-29-ukraine-early-2027.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Powerus Delivers 1,600 Drones to Unnamed Asia-Pacific Defense Buyer",
+   "url": "https://dronexl.co/2026/12/24/powerus-1600-drones-asia-pacific-customer-2-75-million/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T14:59:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/powerus-fpv-drone-operators-mountain-range.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Swarmer Unwinds Vataga Drone Deal 39 Days After Closing It",
+   "url": "https://dronexl.co/2026/12/24/swarmer-unwinds-vataga-drone-deal-meta-bureau-fees-cut-sec-filings/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T14:45:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/03/Swarmers-IPO-Soars-950-as-Investors-Bet-on-Ukraine-Proven-Drone-Swarm-Software-scaled.jpg",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Remote Aero Says Sweden Cleared Its Sub-250g Drone for BVLOS Over 4G",
+   "url": "https://dronexl.co/2026/12/24/remote-aero-sweden-bvlos-approval-sub-250g-4g-gothenburg/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T14:32:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/remote-aero-remote-1-sub-250g-fixed-wing-drone.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "Christmas Comes Early for the Drone Industry: Part 108 Clears White House Review",
    "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/",
@@ -1607,50 +1647,6 @@
    "tag": "FPV",
    "fpv": true,
    "title_es": "Presentación de la comunidad: NURK, de Yo2B Production"
-  },
-  {
-   "title": "Apellix Joins $90 Million Initiative to Modernize U.S. Military Manufacturing",
-   "url": "https://dronelife.com/2026/12/18/apellix-military-manufacturing-modernization/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-18T19:00:42.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Apellix-US-Flag.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Apellix se une a una iniciativa de 90 millones de dólares para modernizar la fabricación militar estadounidense"
-  },
-  {
-   "title": "UC Riverside Leads $1.5 Million U.S.-Japan Project to Build Intelligent Drone Networks",
-   "url": "https://dronelife.com/2026/12/18/wireless-drone-networks-urban-delivery-research/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-18T18:45:55.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Smart-City-Drone-Delivery-Network.png",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La Universidad de California en Riverside lidera un proyecto hispano-japonés de 1,5 millones de dólares para crear redes de drones inteligentes"
-  },
-  {
-   "title": "Amazon Partners With Zipline to Expand Drone Delivery Across the U.S.",
-   "url": "https://dronelife.com/2026/12/18/amazon-zipline-drone-delivery-partnership/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-18T18:31:07.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/07/Zipline-1-scaled-e1784132161517.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Amazon se asocia con Zipline para ampliar las entregas con drones en todo Estados Unidos"
-  },
-  {
-   "title": "Amazon Signs Zipline for Drone Delivery While Flying Its Own MK30",
-   "url": "https://dronexl.co/2026/12/18/amazon-zipline-drone-delivery-agreement-amazon-now-2027/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T18:26:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/zipline-delivery-pod-tether-front-door-amazon-agreement.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Amazon firma un acuerdo con Zipline para las entregas con drones mientras vuela su propio MK30"
   }
  ]
 }
