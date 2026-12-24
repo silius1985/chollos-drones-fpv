@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T13:02:07.241Z",
+ "updated": "2026-12-24T13:30:38.406Z",
  "items": [
+  {
+   "title": "Pentagon Will Score Jet-Drone Interceptors on Cost Per Kill",
+   "url": "https://dronexl.co/2026/12/24/diu-drone-dominance-high-speed-intercept-prize-challenge-jet-drones/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T13:02:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/diu-high-speed-intercept-coyote-block-2c-launch-al-tanf.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "DJI Mic Mini Is $45 on Amazon, but Check Which Receiver You Get",
    "url": "https://dronexl.co/2026/12/24/dji-mic-mini-45-amazon-mic-2-osmo-mobile-8-mini-3-355/",
@@ -46,7 +56,7 @@
    "title_es": "Drones en el CES 2027: misiones por voz, enjambres de rescate y un nuevo mando"
   },
   {
-   "title": "Denton's Figures Put All Three Drone Hubs Within 300 Feet of Housing",
+   "title": "Denton's Figures: 3 Drone Hubs Within 300 Feet of Residential Lots",
    "url": "https://dronexl.co/2026/12/24/denton-drone-hubs-closer-than-300-foot-rule/",
    "source": "DroneXL",
    "lang": "en",
@@ -1640,17 +1650,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "La Policía de Shreveport planea utilizar unos 10 drones DFR, con la exención de la FAA ya en su poder"
-  },
-  {
-   "title": "Arvada Residents Seek a Drone Hub Freeze Before Walmart's Next Filing",
-   "url": "https://dronexl.co/2026/12/18/arvada-residents-moratorium-walmart-wing-drone-hub-council/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T13:11:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-drone-nest-walmart-parking-lot-aerial.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Los residentes de Arvada quieren congelar el centro de drones antes de la próxima solicitud de Walmart"
   }
  ]
 }
