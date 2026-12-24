@@ -1,20 +1,7 @@
 {
- "updated": "2026-12-24T19:12:05.455Z",
- "read": 107,
+ "updated": "2026-12-24T23:13:03.082Z",
+ "read": 106,
  "items": [
-  {
-   "store": "Creality (tienda UE)",
-   "country": "EU",
-   "home": "https://store.creality.com/eu",
-   "kind": "regalo",
-   "text": "Get a Free Gift Box on Orders Over €450 / €800 / €1,000",
-   "url": "https://store.creality.com/eu",
-   "min": 450,
-   "cur": "€",
-   "es": "Consigue una caja de regalo gratis en pedidos superiores a 450 € / 800 € / 1000 €",
-   "first": "2026-12-24T11:55:37.387Z",
-   "seen": "2026-12-24T19:12:05.455Z"
-  },
   {
    "store": "KoneX Drone",
    "country": "ES",
@@ -23,138 +10,7 @@
    "text": "Bolsa ignífuga de regalo en los kits completos",
    "url": "https://konexdrone.com/",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
-  },
-  {
-   "store": "Torvol (tienda oficial)",
-   "country": "EU",
-   "home": "https://torvol.com/",
-   "kind": "regalo",
-   "text": "Buy this bag and get 1 FREE Christmas Gift in your cart",
-   "url": "https://torvol.com/product/pitstop-backpack-compact/",
-   "buy": [
-    [
-     "PITSTOP BACKPACK COMPACT",
-     99,
-     "https://torvol.com/product/pitstop-backpack-compact/"
-    ],
-    [
-     "QUAD PITSTOP BACKPACK V2",
-     129,
-     "https://torvol.com/product/quad-pitstop-backpack-v2/"
-    ]
-   ],
-   "gifts": [
-    "FREESTYLE GOGGLE STRAP",
-    "TORVOL KEY CHAIN",
-    "GOGGLE CASE",
-    "FREESTYLE LIPO SAFE BAG",
-    "RACE STRAP"
-   ],
-   "deep": "2026-12-24T11:55:37.387Z",
-   "ships": [
-    "AT",
-    "BE",
-    "BG",
-    "HR",
-    "CZ",
-    "DK",
-    "EE",
-    "FI",
-    "FR",
-    "DE",
-    "GR",
-    "HU",
-    "IE",
-    "IT",
-    "LV",
-    "LT",
-    "LU",
-    "NL",
-    "PL",
-    "PT",
-    "RO",
-    "SK",
-    "SI",
-    "ES",
-    "SE",
-    "LI",
-    "NO",
-    "CH",
-    "GB"
-   ],
-   "es": "Compra este bolso y llévate 1 regalo de Navidad GRATIS en tu cesta",
-   "first": "2026-12-24T11:55:37.387Z",
-   "seen": "2026-12-24T19:12:05.455Z"
-  },
-  {
-   "store": "Torvol (tienda oficial)",
-   "country": "EU",
-   "home": "https://torvol.com/",
-   "kind": "regalo",
-   "text": "Buy this bag and get 1 FREE Christmas Gift in your cart",
-   "url": "https://torvol.com/product/pitstop-pro-elite-backpack/",
-   "buy": [
-    [
-     "PITSTOP PRO ELITE Backpack",
-     249,
-     "https://torvol.com/product/pitstop-pro-elite-backpack/"
-    ],
-    [
-     "NEO Backpack",
-     179,
-     "https://torvol.com/product/neo-backpack/"
-    ],
-    [
-     "QUAD PITSTOP BACKPACK PRO V2",
-     199,
-     "https://torvol.com/product/quad-pitstop-pro-v2/"
-    ]
-   ],
-   "gifts": [
-    "TORVOL X TILE tracker bluetooth",
-    "Lipo Safe Bag",
-    "TORVOL T-SHIRT ELITE CLUB WHITE",
-    "TORVOL T-SHIRT ELITE CLUB GREEN",
-    "TORVOL RACING GlOVES",
-    "LIPO SAFE BAG - ELITE",
-    "NEO CUBE"
-   ],
-   "deep": "2026-12-24T11:55:37.387Z",
-   "ships": [
-    "AT",
-    "BE",
-    "BG",
-    "HR",
-    "CZ",
-    "DK",
-    "EE",
-    "FI",
-    "FR",
-    "DE",
-    "GR",
-    "HU",
-    "IE",
-    "IT",
-    "LV",
-    "LT",
-    "LU",
-    "NL",
-    "PL",
-    "PT",
-    "RO",
-    "SK",
-    "SI",
-    "ES",
-    "SE",
-    "LI",
-    "NO",
-    "CH",
-    "GB"
-   ],
-   "es": "Compra este bolso y llévate 1 regalo de Navidad GRATIS en tu cesta",
-   "first": "2026-12-24T11:55:37.387Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "farinsframes.com",
@@ -167,7 +23,7 @@
    "code": "NEW",
    "es": "8 % en el primer pedido CÓDIGO: NEW",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "quadcopter-shop.nl",
@@ -181,7 +37,7 @@
    "ev": "navidad",
    "es": "5 % DE DESCUENTO DE NAVIDAD, en todos los drones DJI. Código 5DJI",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "Artillery (tienda España)",
@@ -195,7 +51,7 @@
    "ev": "navidad",
    "es": "Ofertas de Navidad: hasta un 60 % de descuento en filamentos.",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "Anycubic (tienda UE)",
@@ -208,7 +64,7 @@
    "ev": "navidad",
    "es": "Rebajas de Navidad: consigue ahora un 50 % de descuento en los paquetes de materiales navideños",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "Neewer (tienda UE)",
@@ -222,7 +78,7 @@
    "ev": "navidad",
    "es": "Rebajas de Navidad | Los descuentos de hasta el 50 % terminan en:",
    "first": "2026-12-24T08:39:58.359Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "Telesin (almacén UE)",
@@ -235,7 +91,7 @@
    "upto": 1,
    "es": "Hasta un 50 % de descuento en productos seleccionados",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "Zeee (almacén UE)",
@@ -249,7 +105,7 @@
    "ev": "navidad",
    "es": "Rebajas de Navidad: 18 % DE DESCUENTO en toda la web | 25 % DE DESCUENTO en paquetes de más de 6000 mAh",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "Telesin (almacén UE)",
@@ -261,7 +117,7 @@
    "pct": 15,
    "es": "Descuento exclusivo de lanzamiento del 15 %",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "rcsvet.sk",
@@ -283,7 +139,7 @@
    "text": "🌏Free worldwide shipping on Filament.",
    "url": "https://es.artillery3d.com/",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "flyingmachines.de",
@@ -295,7 +151,7 @@
    "min": 100,
    "cur": "€",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "KoneX Drone",
@@ -307,7 +163,7 @@
    "min": 149,
    "cur": "€",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "Snapmaker (tienda UE)",
@@ -319,7 +175,7 @@
    "min": 89,
    "cur": "€",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "studiosport.fr",
@@ -331,7 +187,7 @@
    "min": 49,
    "cur": "€",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   },
   {
    "store": "Telesin (almacén UE)",
@@ -343,7 +199,7 @@
    "min": 79,
    "cur": "$",
    "first": "2026-12-24T04:04:57.853Z",
-   "seen": "2026-12-24T19:12:05.455Z"
+   "seen": "2026-12-24T23:13:03.082Z"
   }
  ]
 }
