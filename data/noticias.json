@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T13:30:38.406Z",
+ "updated": "2026-12-24T13:59:21.947Z",
  "items": [
+  {
+   "title": "UK Bans Drones Over 155 More Bases, but the Takedown Law Isn't Live",
+   "url": "https://dronexl.co/2026/12/24/uk-no-drone-zones-155-bases-takedown-power/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T13:16:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/raf-feltwell-security-forces-airman-binoculars.webp",
+   "tag": "Normativa",
+   "fpv": false
+  },
   {
    "title": "Pentagon Will Score Jet-Drone Interceptors on Cost Per Kill",
    "url": "https://dronexl.co/2026/12/24/diu-drone-dominance-high-speed-intercept-prize-challenge-jet-drones/",
@@ -1639,17 +1649,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Las entregas con drones de Walmart se han duplicado hasta alcanzar los 2 millones, y Switches Fly High"
-  },
-  {
-   "title": "Shreveport Police Plan About 10 DFR Drones, FAA Waiver Already in Hand",
-   "url": "https://dronexl.co/2026/12/18/shreveport-police-dfr-10-drones-2027/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-18T13:24:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-dock-x10-rooftop-dfr.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "La Policía de Shreveport planea utilizar unos 10 drones DFR, con la exención de la FAA ya en su poder"
   }
  ]
 }
