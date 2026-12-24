@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T15:24:54.037Z",
+ "updated": "2026-12-24T15:53:15.335Z",
  "items": [
+  {
+   "title": "Iraq Says Anti-Drone System Passed Trials as Drones Hit Tankers",
+   "url": "https://dronexl.co/2026/12/24/iraq-tests-anti-drone-system-defence-industries-commission/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T15:27:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/iraq-dici-anti-drone-turret-cover.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Irak afirma que el sistema antidrones ha superado las pruebas, mientras los drones atacan petroleros"
+  },
   {
    "title": "Poland to Send Ukraine Two MiG-29s After Drone Swap Stalled",
    "url": "https://dronexl.co/2026/12/24/poland-mig-29-ukraine-early-2027-drone-defense/",
@@ -9,7 +20,8 @@
    "date": "2026-12-24T15:14:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/poland-mig-29-ukraine-early-2027.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Polonia enviará a Ucrania dos MiG-29 tras el estancamiento del intercambio de drones"
   },
   {
    "title": "Powerus Delivers 1,600 Drones to Unnamed Asia-Pacific Defense Buyer",
@@ -19,7 +31,8 @@
    "date": "2026-12-24T14:59:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/powerus-fpv-drone-operators-mountain-range.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Powerus entrega 1600 drones a un comprador de defensa de Asia-Pacífico no identificado"
   },
   {
    "title": "Swarmer Unwinds Vataga Drone Deal 39 Days After Closing It",
@@ -29,7 +42,8 @@
    "date": "2026-12-24T14:45:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/03/Swarmers-IPO-Soars-950-as-Investors-Bet-on-Ukraine-Proven-Drone-Swarm-Software-scaled.jpg",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Swarmer anula el acuerdo de compra de Vataga Drone 39 días después de cerrarlo"
   },
   {
    "title": "Remote Aero Says Sweden Cleared Its Sub-250g Drone for BVLOS Over 4G",
@@ -39,7 +53,8 @@
    "date": "2026-12-24T14:32:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/remote-aero-remote-1-sub-250g-fixed-wing-drone.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Remote Aero afirma que Suecia ha autorizado su dron de menos de 250 g para operaciones BVLOS a través de 4G"
   },
   {
    "title": "Christmas Comes Early for the Drone Industry: Part 108 Clears White House Review",
@@ -1636,17 +1651,6 @@
    "tag": "FPV",
    "fpv": true,
    "title_es": "Rebajas de Navidad de 2026: los mejores productos FPV rebajados en Banggood"
-  },
-  {
-   "title": "Community Showcase: NURK by Yo2B Production",
-   "url": "https://betaflight.com/blog/2026/12/19/nurk-by-yo2b-production",
-   "source": "Betaflight (blog)",
-   "lang": "en",
-   "date": "2026-12-19T00:00:00.000Z",
-   "image": "",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Presentación de la comunidad: NURK, de Yo2B Production"
   }
  ]
 }
