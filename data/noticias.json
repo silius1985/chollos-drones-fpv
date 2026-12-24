@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-24T18:20:09.927Z",
+ "updated": "2026-12-24T18:48:35.425Z",
  "items": [
+  {
+   "title": "Air Force Drone Cell Gets Budget Role, Acquisition Link 'Complicated'",
+   "url": "https://dronexl.co/2026/12/24/air-force-autonomous-warfare-integration-cell-awic-drone-robotics/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T18:28:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/air-force-anvil-drone-interceptor-minot-kay.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La célula de drones de la Fuerza Aérea asume funciones presupuestarias; el vínculo de adquisición es «complicado»"
+  },
+  {
+   "title": "ParaZero Gets First German Order for Counter-Drone Net Pods",
+   "url": "https://dronexl.co/2026/12/24/parazero-first-german-order-defendair-net-pods-homeland-security/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T18:15:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/parazero-defendair-net-pods-vehicle-20261208.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "ParaZero recibe el primer pedido alemán de cápsulas de red antidrones"
+  },
+  {
+   "title": "NASA Tests Its Rocket Moon Drones' Software on a Commercial Drone",
+   "url": "https://dronexl.co/2026/12/24/nasa-moonfall-lunar-drones-jpl-design-complete-field-tests-commercial-drone/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T18:01:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/nasa-moonfall-lunar-drones-artist-concept.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La NASA prueba el «software» de sus drones Rocket Moon en un dron comercial"
+  },
+  {
+   "title": "Drone Maker Ondas Wins $60M European NATO Deal, No Drones Listed",
+   "url": "https://dronexl.co/2026/12/24/ondas-bird-aerosystems-60-million-european-nato-contract/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T17:46:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El fabricante de drones Ondas se adjudica un contrato europeo de la OTAN por valor de 60 millones de dólares, sin drones incluidos en la lista"
+  },
+  {
+   "title": "Air Force Reserve Evaluated Anti-Drone Lasers at Homestead for G20",
+   "url": "https://dronexl.co/2026/12/24/482d-fighter-wing-homestead-counter-drone-g20/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-24T17:33:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/homestead-downed-drone-counter-uas-live-fire-test.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La Reserva de la Fuerza Aérea evaluó láseres antidrones en Homestead para la cumbre del G20"
+  },
   {
    "title": "FPV SUCKS VOL: 4",
    "url": "https://www.youtube.com/watch?v=rebvJKMl8OQ",
@@ -10,7 +65,8 @@
    "image": "https://www.youtube.com/v/rebvJKMl8OQ?version=3",
    "tag": "FPV",
    "fpv": true,
-   "video": true
+   "video": true,
+   "title_es": "EL FPV APESTA VOL.: 4"
   },
   {
    "title": "Scout AI Is Hiring a Test Program Manager in Sunnyvale",
@@ -20,7 +76,8 @@
    "date": "2026-12-24T17:00:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-scout-ai-senior-technical-program-manager-test-engineering-20261224.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Scout AI busca un gerente de programas de pruebas en Sunnyvale"
   },
   {
    "title": "Iraq Says Anti-Drone System Passed Trials as Drones Hit Tankers",
@@ -1594,61 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Manna suspendió su primera base de Tulsa el 21 de octubre para dar paso a los helicópteros de emergencia"
-  },
-  {
-   "title": "California Man Indicted Over Shot-Down Utility Drone: Up to 20 Years",
-   "url": "https://dronexl.co/2026/12/19/federal-indictment-tracy-man-shot-down-utility-drone/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-19T13:34:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-matrice-30-enterprise-inspection-drone-front.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un hombre de California acusado por derribar un dron de una empresa de servicios públicos: hasta 20 años de cárcel"
-  },
-  {
-   "title": "FCC Gives Court a February Target for Its DJI Covered List Ruling",
-   "url": "https://dronexl.co/2026/12/19/fcc-dji-mandamus-answer-february-covered-list-decision/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-19T10:06:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-mini-2-hovering-at-dusk.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La FCC da al tribunal el mes de febrero como fecha límite para su fallo sobre la lista de entidades prohibidas de DJI"
-  },
-  {
-   "title": "Axon says police drones are cutting response times by 65%",
-   "url": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-19T07:10:06.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/axon-air-dfr-skydio-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Axon afirma que los drones policiales están reduciendo los tiempos de respuesta en un 65 %"
-  },
-  {
-   "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
-   "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-19T07:02:28.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Ruko presentará un dron 8K y una nueva cámara de bolsillo con «gimbal» en el CES 2027"
-  },
-  {
-   "title": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
-   "url": "https://oscarliang.com/dji-goggles-mods/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-19T00:01:58.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/12/analog-mod-hack-dji-goggles-3-N3-2-integra-compare.png",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Comparativa de todos los módulos analógicos para DJI Goggles (G3, N3, G2 e Integra): ¿cuál deberías elegir?"
   }
  ]
 }
