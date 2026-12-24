@@ -20,11 +20,13 @@ function load(){return loaded||(loaded=fetch('/data/ofertas.json?v='+(CFG.v||'')
   const up=q$('#ofUpd');if(up)up.textContent=`Actualizado ${ago(j.u)} · ${pool().length} ofertas`;
 }).catch(()=>{loaded=null}))}
 const TOPX=new Set(CFG.home?[...document.querySelectorAll('#topDeals .deal')].map(a=>a.getAttribute('href')):[]);
+// Las que ya están en pantalla (cambian en cada visita) conservan su sitio; el resto sigue por orden de interés
+const ORD=new Map([...(grid?.querySelectorAll('.deal')||[])].map((a,i)=>[a.getAttribute('href'),i])),pos=d=>ORD.has(d.url)?ORD.get(d.url):1e6;
 const pool=()=>all.filter(d=>d.section===SEC&&!TOPX.has(d.url)&&(!SUB||d.sub===SUB||d.also.includes(SUB))&&okShip(d.ships));
 function list(){
   const q=(q$('#ofQ')?.value||'').trim().toLowerCase().split(/\s+/).filter(Boolean),st=q$('#ofStore')?.value||'',so=q$('#ofSort')?.value||'top';
   const l=pool().filter(d=>(!st||d.store===st)&&q.every(w=>d.title.toLowerCase().includes(w)));
-  return l.sort(so==='asc'?(a,b)=>a.price-b.price:so==='desc'?(a,b)=>b.price-a.price:so==='new'?(a,b)=>String(b.firstSeen).localeCompare(a.firstSeen):so==='discount'?(a,b)=>b.discount-a.discount:(a,b)=>b.score-a.score||b.discount-a.discount);
+  return l.sort(so==='asc'?(a,b)=>a.price-b.price:so==='desc'?(a,b)=>b.price-a.price:so==='new'?(a,b)=>String(b.firstSeen).localeCompare(a.firstSeen):so==='discount'?(a,b)=>b.discount-a.discount:(a,b)=>pos(a)-pos(b)||b.score-a.score||b.discount-a.discount);
 }
 function draw(append){
   if(!grid||!all.length)return;

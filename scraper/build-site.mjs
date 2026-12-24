@@ -313,19 +313,25 @@ const agoTxt = (() => { const m = Math.max(1, Math.round((NOW - new Date(UPDATED
 const linksFrom = (path) => { const L = linker(path); return Object.fromEntries(SECS.map(([k, , s]) => [k, L(`ofertas/${s}`)])); };
 
 const PAGE_N = 24;
+// En cada visita salen ofertas distintas: la página lleva de reserva las siguientes mejores y este script elige antes de pintar.
+// Las mejores tienen más posibilidades y las ya vistas en esta sesión van detrás. Sin JavaScript (y en Google) se ven las primeras de siempre.
+const POOL_N = 72;
+// Lo primero que se ve es para España: fuera las tiendas que no envían aquí (con otro país elegido, la página rehace la lista)
+const aES = (d) => !d.ships || !d.ships.length || d.ships.includes("ES");
+const ROTA = `<script>(()=>{const g=document.getElementById("ofGrid"),t=document.getElementById("ofMas"),c=[...g.querySelectorAll(".deal")],n=c.length,k="rf_vis"+location.pathname;if(n<3)return;if(t)c.push(...t.content.querySelectorAll(".deal"));let v=[];try{v=JSON.parse(sessionStorage.getItem(k))||[]}catch{}const x=c.map((e,i)=>[e,Math.random()**(1+i/25)-(v.includes(e.dataset.fu)?1:0)]).sort((a,b)=>b[1]-a[1]).slice(0,n).map(a=>a[0]),a=g.querySelector(".apcell"),u=x.map(e=>e.dataset.fu);g.replaceChildren(...x);if(a&&n>6)x[6].after(a);v=v.concat(u);if(c.filter(e=>!v.includes(e.dataset.fu)).length<n/2)v=u;try{sessionStorage.setItem(k,JSON.stringify(v))}catch{}})()</script>`;
 const subsOf = (sec) => { const c = {}; for (const d of ALL) if (d.section === sec) for (const x of new Set([d.sub, ...(d.also || [])])) c[x] = (c[x] || 0) + 1; return Object.entries(c).filter(([x]) => x && x !== "Otros").sort((a, b) => b[1] - a[1]); };
 const DEALS_V = UPDATED.replace(/\D/g, "").slice(0, 12);
-function ofertasBlock({ path, sec, sub, list, h, lead, home, skip }) {
+function ofertasBlock({ path, sec, sub, list, h, lead, home, skip, aparte = 0 }) {
   const L = linker(path);
   const tabs = SECS.map(([k, label, s]) => `<a class="of-tab${k === sec ? " on" : ""}" href="${L(`ofertas/${s}`)}">${label}<small>${counts[k]}</small></a>`).join("");
   const sb = `ofertas/${SECS.find((x) => x[0] === sec)[2]}`, subs = subsOf(sec).length > 1 ? `<a class="chip${sub ? "" : " on"}" href="${L(sb)}">Todo</a>` + subsOf(sec).map(([x]) => `<a class="chip${x === sub ? " on" : ""}" href="${L(`${sb}/${slug(x)}`)}">${esc(x)}</a>`).join("") : "";
-  const shown = list.filter((d) => d.section === sec && (!sub || d.sub === sub || (d.also || []).includes(sub)) && !(skip && skip.has(d.url))).sort(byDiscount);
+  const shown = list.filter((d) => d.section === sec && (!sub || d.sub === sub || (d.also || []).includes(sub)) && !(skip && skip.has(d.url)) && aES(d)).sort(byDiscount);
   const empty = { fpv: "No hay ofertas FPV ahora mismo.", comercial: "Ahora mismo no hay rebajas reales de drones con cámara. En cuanto aparezca una, saldrá aquí.", accion: "Ahora mismo no hay rebajas reales de cámaras de acción. En cuanto aparezca una, saldrá aquí.", juguete: "Ahora mismo no hay ofertas de drones de juguete con descuento real. En cuanto aparezca una, saldrá aquí." }[sec];
   let html = P.ofertas
     .replace('<div class="of-tabs" id="ofTabs" role="tablist"></div>', `<div class="of-tabs" id="ofTabs">${tabs}</div>`)
     .replace('<div class="of-subs" id="ofSubs"></div>', subs ? `<div class="of-subs" id="ofSubs">${subs}</div>` : "")
-    .replace('<div class="grid" id="ofGrid"></div>', `<div class="grid" id="ofGrid">${shown.length > 7 ? shown.slice(0, PAGE_N - 1).map((d, i) => card(d) + (i === 6 ? appCell(L) : "")).join("") : shown.map((d) => card(d)).join("") || `<div class="of-empty">${empty}</div>`}</div>`)
-    .replace('<button type="button" class="btn p ofmore" id="ofMore">Ver más ofertas</button>', shown.length > PAGE_N - 1 ? `<button type="button" class="btn p ofmore" id="ofMore">Ver más ofertas (${shown.length - PAGE_N + 1})</button>` : "")
+    .replace('<div class="grid" id="ofGrid"></div>', `<div class="grid" id="ofGrid">${shown.length > 7 ? shown.slice(0, PAGE_N - 1).map((d, i) => card(d) + (i === 6 ? appCell(L) : "")).join("") : shown.map((d) => card(d)).join("") || `<div class="of-empty">${empty}</div>`}</div>${shown.length > PAGE_N - 1 ? `<template id="ofMas">${shown.slice(PAGE_N - 1, POOL_N).map((d) => card(d)).join("")}</template>` : ""}${shown.length ? ROTA : ""}`)
+    .replace('<button type="button" class="btn p ofmore" id="ofMore">Ver más ofertas</button>', shown.length > PAGE_N - 1 ? `<button type="button" class="btn p ofmore" id="ofMore">Ver más ofertas (${shown.length + aparte - PAGE_N + 1})</button>` : "")
     .replace('<p class="sample" id="ofStores"></p>', home ? "" : `${P.adBanner}{{PRECIOS_${sub ? slug(sub) : sec}}}`)
     .replace(/<span id="ofUpd">[^<]*<\/span>/, `<span id="ofUpd">Actualizado hace ${agoTxt} · ${shown.length} ofertas</span>`);
   if (!home) html = html.replace(/<h2>Todas las ofertas<\/h2>\s*<p class="lead">[\s\S]*?<\/p>/, `${crumbs(sub ? [["ofertas/" + SECS.find((s) => s[0] === sec)[2], SECS.find((s) => s[0] === sec)[1]], [null, sub]] : [[null, SECS.find((s) => s[0] === sec)[1]]], L)}<h1 class="ph1">${esc(h)}</h1><p class="lead">${esc(lead)}</p>`);
@@ -340,19 +346,25 @@ const pages = [];
   const L = linker(path);
   const score = (d) => (d.section === "fpv" ? 1000 : 0) + (d.score || 0) * 10 + Math.min(d.was - d.price, 150) * Math.sqrt(d.discount) / 60;
   // Los de arriba tienen que ser chollos de verdad: 10 % o más, y como mucho 2 de la misma tienda y 2 del mismo tipo
-  const top = [];
-  {
-    const cs = {}, good = ALL.filter((d) => d.price >= 25 && d.discount >= 10 && !d.mk && pic(d)).sort((a, b) => (b.score || 0) + Math.min(b.was - b.price, 200) / 4 - (a.score || 0) - Math.min(a.was - a.price, 200) / 4);
-    const words = (t) => camNorm(t).split(" ").slice(0, 3).join(" "), seen = new Set();
-    const take = (f, n) => { for (const d of good) { if (!n) return; if (top.includes(d) || !f(d) || (cs[d.store] || 0) >= 2 || seen.has(words(d.title))) continue; cs[d.store] = (cs[d.store] || 0) + 1; seen.add(words(d.title)); top.push(d); n--; } };
+  // Cinco grupos distintos con las mismas reglas: en cada visita sale uno
+  const good = ALL.filter((d) => d.price >= 25 && d.discount >= 10 && !d.mk && pic(d) && aES(d)).sort((a, b) => (b.score || 0) + Math.min(b.was - b.price, 200) / 4 - (a.score || 0) - Math.min(a.was - a.price, 200) / 4);
+  const used = new Set(), tops = [];
+  for (let g = 0; g < 5; g++) {
+    const top = [], cs = {}, seen = new Set();
+    const words = (t) => camNorm(t).split(" ").slice(0, 3).join(" ");
+    const ok = (d, f) => !top.includes(d) && f(d) && (cs[d.store] || 0) < 2 && !seen.has(words(d.title));
+    // primero lo que no haya salido en otro grupo; si no queda nada de ese tipo, se repite
+    const take = (f, n) => { while (n-- > 0) { const d = good.find((d) => !used.has(d.url) && ok(d, f)) || [...good].reverse().find((d) => used.has(d.url) && ok(d, f)); if (!d) return; cs[d.store] = (cs[d.store] || 0) + 1; seen.add(words(d.title)); used.add(d.url); top.push(d); } };
     const F = (sub, min) => (d) => d.section === "fpv" && d.sub === sub && d.price >= min;
     take(F("Drones", 70), 1); take((d) => d.section === "comercial" && d.sub === "Drones" && d.price >= 150, 1); take(F("Vídeo y gafas", 60), 1); take(F("Radios", 39), 1);
     take((d) => d.section === "accion", 1); take(F("Drones", 70), 1); take((d) => d.section === "comercial" && d.sub === "Drones" && d.price >= 150, 1); take(F("Baterías", 25), 1);
     take(() => true, 8 - top.length);
+    if (top.length) tops.push(top);
   }
+  const top = tops[0] || [];
   const doors = `<div class="doors"><div class="door"><a class="dh" href="#ofertas"><small>Radar de chollos</small><b>Compra tu material más barato</b></a><div class="dl"><a href="#ofertas">Ofertas</a><a href="${L("buscar")}">Comparador</a><a href="${L("precio")}">Precios</a><a href="${L("comparativas")}">Comparativas</a><a href="${L("configurador")}">Configurador</a><a href="${L("ofertas/fpv/basicos-para-pilotos")}">Básicos</a></div></div><div class="door"><a class="dh" href="${L("comunidad")}"><small>Comunidad FPV</small><b>Vuela con otros pilotos</b></a><div class="dl"><a href="${L("spots")}">Spots</a><a href="${L("videos")}">Vídeos</a><a href="${L("comunidad")}">Chats</a><a href="${L("segunda-mano")}">Segunda mano</a><a href="${L("normativa")}">Normativa</a></div></div></div><div class="appcard" id="appCard" hidden><img src="/assets/icon-192.png" alt="" width="52" height="52" loading="lazy"><div><b>Lleva RadarFPV en el móvil</b><span>Gratis y sin pasar por la tienda de apps</span></div><a class="btn p" href="${L("app")}" data-inst>Instalar</a><button type="button" id="appCardX" aria-label="Cerrar">×</button></div>`;
   let hero = P.hero.replace("{{DOORS}}", doors).replace("{{TOPQ}}", pick(7, (o) => o.shops > 1).map((o) => `<a href="${L(`precio/${o.sl}`)}">${esc(o.m.n)}</a>`).join("")).replace("{{AD_BANNER}}", P.adBanner).replace("{{BUSCAR}}", L("buscar").replace(/index\.html$/, ""))
-    .replace('<div class="topdeals" id="topDeals"></div>', `<div class="topdeals" id="topDeals">${top.map((d, i) => card(d, i < 2)).join("")}</div>`)
+    .replace('<div class="topdeals" id="topDeals"></div>', `<div class="topdeals" id="topDeals">${top.map((d, i) => card(d, i < 2)).join("")}</div>${tops.slice(1).map((g) => `<template class="tdMas">${g.map((d, i) => card(d, i < 2)).join("")}</template>`).join("")}<script>(()=>{const m=document.querySelectorAll(".tdMas"),n=m.length+1;let k=Math.random()*n|0;try{const p=sessionStorage.getItem("rf_top");if(p!==null)k=(+p+1)%n;sessionStorage.setItem("rf_top",k)}catch{}if(k)document.getElementById("topDeals").replaceChildren(m[k-1].content)})()</script>`)
     .replace('<b id="stDeals">…</b>', `<b id="stDeals">${ALL.length}</b>`).replace('<b id="stStores">…</b>', `<b id="stStores">${CAT ? new Set(CAT.items.map((i) => i[2])).size : STORES_OK}</b>`)
     .replace('<b id="stUpd">…</b>', `<b id="stUpd">${agoTxt}</b>`);
   const cintro = P.cintro.replace("{{AD_BANNER}}", P.adBanner).replace(/href="#mapa"/g, `href="${L("spots")}"`).replace(/href="#pilotos"/g, `href="${L("pilotos")}"`).replace(/href="#mercado"/g, `href="${L("segunda-mano")}"`)
@@ -367,7 +379,7 @@ const pages = [];
     /backpack|mochila|rucksack|sac à dos|zaino|plecak|batoh/i,
     /\btpu\b/i,
   ];
-  const bpool = ALL.filter((d) => isB(d) && d.image && d.price >= 10).sort((a, b) => score(b) - score(a));
+  const bpool = ALL.filter((d) => isB(d) && d.image && d.price >= 10 && aES(d)).sort((a, b) => score(b) - score(a));
   const bcols = BGROUPS.map((re) => bpool.filter((d) => re.test(d.title)).slice(0, 3));
   const bseen = new Set(), bitems = [];
   for (let i = 0; i < 3; i++) for (const col of bcols) { const d = col[i]; if (d && !bseen.has(d.url)) { bseen.add(d.url); bitems.push(d); } }
@@ -380,7 +392,7 @@ const pages = [];
     return x.length > 40 ? x.slice(0, 38).trim() + "…" : x;
   };
   const bt = bitems.map((d) => `<a class="bt-it" href="${esc(d.url)}" target="_blank" rel="noopener sponsored nofollow"><img src="${esc(thumb(d.image))}" alt="" width="44" height="44" decoding="async" fetchpriority="low" referrerpolicy="no-referrer"><span class="bt-n">${esc(bname(d))}</span><span class="bt-p">${eur(d.price)}</span>${d.discount ? `<em>-${d.discount}%</em>` : ""}</a>`).join("");
-  const bticker = bitems.length >= 6 ? `<div class="bticker" aria-label="Básicos para pilotos"><a class="bt-lab" href="${L("ofertas/fpv/basicos-para-pilotos")}"><b>Básicos para pilotos</b><span>Cuando empiezas necesitas ciertas cosas: aquí las tienes</span></a><div class="bt-run"><div class="bt-tk" style="animation-duration:${Math.max(30, bitems.length * 5).toFixed(0)}s">${bt}${bt}</div></div></div><script>(()=>{const t=document.querySelector(".bt-tk");if(t){const f=()=>{const v=innerWidth<700?85:105;t.style.animationDuration=(t.scrollWidth/2/v).toFixed(1)+"s"};f()}})()</script>` : "";
+  const bticker = bitems.length >= 6 ? `<div class="bticker" aria-label="Básicos para pilotos"><a class="bt-lab" href="${L("ofertas/fpv/basicos-para-pilotos")}"><b>Básicos para pilotos</b><span>Cuando empiezas necesitas ciertas cosas: aquí las tienes</span></a><div class="bt-run"><div class="bt-tk" style="animation-duration:${Math.max(30, bitems.length * 5).toFixed(0)}s">${bt}${bt}</div></div></div><script>(()=>{const t=document.querySelector(".bt-tk");if(t){for(let k=Math.random()*t.children.length/2|0;k-->0;)t.append(t.firstElementChild);const f=()=>{const v=innerWidth<700?85:105;t.style.animationDuration=(t.scrollWidth/2/v).toFixed(1)+"s"};f()}})()</script>` : "";
   const shirt = `<div class="wrap" style="margin-top:-8px">${P.shirt.replace("{{VIDEOS}}", L("videos").replace(/index\.html$/, ""))}</div>`;
   // Banner animado del tema del momento (data/tendencias.json): lleva a Noticias filtradas por ese tema
   let hotBan = "";
@@ -400,7 +412,7 @@ const pages = [];
 </div></div>`;
     }
   }
-  const body = bticker + hero + "{{PRECIOS_HOME}}" + hotBan + ofertasBlock({ path, sec: "fpv", list: ALL, home: true, skip: new Set(top.map((d) => d.url)) }) + shirt + cintro;
+  const body = bticker + hero + "{{PRECIOS_HOME}}" + hotBan + ofertasBlock({ path, sec: "fpv", list: ALL, home: true, skip: used, aparte: ALL.filter((d) => d.section === "fpv" && used.has(d.url) && !top.includes(d)).length }) + shirt + cintro;
   pages.push({ path, title: "RadarFPV · Chollos de drones y material FPV en Europa, cada 4 horas", desc: `Las mejores ofertas de drones FPV, piezas, drones con cámara y drones de juguete en más de 100 tiendas. Ofertas de tiendas de la UE con IVA y sin aduanas, y comparador con tiendas de todo el mundo. ${ALL.length} ofertas activas ahora.`, body, scripts: ["ofertas", "chollos"],
     ld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "RadarFPV", url: `${SITE_URL}/`, inLanguage: "es-ES", description: "Buscador de ofertas de drones y material FPV en tiendas europeas." }, { "@context": "https://schema.org", "@type": "Organization", name: "RadarFPV", url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/og.png` }, itemListLd(top.length ? [...ALL].sort(byDiscount) : [], "Mejores ofertas de drones y FPV")] });
 }
@@ -581,6 +593,9 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
   const cleanT = (t, shop) => { const b = String(shop).replace(/\s*\(.*$/, "").replace(/\.[a-z]{2,3}(\.[a-z]{2})?$/i, ""), rx = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); return t.replace(new RegExp(`\\s*[|–-]\\s*(${rx(shop)}|${rx(b)}|${rx(b.replace(/-/g, " "))})\\s*$`, "i"), "").trim() || t; };
   const byShop = (list, home) => { const g = new Map(); for (const h of list) { const e = g.get(h[2]); if (!e) g.set(h[2], { h, n: 1 }); else { e.n++; if (PRE.test(e.h[0]) && !PRE.test(h[0]) && h[1] <= e.h[1] * 1.02) e.h = h; } } return [...g.values()].sort((a, b) => a.h[1] - b.h[1] || (home.includes(CAT.stores[b.h[2]][2]) ? 1 : 0) - (home.includes(CAT.stores[a.h[2]][2]) ? 1 : 0)); };
   // País de cada idioma: en la página italiana se destaca la tienda italiana más barata, en la alemana la alemana…
+  // Tiendas que solo envían a unos pocos países: se avisa a cada idioma si no llegan al suyo
+  const NOSHIP = { es: ["ES", "No envía a España"], en: ["IE", "Ships to a few countries only"], fr: ["FR", "Ne livre pas en France"], de: ["DE", "Kein Versand nach Deutschland"], it: ["IT", "Non spedisce in Italia"], pt: ["PT", "Não envia para Portugal"] };
+  const noShip = (S) => (S[3] || []).length ? Object.entries(NOSHIP).map(([lg, [c, t]]) => (S[3].includes(c) ? "" : `<!--L:${lg}--><em>${t}</em><!--/L-->`)).join("") : "";
   const HOME = { es: [["ES"], "España"], fr: [["FR"], "Francia"], de: [["DE", "AT"], "Alemania o Austria"], it: [["IT"], "Italia"], pt: [["PT"], "Portugal"] };
   const specTable = (cols) => { const ks = Object.keys(SPEC).filter((k) => cols.some((c) => c.f?.[k])); return `<div class="tscroll"><table class="spec">${cols.length > 1 ? `<thead><tr><td></td>${cols.map((c) => `<th scope="col">${esc(c.n)}</th>`).join("")}</tr></thead>` : ""}<tbody>${ks.map((k) => `<tr><th scope="row">${SPEC[k]}</th>${cols.map((c) => `<td>${esc(c.f?.[k] || "—")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`; };
   const CLASE = {
@@ -593,7 +608,7 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
     const shopTxt = shops === 1 ? "1 tienda" : `${shops} tiendas`, hist = HIST[sl]?.h || [], min = hist.length ? Math.min(...hist.map((x) => x[1]), lo[1]) : lo[1];
     const avg = median(solo.map((h) => h[1])), hi = solo[solo.length - 1], loShop = (st[lo[2]] || [])[0] || "";
     const rows = byShop(solo, ["ES"]), prow = byShop(packs, ["ES"]);
-    const row = ({ h, n }, best) => { const S = st[h[2]] || []; return `<a class="srow${best ? " best" : ""}" href="${esc(h[3])}" target="_blank" rel="noopener sponsored nofollow"><span class="sp">${eur(h[1])}${h[4] ? `<small>-${esc(h[4])}%</small>` : ""}</span><span class="st"><b>${esc(cleanT(h[0], S[0] || ""))}</b><span>${esc(S[0] || "")}${S[1] ? " · " + esc(S[1]) : ""}</span>${PRE.test(h[0]) ? "<em>Reserva: aún no está disponible</em>" : ""}${n > 1 ? `<i>y ${n - 1} más en esta tienda</i>` : ""}</span><span class="sgo">${best ? "Más barato →" : "Ver →"}</span></a>`; };
+    const row = ({ h, n }, best) => { const S = st[h[2]] || []; return `<a class="srow${best ? " best" : ""}" href="${esc(h[3])}" target="_blank" rel="noopener sponsored nofollow"><span class="sp">${eur(h[1])}${h[4] ? `<small>-${esc(h[4])}%</small>` : ""}</span><span class="st"><b>${esc(cleanT(h[0], S[0] || ""))}</b><span>${esc(S[0] || "")}${S[1] ? " · " + esc(S[1]) : ""}</span>${PRE.test(h[0]) ? "<em>Reserva: aún no está disponible</em>" : ""}${noShip(S)}${n > 1 ? `<i>y ${n - 1} más en esta tienda</i>` : ""}</span><span class="sgo">${best ? "Más barato →" : "Ver →"}</span></a>`; };
     const fold = (l, n, best) => { const v = l.slice(0, n), z = l.slice(n, 40); return `<div class="sres">${v.map((x, i) => row(x, best && i === 0)).join("")}</div>${z.length ? `<details class="mas"><summary>Ver ${z.length} ${z.length === 1 ? "tienda" : "tiendas"} más</summary><div class="sres">${z.map((x) => row(x)).join("")}</div></details>` : ""}`; };
     const locals = Object.entries(HOME).map(([lg, [cs, cn]]) => { const x = solo.find((h) => cs.includes((st[h[2]] || [])[2])); if (!x || x === lo) return ""; const S = st[x[2]]; return `<!--L:${lg}--><a class="plocal" href="${esc(x[3])}" target="_blank" rel="noopener sponsored nofollow"><span>El más barato con envío desde ${cn}</span><b>${eur(x[1])}</b><small>${esc(S[0])} →</small></a><!--/L-->`; }).join("");
     const mine = comps.filter((c) => c.a === sl || c.b === sl);
@@ -613,7 +628,7 @@ const fdate = (d) => new Date(d).toLocaleDateString("es-ES", { day: "numeric", m
   <div class="pinfo"><h1 class="ph1">${esc(m.n)}: precio más barato en Europa</h1>
   ${intro ? `<p class="lead pint">${esc(intro)}</p>` : ""}
   <div class="pbest" data-fk="modelo:${sl}" data-fkind="comparador" data-ft="${esc(m.n)}" data-fp="${lo[1]}" data-fu="${SITE_URL}/${path}/" data-fi="${im ? im.src : ""}" data-fs="RadarFPV">
-    <div class="pb1"><span>Mejor precio hoy</span><b>${eur(lo[1])}</b><small>${esc(loShop)}${(st[lo[2]] || [])[1] ? " · " + esc(st[lo[2]][1]) : ""}</small></div>
+    <div class="pb1"><span>Mejor precio hoy</span><b>${eur(lo[1])}</b><small>${esc(loShop)}${(st[lo[2]] || [])[1] ? " · " + esc(st[lo[2]][1]) : ""}</small>${noShip(st[lo[2]] || [])}</div>
     <div class="pb2"><a class="btn p" href="${esc(lo[3])}" target="_blank" rel="noopener sponsored nofollow">Ver oferta →</a><button type="button" class="btn fav" data-off="♡ Seguir precio" data-on="♥ Siguiendo">♡ Seguir precio</button></div>
   </div>
   ${locals}
