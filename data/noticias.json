@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T18:52:23.355Z",
+ "updated": "2026-12-25T19:14:46.105Z",
  "items": [
+  {
+   "title": "Department of War Clears Windracers ULTRA MK1 and MK2 Under FCC Conditional Approval",
+   "url": "https://www.suasnews.com/2026/12/department-of-war-clears-windracers-ultra-mk1-and-mk2-under-fcc-conditional-approval/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-25T18:35:55.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Departamento de Guerra da luz verde a los Windracers ULTRA MK1 y MK2 con la aprobación condicional de la FCC"
+  },
   {
    "title": "DJI Teases a Wearable Osmo With a 150° Lens but Leaves Out the Name",
    "url": "https://dronexl.co/2026/12/25/dji-osmo-wearable-camera-teaser-january-7-nano-2/",
@@ -13,6 +24,28 @@
    "title_es": "DJI presenta un Osmo «wearable» con un objetivo de 150°, pero no revela su nombre"
   },
   {
+   "title": "35 Minutes in Finnish Airspace",
+   "url": "https://www.suasnews.com/2026/12/35-minutes-in-finnish-airspace/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-25T18:21:38.000Z",
+   "image": "",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "35 minutos en el espacio aéreo finlandés"
+  },
+  {
+   "title": "AeroUnity™ Initiative opens Founding Member Preview for air, ground and aquatic systems training",
+   "url": "https://www.suasnews.com/2026/12/aerounity-initiative-opens-founding-member-preview-for-air-ground-and-aquatic-systems-training/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-25T18:12:03.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La iniciativa AeroUnity™ abre la vista previa para miembros fundadores para la formación en sistemas aéreos, terrestres y acuáticos"
+  },
+  {
    "title": "DJI Pocket 3's 20% Off Mic Bundle Costs the Same as Its Parts",
    "url": "https://dronexl.co/2026/12/25/dji-osmo-pocket-3-creator-combo-495-amazon-mic-mini-deals-end/",
    "source": "DroneXL",
@@ -21,7 +54,7 @@
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-osmo-pocket-3-mic-2-transmitter-vlogger.webp",
    "tag": "DJI",
    "fpv": false,
-   "title_es": "El pack con micrófono de la DJI Pocket 3 con un 20 % de descuento cuesta lo mismo que sus componentes por separado"
+   "title_es": "El pack de micrófonos de la DJI Pocket 3 con un 20 % de descuento cuesta lo mismo que sus componentes por separado"
   },
   {
    "title": "BRINC Drones Is Hiring a Fire/EMS Account Executive in the US",
@@ -978,7 +1011,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-23T07:54:45.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2023/11/skyports-linear-inspection.webp?fit=1024%2C683&#038;ssl=1",
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "El Departamento de Transporte de Trump lanza un programa de drones para modernizar las inspecciones de infraestructuras"
@@ -989,7 +1022,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-23T05:19:25.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2023/02/XAG_P100_Agricultural_Drone_sprayed_vineyard_protect_wine_grapes.jpg?fit=600%2C480&#038;ssl=1",
    "tag": "DJI",
    "fpv": false,
    "title_es": "La FCC prohíbe la importación y la comercialización de nueve entidades «DJI White-Label» y de los drones XAG"
@@ -1620,39 +1653,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Cyberhawk obtiene una exención de la FAA para volar cuatro drones de inspección por piloto"
-  },
-  {
-   "title": "Canada Fast-Tracks Military Drone Procurement to Build Domestic Industry",
-   "url": "https://dronelife.com/2026/12/21/canada-military-drone-procurement/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-21T13:24:24.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/55488807162_3567f716de_c.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Canadá acelera la adquisición de drones militares para desarrollar la industria nacional"
-  },
-  {
-   "title": "FCC Targets February Decision on DJI’s Covered List Challenge",
-   "url": "https://dronelife.com/2026/12/21/dji-fcc-ban-february-2027-decision/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-21T13:08:37.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/11/DJI-Matrice-5T-scaled.jpg",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La FCC prevé tomar una decisión en febrero sobre el recurso de DJI contra su inclusión en la «Covered List»"
-  },
-  {
-   "title": "Ruko F11PRO 2 Plus (RC4) First Flight: Flies Like a DJI Drone",
-   "url": "https://dronexl.co/2026/12/21/ruko-f11pro-2-plus-rc4-first-flight/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-21T13:08:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ruko-f11pro-2-plus-rc4-drone-controller-landing-pad-cover.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Primer vuelo del Ruko F11PRO 2 Plus (RC4): vuela como un dron DJI"
   }
  ]
 }
