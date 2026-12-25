@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-25T18:23:46.905Z",
+ "updated": "2026-12-25T18:52:23.355Z",
  "items": [
+  {
+   "title": "DJI Teases a Wearable Osmo With a 150° Lens but Leaves Out the Name",
+   "url": "https://dronexl.co/2026/12/25/dji-osmo-wearable-camera-teaser-january-7-nano-2/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-25T18:27:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-osmo-wearable-camera-teaser-january-7.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI presenta un Osmo «wearable» con un objetivo de 150°, pero no revela su nombre"
+  },
+  {
+   "title": "DJI Pocket 3's 20% Off Mic Bundle Costs the Same as Its Parts",
+   "url": "https://dronexl.co/2026/12/25/dji-osmo-pocket-3-creator-combo-495-amazon-mic-mini-deals-end/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-25T17:32:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-osmo-pocket-3-mic-2-transmitter-vlogger.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El pack con micrófono de la DJI Pocket 3 con un 20 % de descuento cuesta lo mismo que sus componentes por separado"
+  },
   {
    "title": "BRINC Drones Is Hiring a Fire/EMS Account Executive in the US",
    "url": "https://dronexl.co/2026/12/25/brinc-drones-is-hiring-a-fire-ems-account-executive-in-the/",
@@ -1631,28 +1653,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "Primer vuelo del Ruko F11PRO 2 Plus (RC4): vuela como un dron DJI"
-  },
-  {
-   "title": "CubePilot Celebrates 30,000 Herelink Radio Systems Manufactured in Geelong, Australia",
-   "url": "https://www.suasnews.com/2026/12/cubepilot-celebrates-30000-herelink-radio-systems-manufactured-in-geelong-australia/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-21T12:43:08.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/cubepilot-30k-herelink-units-geelong.webp?fit=600%2C338&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "CubePilot celebra la fabricación de 30 000 sistemas de radio Herelink en Geelong, Australia"
-  },
-  {
-   "title": "UK Defence – The Worst Is Booked for Next Year",
-   "url": "https://www.suasnews.com/2026/12/uk-defence-the-worst-is-booked-for-next-year/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-21T11:01:22.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/raf-head.webp?fit=600%2C337&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Defensa del Reino Unido: lo peor está reservado para el próximo año"
   }
  ]
 }
