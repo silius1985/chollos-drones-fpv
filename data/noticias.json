@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-25T23:09:32.900Z",
+ "updated": "2026-12-25T23:37:53.672Z",
  "items": [
+  {
+   "title": "Can an open-source drone actually rip balls? (Can JB?)",
+   "url": "https://www.youtube.com/watch?v=SNLUsTHhHGM",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-25T23:20:02.000Z",
+   "image": "https://www.youtube.com/v/SNLUsTHhHGM?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "¿Puede un dron de código abierto realmente arrancar las pelotas? (¿Puede JB?)"
+  },
   {
    "title": "Department of War Clears Windracers ULTRA MK1 and MK2 Under FCC Conditional Approval",
    "url": "https://www.suasnews.com/2026/12/department-of-war-clears-windracers-ultra-mk1-and-mk2-under-fcc-conditional-approval/",
@@ -365,18 +377,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La Reserva de la Fuerza Aérea evaluó láseres antidrones en Homestead para la cumbre del G20"
-  },
-  {
-   "title": "FPV SUCKS VOL: 4",
-   "url": "https://www.youtube.com/watch?v=rebvJKMl8OQ",
-   "source": "Botgrinder",
-   "lang": "en",
-   "date": "2026-12-24T17:00:09.000Z",
-   "image": "https://www.youtube.com/v/rebvJKMl8OQ?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "EL FPV APESTA VOL.: 4"
   },
   {
    "title": "Scout AI Is Hiring a Test Program Manager in Sunnyvale",
