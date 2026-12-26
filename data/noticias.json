@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T10:00:24.273Z",
+ "updated": "2026-12-26T10:24:38.065Z",
  "items": [
+  {
+   "title": "Jingle bells, happy hearts & magical piano notes! 🔔🎶🎄✨😍#JingleBells #MerryChristmas #ChristmasMelody",
+   "url": "https://www.youtube.com/shorts/0JLVtU6WOss",
+   "source": "Mads Tech",
+   "lang": "en",
+   "date": "2026-12-26T10:02:53.000Z",
+   "image": "https://www.youtube.com/v/0JLVtU6WOss?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "¡Cascabeles, corazones felices y notas mágicas de piano! 🔔🎶🎄✨😍#JingleBells #FelizNavidad #MelodíaNavideña"
+  },
   {
    "title": "North Dakota Man Sentenced to Prison, Ordered to Pay $17,139 for Destroying BRINC Lemur 2",
    "url": "https://www.suasnews.com/2026/12/north-dakota-man-sentenced-to-prison-ordered-to-pay-17139-for-destroying-brinc-lemur-2/",
@@ -1642,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Técnicos de drones de las operaciones especiales del Ejército grabados durante un entrenamiento con fuselajes chinos"
-  },
-  {
-   "title": "Birdstop: Detroit Car Parts Can Match China's Drone Prices in 2 Years",
-   "url": "https://dronexl.co/2026/12/21/birdstop-detroit-auto-parts-us-drones-china-prices/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-21T14:54:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/birdstop-fealty-drone-takeoff-perch.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Birdstop: Las piezas de automóviles de Detroit podrán igualar los precios de los drones chinos en 2 años"
   }
  ]
 }
