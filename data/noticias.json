@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-26T21:53:41.218Z",
+ "updated": "2026-12-26T22:22:40.102Z",
  "items": [
+  {
+   "title": "From Prisons to Power Plants: South Carolina Looks to Expand Drone Restrictions, Even Before Earlier Law Takes Effect",
+   "url": "https://dronelife.com/2026/12/26/south-carolina-drone-restrictions-2027/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-26T21:47:52.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Secure-Correctional-Facility-Complex.png",
+   "tag": "Normativa",
+   "fpv": false
+  },
   {
    "title": "Building the Next Generation of Drone Professionals Starts in High School",
    "url": "https://dronelife.com/2026/12/26/drone-workforce-development-high-school/",
@@ -1642,18 +1652,6 @@
    "tag": "FPV",
    "fpv": true,
    "title_es": "Las mejores tarjetas SD para drones FPV, cámaras de acción, gafas, emisoras y Blackbox"
-  },
-  {
-   "title": "Retiring ci.betaflight.tech",
-   "url": "https://betaflight.com/blog/2026/12/22/retiring-ci-betaflight-tech",
-   "source": "Betaflight (blog)",
-   "lang": "en",
-   "date": "2026-12-22T00:00:00.000Z",
-   "image": "",
-   "tag": "FPV",
-   "fpv": true,
-   "hot": "Betaflight",
-   "title_es": "Retirada de ci.betaflight.tech"
   }
  ]
 }
