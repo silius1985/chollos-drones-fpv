@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T17:09:46.205Z",
+ "updated": "2026-12-26T17:38:23.448Z",
  "items": [
+  {
+   "title": "Saronic Is Hiring a Mission Training Manager in Austin",
+   "url": "https://dronexl.co/2026/12/26/saronic-is-hiring-a-mission-training-manager-in-austin/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-26T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-saronic-mission-training-manager-20261226.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Saronic busca un gerente de formación para misiones en Austin"
+  },
   {
    "title": "Every part is open-source. So how does it fly? // OPENDRONE 5\" BUILD",
    "url": "https://www.youtube.com/watch?v=LS6z1X0j-7c",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Amazon se asocia con Zipline para ofrecer entregas con drones en todo el país"
-  },
-  {
-   "title": "Bulgaria Votes to Shoot Down Drones, but Not Where the Ships Sank",
-   "url": "https://dronexl.co/2026/12/21/bulgaria-drone-shootdown-law-black-sea-eez/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-21T18:28:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/bulgarian-navy-frigate-drazki-black-sea.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Bulgaria vota a favor de derribar drones, pero no en la zona donde se hundieron los barcos"
   }
  ]
 }
