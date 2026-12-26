@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T13:50:20.872Z",
+ "updated": "2026-12-26T14:18:46.586Z",
  "items": [
+  {
+   "title": "Every part is open-source. So how does it fly? // OPENDRONE 5\" BUILD",
+   "url": "https://www.youtube.com/watch?v=LS6z1X0j-7c",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-26T13:41:59.000Z",
+   "image": "https://www.youtube.com/v/LS6z1X0j-7c?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Todas las piezas son de código abierto. Entonces, ¿cómo vuela? // MONTAJE DEL OPENDRONE DE 5\""
+  },
   {
    "title": "KrateoSky Launches With a New Model for Building an American Drone Giant",
    "url": "https://dronelife.com/2026/12/26/american-drone-manufacturing-krateosky/",
@@ -100,18 +112,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un hombre del norte de California acusado de derribar un dron utilizado para inspeccionar líneas eléctricas en Tracy"
-  },
-  {
-   "title": "Can an open-source drone actually rip balls? (Can JB?)",
-   "url": "https://www.youtube.com/watch?v=SNLUsTHhHGM",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-25T23:20:02.000Z",
-   "image": "https://www.youtube.com/v/SNLUsTHhHGM?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "¿Puede un dron de código abierto realmente arrancar las pelotas? (¿Puede JB?)"
   },
   {
    "title": "Department of War Clears Windracers ULTRA MK1 and MK2 Under FCC Conditional Approval",
