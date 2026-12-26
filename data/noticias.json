@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-26T06:59:07.872Z",
+ "updated": "2026-12-26T07:27:42.032Z",
  "items": [
+  {
+   "title": "North Dakota Man Sentenced to Prison, Ordered to Pay $17,139 for Destroying BRINC Lemur 2",
+   "url": "https://www.suasnews.com/2026/12/north-dakota-man-sentenced-to-prison-ordered-to-pay-17139-for-destroying-brinc-lemur-2/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-26T06:52:32.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un hombre de Dakota del Norte condenado a prisión y obligado a pagar 17 139 $ por destruir un BRINC Lemur 2"
+  },
+  {
+   "title": "Northern California man indicted for shooting down drone used to inspect power lines in Tracy",
+   "url": "https://www.suasnews.com/2026/12/northern-california-man-indicted-for-shooting-down-drone-used-to-inspect-power-lines-in-tracy/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-26T06:24:00.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un hombre del norte de California acusado de derribar un dron utilizado para inspeccionar líneas eléctricas en Tracy"
+  },
   {
    "title": "Can an open-source drone actually rip balls? (Can JB?)",
    "url": "https://www.youtube.com/watch?v=SNLUsTHhHGM",
@@ -659,7 +681,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-23T18:53:48.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2019/04/CAA-you-have-control.png?fit=1024%2C702&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Informes de seguridad de drones: He aquí cómo puedes hacer que los cielos sean más seguros"
@@ -1000,7 +1022,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-23T08:10:54.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/skyfall-drone-dominance.webp?fit=680%2C425&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "El dron ucraniano de carga pesada llega a Estados Unidos: el Vampire K2 supera la prueba Gauntlet 2.5 del Pentágono y su producción se trasladará a Míchigan"
@@ -1631,28 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Birdstop: Las piezas de automóviles de Detroit podrán igualar los precios de los drones chinos en 2 años"
-  },
-  {
-   "title": "Montgomery, Ala. Council Got 11-Year Axon Drone Deal Within the Hour",
-   "url": "https://dronexl.co/2026/12/21/montgomery-alabama-axon-drone-contract-council-vote/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-21T14:44:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/montgomery-alabama-city-hall-axon-drone-vote.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Ayuntamiento de Montgomery, Alabama, consiguió un contrato de 11 años con Axon para el uso de drones en menos de una hora"
-  },
-  {
-   "title": "Cyberhawk Secures FAA Waiver to Fly Four Inspection Drones per Pilot",
-   "url": "https://dronelife.com/2026/12/21/cyberhawk-faa-waiver-multiple-drone-operations/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-21T13:33:43.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/unnamed-230.jpg",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Cyberhawk obtiene una exención de la FAA para volar cuatro drones de inspección por piloto"
   }
  ]
 }
