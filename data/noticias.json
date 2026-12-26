@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T21:25:20.365Z",
+ "updated": "2026-12-26T21:53:41.218Z",
  "items": [
+  {
+   "title": "Building the Next Generation of Drone Professionals Starts in High School",
+   "url": "https://dronelife.com/2026/12/26/drone-workforce-development-high-school/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-26T21:36:14.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/STEM.png",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La formación de la próxima generación de profesionales de los drones empieza en el instituto"
+  },
   {
    "title": "Ohio Drone Fights Algae With UV Light, One Small Pond at a Time",
    "url": "https://dronexl.co/2026/12/26/caddis-manta-uv-drone-ohio-toxic-algae/",
@@ -9,7 +20,8 @@
    "date": "2026-12-26T20:57:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/caddis-manta-uv-algae-drone-front.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Un dron de Ohio combate las algas con luz UV, estanque a estanque"
   },
   {
    "title": "FCC Bans Rebranded DJI Drones, Targets February, Amazon Taps Zipline",
@@ -19,7 +31,8 @@
    "date": "2026-12-26T20:30:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pilot-institute-news-update-week-397-cover.webp",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "La FCC prohíbe los drones DJI con nueva marca, se plantea hacerlo en febrero, Amazon recurre a Zipline"
   },
   {
    "title": "DJI Mini 5 Pro's 52-Minute Batteries Cost Nothing Extra at $1,099",
@@ -29,7 +42,8 @@
    "date": "2026-12-26T20:03:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mini-5-pro-hovering-goldenrod-air-photography.webp",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Las baterías de 52 minutos del DJI Mini 5 Pro no suponen ningún coste adicional por 1099 $"
   },
   {
    "title": "Quantum Systems Wins NATO Twister Drone Deal, No Orders Announced",
@@ -1640,17 +1654,6 @@
    "fpv": true,
    "hot": "Betaflight",
    "title_es": "Retirada de ci.betaflight.tech"
-  },
-  {
-   "title": "DJI Osmo 360 II Approval Falls in the FCC's 30-Day Set-Aside Window",
-   "url": "https://dronexl.co/2026/12/21/dji-fcc-set-aside-approvals-30-day-window-osmo-360-ii/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-21T22:33:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/dji-osmo-360-ii.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La aprobación de la DJI Osmo 360 II entra en el plazo de 30 días de suspensión de la FCC"
   }
  ]
 }
