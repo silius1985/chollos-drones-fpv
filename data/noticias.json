@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-26T20:56:28.276Z",
+ "updated": "2026-12-26T21:25:20.365Z",
  "items": [
+  {
+   "title": "Ohio Drone Fights Algae With UV Light, One Small Pond at a Time",
+   "url": "https://dronexl.co/2026/12/26/caddis-manta-uv-drone-ohio-toxic-algae/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-26T20:57:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/caddis-manta-uv-algae-drone-front.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "FCC Bans Rebranded DJI Drones, Targets February, Amazon Taps Zipline",
+   "url": "https://dronexl.co/2026/12/26/pilot-institute-news-update-fcc-bans-rebranded-dji-south-carolina-law-amazon-zipline/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-26T20:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pilot-institute-news-update-week-397-cover.webp",
+   "tag": "DJI",
+   "fpv": false
+  },
+  {
+   "title": "DJI Mini 5 Pro's 52-Minute Batteries Cost Nothing Extra at $1,099",
+   "url": "https://dronexl.co/2026/12/26/dji-mini-5-pro-fly-more-combo-plus-1099-amazon-same-price/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-26T20:03:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mini-5-pro-hovering-goldenrod-air-photography.webp",
+   "tag": "DJI",
+   "fpv": false
+  },
   {
    "title": "Quantum Systems Wins NATO Twister Drone Deal, No Orders Announced",
    "url": "https://dronexl.co/2026/12/26/quantum-systems-twister-nato-nspa-framework-contract/",
@@ -1621,39 +1651,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "La aprobación de la DJI Osmo 360 II entra en el plazo de 30 días de suspensión de la FCC"
-  },
-  {
-   "title": "Navy Growler Jammer Shows Up With a Sidewinder and a Drone Kill Mark",
-   "url": "https://dronexl.co/2026/12/21/navy-ea-18g-growler-aim-9x-drone-kill-mark/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-21T20:58:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/navy-ea-18g-growler-aim-9x-drone-kill-mark-uss-george-hw-bush.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un Growler Jammer de la Armada aparece con un Sidewinder y una marca de derribo de dron"
-  },
-  {
-   "title": "DroneShield Kit Updates 10 RfPatrol Drone Detectors at Once, Offline",
-   "url": "https://dronexl.co/2026/12/21/droneshield-rfupdate-kit-rfpatrol-air-gapped-updates/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-21T20:43:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/droneshield-rfupdate-kit-rfpatrol-case.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El kit de DroneShield actualiza 10 detectores de drones RfPatrol a la vez, sin conexión"
-  },
-  {
-   "title": "I Made A $3 FPV Goggles That Actually Works! This is Game Changer!",
-   "url": "https://oscarliang.com/diy-fpv-goggles-phone/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-21T20:40:05.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/12/Make-DIY-FPV-Goggles-cheapest-budget-android-phone-analog.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "¡He fabricado unas gafas FPV por 3 $ que realmente funcionan! ¡Esto cambia las reglas del juego!"
   }
  ]
 }
