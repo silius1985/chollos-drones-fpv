@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-26T12:53:47.864Z",
+ "updated": "2026-12-26T13:22:07.368Z",
  "items": [
+  {
+   "title": "KrateoSky Launches With a New Model for Building an American Drone Giant",
+   "url": "https://dronelife.com/2026/12/26/american-drone-manufacturing-krateosky/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-26T13:00:19.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2022/04/PXL_20210525_162635279-scaled-e1649949934731.jpg",
+   "tag": "Lanzamientos",
+   "fpv": false
+  },
   {
    "title": "Kataib Hezbollah Claims Attack on US Base in Kuwait, Doesn't Name It",
    "url": "https://dronexl.co/2026/12/26/kataib-hezbollah-claims-us-base-kuwait-drones-iraq/",
@@ -671,7 +681,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-24T06:38:13.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/Air-Force-Academy.jpeg?fit=678%2C452&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "La policía dispara mortalmente a un hombre armado tras apuntar con un rifle a un dron del Departamento de Bomberos de Colorado Springs"
@@ -1643,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Bulgaria vota a favor de derribar drones, pero no en la zona donde se hundieron los barcos"
-  },
-  {
-   "title": "Pulaski County Standoff Drone Finds Armed Man Dead in Basement",
-   "url": "https://dronexl.co/2026/12/21/pulaski-county-kentucky-drone-robot-standoff-two-dead/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-21T18:15:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pulaski-county-special-response-team-hazmat-4-drone-van.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un dron utilizado en un enfrentamiento en el condado de Pulaski encuentra a un hombre armado muerto en un sótano"
   }
  ]
 }
