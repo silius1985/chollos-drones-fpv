@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-27T19:55:04.339Z",
+ "updated": "2026-12-27T20:23:37.913Z",
  "items": [
+  {
+   "title": "Q&A Livestream - December 27, 2026",
+   "url": "https://www.youtube.com/watch?v=X_lS2HVuvLk",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-27T20:11:29.000Z",
+   "image": "https://www.youtube.com/v/X_lS2HVuvLk?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Sesión de preguntas y respuestas en directo - 27 de diciembre de 2026"
+  },
   {
    "title": "Likely Russian Drone Carried a Warhead Into Poland and Exploded",
    "url": "https://dronexl.co/2026/12/27/russian-geran-5-drone-poland-warhead-hrubieszow/",
@@ -275,18 +287,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Saronic busca un gerente de formación para misiones en Austin"
-  },
-  {
-   "title": "Every part is open-source. So how does it fly? // OPENDRONE 5\" BUILD",
-   "url": "https://www.youtube.com/watch?v=LS6z1X0j-7c",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-26T13:41:59.000Z",
-   "image": "https://www.youtube.com/v/LS6z1X0j-7c?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Todas las piezas son de código abierto. Entonces, ¿cómo vuela? // MONTAJE DEL OPENDRONE DE 5\""
   },
   {
    "title": "KrateoSky Launches With a New Model for Building an American Drone Giant",
