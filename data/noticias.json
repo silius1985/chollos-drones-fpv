@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-27T21:04:34.334Z",
+ "updated": "2026-12-27T21:20:59.921Z",
  "items": [
+  {
+   "title": "Luke Bell's Peregreen V5 Drone Broke at the Race It Was Built For",
+   "url": "https://dronexl.co/2026/12/27/luke-bell-peregreen-v5-cape-town-drone-speed-race/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-27T20:45:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/luke-bell-peregreen-v5-speed-drone.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El dron Peregreen V5 de Luke Bell se rompió en la carrera para la que fue construido"
+  },
+  {
+   "title": "Putnam Sheriff Closes Complaint Over Drones Logged Above 400 Feet",
+   "url": "https://dronexl.co/2026/12/27/putnam-sheriff-drone-flights-above-400-feet-exonerated/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-27T20:31:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/putnam-sheriff-dji-matrice-4td.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El sheriff de Putnam cierra la denuncia por drones detectados a más de 400 pies de altura"
+  },
   {
    "title": "Q&A Livestream - December 27, 2026",
    "url": "https://www.youtube.com/watch?v=X_lS2HVuvLk",
@@ -1632,28 +1654,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "El plan de drones del sheriff de Palm Desert descarta el uso de armas y las tareas relacionadas con la inmigración"
-  },
-  {
-   "title": "CAA Lets FPV UK Members Fly Whoops Without a Spotter. US Rules Don't",
-   "url": "https://dronexl.co/2026/12/22/caa-fpv-uk-tiny-whoop-no-spotter-under-50g/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-22T13:58:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/betafpv-meteor65-tiny-whoop-fpv-drone.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "La CAA permite a los miembros de FPV UK volar «whoops» sin observador. La normativa estadounidense no lo permite"
-  },
-  {
-   "title": "ACLED: Air and Drone Strikes Up 63% as Drones Spread to Gangs",
-   "url": "https://dronexl.co/2026/12/22/acled-conflict-index-2026-air-drone-strikes-63-percent/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-22T13:44:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukrainian-fpv-drone-operator-91st-anti-tank-battalion.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "ACLED: Los ataques aéreos y con drones aumentan un 63 % a medida que los drones se extienden entre las bandas"
   }
  ]
 }
