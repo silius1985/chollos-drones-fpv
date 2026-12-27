@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T22:08:55.067Z",
+ "updated": "2026-12-27T22:35:51.569Z",
  "items": [
+  {
+   "title": "Lithuania’s first Shahed-type drone takes off from a car roof, with rocket launch tests due in January",
+   "url": "https://www.suasnews.com/2026/12/lithuanias-first-shahed-type-drone-takes-off-from-a-car-roof-with-rocket-launch-tests-due-in-january/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-27T22:12:22.000Z",
+   "image": "",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "El primer dron de tipo Shahed de Lituania despega desde el techo de un coche; las pruebas de lanzamiento de cohetes están previstas para enero"
+  },
   {
    "title": "Luke Bell's Peregreen V5 Drone Broke at the Race It Was Built For",
    "url": "https://dronexl.co/2026/12/27/luke-bell-peregreen-v5-cape-town-drone-speed-race/",
@@ -438,7 +449,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-25T18:21:38.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/finland-russian-cruise-missile.webp?fit=525%2C294&#038;ssl=1",
    "tag": "Normativa",
    "fpv": false,
    "title_es": "35 minutos en el espacio aéreo finlandés"
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Heathrow recibió una advertencia sobre un dron avistado en la aproximación 27L mientras los aviones seguían aterrizando"
-  },
-  {
-   "title": "Palm Desert Sheriff Drone Plan Rules Out Weapons and Immigration Work",
-   "url": "https://dronexl.co/2026/12/22/palm-desert-dfr-privacy-rules-axon-jan-7/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-22T14:32:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "El plan de drones del sheriff de Palm Desert descarta el uso de armas y las tareas relacionadas con la inmigración"
   }
  ]
 }
