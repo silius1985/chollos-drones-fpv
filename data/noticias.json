@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T04:22:12.431Z",
+ "updated": "2026-12-27T04:50:47.603Z",
  "items": [
+  {
+   "title": "Best Tiny Whoops: Beginner’s Guide, Drone Recommendations and Accessories",
+   "url": "https://oscarliang.com/best-tiny-whoop/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-27T00:00:48.000Z",
+   "image": "https://oscarliang.com/wp-content/uploads/2025/08/Best-Tiny-Whoop-Buying-Guide-2027.jpg",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "Los mejores Tiny Whoop: guía para principiantes, recomendaciones de drones y accesorios"
+  },
   {
    "title": "From Prisons to Power Plants: South Carolina Looks to Expand Drone Restrictions, Even Before Earlier Law Takes Effect",
    "url": "https://dronelife.com/2026/12/26/south-carolina-drone-restrictions-2027/",
@@ -1642,17 +1653,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Cyberhawk obtiene una exención de la FAA para volar cuatro drones de inspección por piloto"
-  },
-  {
-   "title": "Best SD Cards for FPV Drones, Action Cameras, Goggles, Radios and Blackbox",
-   "url": "https://oscarliang.com/sd-cards-fpv/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-22T00:00:16.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2019/02/sd-card-standard-micro-holder-3d-print.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Las mejores tarjetas SD para drones FPV, cámaras de acción, gafas, emisoras y Blackbox"
   }
  ]
 }
