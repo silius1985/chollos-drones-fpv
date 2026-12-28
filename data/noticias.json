@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-28T18:40:26.146Z",
+ "updated": "2026-12-28T19:08:59.040Z",
  "items": [
+  {
+   "title": "Underwater Drone on Taiwan Beach Bears Chinese Defense Firm's Name",
+   "url": "https://dronexl.co/2026/12/28/penghu-underwater-drone-tianhe-defense-taiwan/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-28T18:50:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/penghu-great-bridge-taiwan-strait.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "University Projects vs. Jet Cruise Drones: Assessing the Real Cuban UAS Threshold",
+   "url": "https://www.suasnews.com/2026/12/university-projects-vs-jet-cruise-drones-assessing-the-real-cuban-uas-threshold/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-28T18:22:43.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "Iran's Army Has Now Claimed at Least Five US MQM-170s in 18 Days",
    "url": "https://dronexl.co/2026/12/28/iran-army-claims-fifth-mqm-170-drone-december-qeshm/",
@@ -1632,28 +1652,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "La FCC prohíbe la importación y la comercialización de nueve entidades «DJI White-Label» y de los drones XAG"
-  },
-  {
-   "title": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge",
-   "url": "https://dronexl.co/2026/12/22/jiatf-401-counter-drone-fundamentals-handbook/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-22T20:58:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/soldier-drone-jammer-counter-uas-training-korea.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El manual de defensa contra drones del Pentágono afirma que los atacantes siguen llevando ventaja"
-  },
-  {
-   "title": "Asylon Drones and Robots Scan C-130 in Under 3 Hours, Land $30M+",
-   "url": "https://dronexl.co/2026/12/22/asylon-c-130-drone-ground-robot-inspection-warner-robins/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-22T20:43:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/asylon-guardian-drone-base-station-warner-robins.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Los drones y robots de Asylon escanean un C-130 en menos de 3 horas y consiguen un contrato de más de 30 millones de dólares"
   }
  ]
 }
