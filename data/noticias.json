@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T19:37:22.705Z",
+ "updated": "2026-12-28T20:05:44.550Z",
  "items": [
+  {
+   "title": "Redmond, WA Police Drone Calls Up 25% as Outcome Data Looks Incomplete",
+   "url": "https://dronexl.co/2026/12/28/redmond-washington-police-drone-dashboard-data-gap/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-28T19:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/redmond-police-skydio-x10-dock.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Las llamadas sobre drones de la policía de Redmond, Washington, aumentan un 25 %, ya que los datos de resultados parecen estar incompletos"
+  },
   {
    "title": "Underwater Drone on Taiwan Beach Bears Chinese Defense Firm's Name",
    "url": "https://dronexl.co/2026/12/28/penghu-underwater-drone-tianhe-defense-taiwan/",
@@ -1643,17 +1654,6 @@
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "El Departamento de Transporte de Trump lanza un programa de drones para modernizar las inspecciones de infraestructuras"
-  },
-  {
-   "title": "FCC Prohibits Importation and Marketing of Nine “DJI White-Label” Entities and XAG Drones",
-   "url": "https://www.suasnews.com/2026/12/fcc-prohibits-importation-and-marketing-of-nine-dji-white-label-entities-and-xag-drones/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-23T05:19:25.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2023/02/XAG_P100_Agricultural_Drone_sprayed_vineyard_protect_wine_grapes.jpg?fit=600%2C480&#038;ssl=1",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La FCC prohíbe la importación y la comercialización de nueve entidades «DJI White-Label» y de los drones XAG"
   }
  ]
 }
