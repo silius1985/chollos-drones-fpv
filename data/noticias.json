@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T20:34:33.548Z",
+ "updated": "2026-12-28T21:03:01.981Z",
  "items": [
+  {
+   "title": "Drone Hits Iranian Kurdish Camp in Iraq; Party Says Iran Sent Six",
+   "url": "https://dronexl.co/2026/12/28/iranian-kurdish-camp-erbil-drone-party-says-six-shaheds/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-28T20:50:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/03/Starmers-Drone-Dilemma-scaled.jpg",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "Taiwan Delays Full Chinese-Parts Ban on Government Drones to 2028",
    "url": "https://dronexl.co/2026/12/28/taiwan-delays-chinese-drone-parts-ban-2028/",
@@ -222,17 +232,6 @@
    "title_es": "EE. UU. ataca el puerto de La Habana por un «programa de drones ofensivos»: Rubio muestra un Skywalker X8 de hace una década"
   },
   {
-   "title": "UXMachines presents NOTAM research at SESAR Innovation Days 2026",
-   "url": "https://www.suasnews.com/2026/12/uxmachines-presents-notam-research-at-sesar-innovation-days-2026/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-28T09:07:00.000Z",
-   "image": "",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "UXMachines presenta su investigación sobre NOTAM en los SESAR Innovation Days 2026"
-  },
-  {
    "title": "U.S. Strikes Havana to Destroy Drones: What the Released Photos Show",
    "url": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/",
    "source": "DroneXL",
@@ -242,6 +241,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Estados Unidos ataca La Habana para destruir drones: lo que muestran las fotos publicadas"
+  },
+  {
+   "title": "UXMachines presents NOTAM research at SESAR Innovation Days 2026",
+   "url": "https://www.suasnews.com/2026/12/uxmachines-presents-notam-research-at-sesar-innovation-days-2026/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-28T09:07:00.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "UXMachines presenta su investigación sobre NOTAM en los SESAR Innovation Days 2026"
   },
   {
    "title": "Lithuania’s first Shahed-type drone takes off from a car roof, with rocket launch tests due in January",
@@ -1643,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Los F-16 de Ucrania vuelan entre los restos de los drones que derriban"
-  },
-  {
-   "title": "Ukrainian Heavy-Lifter Goes Stateside: Vampire K2 Wins Pentagon’s Gauntlet 2.5, Production Headed to Michigan",
-   "url": "https://www.suasnews.com/2026/12/ukrainian-heavy-lifter-goes-stateside-vampire-k2-wins-pentagons-gauntlet-2-5-production-headed-to-michigan/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-23T08:10:54.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/skyfall-drone-dominance.webp?fit=680%2C425&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El dron ucraniano de carga pesada llega a Estados Unidos: el Vampire K2 supera la prueba Gauntlet 2.5 del Pentágono y su producción se trasladará a Míchigan"
   }
  ]
 }
