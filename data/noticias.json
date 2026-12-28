@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T17:27:15.043Z",
+ "updated": "2026-12-28T17:55:42.765Z",
  "items": [
+  {
+   "title": "Quantum Systems Co-Founder Steps Back, Hands Technology to Co-CEO",
+   "url": "https://dronexl.co/2026/12/28/quantum-systems-florian-seibel-chairman-sven-kruck-sole-ceo/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-28T17:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/quantum-systems-vector-drones-parked-airfield.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El cofundador de Quantum Systems se retira y cede la tecnología al codirector general"
+  },
   {
    "title": "Stark Defence Is Hiring a Head of Military Customer Support",
    "url": "https://dronexl.co/2026/12/28/stark-defence-is-hiring-a-head-of-military-customer-support/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Benton Harbor recibe un dron BRINC gratis durante un año y busca subvenciones para conservarlo"
-  },
-  {
-   "title": "France Made Drone Owners Register, Then Hackers Stole Their Data",
-   "url": "https://dronexl.co/2026/12/22/france-alphatango-drone-registry-cyberattack-data-stolen/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-22T20:17:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-mavic-3-pro-drone-white-background.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Francia obligó a los propietarios de drones a registrarse y luego los hackers robaron sus datos"
   }
  ]
 }
