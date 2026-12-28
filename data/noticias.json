@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T18:12:16.507Z",
+ "updated": "2026-12-28T18:40:26.146Z",
  "items": [
+  {
+   "title": "Iran's Army Has Now Claimed at Least Five US MQM-170s in 18 Days",
+   "url": "https://dronexl.co/2026/12/28/iran-army-claims-fifth-mqm-170-drone-december-qeshm/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-28T18:10:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/mqm-170-outlaw-target-drone-launch-cobra-gold.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El ejército iraní se ha hecho ya con al menos cinco MQM-170 estadounidenses en 18 días"
+  },
   {
    "title": "Quantum Systems Co-Founder Steps Back, Hands Technology to Co-CEO",
    "url": "https://dronexl.co/2026/12/28/quantum-systems-florian-seibel-chairman-sven-kruck-sole-ceo/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Los drones y robots de Asylon escanean un C-130 en menos de 3 horas y consiguen un contrato de más de 30 millones de dólares"
-  },
-  {
-   "title": "Benton Harbor Gets BRINC Drone Free for a Year, Eyes Grants to Keep It",
-   "url": "https://dronexl.co/2026/12/22/benton-harbor-public-safety-brinc-drone-free-first-year/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-22T20:31:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/brinc-drone-docking-station-benton-harbor.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Benton Harbor recibe un dron BRINC gratis durante un año y busca subvenciones para conservarlo"
   }
  ]
 }
