@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:00:33.095Z",
+ "updated": "2026-12-28T23:27:38.923Z",
  "items": [
   {
    "title": "House of RC 3.0 is here: our biggest release ever",
@@ -266,17 +266,6 @@
    "title_es": "EE. UU. ataca el puerto de La Habana por un «programa de drones ofensivos»: Rubio muestra un Skywalker X8 de hace una década"
   },
   {
-   "title": "UXMachines presents NOTAM research at SESAR Innovation Days 2026",
-   "url": "https://www.suasnews.com/2026/12/uxmachines-presents-notam-research-at-sesar-innovation-days-2026/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-28T09:07:00.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/sesar-innovation-days-utm.webp?fit=400%2C495&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "UXMachines presenta su investigación sobre NOTAM en los SESAR Innovation Days 2026"
-  },
-  {
    "title": "U.S. Strikes Havana to Destroy Drones: What the Released Photos Show",
    "url": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/",
    "source": "DroneXL",
@@ -286,6 +275,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Estados Unidos ataca La Habana para destruir drones: lo que muestran las fotos publicadas"
+  },
+  {
+   "title": "UXMachines presents NOTAM research at SESAR Innovation Days 2026",
+   "url": "https://www.suasnews.com/2026/12/uxmachines-presents-notam-research-at-sesar-innovation-days-2026/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-28T09:07:00.000Z",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/sesar-innovation-days-utm.webp?fit=400%2C495&#038;ssl=1",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "UXMachines presenta su investigación sobre NOTAM en los SESAR Innovation Days 2026"
   },
   {
    "title": "Lithuania’s first Shahed-type drone takes off from a car roof, with rocket launch tests due in January",
