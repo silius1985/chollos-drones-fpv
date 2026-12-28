@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T09:00:33.597Z",
+ "updated": "2026-12-28T09:29:17.059Z",
  "items": [
+  {
+   "title": "U.S. Strikes Havana to Destroy Drones: What the Released Photos Show",
+   "url": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-28T09:07:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/us-cuba-strike-orange-fixed-wing-drone.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "Lithuania’s first Shahed-type drone takes off from a car roof, with rocket launch tests due in January",
    "url": "https://www.suasnews.com/2026/12/lithuanias-first-shahed-type-drone-takes-off-from-a-car-roof-with-rocket-launch-tests-due-in-january/",
@@ -1643,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La Policía de Birmingham instala drones en los todoterrenos patrulla y dota al Centro de Delincuencia de personal las 24 horas del día, los 7 días de la semana"
-  },
-  {
-   "title": "Heathrow Warned of Reported Drone on 27L Approach as Jets Kept Landing",
-   "url": "https://dronexl.co/2026/12/22/heathrow-27l-drone-report-ba923-unconfirmed/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-22T14:47:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/heathrow-runway-27l.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Heathrow recibió una advertencia sobre un dron avistado en la aproximación 27L mientras los aviones seguían aterrizando"
   }
  ]
 }
