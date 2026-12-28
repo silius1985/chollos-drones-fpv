@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-28T21:35:19.328Z",
+ "updated": "2026-12-28T22:03:37.174Z",
  "items": [
+  {
+   "title": "House of RC 3.0 is here: our biggest release ever",
+   "url": "https://www.suasnews.com/2026/12/house-of-rc-3-0-is-here-our-biggest-release-ever/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-28T21:20:23.000Z",
+   "image": "",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "House of RC 3.0 ya está aquí: nuestro mayor lanzamiento hasta la fecha"
+  },
+  {
+   "title": "Constellation Response Opens Dedicated NDAA Drones Page for Agencies and SAR Teams",
+   "url": "https://www.suasnews.com/2026/12/constellation-response-opens-dedicated-ndaa-drones-page-for-agencies-and-sar-teams/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-28T21:16:17.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Constellation Response abre una página dedicada a los drones NDAA para agencias y equipos de búsqueda y rescate"
+  },
+  {
+   "title": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
+   "url": "https://www.suasnews.com/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-28T21:08:35.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Ficha informativa: El presidente Trump toma medidas decisivas para eliminar la amenaza de drones y misiles de Cuba para el territorio estadounidense"
+  },
   {
    "title": "Drone Hits Iranian Kurdish Camp in Iraq; Party Says Iran Sent Six",
    "url": "https://dronexl.co/2026/12/28/iranian-kurdish-camp-erbil-drone-party-says-six-shaheds/",
@@ -238,7 +271,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-28T09:07:00.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/sesar-innovation-days-utm.webp?fit=400%2C495&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "UXMachines presenta su investigación sobre NOTAM en los SESAR Innovation Days 2026"
@@ -260,7 +293,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-27T22:12:22.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/AForce-Nocturn-NO-02.webp?fit=600%2C341&#038;ssl=1",
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "El primer dron de tipo Shahed de Lituania despega desde el techo de un coche; las pruebas de lanzamiento de cohetes están previstas para enero"
@@ -1621,39 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Wing pide a la FCC que mantenga la autocertificación de los drones y permita la banda ultraancha (UWB) en vuelo"
-  },
-  {
-   "title": "Virginia State Police Ask Drone Pilots to Stay Clear of I-64 Rockslide",
-   "url": "https://dronexl.co/2026/12/23/virginia-state-police-drone-warning-i-64-rockslide/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T10:30:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/i-64-afton-mountain-rockslide-debris.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La Policía Estatal de Virginia pide a los pilotos de drones que se mantengan alejados del desprendimiento de rocas de la I-64"
-  },
-  {
-   "title": "Poland Buys 2,000 Interceptor Drones Sentries Can Launch by Hand",
-   "url": "https://dronexl.co/2026/12/23/poland-maly-lowik-k-crusher-hand-launched-interceptor-order/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T10:16:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/poland-k-crusher-interceptor-drone-rifle.webp",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Polonia compra 2000 drones interceptores que los centinelas pueden lanzar a mano"
-  },
-  {
-   "title": "Ukraine's F-16s Fly Through the Debris of the Drones They Kill",
-   "url": "https://dronexl.co/2026/12/23/ukraine-f-16-drone-debris-damage-belgium-sabena/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T10:02:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukrainian-air-force-f-16am-takeoff.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Los F-16 de Ucrania vuelan entre los restos de los drones que derriban"
   }
  ]
 }
