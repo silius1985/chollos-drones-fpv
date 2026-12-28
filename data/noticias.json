@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T20:05:44.550Z",
+ "updated": "2026-12-28T20:34:33.548Z",
  "items": [
+  {
+   "title": "Taiwan Delays Full Chinese-Parts Ban on Government Drones to 2028",
+   "url": "https://dronexl.co/2026/12/28/taiwan-delays-chinese-drone-parts-ban-2028/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-28T20:10:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/taiwan-economy-minister-kung-ming-hsin-drone-final.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Taiwán retrasa hasta 2028 la prohibición total de componentes chinos en los drones del Gobierno"
+  },
   {
    "title": "Redmond, WA Police Drone Calls Up 25% as Outcome Data Looks Incomplete",
    "url": "https://dronexl.co/2026/12/28/redmond-washington-police-drone-dashboard-data-gap/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El dron ucraniano de carga pesada llega a Estados Unidos: el Vampire K2 supera la prueba Gauntlet 2.5 del Pentágono y su producción se trasladará a Míchigan"
-  },
-  {
-   "title": "Trump’s Transportation Department Launches Drone Program to Modernize Infrastructure Inspections",
-   "url": "https://www.suasnews.com/2026/12/trumps-transportation-department-launches-drone-program-to-modernize-infrastructure-inspections/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-23T07:54:45.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2023/11/skyports-linear-inspection.webp?fit=1024%2C683&#038;ssl=1",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "El Departamento de Transporte de Trump lanza un programa de drones para modernizar las inspecciones de infraestructuras"
   }
  ]
 }
