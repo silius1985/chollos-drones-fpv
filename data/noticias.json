@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T16:30:39.164Z",
+ "updated": "2026-12-28T16:58:54.442Z",
  "items": [
+  {
+   "title": "FCC Grants Windracers Exemption as Restrictions on Foreign Drones Continue",
+   "url": "https://dronelife.com/2026/12/28/fcc-drone-exemptions-windracers/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-28T16:51:04.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/03/Windracers-ULTRA-NORCE-Finland-February-2026-scaled.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La FCC concede una exención a Windracers mientras continúan las restricciones a los drones extranjeros"
+  },
   {
    "title": "News Organizations Sue FAA Over Drone Flight Restrictions Along U.S.-Mexico Border",
    "url": "https://dronelife.com/2026/12/28/faa-border-drone-restrictions-lawsuit/",
@@ -9,7 +20,8 @@
    "date": "2026-12-28T16:22:02.000Z",
    "image": "https://dronelife.com/wp-content/uploads/2026/12/Rust-Colored-Border-Wall-at-Sunset.png",
    "tag": "Normativa",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Organizaciones periodísticas demandan a la FAA por las restricciones a los vuelos de drones a lo largo de la frontera entre EE. UU. y México"
   },
   {
    "title": "Denmark Charges Man Over 3 DJI Drones Allegedly Bought for Terror",
@@ -19,7 +31,8 @@
    "date": "2026-12-28T16:10:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-agras-t40-spray-drone-airworks-front.webp",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Dinamarca acusa a un hombre por tres drones DJI supuestamente comprados para cometer actos terroristas"
   },
   {
    "title": "The Year That Surprised Us: What the Drone Industry Didn’t See Coming in 2026",
@@ -29,7 +42,8 @@
    "date": "2026-12-28T16:01:15.000Z",
    "image": "https://dronelife.com/wp-content/uploads/2026/12/Drone-on-a-Workbench-AI.png",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El año que nos sorprendió: lo que el sector de los drones no vio venir en 2026"
   },
   {
    "title": "Zipline's 4,159 Registered Drones Outnumber American, United Combined",
@@ -1640,17 +1654,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "SOLO DRONES – Espacio aéreo restringido adicional – Ley de Seguridad Nacional (lugares prohibidos), en vigor a partir del 24 de diciembre de 2026"
-  },
-  {
-   "title": "South Carolina Drone Law Starts Jan. 1 With 1,500-Foot Prison Buffer",
-   "url": "https://dronexl.co/2026/12/22/south-carolina-drone-law-act-150-january-1-penalties/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-22T18:28:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/south-carolina-state-house-columbia-drone-law.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "La ley de drones de Carolina del Sur entra en vigor el 1 de enero con una zona de exclusión de 457 metros alrededor de las cárceles"
   }
  ]
 }
