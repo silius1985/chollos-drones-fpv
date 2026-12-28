@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-28T15:33:26.092Z",
+ "updated": "2026-12-28T16:01:55.240Z",
  "items": [
+  {
+   "title": "Zipline's 4,159 Registered Drones Outnumber American, United Combined",
+   "url": "https://dronexl.co/2026/12/28/zipline-4159-drones-faa-registry-more-than-american-united/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-28T15:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/zipline-p2-vtol-drone-hover-docking-tower.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los 4159 drones registrados de Zipline superan en número a los de American Airlines y United Airlines juntos"
+  },
+  {
+   "title": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
+   "url": "https://oscarliang.com/dji-goggles-mods/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-28T12:00:58.000Z",
+   "image": "https://oscarliang.com/wp-content/uploads/2026/12/analog-mod-hack-dji-goggles-3-N3-2-integra-compare.png",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "Comparativa de todos los módulos analógicos para DJI Goggles (G3, N3, G2 e Integra): ¿cuál deberías elegir?"
+  },
   {
    "title": "ideaForge Crosses 1 Million Customer Flights, Outlines 2027 Autonomous UAV Strategy",
    "url": "https://www.suasnews.com/2026/12/ideaforge-crosses-1-million-customer-flights-outlines-2027-autonomous-uav-strategy/",
@@ -272,7 +294,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-27T05:42:49.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/the-flywheel.webp?fit=400%2C505&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Escalado de la propulsión de drones: The Flywheel ofrece hasta 300 000 € a los líderes fundadores"
@@ -1632,28 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Rumanía confía en los F-16 con inhibidores de drones de los aliados, que llegarán en enero"
-  },
-  {
-   "title": "Daegu 'UFO' Video Fits an RQ-170 Better Than a B-2, Korean Paper Says",
-   "url": "https://dronexl.co/2026/12/22/daegu-mystery-aircraft-rq-170-stealth-drone-video/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-22T17:33:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/rq-170-sentinel-stealth-drone-underside-usaf.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Según un periódico coreano, el vídeo del «ovni» de Daegu se corresponde más con un RQ-170 que con un B-2"
-  },
-  {
-   "title": "Gather AI Is Hiring a Contract Deployment Technician",
-   "url": "https://dronexl.co/2026/12/22/gather-ai-is-hiring-a-contract-deployment-technician/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-22T17:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-gather-ai-deployment-technician-contract-20261222.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Gather AI busca un técnico de implementación por contrato"
   }
  ]
 }
