@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-29T18:32:49.088Z",
+ "updated": "2026-12-29T19:01:28.939Z",
  "items": [
+  {
+   "title": "Marysville Police: Man Fired at Drone Before 1-Mile Shelter Alert",
+   "url": "https://dronexl.co/2026/12/29/marysville-washington-police-drone-shot-at-swat-standoff/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T18:50:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-x10-night-flight-thermal-camera.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "DJI Mavic 4 Pro Now Rejects Italy's Zone Map, Developer Says",
+   "url": "https://dronexl.co/2026/12/29/dji-mavic-4-pro-italy-d-flight-zone-map-ed-318/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T18:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mavic-4-pro-hovering-pine-forest-triple-camera.webp",
+   "tag": "DJI",
+   "fpv": false
+  },
   {
    "title": "Army Caps Griffon's 800 Attack Drones at $3,000, Parts Not Included",
    "url": "https://dronexl.co/2026/12/29/griffon-army-800-attack-drones-3000-parts-not-included/",
@@ -1632,28 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Alemania detiene a dos letones por un presunto plan de incendio premeditado contra un fabricante de piezas para drones"
-  },
-  {
-   "title": "Shield AI's Upright X-BAT Engine Run Reveals a Hidden Second Intake",
-   "url": "https://dronexl.co/2026/12/23/shield-ai-x-bat-vertical-engine-run-auxiliary-inlet/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T20:03:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/shield-ai-x-bat-vertical-engine-run-launcher.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El análisis del motor X-BAT de Shield AI en posición vertical revela una segunda toma de aire oculta"
-  },
-  {
-   "title": "Drone safety reporting: Here’s how you can make the skies safer",
-   "url": "https://www.suasnews.com/2026/12/drone-safety-reporting-heres-how-you-can-make-the-skies-safer/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-23T18:53:48.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2019/04/CAA-you-have-control.png?fit=1024%2C702&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Informes de seguridad de drones: He aquí cómo puedes hacer que los cielos sean más seguros"
   }
  ]
 }
