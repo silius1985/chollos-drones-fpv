@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T16:11:02.972Z",
+ "updated": "2026-12-29T16:39:21.556Z",
  "items": [
+  {
+   "title": "Japan's Plan Swaps 30 Future Fighters for 80 Unnamed Combat Drones",
+   "url": "https://dronexl.co/2026/12/29/japan-plan-swaps-30-fighters-80-combat-drones-cca/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T16:10:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/f-15ex-yfq-44a-fury-emerald-flag-formation.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Japón planea sustituir 30 futuros cazas por 80 drones de combate sin nombre"
+  },
   {
    "title": "Hong Kong Tests Heavy-Lift Drone and Two-Ton Cargo eVTOL",
    "url": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El Ejército quiere drones que levanten 136 kg y un plan de producción mensual"
-  },
-  {
-   "title": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
-   "url": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-23T15:14:08.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2020/10/Skydiobridgeinspection1-e1675963771710.png",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "El Departamento de Transporte de EE. UU. pone en marcha un programa de subvenciones de 9 millones de dólares para la inspección de infraestructuras con drones"
   }
  ]
 }
