@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T20:27:47.674Z",
+ "updated": "2026-12-29T20:55:06.566Z",
  "items": [
+  {
+   "title": "FlytPath Asks If DJI Mini 5 Pro Is Still The Best Travel Drone",
+   "url": "https://dronexl.co/2026/12/29/dji-mini-5-pro-after-one-year-flytpath-best-travel-drone-2026/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T20:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/flytpath-dji-mini-5-pro-one-year-thumbnail.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "FlytPath se pregunta si el DJI Mini 5 Pro sigue siendo el mejor dron para viajar"
+  },
   {
    "title": "San Diego Police Wanted These Drone Trucks Before Flock Went Dark",
    "url": "https://dronexl.co/2026/12/29/san-diego-police-drone-trucks-brinc-homeland-security-grant/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La policía dispara mortalmente a un hombre armado tras apuntar con un rifle a un dron del Departamento de Bomberos de Colorado Springs"
-  },
-  {
-   "title": "Buying A New Radio? Maybe You Should Wait! BetaFPV NexRadio 14 Sneaky Peek",
-   "url": "https://oscarliang.com/betafpv-nexradio-14/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-24T00:00:39.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2026/12/BetaFPV-NexRadio-14-Beta-front.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "¿Vas a comprar una emisora nueva? ¡Quizá deberías esperar! Un vistazo furtivo a la BetaFPV NexRadio 14"
   }
  ]
 }
