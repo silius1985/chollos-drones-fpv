@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-29T17:36:15.420Z",
+ "updated": "2026-12-29T18:04:29.757Z",
  "items": [
+  {
+   "title": "Amazon's Tallahassee Drones Are Flying, Six Weeks After First Target",
+   "url": "https://dronexl.co/2026/12/29/amazon-prime-air-tallahassee-drone-delivery-launch/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T17:50:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drones-launch-pad-departure.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Los drones de Amazon en Tallahassee vuelan, seis semanas después del primer objetivo"
+  },
+  {
+   "title": "IDF Sets a 1 Million Drone Goal, 8 Months After Seeking 12,000",
+   "url": "https://dronexl.co/2026/12/29/idf-robotics-branch-one-million-drones-2028/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T17:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/israeli-soldier-flying-quadcopter-sunset.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Las FDI se fijan el objetivo de 1 millón de drones, 8 meses después de buscar 12 000"
+  },
   {
    "title": "The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters",
    "url": "https://dronelife.com/2026/12/29/distributed-drone-manufacturing-firestorm-labs/",
@@ -9,7 +31,8 @@
    "date": "2026-12-29T17:13:17.000Z",
    "image": "https://dronelife.com/wp-content/uploads/2026/12/xCell-1.jpg",
    "tag": "Normativa",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Las nuevas reglas de la guerra con drones: por qué importa dónde se fabrican los drones"
   },
   {
    "title": "SES AI's 250,000-Cell Drone Battery Deal Is Firm for Only 20,000",
@@ -19,7 +42,8 @@
    "date": "2026-12-29T17:13:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/us-drone-dominance-program-seal.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El acuerdo de SES AI para suministrar baterías de 250 000 celdas para drones solo es firme para 20 000"
   },
   {
    "title": "Airbound Is Hiring a Facility & Admin Associate in Hoskote",
@@ -29,7 +53,8 @@
    "date": "2026-12-29T17:00:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-airbound-facility-and-admin-associate-20261229.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Airbound busca un/a empleado/a de instalaciones y administración en Hoskote"
   },
   {
    "title": "AeroVironment Can't Name Its $315M Buyer. Records Hint at Air Force",
@@ -506,17 +531,6 @@
    "title_es": "EE. UU. ataca el puerto de La Habana por un «programa de drones ofensivos»: Rubio muestra un Skywalker X8 de hace una década"
   },
   {
-   "title": "U.S. Strikes Havana to Destroy Drones: What the Released Photos Show",
-   "url": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-28T09:07:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/us-cuba-strike-orange-fixed-wing-drone.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Estados Unidos ataca La Habana para destruir drones: lo que muestran las fotos publicadas"
-  },
-  {
    "title": "UXMachines presents NOTAM research at SESAR Innovation Days 2026",
    "url": "https://www.suasnews.com/2026/12/uxmachines-presents-notam-research-at-sesar-innovation-days-2026/",
    "source": "sUAS News",
@@ -526,6 +540,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "UXMachines presenta su investigación sobre NOTAM en los SESAR Innovation Days 2026"
+  },
+  {
+   "title": "U.S. Strikes Havana to Destroy Drones: What the Released Photos Show",
+   "url": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-28T09:07:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/us-cuba-strike-orange-fixed-wing-drone.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Estados Unidos ataca La Habana para destruir drones: lo que muestran las fotos publicadas"
   },
   {
    "title": "Lithuania’s first Shahed-type drone takes off from a car roof, with rocket launch tests due in January",
@@ -1629,28 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Se han encontrado chips para robots de Nvidia en drones iraníes dirigidos contra las fuerzas estadounidenses: NYT"
-  },
-  {
-   "title": "FCC Orders End to Sales of 9 DJI-Linked Brands and XAG, Citing DroneXL",
-   "url": "https://dronexl.co/2026/12/23/fcc-bans-dji-white-label-drones-xag-imports/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T17:59:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2025/11/DSCF2901.jpg",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La FCC ordena el cese de las ventas de 9 marcas vinculadas a DJI y de XAG, según DroneXL"
-  },
-  {
-   "title": "Serbia Blast That Killed 20 Tied to Suspected GRU Drone Attack: NYT",
-   "url": "https://dronexl.co/2026/12/23/serbia-prva-iskra-explosion-drone-attack-russia-gru-nyt/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T17:45:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/baric-serbia-explosives-plant-sava-aerial.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La explosión en Serbia que mató a 20 personas está relacionada con un presunto ataque con drones del GRU: NYT"
   }
  ]
 }
