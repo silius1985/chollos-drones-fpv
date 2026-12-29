@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-29T17:07:44.747Z",
+ "updated": "2026-12-29T17:36:15.420Z",
  "items": [
+  {
+   "title": "The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters",
+   "url": "https://dronelife.com/2026/12/29/distributed-drone-manufacturing-firestorm-labs/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-29T17:13:17.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/xCell-1.jpg",
+   "tag": "Normativa",
+   "fpv": false
+  },
+  {
+   "title": "SES AI's 250,000-Cell Drone Battery Deal Is Firm for Only 20,000",
+   "url": "https://dronexl.co/2026/12/29/ses-ai-250000-drone-battery-cells-20000-firm-order/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T17:13:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/us-drone-dominance-program-seal.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
+  {
+   "title": "Airbound Is Hiring a Facility & Admin Associate in Hoskote",
+   "url": "https://dronexl.co/2026/12/29/airbound-is-hiring-a-facility-and-admin-associate-in-hoskote/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-airbound-facility-and-admin-associate-20261229.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "AeroVironment Can't Name Its $315M Buyer. Records Hint at Air Force",
    "url": "https://dronexl.co/2026/12/29/aerovironment-unnamed-315-million-buyer-air-force-seminole/",
@@ -476,17 +506,6 @@
    "title_es": "EE. UU. ataca el puerto de La Habana por un «programa de drones ofensivos»: Rubio muestra un Skywalker X8 de hace una década"
   },
   {
-   "title": "UXMachines presents NOTAM research at SESAR Innovation Days 2026",
-   "url": "https://www.suasnews.com/2026/12/uxmachines-presents-notam-research-at-sesar-innovation-days-2026/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-28T09:07:00.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/sesar-innovation-days-utm.webp?fit=400%2C495&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "UXMachines presenta su investigación sobre NOTAM en los SESAR Innovation Days 2026"
-  },
-  {
    "title": "U.S. Strikes Havana to Destroy Drones: What the Released Photos Show",
    "url": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/",
    "source": "DroneXL",
@@ -496,6 +515,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Estados Unidos ataca La Habana para destruir drones: lo que muestran las fotos publicadas"
+  },
+  {
+   "title": "UXMachines presents NOTAM research at SESAR Innovation Days 2026",
+   "url": "https://www.suasnews.com/2026/12/uxmachines-presents-notam-research-at-sesar-innovation-days-2026/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-28T09:07:00.000Z",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/sesar-innovation-days-utm.webp?fit=400%2C495&#038;ssl=1",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "UXMachines presenta su investigación sobre NOTAM en los SESAR Innovation Days 2026"
   },
   {
    "title": "Lithuania’s first Shahed-type drone takes off from a car roof, with rocket launch tests due in January",
@@ -1621,39 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La explosión en Serbia que mató a 20 personas está relacionada con un presunto ataque con drones del GRU: NYT"
-  },
-  {
-   "title": "DJI Mavic 4 Pro Kits Cost More, and Only One Arrives by Christmas",
-   "url": "https://dronexl.co/2026/12/23/dji-mavic-4-pro-amazon-christmas-fly-more-combo-2830-creator-3679/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T17:33:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mavic-4-pro-hovering-pine-forest-triple-camera.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Los kits del DJI Mavic 4 Pro cuestan más y solo uno llegará para Navidad"
-  },
-  {
-   "title": "Anduril Is Hiring a Radar Engineer for Air Defense in Irvine",
-   "url": "https://dronexl.co/2026/12/23/anduril-is-hiring-a-radar-engineer-for-air-defense-in-irvine/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T17:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-anduril-industries-radar-engineer-air-defense-20261223.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Anduril busca un ingeniero de radares para defensa aérea en Irvine"
-  },
-  {
-   "title": "Idaho City Halts New Drone Delivery Facilities as Local Concerns Mount",
-   "url": "https://dronelife.com/2026/12/23/nampa-drone-delivery-moratorium/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-23T15:29:34.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2023/10/Amazon-drone-delivery-5-scaled.jpg",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Idaho City frena las nuevas instalaciones de entrega con drones ante el aumento de las preocupaciones locales"
   }
  ]
 }
