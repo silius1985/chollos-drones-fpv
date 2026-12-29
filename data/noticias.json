@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T13:01:20.179Z",
+ "updated": "2026-12-29T13:20:13.065Z",
  "items": [
+  {
+   "title": "DJI backs proposed European Trusted Drone Label, calls for evidence-based security standards",
+   "url": "https://dronedj.com/2026/12/29/dji-drone-security-europe-etdl/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-29T13:02:38.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mavic-4-pro-drone-gun-shot-down-alabama.jpg?quality=82&#038;strip=all&#038;w=1201",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI respalda la propuesta de la Etiqueta Europea de Drones de Confianza y pide normas de seguridad basadas en evidencias"
+  },
   {
    "title": "DJI’s SkyPixel contest returns with over $260,000 in prizes",
    "url": "https://dronedj.com/2026/12/29/dji-skypixel-2027-photography-contest/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El director ejecutivo de Skydio afirma que los manifestantes contra los drones tienen razón en algunas cosas, pero se equivocan en otras"
-  },
-  {
-   "title": "Quantum Systems Hits $11 Billion Valuation, Keeps Round Size Quiet",
-   "url": "https://dronexl.co/2026/12/23/quantum-systems-11-billion-valuation-series-d-extension/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T10:58:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/quantum-systems-vector-ai-test-flight.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Quantum Systems alcanza una valoración de 11 000 millones de dólares y no revela el importe de la ronda de financiación"
   }
  ]
 }
