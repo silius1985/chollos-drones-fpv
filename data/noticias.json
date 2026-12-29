@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T19:29:31.711Z",
+ "updated": "2026-12-29T19:58:08.466Z",
  "items": [
+  {
+   "title": "Amazon Starts Iowa Drone Delivery Early. No Sound Study Posted Yet",
+   "url": "https://dronexl.co/2026/12/29/amazon-bondurant-iowa-drone-delivery-starts-early/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T19:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/amazon-mk30-drone-package-loading-launch-pad.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Amazon empieza antes de lo previsto las entregas con drones en Iowa. Aún no se ha publicado ningún estudio sobre el ruido"
+  },
   {
    "title": "Drone Gave Crews First Look Inside Illinois Acetylene Plant",
    "url": "https://dronexl.co/2026/12/29/charleston-illinois-acetylene-plant-thermal-drone/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El CGRI se atribuye el derribo del decimotercer dron MQM-170 estadounidense, el octavo para la Fuerza Aeroespacial"
-  },
-  {
-   "title": "Tennessee Bill Would Make Prison Drone Flights a Felony",
-   "url": "https://dronexl.co/2026/12/23/tennessee-sb-33-prison-drone-felony-hatcher/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T20:45:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/tennessee-state-capitol-nashville-sb-33-prison-drone-bill.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un proyecto de ley de Tennessee tipificaría como delito grave los vuelos de drones en prisiones"
   }
  ]
 }
