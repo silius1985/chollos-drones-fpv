@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T12:23:17.700Z",
+ "updated": "2026-12-29T12:51:34.658Z",
  "items": [
+  {
+   "title": "DJI’s SkyPixel contest returns with over $260,000 in prizes",
+   "url": "https://dronedj.com/2026/12/29/dji-skypixel-2027-photography-contest/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-29T12:36:40.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-SkyPixel-12th-annual-contest-2027.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El concurso SkyPixel de DJI vuelve con más de 260 000 $ en premios"
+  },
   {
    "title": "Q&A Livestream - December 28, 2026",
    "url": "https://www.youtube.com/watch?v=8FGxKMdg0QM",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Quantum Systems alcanza una valoración de 11 000 millones de dólares y no revela el importe de la ronda de financiación"
-  },
-  {
-   "title": "Wing Asks FCC to Keep Drone Self-Certification and Allow Airborne UWB",
-   "url": "https://dronexl.co/2026/12/23/wing-fcc-carr-meeting-uwb-drones-sdoc-certification/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T10:44:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-drone-walmart-box-overcast-sky.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Wing pide a la FCC que mantenga la autocertificación de los drones y permita la banda ultraancha (UWB) en vuelo"
   }
  ]
 }
