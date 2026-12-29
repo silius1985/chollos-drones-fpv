@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-29T07:57:14.486Z",
+ "updated": "2026-12-29T08:26:06.016Z",
  "items": [
+  {
+   "title": "Q&A Livestream - December 28, 2026",
+   "url": "https://www.youtube.com/watch?v=8FGxKMdg0QM",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-29T03:11:32.000Z",
+   "image": "https://www.youtube.com/v/8FGxKMdg0QM?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Sesión de preguntas y respuestas en directo - 28 de diciembre de 2026"
+  },
   {
    "title": "House of RC 3.0 is here: our biggest release ever",
    "url": "https://www.suasnews.com/2026/12/house-of-rc-3-0-is-here-our-biggest-release-ever/",
@@ -319,18 +331,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El sheriff de Putnam cierra la denuncia por drones detectados a más de 400 pies de altura"
-  },
-  {
-   "title": "Q&A Livestream - December 27, 2026",
-   "url": "https://www.youtube.com/watch?v=X_lS2HVuvLk",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-27T20:11:29.000Z",
-   "image": "https://www.youtube.com/v/X_lS2HVuvLk?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Sesión de preguntas y respuestas en directo - 27 de diciembre de 2026"
   },
   {
    "title": "Likely Russian Drone Carried a Warhead Into Poland and Exploded",
