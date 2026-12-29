@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T19:01:28.939Z",
+ "updated": "2026-12-29T19:29:31.711Z",
  "items": [
+  {
+   "title": "Drone Gave Crews First Look Inside Illinois Acetylene Plant",
+   "url": "https://dronexl.co/2026/12/29/charleston-illinois-acetylene-plant-thermal-drone/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T19:10:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/dji-matrice-4t-thermal-camera-commercial-uav-expo.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un dron permitió a los equipos ver por primera vez el interior de la planta de acetileno de Illinois"
+  },
   {
    "title": "Marysville Police: Man Fired at Drone Before 1-Mile Shelter Alert",
    "url": "https://dronexl.co/2026/12/29/marysville-washington-police-drone-shot-at-swat-standoff/",
@@ -9,7 +20,8 @@
    "date": "2026-12-29T18:50:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-x10-night-flight-thermal-camera.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Policía de Marysville: un hombre disparó a un dron antes de la alerta de refugio a 1,6 km"
   },
   {
    "title": "DJI Mavic 4 Pro Now Rejects Italy's Zone Map, Developer Says",
@@ -19,7 +31,8 @@
    "date": "2026-12-29T18:30:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mavic-4-pro-hovering-pine-forest-triple-camera.webp",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El DJI Mavic 4 Pro ahora rechaza el mapa de zonas de Italia, según el desarrollador"
   },
   {
    "title": "Army Caps Griffon's 800 Attack Drones at $3,000, Parts Not Included",
@@ -1641,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un proyecto de ley de Tennessee tipificaría como delito grave los vuelos de drones en prisiones"
-  },
-  {
-   "title": "Germany Holds 2 Latvians In Alleged Arson Plot On Drone Parts Maker",
-   "url": "https://dronexl.co/2026/12/23/germany-latvians-arrested-arson-plot-drone-parts-firm/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T20:30:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/lka-baden-wuerttemberg-stuttgart-headquarters.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Alemania detiene a dos letones por un presunto plan de incendio premeditado contra un fabricante de piezas para drones"
   }
  ]
 }
