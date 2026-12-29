@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T13:49:14.674Z",
+ "updated": "2026-12-29T14:17:35.404Z",
  "items": [
+  {
+   "title": "DJI Dock 4 gets new firmware update focused on regulatory compliance",
+   "url": "https://dronedj.com/2026/12/29/dock-4-new-firmware-dji/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-29T13:57:20.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/10/dji-dock-4-matrice-5td-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La DJI Dock 4 recibe una nueva actualización de «firmware» centrada en el cumplimiento de la normativa"
+  },
   {
    "title": "DJI makes Osmo Nano camera easier to manage with new update",
    "url": "https://dronedj.com/2026/12/29/dji-nano-camera-firmware-osmo/",
@@ -24,6 +35,17 @@
    "title_es": "DJI lanza un nuevo «firmware» para el dron Neo 2 y sus accesorios"
   },
   {
+   "title": "Ondas Secures $15 Million Follow-On Order for Combat-Proven IRONWAVE",
+   "url": "https://www.suasnews.com/2026/12/ondas-secures-15-million-follow-on-order-for-combat-proven-ironwave/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-29T13:31:39.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Ondas consigue un pedido adicional de 15 millones de dólares para su sistema IRONWAVE, probado en combate"
+  },
+  {
    "title": "Rose Bowl Drone Ban Starts Dec. 30, Two Days Before the Rose Parade",
    "url": "https://dronexl.co/2026/12/29/rose-parade-rose-bowl-drone-ban-december-30-pasadena/",
    "source": "DroneXL",
@@ -33,6 +55,17 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "La prohibición de drones en el Rose Bowl entra en vigor el 30 de diciembre, dos días antes del Desfile de las Rosas"
+  },
+  {
+   "title": "Free calculators show when an inspection drone should carry its fibre instead of dragging a cable",
+   "url": "https://www.suasnews.com/2026/12/free-calculators-show-when-an-inspection-drone-should-carry-its-fibre-instead-of-dragging-a-cable/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-29T13:26:05.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Las calculadoras gratuitas muestran cuándo un dron de inspección debe llevar su fibra en lugar de arrastrar un cable"
   },
   {
    "title": "DJI backs proposed European Trusted Drone Label, calls for evidence-based security standards",
@@ -272,7 +305,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-28T11:02:40.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/ankit-ideaforge.webp?fit=600%2C393&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "ideaForge supera el millón de vuelos de clientes y presenta su estrategia de UAV autónomos para 2027"
@@ -327,7 +360,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-28T09:10:16.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/Cuban-X8.webp?fit=745%2C385&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "EE. UU. ataca el puerto de La Habana por un «programa de drones ofensivos»: Rubio muestra un Skywalker X8 de hace una década"
@@ -1621,39 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Ankeny, Iowa, vota 5-0 en contra del acuerdo de 10,4 millones de dólares con Axon que incluía drones"
-  },
-  {
-   "title": "Amazon Prime Air Reaches Richmond a Day After Nampa Froze New Hubs",
-   "url": "https://dronexl.co/2026/12/23/amazon-prime-air-richmond-virginia-drone-delivery-launch/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T13:15:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/amazon-prime-air-mk30-launch-site-takeoff.webp",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "Amazon Prime Air llega a Richmond un día después de que Nampa congelara los nuevos centros"
-  },
-  {
-   "title": "U.S. Weighs Hitting Cuba's Reported Russian and Iranian Drones",
-   "url": "https://dronexl.co/2026/12/23/us-cuba-strike-planning-drones-russia-iran-nyt/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T13:02:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/marines-m240b-live-fire-guantanamo-bay-cuba.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Estados Unidos baraja la posibilidad de atacar los drones rusos e iraníes que, según se informa, hay en Cuba"
-  },
-  {
-   "title": "Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology",
-   "url": "https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-23T13:00:19.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/MiYalet3-scaled-e1797958410358.png",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Investigadores checos prueban con éxito la tecnología de drones autónomos de ala basculante"
   }
  ]
 }
