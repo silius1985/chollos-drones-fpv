@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:51:47.484Z",
+ "updated": "2026-12-29T10:20:39.765Z",
  "items": [
   {
    "title": "Q&A Livestream - December 28, 2026",
@@ -1271,6 +1271,28 @@
    "title_es": "Litchi vuelve con la planificación 3D para el Mini 5 Pro y el Mavic 4 Pro"
   },
   {
+   "title": "BRINC promises 96% uptime with new Responder drone upgrade",
+   "url": "https://dronedj.com/2026/12/23/brinc-battery-swapping-dfr-drone/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-24T07:31:20.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/08/brinc-echodyne.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "BRINC promete un tiempo de actividad del 96 % con la nueva actualización del dron Responder"
+  },
+  {
+   "title": "DJI Osmo Mobile 9 takes smartphone tracking to another level",
+   "url": "https://dronedj.com/2026/12/23/dji-osmo-mobile-9-price/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-24T07:30:51.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-osmo-mobile-9-gimbal-buy-price.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El DJI Osmo Mobile 9 lleva el seguimiento con el teléfono móvil a otro nivel"
+  },
+  {
    "title": "Armed Man Fatally Shot by Police After Aiming Rifle at Colorado Springs DFR Drone",
    "url": "https://www.suasnews.com/2026/12/armed-man-fatally-shot-by-police-after-aiming-rifle-at-colorado-springs-dfr-drone/",
    "source": "sUAS News",
@@ -1535,17 +1557,6 @@
    "title_es": "Dubuque aprueba el acuerdo de drones de Axon por 4 votos a 3 la noche en que Ankeny dijo que no"
   },
   {
-   "title": "DJI Osmo Mobile 9 takes smartphone tracking to another level",
-   "url": "https://dronedj.com/2026/12/23/dji-osmo-mobile-9-price/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-23T13:30:51.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-osmo-mobile-9-gimbal-buy-price.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Osmo Mobile 9 lleva el seguimiento con el teléfono móvil a otro nivel"
-  },
-  {
    "title": "Ankeny, Iowa Votes 5-0 Against $10.4M Axon Deal That Bundled Drones",
    "url": "https://dronexl.co/2026/12/23/ankeny-iowa-rejects-10-4m-axon-drone-first-responder-deal/",
    "source": "DroneXL",
@@ -1588,17 +1599,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Investigadores checos prueban con éxito la tecnología de drones autónomos de ala basculante"
-  },
-  {
-   "title": "BRINC promises 96% uptime with new Responder drone upgrade",
-   "url": "https://dronedj.com/2026/12/23/brinc-battery-swapping-dfr-drone/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-23T12:31:20.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/08/brinc-echodyne.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "BRINC promete un tiempo de actividad del 96 % con la nueva actualización del dron Responder"
   },
   {
    "title": "DJI Neo Is Back at $139 on Amazon, but It Arrives After Christmas",
