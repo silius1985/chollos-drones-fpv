@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-29T18:04:29.757Z",
+ "updated": "2026-12-29T18:32:49.088Z",
  "items": [
+  {
+   "title": "Army Caps Griffon's 800 Attack Drones at $3,000, Parts Not Included",
+   "url": "https://dronexl.co/2026/12/29/griffon-army-800-attack-drones-3000-parts-not-included/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T18:10:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-soldier-preps-fpv-attack-drone-schofield-barracks.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Ejército fija el precio de los 800 drones de ataque Griffon en 3000 $, sin incluir las piezas"
+  },
+  {
+   "title": "Tech Worth Keeping After the Hype: My Favorites for 2027",
+   "url": "https://dronexl.co/2026/12/29/tech-worth-keeping-after-the-hype-2027-mihail-svilenov/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T18:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/tech-worth-keeping-2027-mihail-svilenov-cover.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Tecnología que merece la pena conservar después del «hype»: mis favoritas para 2027"
+  },
   {
    "title": "Amazon's Tallahassee Drones Are Flying, Six Weeks After First Target",
    "url": "https://dronexl.co/2026/12/29/amazon-prime-air-tallahassee-drone-delivery-launch/",
@@ -1632,28 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Informes de seguridad de drones: He aquí cómo puedes hacer que los cielos sean más seguros"
-  },
-  {
-   "title": "USDOT Opens $9M Drone Inspection Grants: Up To 15 Awards, No DJI",
-   "url": "https://dronexl.co/2026/12/23/usdot-diig-drone-inspection-grants-open-15-awards-february-2027/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T18:28:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/skydio-x10-power-line-inspection.jpg",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El Departamento de Transporte de EE. UU. abre convocatorias de subvenciones de 9 millones de dólares para inspecciones con drones: hasta 15 adjudicaciones, sin DJI"
-  },
-  {
-   "title": "Nvidia Robot Chips Found in Iranian Drones Aimed at U.S. Forces: NYT",
-   "url": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T18:15:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/nvidia-jetson-agx-thor-iranian-drones-cover.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Se han encontrado chips para robots de Nvidia en drones iraníes dirigidos contra las fuerzas estadounidenses: NYT"
   }
  ]
 }
