@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T16:59:24.669Z",
+ "updated": "2026-12-29T17:07:44.747Z",
  "items": [
+  {
+   "title": "AeroVironment Can't Name Its $315M Buyer. Records Hint at Air Force",
+   "url": "https://dronexl.co/2026/12/29/aerovironment-unnamed-315-million-buyer-air-force-seminole/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T16:50:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/air-force-airman-launches-aerovironment-rq-20b-puma.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "AeroVironment no puede revelar quién es su comprador de 315 millones de dólares. Los registros apuntan a la Fuerza Aérea"
+  },
   {
    "title": "DJI Convinces Arbitrators 3D Printer Maker Bambu Lab Is a Rival",
    "url": "https://dronexl.co/2026/12/29/dji-bambu-lab-non-compete-ruling-three-ex-employees/",
@@ -1643,17 +1654,6 @@
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "Idaho City frena las nuevas instalaciones de entrega con drones ante el aumento de las preocupaciones locales"
-  },
-  {
-   "title": "Montgomery, Ala. Council Pushes $56.5M Axon Drone Vote Past Jan. 1",
-   "url": "https://dronexl.co/2026/12/23/montgomery-alabama-axon-drone-vote-delayed-january/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T15:28:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/montgomery-city-council-axon-drone-vote-delayed-january.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Ayuntamiento de Montgomery, Alabama, impulsa la votación de 56,5 millones de dólares para drones de Axon después del 1 de enero"
   }
  ]
 }
