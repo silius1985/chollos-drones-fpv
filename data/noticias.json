@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T14:17:35.404Z",
+ "updated": "2026-12-29T14:45:56.015Z",
  "items": [
+  {
+   "title": "DJI's Update Guarantee Ends Dec. 31 for Mini 4 Pro, Air 3, Mavic 3",
+   "url": "https://dronexl.co/2026/12/29/dji-guaranteed-software-updates-december-31-2026/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T14:10:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-air-3-hovering-autumn-trees.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La garantía de actualización de DJI finaliza el 31 de diciembre para los modelos Mini 4 Pro, Air 3 y Mavic 3"
+  },
   {
    "title": "DJI Dock 4 gets new firmware update focused on regulatory compliance",
    "url": "https://dronedj.com/2026/12/29/dock-4-new-firmware-dji/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Dubuque aprueba el acuerdo de drones de Axon por 4 votos a 3 la noche en que Ankeny dijo que no"
-  },
-  {
-   "title": "Ankeny, Iowa Votes 5-0 Against $10.4M Axon Deal That Bundled Drones",
-   "url": "https://dronexl.co/2026/12/23/ankeny-iowa-rejects-10-4m-axon-drone-first-responder-deal/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T13:29:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-operator-radio-drone-feed.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Ankeny, Iowa, vota 5-0 en contra del acuerdo de 10,4 millones de dólares con Axon que incluía drones"
   }
  ]
 }
