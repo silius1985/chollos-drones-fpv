@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:23:50.477Z",
+ "updated": "2026-12-29T21:52:00.401Z",
  "items": [
   {
    "title": "Apple Valley Police to Fly Their Own Drones Instead of Borrowing",
@@ -9,7 +9,8 @@
    "date": "2026-12-29T20:50:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/anne-arundel-police-drone-training-flight.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "La Policía de Apple Valley volará sus propios drones en lugar de pedírselos prestados a otros"
   },
   {
    "title": "FlytPath Asks If DJI Mini 5 Pro Is Still The Best Travel Drone",
@@ -19,7 +20,8 @@
    "date": "2026-12-29T20:30:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/flytpath-dji-mini-5-pro-one-year-thumbnail.webp",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "FlytPath se pregunta si el DJI Mini 5 Pro sigue siendo el mejor dron para viajar"
   },
   {
    "title": "San Diego Police Wanted These Drone Trucks Before Flock Went Dark",
