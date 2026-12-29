@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-29T13:20:13.065Z",
+ "updated": "2026-12-29T13:49:14.674Z",
  "items": [
+  {
+   "title": "DJI makes Osmo Nano camera easier to manage with new update",
+   "url": "https://dronedj.com/2026/12/29/dji-nano-camera-firmware-osmo/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-29T13:46:43.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/09/dji-osmo-nano-camera-firmware-update.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI facilita el manejo de la cámara Osmo Nano con una nueva actualización"
+  },
+  {
+   "title": "DJI rolls out new firmware for Neo 2 drone and accessories",
+   "url": "https://dronedj.com/2026/12/29/neo-2-firmware-dji-drone/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-29T13:37:29.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/04/dji-neo-2-selfie-drone-firmware-update.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI lanza un nuevo «firmware» para el dron Neo 2 y sus accesorios"
+  },
+  {
+   "title": "Rose Bowl Drone Ban Starts Dec. 30, Two Days Before the Rose Parade",
+   "url": "https://dronexl.co/2026/12/29/rose-parade-rose-bowl-drone-ban-december-30-pasadena/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T13:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/rose-bowl-stadium-pasadena-aerial.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "La prohibición de drones en el Rose Bowl entra en vigor el 30 de diciembre, dos días antes del Desfile de las Rosas"
+  },
   {
    "title": "DJI backs proposed European Trusted Drone Label, calls for evidence-based security standards",
    "url": "https://dronedj.com/2026/12/29/dji-drone-security-europe-etdl/",
@@ -1621,39 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Investigadores checos prueban con éxito la tecnología de drones autónomos de ala basculante"
-  },
-  {
-   "title": "DJI Neo Is Back at $139 on Amazon, but It Arrives After Christmas",
-   "url": "https://dronexl.co/2026/12/23/dji-neo-139-amazon-again-mini-5-pro-bundle-deals-end/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T12:28:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-neo-palm-forest-trail-139-black-friday.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Neo vuelve a estar a 139 $ en Amazon, pero no llegará hasta después de Navidad"
-  },
-  {
-   "title": "Secret Service Reviews Doral Drone Report on G20 Ban's Last Day",
-   "url": "https://dronexl.co/2026/12/23/secret-service-doral-drone-day-after-g20-tfr/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T12:14:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/secret-service-vehicle-inspection-team-truck.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "El Servicio Secreto revisa el informe sobre el dron de Doral en el último día de la prohibición del G20"
-  },
-  {
-   "title": "Skydio CEO Says Drone Protesters Have a Point, and Some Facts Wrong",
-   "url": "https://dronexl.co/2026/12/23/skydio-adam-bry-san-mateo-protest-ice-israel-flock/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T11:59:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-docks-rooftop-three-units.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El director ejecutivo de Skydio afirma que los manifestantes contra los drones tienen razón en algunas cosas, pero se equivocan en otras"
   }
  ]
 }
