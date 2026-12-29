@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T16:39:21.556Z",
+ "updated": "2026-12-29T16:59:24.669Z",
  "items": [
+  {
+   "title": "DJI Convinces Arbitrators 3D Printer Maker Bambu Lab Is a Rival",
+   "url": "https://dronexl.co/2026/12/29/dji-bambu-lab-non-compete-ruling-three-ex-employees/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T16:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/bambu-lab-3d-printers-studio-51-drones.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI convence a los árbitros de que el fabricante de impresoras 3D Bambu Lab es un competidor"
+  },
   {
    "title": "Japan's Plan Swaps 30 Future Fighters for 80 Unnamed Combat Drones",
    "url": "https://dronexl.co/2026/12/29/japan-plan-swaps-30-fighters-80-combat-drones-cca/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El Ayuntamiento de Montgomery, Alabama, impulsa la votación de 56,5 millones de dólares para drones de Axon después del 1 de enero"
-  },
-  {
-   "title": "Army Wants Drones That Lift 300 Pounds and a Monthly Production Plan",
-   "url": "https://dronexl.co/2026/12/23/army-jtaars-autonomous-resupply-drones-300-pound-payload/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T15:15:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-trv-150-resupply-drone-mres-fort-drum.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Ejército quiere drones que levanten 136 kg y un plan de producción mensual"
   }
  ]
 }
