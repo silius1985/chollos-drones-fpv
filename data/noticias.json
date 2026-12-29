@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T14:45:56.015Z",
+ "updated": "2026-12-29T15:14:17.113Z",
  "items": [
+  {
+   "title": "Griffon Wins $354M in Army Drone Orders, Led by Its Target Drone",
+   "url": "https://dronexl.co/2026/12/29/griffon-aerospace-army-drone-marketplace-orders-354-million/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-29T14:50:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/griffon-mqm-170-outlaw-super-garuda-shield-flight.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Griffon se adjudica 354 millones de dólares en pedidos de drones para el Ejército, gracias a su dron diana"
+  },
   {
    "title": "DJI's Update Guarantee Ends Dec. 31 for Mini 4 Pro, Air 3, Mavic 3",
    "url": "https://dronexl.co/2026/12/29/dji-guaranteed-software-updates-december-31-2026/",
@@ -1643,17 +1654,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "La FAA no tiene previsto celebrar la reunión sobre la tirolina que desea una concejala de Phoenix"
-  },
-  {
-   "title": "Dubuque Approves Axon Drone Deal 4-3 the Night Ankeny Said No",
-   "url": "https://dronexl.co/2026/12/23/dubuque-axon-drone-contract-4-3-vote-ankeny/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-23T13:44:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-dock-x10-rooftop-dfr.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Dubuque aprueba el acuerdo de drones de Axon por 4 votos a 3 la noche en que Ankeny dijo que no"
   }
  ]
 }
