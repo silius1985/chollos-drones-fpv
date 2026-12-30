@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T19:19:15.511Z",
+ "updated": "2026-12-30T19:47:39.536Z",
  "items": [
+  {
+   "title": "Benton County's $1.7M Skydio F10 Deal Starts in 2028, Mostly Software",
+   "url": "https://dronexl.co/2026/12/30/benton-county-skydio-f10-axon-1-7-million-2028/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T19:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/skydio-f10-drone-robotic-arm-dock.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El contrato de 1,7 millones de dólares del condado de Benton con Skydio F10 comienza en 2028 y se centra principalmente en el «software»"
+  },
   {
    "title": "DJI says goodbye to four drones that changed commercial flying",
    "url": "https://dronedj.com/2026/12/30/dji-phantom-4-drone-support/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Feliz Navidad de parte de DroneXL, y gracias por leernos"
-  },
-  {
-   "title": "Sheriff: 300 Amazon Drone Flights a Day Expected, Complaints to FAA",
-   "url": "https://dronexl.co/2026/12/24/amazon-drones-hanover-county-sheriff-300-flights-a-day-faa/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T22:14:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amazon-mk30-drone-over-suburban-homes-dolton.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Sheriff: Se esperan 300 vuelos de drones de Amazon al día, quejas a la FAA"
   }
  ]
 }
