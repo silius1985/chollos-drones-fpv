@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T11:01:32.909Z",
+ "updated": "2026-12-30T11:30:09.148Z",
  "items": [
+  {
+   "title": "DJI Mini 5 Pro owners, it’s time for a software check",
+   "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-30T11:16:45.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mini-5-pro-fcc-ban-military-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "Propietarios del DJI Mini 5 Pro, es hora de comprobar el «software»"
+  },
+  {
+   "title": "OpenAI Codex Helps Design a 65 mm Drone and Its Flight Controller",
+   "url": "https://dronexl.co/2026/12/30/openai-codex-lantern-65-indoor-drone-design/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T10:02:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/lantern-65-indoor-quadcopter-parts-layout.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "OpenAI Codex ayuda a diseñar un dron de 65 mm y su controlador de vuelo"
+  },
   {
    "title": "DJI Dock 4 gets new firmware update focused on regulatory compliance",
    "url": "https://dronedj.com/2026/12/29/dock-4-new-firmware-dji/",
@@ -1632,28 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Según los datos de Denton, los tres centros de drones se encuentran a menos de 91 metros de las viviendas."
-  },
-  {
-   "title": "Litchi Returns With 3D Planning for Mini 5 Pro and Mavic 4 Pro",
-   "url": "https://dronexl.co/2026/12/24/litchi-hub-relaunch-plans/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T10:03:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/litchi-hub-3d-area-mapping-chateau.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Litchi vuelve con la planificación 3D para el Mini 5 Pro y el Mavic 4 Pro"
-  },
-  {
-   "title": "BRINC promises 96% uptime with new Responder drone upgrade",
-   "url": "https://dronedj.com/2026/12/23/brinc-battery-swapping-dfr-drone/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-24T07:31:20.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2024/08/brinc-echodyne.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "BRINC promete un tiempo de actividad del 96 % con la nueva actualización del dron Responder"
   }
  ]
 }
