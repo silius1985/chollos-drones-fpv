@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T20:16:06.185Z",
+ "updated": "2026-12-30T20:35:37.496Z",
  "items": [
+  {
+   "title": "Matternet's First Annual Report Says Its Cash Runs Out Within a Year",
+   "url": "https://dronexl.co/2026/12/30/matternet-10-k-going-concern-cash-one-year-fiscal-2026/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T20:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/matternet-m3-drone-rooftop-dock-hover.webp",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "2026 – The Year Everyone Became a Drone Expert (Apparently, owning a drone was optional)",
    "url": "https://www.suasnews.com/2026/12/2026-the-year-everyone-became-a-drone-expert-apparently-owning-a-drone-was-optional/",
@@ -9,8 +19,7 @@
    "date": "2026-12-30T20:11:51.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false,
-   "title_es": "2026: El año en que todo el mundo se convirtió en experto en drones (al parecer, tener un dron era opcional)"
+   "fpv": false
   },
   {
    "title": "SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027?",
@@ -20,8 +29,7 @@
    "date": "2026-12-30T20:00:43.000Z",
    "image": "https://dronelife.com/wp-content/uploads/2026/12/Drone-Predictions-2027.png",
    "tag": "Drones",
-   "fpv": false,
-   "title_es": "Predicciones anuales de SkyfireAI sobre el sector de los drones: ¿qué nos depara el 2027?"
+   "fpv": false
   },
   {
    "title": "Benton County's $1.7M Skydio F10 Deal Starts in 2028, Mostly Software",
@@ -1642,17 +1650,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "Amazon solo ofrece ahora kits DJI Mini 4 Pro de segunda mano, a partir de 1043 $"
-  },
-  {
-   "title": "SpaceX Says It Capped Ukraine's Starshield at 80 mph Over Drone Use",
-   "url": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T10:31:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/us-army-starshield-terminal-humvee-hohenfels.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "SpaceX afirma que limitó el Starshield de Ucrania a 130 km/h debido al uso de drones"
   }
  ]
 }
