@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T06:48:27.966Z",
+ "updated": "2026-12-30T07:08:25.523Z",
  "items": [
+  {
+   "title": "Who Makes the Best Naked DJI O4 Pro Air Unit? Flywoo vs WalleFPV",
+   "url": "https://oscarliang.com/flywoo-naked-o4-pro-air-unit/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-29T22:48:13.000Z",
+   "image": "https://oscarliang.com/wp-content/uploads/2026/12/Naked-O4-Pro-FPV-Showcase.jpg",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "¿Quién fabrica la mejor unidad aérea DJI O4 Pro sin carcasa? Flywoo frente a WalleFPV"
+  },
   {
    "title": "Apple Valley Police to Fly Their Own Drones Instead of Borrowing",
    "url": "https://dronexl.co/2026/12/29/apple-valley-minnesota-police-drones-policy-2027/",
@@ -1643,17 +1654,6 @@
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "BRINC promete un tiempo de actividad del 96 % con la nueva actualización del dron Responder"
-  },
-  {
-   "title": "DJI Osmo Mobile 9 takes smartphone tracking to another level",
-   "url": "https://dronedj.com/2026/12/23/dji-osmo-mobile-9-price/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-24T07:30:51.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-osmo-mobile-9-gimbal-buy-price.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Osmo Mobile 9 lleva el seguimiento con el teléfono móvil a otro nivel"
   }
  ]
 }
