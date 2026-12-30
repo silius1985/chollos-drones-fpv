@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T16:44:19.829Z",
+ "updated": "2026-12-30T16:57:49.418Z",
  "items": [
+  {
+   "title": "DroneBooth Patent Puts DJI and Skydio Docks Where There’s No Power",
+   "url": "https://dronexl.co/2026/12/30/flying-lion-dronebooth-patent-dji-dock-skydio-dock-off-grid/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T16:40:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/flying-lion-dronebooth-dock-enclosure.webp",
+   "tag": "DJI",
+   "fpv": false
+  },
   {
    "title": "Army Admits Light Troops Lack a Drone Killer, Asks Industry for One",
    "url": "https://dronexl.co/2026/12/30/army-m-shorad-increment-4-drone-killer-light-infantry/",
@@ -1643,17 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La célula de drones de la Fuerza Aérea asume funciones presupuestarias; el vínculo de adquisición es «complicado»"
-  },
-  {
-   "title": "ParaZero Gets First German Order for Counter-Drone Net Pods",
-   "url": "https://dronexl.co/2026/12/24/parazero-first-german-order-defendair-net-pods-homeland-security/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T18:15:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/parazero-defendair-net-pods-vehicle-20261208.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "ParaZero recibe el primer pedido alemán de cápsulas de red antidrones"
   }
  ]
 }
