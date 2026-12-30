@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T11:30:09.148Z",
+ "updated": "2026-12-30T11:58:44.948Z",
  "items": [
+  {
+   "title": "The FCC just closed another door for DJI-linked drones in the US",
+   "url": "https://dronedj.com/2026/12/30/dji-drone-us-fcc-ban-2/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-30T11:42:09.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/10/dji-logo.jpeg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La FCC acaba de cerrar otra puerta a los drones vinculados a DJI en Estados Unidos"
+  },
   {
    "title": "DJI Mini 5 Pro owners, it’s time for a software check",
    "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
@@ -1643,17 +1654,6 @@
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "Drones en el CES 2027: misiones por voz, enjambres de rescate y un nuevo mando"
-  },
-  {
-   "title": "Denton's Figures: 3 Drone Hubs Within 300 Feet of Residential Lots",
-   "url": "https://dronexl.co/2026/12/24/denton-drone-hubs-closer-than-300-foot-rule/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T10:17:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/wing-drone-walmart-box-overcast-sky.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Según los datos de Denton, los tres centros de drones se encuentran a menos de 91 metros de las viviendas."
   }
  ]
 }
