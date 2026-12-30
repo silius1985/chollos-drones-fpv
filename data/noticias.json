@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T19:47:39.536Z",
+ "updated": "2026-12-30T20:16:06.185Z",
  "items": [
+  {
+   "title": "2026 – The Year Everyone Became a Drone Expert (Apparently, owning a drone was optional)",
+   "url": "https://www.suasnews.com/2026/12/2026-the-year-everyone-became-a-drone-expert-apparently-owning-a-drone-was-optional/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-30T20:11:51.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "2026: El año en que todo el mundo se convirtió en experto en drones (al parecer, tener un dron era opcional)"
+  },
+  {
+   "title": "SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027?",
+   "url": "https://dronelife.com/2026/12/30/2027-drone-industry-predictions-skyfireai/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-30T20:00:43.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Drone-Predictions-2027.png",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Predicciones anuales de SkyfireAI sobre el sector de los drones: ¿qué nos depara el 2027?"
+  },
   {
    "title": "Benton County's $1.7M Skydio F10 Deal Starts in 2028, Mostly Software",
    "url": "https://dronexl.co/2026/12/30/benton-county-skydio-f10-axon-1-7-million-2028/",
@@ -723,7 +745,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-28T21:20:23.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/house-of-rc.webp?fit=600%2C323&#038;ssl=1",
    "tag": "Lanzamientos",
    "fpv": false,
    "title_es": "House of RC 3.0 ya está aquí: nuestro mayor lanzamiento hasta la fecha"
@@ -1631,29 +1653,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "SpaceX afirma que limitó el Starshield de Ucrania a 130 km/h debido al uso de drones"
-  },
-  {
-   "title": "Bardwell: Visor Edges TinkerGlass on DJI Goggles 3 Analog",
-   "url": "https://dronexl.co/2026/12/25/bardwell-visor-vs-tinkerglass-dji-goggles-3-analog-shootout/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T10:03:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/bardwell-visor-vs-tinkerglass-dji-goggles-3-thumbnail.webp",
-   "tag": "FPV",
-   "fpv": false,
-   "hot": "Visor",
-   "title_es": "Bardwell: Los bordes de la visera de TinkerGlass en las DJI Goggles 3 Analógicas"
-  },
-  {
-   "title": "Merry Christmas From DroneXL, and Thank You for Reading",
-   "url": "https://dronexl.co/2026/12/25/merry-christmas-from-dronexl-2026/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T05:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dronexl-christmas-card-2026.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Feliz Navidad de parte de DroneXL, y gracias por leernos"
   }
  ]
 }
