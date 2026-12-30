@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T15:00:00.063Z",
+ "updated": "2026-12-30T15:18:45.994Z",
  "items": [
+  {
+   "title": "Drone Industry Predictions for 2027: What Industry Leaders Are Watching",
+   "url": "https://dronelife.com/2026/12/30/drone-industry-predictions-2027/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-30T15:02:08.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Cinematic-Drone-Over-a-Golden-Valley.png",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Predicciones sobre el sector de los drones para 2027: a qué están atentos los líderes del sector"
+  },
+  {
+   "title": "DJI Took 59% of Wearable Cameras in One Year, Without a US Launch",
+   "url": "https://dronexl.co/2026/12/30/dji-59-percent-wearable-camera-idc-osmo-nano-2/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T15:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-osmo-nano-2-teaser-lens-wide.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI se hizo con el 59 % del mercado de cámaras portátiles en un año, sin haberlas lanzado en EE. UU."
+  },
   {
    "title": "Advanced Air Mobility’s Biggest Challenge May Be on the Ground",
    "url": "https://dronelife.com/2026/12/30/advanced-air-mobility-infrastructure-challenges/",
@@ -33,6 +55,17 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El «récord» del Mavic 4 Pro en el Everest fue superado por un Mavic 3 en 2022"
+  },
+  {
+   "title": "Amazon Patents Delivery Drone Failover System While Rivals Already Fly Nine-Core CubePilot Setups",
+   "url": "https://www.suasnews.com/2026/12/amazon-patents-delivery-drone-failover-system-while-rivals-already-fly-nine-core-cubepilot-setups/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-30T14:19:03.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Amazon patenta un sistema de conmutación por error para drones de reparto, mientras que sus rivales ya vuelan con configuraciones CubePilot de nueve núcleos"
   },
   {
    "title": "Axon’s $1.2B Skydio Deal: 79% Went to Skydio’s Existing Investors",
@@ -1621,39 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Irak afirma que el sistema antidrones ha superado las pruebas tras los ataques de drones a petroleros"
-  },
-  {
-   "title": "Poland to Send Ukraine Two MiG-29s After Drone Swap Stalled",
-   "url": "https://dronexl.co/2026/12/24/poland-mig-29-ukraine-early-2027-drone-defense/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T15:14:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/poland-mig-29-ukraine-early-2027.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Polonia enviará a Ucrania dos MiG-29 tras el estancamiento del intercambio de drones"
-  },
-  {
-   "title": "Powerus Delivers 1,600 Drones to Unnamed Asia-Pacific Defense Buyer",
-   "url": "https://dronexl.co/2026/12/24/powerus-1600-drones-asia-pacific-customer-2-75-million/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T14:59:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/powerus-fpv-drone-operators-mountain-range.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Powerus entrega 1600 drones a un comprador de defensa de Asia-Pacífico no identificado"
-  },
-  {
-   "title": "Swarmer Unwinds Vataga Drone Deal 39 Days After Closing It",
-   "url": "https://dronexl.co/2026/12/24/swarmer-unwinds-vataga-drone-deal-meta-bureau-fees-cut-sec-filings/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T14:45:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/03/Swarmers-IPO-Soars-950-as-Investors-Bet-on-Ukraine-Proven-Drone-Swarm-Software-scaled.jpg",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Swarmer anula el acuerdo de compra de Vataga Drone 39 días después de cerrarlo"
   }
  ]
 }
