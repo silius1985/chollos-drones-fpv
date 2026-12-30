@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T15:47:19.121Z",
+ "updated": "2026-12-30T16:16:06.008Z",
  "items": [
+  {
+   "title": "Pentagon Wants X-Ray Drones to Look Inside Suspected Nuclear Bombs",
+   "url": "https://dronexl.co/2026/12/30/pentagon-dtra-x-ray-drones-inspect-nuclear-bombs-sbir/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T16:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/air-force-eod-portable-x-ray-source-eglin.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Pentágono quiere drones de rayos X para mirar dentro de bombas nucleares sospechosas"
+  },
+  {
+   "title": "Honolulu Police Bring Drones to a Night That Drew 592 Calls Last Year",
+   "url": "https://dronexl.co/2026/12/30/honolulu-police-drones-new-years-eve-fireworks-2026/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T15:40:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/honolulu-police-department-suv-waikiki.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La Policía de Honolulu utiliza drones en una noche en la que el año pasado se recibieron 592 llamadas"
+  },
   {
    "title": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
    "url": "https://dronelife.com/2026/12/30/cuba-drone-program-us-security-threat/",
@@ -1632,28 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La NASA prueba el «software» de sus drones Rocket Moon en un dron comercial"
-  },
-  {
-   "title": "Drone Maker Ondas Wins $60M European NATO Deal, No Drones Listed",
-   "url": "https://dronexl.co/2026/12/24/ondas-bird-aerosystems-60-million-european-nato-contract/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T17:46:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El fabricante de drones Ondas se adjudica un contrato europeo de la OTAN por valor de 60 millones de dólares, sin drones incluidos en la lista"
-  },
-  {
-   "title": "Air Force Reserve Evaluated Anti-Drone Lasers at Homestead for G20",
-   "url": "https://dronexl.co/2026/12/24/482d-fighter-wing-homestead-counter-drone-g20/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T17:33:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/homestead-downed-drone-counter-uas-live-fire-test.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La Reserva de la Fuerza Aérea evaluó láseres antidrones en Homestead para la cumbre del G20"
   }
  ]
 }
