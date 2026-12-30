@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T13:24:32.660Z",
+ "updated": "2026-12-30T13:52:59.944Z",
  "items": [
+  {
+   "title": "Florida Bill Would Map Air Taxi Corridors Along Its Highways",
+   "url": "https://dronexl.co/2026/12/30/florida-hb-83-aerial-highway-network-air-taxi/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T13:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/joby-n545jx-east-river-flight-dronexl.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Un proyecto de ley de Florida trazaría corredores para taxis aéreos a lo largo de sus autopistas"
+  },
   {
    "title": "OpenPlaceRules Launches Open Registry for Local Drone Flight Rules",
    "url": "https://www.suasnews.com/2026/12/openplacerules-launches-open-registry-for-local-drone-flight-rules/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Neros afirma que el Bandit Interceptor se enviará a Ucrania, al SOCOM y a los marines"
-  },
-  {
-   "title": "UK Bans Drones Over 155 More Bases, but the Takedown Law Isn't Live",
-   "url": "https://dronexl.co/2026/12/24/uk-no-drone-zones-155-bases-takedown-power/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T13:16:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/raf-feltwell-security-forces-airman-binoculars.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "El Reino Unido prohíbe los drones sobre 155 bases más, pero la ley que permite derribarlos aún no está en vigor"
   }
  ]
 }
