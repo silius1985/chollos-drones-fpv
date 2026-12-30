@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T18:22:11.845Z",
+ "updated": "2026-12-30T18:50:51.460Z",
  "items": [
+  {
+   "title": "Dubai Grounds Hobby Drones for New Year as Abu Dhabi Flies 7,000",
+   "url": "https://dronexl.co/2026/12/30/dubai-grounds-hobby-drones-new-year-abu-dhabi-7000-drone-show/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T18:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2025/12/Tetris-Drones.jpg",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Dubái prohíbe los drones de aficionados en Nochevieja, mientras que Abu Dabi hace volar 7000"
+  },
   {
    "title": "Police Drones Tracked Two Stolen Cars and Found Loot Thieves Hid",
    "url": "https://dronexl.co/2026/12/30/police-drones-stolen-cars-cincinnati-laredo-anne-arundel-hidden-loot/",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El software para drones de Vigilant para espaciopuertos ahora avisa cuando un radar deja de funcionar"
-  },
-  {
-   "title": "DJI Osmo Pocket 4P Firmware: Instant D-Log Switching, 18x Zoom",
-   "url": "https://dronexl.co/2026/12/24/dji-osmo-pocket-4p-firmware-d-log-18x-zoom-mihail-svilenov/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T20:44:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/osmo-pocket-4p-firmware-update-mihail-svilenov-cover.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Firmware de la DJI Osmo Pocket 4P: cambio instantáneo a D-Log, zoom 18x"
   }
  ]
 }
