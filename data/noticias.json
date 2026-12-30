@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T12:27:37.959Z",
+ "updated": "2026-12-30T12:55:59.448Z",
  "items": [
+  {
+   "title": "BLM Would Write Drones Into Its Off-Road Vehicle Rules by Name",
+   "url": "https://dronexl.co/2026/12/30/blm-drones-off-highway-vehicles-proposed-rule/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T12:40:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/antigravity-a1-in-flight-desert-mountains.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "El BLM incluiría los drones por su nombre en su normativa sobre vehículos todoterreno"
+  },
+  {
+   "title": "DJI App Code Names a New 360 Drone, and the Neo 3's Pictures Are Gone",
+   "url": "https://dronexl.co/2026/12/30/dji-wa160-360-drone-leak-neo-3-images-removed-fly-app/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T12:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-avata-360-firmware-v01000800-in-flight.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La aplicación de DJI nombra un nuevo dron 360 y desaparecen las imágenes del Neo 3"
+  },
   {
    "title": "Parker Wants Residents' Input Before Its Drone Hub Freeze Ends",
    "url": "https://dronexl.co/2026/12/30/parker-colorado-drone-delivery-open-house-january-7/",
@@ -9,7 +31,8 @@
    "date": "2026-12-30T12:00:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/wing-drone-nest-parking-lot-aerial-press.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Parker quiere conocer la opinión de los residentes antes de que finalice la suspensión de su centro de drones"
   },
   {
    "title": "The FCC just closed another door for DJI-linked drones in the US",
@@ -1631,28 +1654,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "El DJI Mic Mini cuesta 45 $ en Amazon, pero comprueba qué receptor te llevas"
-  },
-  {
-   "title": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
-   "url": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T10:58:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/skyfall-shrike-selena-drone-snow-hover.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "SkyFall quiere sustituir los DJI Mavic de Ucrania por un dron de 4300 $"
-  },
-  {
-   "title": "IDC: DJI Takes 73% of Handheld Cameras as Gimbals Surge 150%",
-   "url": "https://dronexl.co/2026/12/24/dji-73-percent-handheld-camera-market-idc-q3-2026/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T10:45:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-osmo-pocket-4p-wide-and-tele-cameras.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "IDC: DJI se hace con el 73 % del mercado de las cámaras portátiles, mientras que los «gimbals» crecen un 150 %"
   }
  ]
 }
