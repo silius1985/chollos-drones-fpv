@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T18:50:51.460Z",
+ "updated": "2026-12-30T19:19:15.511Z",
  "items": [
+  {
+   "title": "DJI says goodbye to four drones that changed commercial flying",
+   "url": "https://dronedj.com/2026/12/30/dji-phantom-4-drone-support/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-30T19:09:00.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-phantom-4-drone-rtk-service-support-end-2026.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI se despide de cuatro drones que cambiaron la aviación comercial"
+  },
   {
    "title": "Dubai Grounds Hobby Drones for New Year as Abu Dhabi Flies 7,000",
    "url": "https://dronexl.co/2026/12/30/dubai-grounds-hobby-drones-new-year-abu-dhabi-7000-drone-show/",
@@ -1643,17 +1654,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Sheriff: Se esperan 300 vuelos de drones de Amazon al día, quejas a la FAA"
-  },
-  {
-   "title": "Vigilant's Spaceport Drone Software Now Warns When a Radar Goes Dark",
-   "url": "https://dronexl.co/2026/12/24/vigilant-aerospace-flighthorizon-tempo-3-0-oklahoma-infinity-one-spaceport/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T20:57:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/vigilant-flighthorizon-tempo-3-0-airspace-display.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El software para drones de Vigilant para espaciopuertos ahora avisa cuando un radar deja de funcionar"
   }
  ]
 }
