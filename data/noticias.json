@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T12:55:59.448Z",
+ "updated": "2026-12-30T13:24:32.660Z",
  "items": [
+  {
+   "title": "OpenPlaceRules Launches Open Registry for Local Drone Flight Rules",
+   "url": "https://www.suasnews.com/2026/12/openplacerules-launches-open-registry-for-local-drone-flight-rules/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-30T13:10:43.000Z",
+   "image": "",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "OpenPlaceRules lanza un registro abierto de las normas locales sobre vuelos de drones"
+  },
+  {
+   "title": "LAPD Buys 10 Drone Docks With $1.66M in Retail Theft Grant Money",
+   "url": "https://dronexl.co/2026/12/30/lapd-skydio-drone-docks-retail-theft-grant-axon/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T13:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/axon-air-skydio-drone-hovering-over-dock.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La Policía de Los Ángeles compra 10 estaciones de carga para drones con 1,66 millones de dólares de una subvención para combatir los robos en comercios"
+  },
   {
    "title": "BLM Would Write Drones Into Its Off-Road Vehicle Rules by Name",
    "url": "https://dronexl.co/2026/12/30/blm-drones-off-highway-vehicles-proposed-rule/",
@@ -1632,28 +1654,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "El Reino Unido prohíbe los drones sobre 155 bases más, pero la ley que permite derribarlos aún no está en vigor"
-  },
-  {
-   "title": "Pentagon Will Score Jet-Drone Interceptors on Cost Per Kill",
-   "url": "https://dronexl.co/2026/12/24/diu-drone-dominance-high-speed-intercept-prize-challenge-jet-drones/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T13:02:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/diu-high-speed-intercept-coyote-block-2c-launch-al-tanf.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Pentágono evaluará los aviones interceptores de drones en función del coste por derribo"
-  },
-  {
-   "title": "DJI Mic Mini Is $45 on Amazon, but Check Which Receiver You Get",
-   "url": "https://dronexl.co/2026/12/24/dji-mic-mini-45-amazon-mic-2-osmo-mobile-8-mini-3-355/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T12:28:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/dji-mic-mini-charging-case-hand.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El DJI Mic Mini cuesta 45 $ en Amazon, pero comprueba qué receptor te llevas"
   }
  ]
 }
