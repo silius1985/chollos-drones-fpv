@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T16:57:49.418Z",
+ "updated": "2026-12-30T17:25:07.805Z",
  "items": [
+  {
+   "title": "DJI Holiday Deals End on Amazon: Flip Combo Up $174, Mic 2 Still $129",
+   "url": "https://dronexl.co/2026/12/30/dji-amazon-holiday-deals-end-flip-combo-719-mic-2-129/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-drone-in-flight-propeller-guards.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "Las ofertas navideñas de DJI en Amazon terminan: el Flip Combo sube a 174 $, el Mic 2 sigue a 129 $"
+  },
+  {
+   "title": "Unusual Machines Is Hiring a Battery Assembler in Torrance",
+   "url": "https://dronexl.co/2026/12/30/unusual-machines-is-hiring-a-battery-assembler-in-torrance/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-unusual-machines-battery-assembler-20261230.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Unusual Machines busca un montador de baterías en Torrance"
+  },
   {
    "title": "DroneBooth Patent Puts DJI and Skydio Docks Where There’s No Power",
    "url": "https://dronexl.co/2026/12/30/flying-lion-dronebooth-patent-dji-dock-skydio-dock-off-grid/",
@@ -9,7 +31,8 @@
    "date": "2026-12-30T16:40:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/flying-lion-dronebooth-dock-enclosure.webp",
    "tag": "DJI",
-   "fpv": false
+   "fpv": false,
+   "title_es": "La patente de DroneBooth permite instalar estaciones base de DJI y Skydio donde no hay electricidad"
   },
   {
    "title": "Army Admits Light Troops Lack a Drone Killer, Asks Industry for One",
@@ -1631,28 +1654,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "La norma sobre drones de la Parte 108 recibe el visto bueno de la Casa Blanca con cambios aún no publicados"
-  },
-  {
-   "title": "Colorado DOT and CAIC Watch a Drone Avalanche Demo at A-Basin",
-   "url": "https://dronexl.co/2026/12/24/colorado-dot-caic-drone-avalanche-mitigation-demo-arapahoe-basin/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T20:03:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Departamento de Transporte de Colorado y el CAIC asisten a una demostración de avalanchas con drones en A-Basin"
-  },
-  {
-   "title": "Air Force Drone Cell Gets Budget Role, Acquisition Link 'Complicated'",
-   "url": "https://dronexl.co/2026/12/24/air-force-autonomous-warfare-integration-cell-awic-drone-robotics/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T18:28:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/air-force-anvil-drone-interceptor-minot-kay.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La célula de drones de la Fuerza Aérea asume funciones presupuestarias; el vínculo de adquisición es «complicado»"
   }
  ]
 }
