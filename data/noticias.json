@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:35:37.496Z",
+ "updated": "2026-12-30T20:44:28.461Z",
  "items": [
   {
    "title": "Matternet's First Annual Report Says Its Cash Runs Out Within a Year",
@@ -9,7 +9,8 @@
    "date": "2026-12-30T20:20:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/matternet-m3-drone-rooftop-dock-hover.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El primer informe anual de Matternet indica que se quedará sin efectivo en un año"
   },
   {
    "title": "2026 – The Year Everyone Became a Drone Expert (Apparently, owning a drone was optional)",
@@ -19,7 +20,8 @@
    "date": "2026-12-30T20:11:51.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "2026: El año en que todo el mundo se convirtió en experto en drones (al parecer, tener un dron era opcional)"
   },
   {
    "title": "SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027?",
@@ -29,7 +31,8 @@
    "date": "2026-12-30T20:00:43.000Z",
    "image": "https://dronelife.com/wp-content/uploads/2026/12/Drone-Predictions-2027.png",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Predicciones anuales de SkyfireAI sobre el sector de los drones: ¿qué nos depara el 2027?"
   },
   {
    "title": "Benton County's $1.7M Skydio F10 Deal Starts in 2028, Mostly Software",
