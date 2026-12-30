@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-30T14:21:45.264Z",
+ "updated": "2026-12-30T14:50:16.413Z",
  "items": [
+  {
+   "title": "Advanced Air Mobility’s Biggest Challenge May Be on the Ground",
+   "url": "https://dronelife.com/2026/12/30/advanced-air-mobility-infrastructure-challenges/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-30T14:43:45.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2023/10/Melbourne-vertiport-2-scaled-e1696266538671.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El mayor desafío de la movilidad aérea avanzada puede estar en tierra"
+  },
+  {
+   "title": "Trump Heard Iran Sent Drones to Cuba. US Intel Hasn’t Backed It Up",
+   "url": "https://dronexl.co/2026/12/30/trump-israeli-intelligence-iran-drones-cuba-mar-a-lago-reuters/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T14:40:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/us-cuba-strike-drones-workbench.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Trump se enteró de que Irán había enviado drones a Cuba. Los servicios de inteligencia estadounidenses no lo han confirmado"
+  },
+  {
+   "title": "Mavic 4 Pro’s Everest ‘Record’ Was Beaten by a Mavic 3 in 2022",
+   "url": "https://dronexl.co/2026/12/30/dji-mavic-4-pro-everest-highest-drone-flight-claim-mavic-3/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T14:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2025/06/29000-feet-up-mount-everest-with.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El «récord» del Mavic 4 Pro en el Everest fue superado por un Mavic 3 en 2022"
+  },
   {
    "title": "Axon’s $1.2B Skydio Deal: 79% Went to Skydio’s Existing Investors",
    "url": "https://dronexl.co/2026/12/30/axon-skydio-stake-37-percent-cash-secondary-closing/",
@@ -9,7 +42,8 @@
    "date": "2026-12-30T14:00:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-docks-rooftop-three-units.webp",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "El acuerdo de 1200 millones de dólares de Axon con Skydio: el 79 % fue a parar a los inversores actuales de Skydio"
   },
   {
    "title": "FAA Drone Bans Cover Four Bowl Games Thursday, From Tampa to Vegas",
@@ -19,7 +53,8 @@
    "date": "2026-12-30T13:40:00.000Z",
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/sun-bowl-stadium-el-paso-utep-aerial.webp",
    "tag": "Normativa",
-   "fpv": false
+   "fpv": false,
+   "title_es": "Las prohibiciones de drones de la FAA afectan a cuatro partidos de «bowl» el jueves, desde Tampa hasta Las Vegas"
   },
   {
    "title": "Florida Bill Would Map Air Taxi Corridors Along Its Highways",
@@ -1619,39 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Swarmer anula el acuerdo de compra de Vataga Drone 39 días después de cerrarlo"
-  },
-  {
-   "title": "Remote Aero Says Sweden Cleared Its Sub-250g Drone for BVLOS Over 4G",
-   "url": "https://dronexl.co/2026/12/24/remote-aero-sweden-bvlos-approval-sub-250g-4g-gothenburg/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T14:32:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/remote-aero-remote-1-sub-250g-fixed-wing-drone.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Remote Aero afirma que Suecia ha autorizado su dron de menos de 250 g para operaciones BVLOS a través de 4G"
-  },
-  {
-   "title": "Christmas Comes Early for the Drone Industry: Part 108 Clears White House Review",
-   "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-24T13:58:02.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2022/08/White_House_Washington-1-scaled-e1659548056737.jpg",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "La Navidad llega pronto para el sector de los drones: la Parte 108 supera la revisión de la Casa Blanca"
-  },
-  {
-   "title": "Finnish F/A-18 Downs Drone or Missile, Minister Won't Rule Anyone Out",
-   "url": "https://dronexl.co/2026/12/24/finland-f-18-hornet-shoots-down-drone-or-missile/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T13:58:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/finnish-air-force-f-18c-hornet-hn-435-flight.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Un F/A-18 finlandés derriba un dron o un misil; el ministro no descarta a nadie"
   }
  ]
 }
