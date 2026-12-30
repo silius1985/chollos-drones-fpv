@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-30T10:04:25.799Z",
+ "updated": "2026-12-30T10:32:57.445Z",
  "items": [
+  {
+   "title": "DJI Dock 4 gets new firmware update focused on regulatory compliance",
+   "url": "https://dronedj.com/2026/12/29/dock-4-new-firmware-dji/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-30T07:57:20.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/10/dji-dock-4-matrice-5td-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La DJI Dock 4 recibe una nueva actualización de «firmware» centrada en el cumplimiento de la normativa"
+  },
+  {
+   "title": "DJI makes Osmo Nano camera easier to manage with new update",
+   "url": "https://dronedj.com/2026/12/29/dji-nano-camera-firmware-osmo/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-30T07:46:43.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/09/dji-osmo-nano-camera-firmware-update.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI facilita el manejo de la cámara Osmo Nano con una nueva actualización"
+  },
+  {
+   "title": "DJI rolls out new firmware for Neo 2 drone and accessories",
+   "url": "https://dronedj.com/2026/12/29/neo-2-firmware-dji-drone/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-30T07:37:29.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/04/dji-neo-2-selfie-drone-firmware-update.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI lanza un nuevo «firmware» para el dron Neo 2 y sus accesorios"
+  },
+  {
+   "title": "DJI’s SkyPixel contest returns with over $260,000 in prizes",
+   "url": "https://dronedj.com/2026/12/29/dji-skypixel-2027-photography-contest/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-30T07:36:40.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-SkyPixel-12th-annual-contest-2027.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El concurso SkyPixel de DJI vuelve con más de 260 000 $ en premios"
+  },
+  {
+   "title": "DJI backs proposed European Trusted Drone Label, calls for evidence-based security standards",
+   "url": "https://dronedj.com/2026/12/29/dji-drone-security-europe-etdl/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-30T07:02:38.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mavic-4-pro-drone-gun-shot-down-alabama.jpg?quality=82&#038;strip=all&#038;w=1201",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI respalda la propuesta de la Etiqueta Europea de Drones de Confianza y pide normas de seguridad basadas en evidencias"
+  },
   {
    "title": "Who Makes the Best Naked DJI O4 Pro Air Unit? Flywoo vs WalleFPV",
    "url": "https://oscarliang.com/flywoo-naked-o4-pro-air-unit/",
@@ -288,39 +343,6 @@
    "title_es": "La garantía de actualización de DJI finaliza el 31 de diciembre para los modelos Mini 4 Pro, Air 3 y Mavic 3"
   },
   {
-   "title": "DJI Dock 4 gets new firmware update focused on regulatory compliance",
-   "url": "https://dronedj.com/2026/12/29/dock-4-new-firmware-dji/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-29T13:57:20.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/10/dji-dock-4-matrice-5td-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La DJI Dock 4 recibe una nueva actualización de «firmware» centrada en el cumplimiento de la normativa"
-  },
-  {
-   "title": "DJI makes Osmo Nano camera easier to manage with new update",
-   "url": "https://dronedj.com/2026/12/29/dji-nano-camera-firmware-osmo/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-29T13:46:43.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/09/dji-osmo-nano-camera-firmware-update.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "DJI facilita el manejo de la cámara Osmo Nano con una nueva actualización"
-  },
-  {
-   "title": "DJI rolls out new firmware for Neo 2 drone and accessories",
-   "url": "https://dronedj.com/2026/12/29/neo-2-firmware-dji-drone/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-29T13:37:29.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/04/dji-neo-2-selfie-drone-firmware-update.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "DJI lanza un nuevo «firmware» para el dron Neo 2 y sus accesorios"
-  },
-  {
    "title": "Ondas Secures $15 Million Follow-On Order for Combat-Proven IRONWAVE",
    "url": "https://www.suasnews.com/2026/12/ondas-secures-15-million-follow-on-order-for-combat-proven-ironwave/",
    "source": "sUAS News",
@@ -352,28 +374,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Las calculadoras gratuitas muestran cuándo un dron de inspección debe llevar su fibra en lugar de arrastrar un cable"
-  },
-  {
-   "title": "DJI backs proposed European Trusted Drone Label, calls for evidence-based security standards",
-   "url": "https://dronedj.com/2026/12/29/dji-drone-security-europe-etdl/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-29T13:02:38.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mavic-4-pro-drone-gun-shot-down-alabama.jpg?quality=82&#038;strip=all&#038;w=1201",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "DJI respalda la propuesta de la Etiqueta Europea de Drones de Confianza y pide normas de seguridad basadas en evidencias"
-  },
-  {
-   "title": "DJI’s SkyPixel contest returns with over $260,000 in prizes",
-   "url": "https://dronedj.com/2026/12/29/dji-skypixel-2027-photography-contest/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-29T12:36:40.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-SkyPixel-12th-annual-contest-2027.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El concurso SkyPixel de DJI vuelve con más de 260 000 $ en premios"
   },
   {
    "title": "Q&A Livestream - December 28, 2026",
