@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T16:16:06.008Z",
+ "updated": "2026-12-30T16:34:50.060Z",
  "items": [
+  {
+   "title": "Army Admits Light Troops Lack a Drone Killer, Asks Industry for One",
+   "url": "https://dronexl.co/2026/12/30/army-m-shorad-increment-4-drone-killer-light-infantry/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T16:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dzyne-dronebuster-us-army-soldier-palau.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Ejército admite que las tropas ligeras carecen de un sistema antidrones y solicita a la industria que lo desarrolle"
+  },
   {
    "title": "Pentagon Wants X-Ray Drones to Look Inside Suspected Nuclear Bombs",
    "url": "https://dronexl.co/2026/12/30/pentagon-dtra-x-ray-drones-inspect-nuclear-bombs-sbir/",
@@ -21,7 +32,7 @@
    "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/honolulu-police-department-suv-waikiki.webp",
    "tag": "Drones",
    "fpv": false,
-   "title_es": "La Policía de Honolulu utiliza drones en una noche en la que el año pasado se recibieron 592 llamadas"
+   "title_es": "La Policía de Honolulu recurre a los drones en una noche en la que el año pasado se recibieron 592 llamadas"
   },
   {
    "title": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
@@ -1643,17 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "ParaZero recibe el primer pedido alemán de cápsulas de red antidrones"
-  },
-  {
-   "title": "NASA Tests Its Rocket Moon Drones' Software on a Commercial Drone",
-   "url": "https://dronexl.co/2026/12/24/nasa-moonfall-lunar-drones-jpl-design-complete-field-tests-commercial-drone/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T18:01:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/nasa-moonfall-lunar-drones-artist-concept.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La NASA prueba el «software» de sus drones Rocket Moon en un dron comercial"
   }
  ]
 }
