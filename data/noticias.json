@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T15:18:45.994Z",
+ "updated": "2026-12-30T15:47:19.121Z",
  "items": [
+  {
+   "title": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
+   "url": "https://dronelife.com/2026/12/30/cuba-drone-program-us-security-threat/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-30T15:33:48.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Golden-Hour-Coastal-Cityscape.png",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El programa de drones de Cuba: lo que sabemos sobre la amenaza citada por EE. UU."
+  },
+  {
+   "title": "FCC Clears Prison Phone Jamming, but Not for Most Drones",
+   "url": "https://dronexl.co/2026/12/30/fcc-prison-phone-jamming-rule-drones-part-15/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-30T15:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/arkansas-national-guard-counter-uas-training-briefing.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La FCC autoriza el bloqueo de teléfonos en prisiones, pero no para la mayoría de los drones"
+  },
   {
    "title": "Drone Industry Predictions for 2027: What Industry Leaders Are Watching",
    "url": "https://dronelife.com/2026/12/30/drone-industry-predictions-2027/",
@@ -1632,28 +1654,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La Reserva de la Fuerza Aérea evaluó láseres antidrones en Homestead para la cumbre del G20"
-  },
-  {
-   "title": "Scout AI Is Hiring a Test Program Manager in Sunnyvale",
-   "url": "https://dronexl.co/2026/12/24/scout-ai-is-hiring-a-test-program-manager-in-sunnyvale/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T17:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-scout-ai-senior-technical-program-manager-test-engineering-20261224.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Scout AI busca un gerente de programas de pruebas en Sunnyvale"
-  },
-  {
-   "title": "Iraq Says Anti-Drone System Passed Trials as Drones Hit Tankers",
-   "url": "https://dronexl.co/2026/12/24/iraq-tests-anti-drone-system-defence-industries-commission/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-24T15:27:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/iraq-dici-anti-drone-turret-cover.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Irak afirma que el sistema antidrones ha superado las pruebas tras los ataques de drones a petroleros"
   }
  ]
 }
