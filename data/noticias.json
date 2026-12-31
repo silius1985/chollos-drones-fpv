@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-31T15:59:19.219Z",
+ "updated": "2026-12-31T16:27:43.230Z",
  "items": [
+  {
+   "title": "Blackbird Drone Makes Record Time at Bambu Lab Race in South Africa",
+   "url": "https://dronelife.com/2026/12/31/blackbird-drone-makes-record-time-at-bambu-lab-race-in-south-africa/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-31T16:17:13.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/Ben-Biggs-at-Competition-3-e1798733589982.jpg",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El dron Blackbird bate el récord de tiempo en la carrera de Bambu Lab en Sudáfrica"
+  },
+  {
+   "title": "Zipline Mocha Cost $10.81 in Houston. DoorDash Would Be About $18",
+   "url": "https://dronexl.co/2026/12/31/houston-drone-delivery-price-zipline-wing-amazon/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T16:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/zipline-uber-eats-delivery-pod-backyard-pool.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El moca de Zipline cuesta 10,81 $ en Houston. Con DoorDash costarían unos 18 $"
+  },
   {
    "title": "Aurora Police Drone Helps Find Missing Boy Near Active Train Tracks",
    "url": "https://dronexl.co/2026/12/31/aurora-illinois-police-drone-finds-missing-boy-train-tracks/",
@@ -855,7 +877,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-29T13:26:05.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/OPTYRON-fiber-spool-curved-outlet.jpg?fit=1200%2C954&#038;ssl=1",
    "tag": "Drones",
    "fpv": false,
    "title_es": "Las calculadoras gratuitas muestran cuándo un dron de inspección debe llevar su fibra en lugar de arrastrar un cable"
@@ -1630,28 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Universal patenta un sistema de llamas que permite a los drones disparar pólvora incendiaria"
-  },
-  {
-   "title": "Musk Calls Panetta a 'Traitor' Over Demand for Starlink Testimony",
-   "url": "https://dronexl.co/2026/12/25/musk-calls-panetta-traitor-starlink-ukraine-investigation/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T15:13:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/elon-musk-oval-office-press-conference-doge-cap.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Musk llama «traidor» a Panetta por pedirle que testifique sobre Starlink"
-  },
-  {
-   "title": "FCC Touts 2026 Drone Wins, but 800 MHz Doesn't Open Until January 19",
-   "url": "https://dronexl.co/2026/12/25/fcc-2026-drone-recap-800-mhz-january-19/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T15:01:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/fcc-carr-drone-summit-stage-flags.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La FCC presume de los logros de los drones en 2026, pero la banda de 800 MHz no se abrirá hasta el 19 de enero"
   }
  ]
 }
