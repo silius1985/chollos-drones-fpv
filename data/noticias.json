@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-31T14:05:51.051Z",
+ "updated": "2026-12-31T14:34:12.701Z",
  "items": [
+  {
+   "title": "FAA Bans Drones Over Parts of Eight Cities, but New York Isn't Listed",
+   "url": "https://dronexl.co/2026/12/31/faa-new-years-eve-drone-bans-eight-cities-new-york-not-listed/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T14:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2025/10/No-Kings-No-Parachutes-No-Problem-Why-Does-NYPD-Fly-Skydio-Drones-Directly-Over-NYC-Protest-Crowds-0010.jpg",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "La FAA prohíbe los drones sobre zonas de ocho ciudades, pero Nueva York no figura en la lista"
+  },
+  {
+   "title": "FPV New Product Roundup December 2026",
+   "url": "https://www.youtube.com/watch?v=6Najyvr26mA",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2026-12-31T14:00:14.000Z",
+   "image": "https://www.youtube.com/v/6Najyvr26mA?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true,
+   "title_es": "Resumen de nuevos productos de FPV de diciembre de 2026"
+  },
   {
    "title": "MAA Publishes Regulatory Notice 2026/06 on Hosting Civil and Military UAS Over MOD Estate",
    "url": "https://www.suasnews.com/2026/12/maa-publishes-regulatory-notice-2026-06-on-hosting-civil-and-military-uas-over-mod-estate/",
@@ -770,18 +793,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Las calculadoras gratuitas muestran cuándo un dron de inspección debe llevar su fibra en lugar de arrastrar un cable"
-  },
-  {
-   "title": "Q&A Livestream - December 28, 2026",
-   "url": "https://www.youtube.com/watch?v=8FGxKMdg0QM",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-29T03:11:32.000Z",
-   "image": "https://www.youtube.com/v/8FGxKMdg0QM?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Sesión de preguntas y respuestas en directo - 28 de diciembre de 2026"
   },
   {
    "title": "House of RC 3.0 is here: our biggest release ever",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El distribuidor belga de drones y FN Herstal advierten de una amenaza de drones o de incendio provocado"
-  },
-  {
-   "title": "Ardent Hovers an eVTOL Built in 82 Days, but Its FAA Rule Isn't Out",
-   "url": "https://dronexl.co/2026/12/25/ardent-p1-evtol-first-hover-test-82-days/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T13:02:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ardent-p1-hovering-safety-cage-sunset.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "Ardent Hovers es un eVTOL construido en 82 días, pero aún no se ha publicado la normativa de la FAA que lo regula"
   }
  ]
 }
