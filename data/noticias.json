@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-31T15:02:33.266Z",
+ "updated": "2026-12-31T15:06:23.367Z",
  "items": [
+  {
+   "title": "CIA Found Cuban-Made Drones Couldn't Reach the US, Officials Say",
+   "url": "https://dronexl.co/2026/12/31/cia-cuban-made-drones-couldnt-reach-us-officials-say/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T14:40:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/us-cuba-strike-drone-on-scale.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La CIA descubrió que los drones de fabricación cubana no podían llegar a Estados Unidos, según fuentes oficiales"
+  },
+  {
+   "title": "DJI Mini 5 Pro Four-Battery Kit Drops $67 Overnight to $980 on Amazon",
+   "url": "https://dronexl.co/2026/12/31/dji-mini-5-pro-four-battery-bundle-980-amazon-pocket-3-deal-ends/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T14:30:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mini-5-pro-hovering-goldenrod-air-photography.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "El kit de cuatro baterías del DJI Mini 5 Pro baja 67 $ de la noche a la mañana hasta los 980 $ en Amazon"
+  },
   {
    "title": "FAA Bans Drones Over Parts of Eight Cities, but New York Isn't Listed",
    "url": "https://dronexl.co/2026/12/31/faa-new-years-eve-drone-bans-eight-cities-new-york-not-listed/",
@@ -1630,28 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un control por exceso de velocidad en Georgia detiene un gran dron supuestamente destinado a una prisión"
-  },
-  {
-   "title": "Hong Kong Flies 2,000 Christmas Drones, Plans 5,000 for December 30",
-   "url": "https://dronexl.co/2026/12/25/hong-kong-2000-drone-christmas-show-5000-december-30/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T13:29:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/hong-kong-drone-show-christmas-tree-victoria-harbour.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Hong Kong hace volar 2000 drones navideños y planea hacer volar 5000 el 30 de diciembre"
-  },
-  {
-   "title": "Belgian Drone Dealer and FN Herstal Warned of Drone or Arson Threat",
-   "url": "https://dronexl.co/2026/12/25/belgium-defense-firms-drone-arson-threat-fn-herstal-aerial-solutions/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T13:17:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/fn-herstal-main-entrance-belgium.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El distribuidor belga de drones y FN Herstal advierten de una amenaza de drones o de incendio provocado"
   }
  ]
 }
