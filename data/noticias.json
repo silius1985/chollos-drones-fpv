@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-31T15:31:04.152Z",
+ "updated": "2026-12-31T15:59:19.219Z",
  "items": [
+  {
+   "title": "Aurora Police Drone Helps Find Missing Boy Near Active Train Tracks",
+   "url": "https://dronexl.co/2026/12/31/aurora-illinois-police-drone-finds-missing-boy-train-tracks/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T15:40:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/dji-matrice-4t-thermal-camera-commercial-uav-expo.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El dron de la Policía de Aurora ayuda a encontrar a un niño desaparecido cerca de unas vías férreas en uso"
+  },
+  {
+   "title": "NNSA Tests Lasers and Microwaves to Stop Drones at Nuclear Sites",
+   "url": "https://dronexl.co/2026/12/31/nnsa-lasers-microwaves-stop-drones-nuclear-sites/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T15:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/amp-hel-laser-turret-fort-hancock-texas.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La NNSA prueba láseres y microondas para detener drones en instalaciones nucleares"
+  },
   {
    "title": "Drone Pilots Can Go Digital With FAA Certificates, but Not Yet",
    "url": "https://dronexl.co/2026/12/31/drone-pilots-digital-faa-certificates-law-signed-not-yet/",
@@ -1630,28 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La FCC presume de los logros de los drones en 2026, pero la banda de 800 MHz no se abrirá hasta el 19 de enero"
-  },
-  {
-   "title": "Moldova Detonates Thermobaric Drone Warhead, Origin Not Yet Known",
-   "url": "https://dronexl.co/2026/12/25/moldova-soroca-drone-90-kg-thermobaric-warhead/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T14:46:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/soroca-drone-wreckage-moldova-police.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Moldavia detona una ojiva termobárica de dron, de origen aún desconocido"
-  },
-  {
-   "title": "Amazon Drones Cross the State Line to Deliver in Leawood, Kansas",
-   "url": "https://dronexl.co/2026/12/25/amazon-drones-leawood-kansas-missouri-hub/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T14:32:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/amazon-mk30-drone-flight-prairie-sunset.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Los drones de Amazon cruzan la frontera estatal para hacer entregas en Leawood, Kansas"
   }
  ]
 }
