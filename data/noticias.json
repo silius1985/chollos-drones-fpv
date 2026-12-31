@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-31T16:27:43.230Z",
+ "updated": "2026-12-31T16:53:39.181Z",
  "items": [
+  {
+   "title": "Army Pays Teradar $11.5M to Build Drone Sensors It Says Beat Radar",
+   "url": "https://dronexl.co/2026/12/31/army-teradar-11-5-million-terahertz-drone-sensors-vpats/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T16:40:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/allen-control-systems-bullfrog-m240-falcon-peak-yuma.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Ejército paga a Teradar 11,5 millones de dólares por fabricar sensores para drones que, según afirma, superan al radar"
+  },
+  {
+   "title": "Future of Air Taxis? Joby Thinks That It’s Quieter Rotors",
+   "url": "https://dronelife.com/2026/12/31/future-of-air-taxis-joby-thinks-that-its-quieter-rotors/",
+   "source": "DroneLife",
+   "lang": "en",
+   "date": "2026-12-31T16:21:33.000Z",
+   "image": "https://dronelife.com/wp-content/uploads/2026/12/20260406168-figure-sheet01-w1024-e1798734046261.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "¿El futuro de los taxis aéreos? Joby cree que son rotores más silenciosos"
+  },
+  {
+   "title": "Pentagon's Swarm Forge Will Test How Many Drones One Soldier Can Fly",
+   "url": "https://dronexl.co/2026/12/31/pentagon-swarm-forge-one-operator-drone-test-200000-drones/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T16:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/us-army-r3negade-hiv3-swarm-drone-launcher-grafenwoehr.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Swarm Forge del Pentágono probará cuántos drones puede pilotar un soldado"
+  },
   {
    "title": "Blackbird Drone Makes Record Time at Bambu Lab Race in South Africa",
    "url": "https://dronelife.com/2026/12/31/blackbird-drone-makes-record-time-at-bambu-lab-race-in-south-africa/",
@@ -1619,39 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La iniciativa AeroUnity™ abre la vista previa para miembros fundadores para la formación en sistemas aéreos, terrestres y acuáticos"
-  },
-  {
-   "title": "DJI Pocket 3's 20% Off Mic Bundle Costs the Same as Its Parts",
-   "url": "https://dronexl.co/2026/12/25/dji-osmo-pocket-3-creator-combo-495-amazon-mic-mini-deals-end/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T17:32:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-osmo-pocket-3-mic-2-transmitter-vlogger.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "El pack de micrófonos de la DJI Pocket 3 con un 20 % de descuento cuesta lo mismo que sus componentes por separado"
-  },
-  {
-   "title": "BRINC Drones Is Hiring a Fire/EMS Account Executive in the US",
-   "url": "https://dronexl.co/2026/12/25/brinc-drones-is-hiring-a-fire-ems-account-executive-in-the/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T17:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-brinc-drones-account-executive-fire-ems-20261225.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "BRINC Drones busca un ejecutivo de cuentas de bomberos/servicios médicos de emergencia en EE. UU."
-  },
-  {
-   "title": "Universal Patents Flame System That Lets Drones Shoot Burning Powder",
-   "url": "https://dronexl.co/2026/12/25/universal-flame-effect-drone-patent/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T15:27:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/universal-flame-effect-drone-patent-figure-1.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Universal patenta un sistema de llamas que permite a los drones disparar pólvora incendiaria"
   }
  ]
 }
