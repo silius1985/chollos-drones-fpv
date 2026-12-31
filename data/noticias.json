@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-31T16:56:04.334Z",
+ "updated": "2026-12-31T17:24:27.796Z",
  "items": [
+  {
+   "title": "Croatian Drone Maker Plans Virginia HQ, With No Jobs or Dollars Named",
+   "url": "https://dronexl.co/2026/12/31/croatian-drone-maker-technologic-chesapeake-virginia-letter-of-intent/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/army-paratrooper-screwdriver-fpv-drone-frame-assembly.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El fabricante croata de drones planea instalar su sede central en Virginia, sin mencionar puestos de trabajo ni cifras económicas"
+  },
+  {
+   "title": "Sphere Defense Is Hiring a Senior Embedded Software Engineer",
+   "url": "https://dronexl.co/2026/12/31/sphere-defense-is-hiring-a-senior-embedded-software-engineer/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-sphere-defense-senior-embedded-software-engineer-robotics-20261231.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Sphere Defense busca un ingeniero sénior de «software» integrado"
+  },
   {
    "title": "Army Pays Teradar $11.5M to Build Drone Sensors It Says Beat Radar",
    "url": "https://dronexl.co/2026/12/31/army-teradar-11-5-million-terahertz-drone-sensors-vpats/",
@@ -1630,28 +1652,6 @@
    "tag": "DJI",
    "fpv": false,
    "title_es": "DJI presenta un Osmo «wearable» con un objetivo de 150°, pero no revela su nombre"
-  },
-  {
-   "title": "35 Minutes in Finnish Airspace",
-   "url": "https://www.suasnews.com/2026/12/35-minutes-in-finnish-airspace/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-25T18:21:38.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/finland-russian-cruise-missile.webp?fit=525%2C294&#038;ssl=1",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "35 minutos en el espacio aéreo finlandés"
-  },
-  {
-   "title": "AeroUnity™ Initiative opens Founding Member Preview for air, ground and aquatic systems training",
-   "url": "https://www.suasnews.com/2026/12/aerounity-initiative-opens-founding-member-preview-for-air-ground-and-aquatic-systems-training/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-25T18:12:03.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/au-crew-visual-observer.webp?fit=600%2C750&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La iniciativa AeroUnity™ abre la vista previa para miembros fundadores para la formación en sistemas aéreos, terrestres y acuáticos"
   }
  ]
 }
