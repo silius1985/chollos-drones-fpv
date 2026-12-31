@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-31T18:21:28.958Z",
+ "updated": "2026-12-31T18:50:03.145Z",
  "items": [
+  {
+   "title": "DJI Zenmuse P2 Gets Korean Radio Certification Six Years After the P1",
+   "url": "https://dronexl.co/2026/12/31/dji-zenmuse-p2-korea-radio-registry-zp2/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T18:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2020/10/DJI-Zenmuse-P1-on-M300-RTK-copy.jpg",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La DJI Zenmuse P2 obtiene la certificación de radio coreana seis años después de la P1"
+  },
   {
    "title": "DJI Gets Feb. 11 Hearing to Force FCC Ruling, Before FCC's Own Target",
    "url": "https://dronexl.co/2026/12/31/dji-fcc-ninth-circuit-oral-argument-february-11-seattle/",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un hombre de Dakota del Norte condenado a prisión y obligado a pagar 17 139 $ por destruir un BRINC Lemur 2"
-  },
-  {
-   "title": "Northern California man indicted for shooting down drone used to inspect power lines in Tracy",
-   "url": "https://www.suasnews.com/2026/12/northern-california-man-indicted-for-shooting-down-drone-used-to-inspect-power-lines-in-tracy/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-26T06:24:00.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/11/Inspection-lignes-HT-DJI-Matrice-4.jpg?fit=1024%2C768&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un hombre del norte de California acusado de derribar un dron utilizado para inspeccionar líneas eléctricas en Tracy"
   }
  ]
 }
