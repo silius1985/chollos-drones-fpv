@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-31T17:24:27.796Z",
+ "updated": "2026-12-31T17:52:54.987Z",
  "items": [
+  {
+   "title": "Buena Park Votes 3-2 to Tie Its Police Drones to Axon Until 2037",
+   "url": "https://dronexl.co/2026/12/31/buena-park-axon-10-year-skydio-drone-contract-3-2-vote/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T17:20:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-x10-dock-rooftop-launch.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Buena Park vota por 3 a 2 a favor de vincular sus drones policiales a Axon hasta 2037"
+  },
   {
    "title": "Croatian Drone Maker Plans Virginia HQ, With No Jobs or Dollars Named",
    "url": "https://dronexl.co/2026/12/31/croatian-drone-maker-technologic-chesapeake-virginia-letter-of-intent/",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El Departamento de Guerra da luz verde a los Windracers ULTRA MK1 y MK2 con la aprobación condicional de la FCC"
-  },
-  {
-   "title": "DJI Teases a Wearable Osmo With a 150° Lens but Leaves Out the Name",
-   "url": "https://dronexl.co/2026/12/25/dji-osmo-wearable-camera-teaser-january-7-nano-2/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T18:27:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-osmo-wearable-camera-teaser-january-7.webp",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "DJI presenta un Osmo «wearable» con un objetivo de 150°, pero no revela su nombre"
   }
  ]
 }
