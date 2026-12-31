@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-31T17:52:54.987Z",
+ "updated": "2026-12-31T18:21:28.958Z",
  "items": [
+  {
+   "title": "DJI Gets Feb. 11 Hearing to Force FCC Ruling, Before FCC's Own Target",
+   "url": "https://dronexl.co/2026/12/31/dji-fcc-ninth-circuit-oral-argument-february-11-seattle/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T18:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-matrice-4-commercial-uav-expo-pentagon-letters.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI tendrá una audiencia el 11 de febrero para forzar una resolución de la FCC, antes de la propia fecha límite de la FCC"
+  },
   {
    "title": "Buena Park Votes 3-2 to Tie Its Police Drones to Axon Until 2037",
    "url": "https://dronexl.co/2026/12/31/buena-park-axon-10-year-skydio-drone-contract-3-2-vote/",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Un hombre del norte de California acusado de derribar un dron utilizado para inspeccionar líneas eléctricas en Tracy"
-  },
-  {
-   "title": "Department of War Clears Windracers ULTRA MK1 and MK2 Under FCC Conditional Approval",
-   "url": "https://www.suasnews.com/2026/12/department-of-war-clears-windracers-ultra-mk1-and-mk2-under-fcc-conditional-approval/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-25T18:35:55.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/11/windracers-bvlos.webp?fit=600%2C321&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El Departamento de Guerra da luz verde a los Windracers ULTRA MK1 y MK2 con la aprobación condicional de la FCC"
   }
  ]
 }
