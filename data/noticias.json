@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-31T15:06:23.367Z",
+ "updated": "2026-12-31T15:31:04.152Z",
  "items": [
+  {
+   "title": "Drone Pilots Can Go Digital With FAA Certificates, but Not Yet",
+   "url": "https://dronexl.co/2026/12/31/drone-pilots-digital-faa-certificates-law-signed-not-yet/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T15:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-operator-flying-over-soybean-field.webp",
+   "tag": "Normativa",
+   "fpv": false,
+   "title_es": "Los pilotos de drones pueden pasarse a lo digital con los certificados de la FAA, pero todavía no"
+  },
+  {
+   "title": "DJI's FCC Fight Leads the 5 Drone Stories That Defined 2026",
+   "url": "https://dronexl.co/2026/12/31/drones-2026-year-in-review-five-stories/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2026-12-31T14:46:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mini-5-pro-hovering-goldenrod-air-photography.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La batalla de DJI con la FCC encabeza las 5 historias de drones que marcaron 2026"
+  },
   {
    "title": "CIA Found Cuban-Made Drones Couldn't Reach the US, Officials Say",
    "url": "https://dronexl.co/2026/12/31/cia-cuban-made-drones-couldnt-reach-us-officials-say/",
@@ -1630,28 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Los drones de Amazon cruzan la frontera estatal para hacer entregas en Leawood, Kansas"
-  },
-  {
-   "title": "Seoul's Drone Light Show Beats Housing and Childcare in City Vote",
-   "url": "https://dronexl.co/2026/12/25/seoul-han-river-drone-light-show-voted-top-city-initiative-2026/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T13:57:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/seoul-han-river-drone-show-marvel-2000-drones-ttukseom.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "El espectáculo de luces con drones de Seúl supera a la vivienda y al cuidado infantil en la votación de la ciudad"
-  },
-  {
-   "title": "Georgia Speeding Stop Nets Large Drone Allegedly Bound for Prison",
-   "url": "https://dronexl.co/2026/12/25/georgia-traffic-stop-drone-wilcox-state-prison/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-25T13:43:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pulaski-county-sheriff-seized-drone-wilcox-state-prison.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un control por exceso de velocidad en Georgia detiene un gran dron supuestamente destinado a una prisión"
   }
  ]
 }
