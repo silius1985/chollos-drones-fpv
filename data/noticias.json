@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-31T11:14:16.468Z",
+ "updated": "2026-12-31T12:10:21.586Z",
  "items": [
+  {
+   "title": "MAA Publishes Regulatory Notice 2026/06 on Hosting Civil and Military UAS Over MOD Estate",
+   "url": "https://www.suasnews.com/2026/12/maa-publishes-regulatory-notice-2026-06-on-hosting-civil-and-military-uas-over-mod-estate/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2026-12-31T11:23:01.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La MAA publica el Aviso Regulatorio 2026/06 sobre la acogida de UAS civiles y militares en instalaciones del Ministerio de Defensa"
+  },
   {
    "title": "Review: Flywoo Firefly W18 – A 1S Tiny Whoop With DJI O4 Pro!",
    "url": "https://oscarliang.com/flywoo-firefly-w18-1s-whoop-o4-pro/",
@@ -1641,18 +1652,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "Ardent Hovers es un eVTOL construido en 82 días, pero aún no se ha publicado la normativa de la FAA que lo regula"
-  },
-  {
-   "title": "Soothing beach sunset😍🌊⛱️ #kokan #vairalvideo #alibag",
-   "url": "https://www.youtube.com/shorts/C8ME5bgXl20",
-   "source": "Mads Tech",
-   "lang": "en",
-   "date": "2026-12-25T12:59:44.000Z",
-   "image": "https://www.youtube.com/v/C8ME5bgXl20?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Puesta de sol relajante en la playa😍🌊⛱️ #kokan #videoviral #alibag"
   }
  ]
 }
