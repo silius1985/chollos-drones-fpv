@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-31T21:37:34.402Z",
+ "updated": "2026-12-31T22:06:09.879Z",
  "items": [
+  {
+   "title": "Should You Buy DJI Goggles 3 or N3 Just for Analog FPV?",
+   "url": "https://oscarliang.com/buy-dji-g3-n3-analog/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2026-12-31T19:38:34.000Z",
+   "image": "https://oscarliang.com/wp-content/uploads/2026/12/DJI-Goggles-3-N3-analog.jpg",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "¿Deberías comprar las DJI Goggles 3 o las N3 solo para FPV analógico?"
+  },
   {
    "title": "DJI Zenmuse P2 Gets Korean Radio Certification Six Years After the P1",
    "url": "https://dronexl.co/2026/12/31/dji-zenmuse-p2-korea-radio-registry-zp2/",
@@ -1641,17 +1652,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "La policía de Leipzig localizó a 28 personas sospechosas de pilotar drones, la mayoría en activo"
-  },
-  {
-   "title": "North Dakota Man Sentenced to Prison, Ordered to Pay $17,139 for Destroying BRINC Lemur 2",
-   "url": "https://www.suasnews.com/2026/12/north-dakota-man-sentenced-to-prison-ordered-to-pay-17139-for-destroying-brinc-lemur-2/",
-   "source": "sUAS News",
-   "lang": "en",
-   "date": "2026-12-26T06:52:32.000Z",
-   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2021/10/brink-lemur.jpg?fit=800%2C600&#038;ssl=1",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Un hombre de Dakota del Norte condenado a prisión y obligado a pagar 17 139 $ por destruir un BRINC Lemur 2"
   }
  ]
 }
