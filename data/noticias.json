@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T15:21:58.574Z",
+ "updated": "2027-01-01T15:50:25.054Z",
  "items": [
+  {
+   "title": "Trump Confirms Mar-a-Lago Drone Warning as Officials Cite Sea Drones",
+   "url": "https://dronexl.co/2027/01/01/trump-confirms-mar-a-lago-cuba-drone-briefing-sea-drones/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2027-01-01T15:12:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2027/01/mar-a-lago-palm-beach-florida.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Trump confirma la alerta de drones en Mar-a-Lago, mientras que las autoridades mencionan drones marítimos"
+  },
   {
    "title": "California's $500 Drone Fine Near Concerts Hits Part 107 Pilots Too",
    "url": "https://dronexl.co/2027/01/01/california-ab-2113-500-drone-fine-concerts-amusement-parks/",
@@ -1640,17 +1651,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "La FCC exime a los drones de carga ULTRA de Windracers de su prohibición de drones extranjeros"
-  },
-  {
-   "title": "Finland Says It Downed a Likely Russian Kh-101, Sees No Sign of Intent",
-   "url": "https://dronexl.co/2026/12/26/finland-russian-kh-101-cruise-missile-shot-down/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-26T10:30:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/finnish-air-force-f-18-hornet-hn-418-climb.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Finlandia afirma que derribó un misil probablemente ruso Kh-101 y no ve indicios de intencionalidad"
   }
  ]
 }
