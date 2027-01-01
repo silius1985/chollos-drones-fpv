@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T14:53:44.019Z",
+ "updated": "2027-01-01T15:21:58.574Z",
  "items": [
+  {
+   "title": "California's $500 Drone Fine Near Concerts Hits Part 107 Pilots Too",
+   "url": "https://dronexl.co/2027/01/01/california-ab-2113-500-drone-fine-concerts-amusement-parks/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2027-01-01T14:59:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2027/01/tatsu-roller-coaster-six-flags-magic-mountain.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "La multa de 500 $ de California por volar drones cerca de conciertos también afecta a los pilotos de la Parte 107"
+  },
   {
    "title": "Drone wobbles and falls down? AM32 bug is the cause!",
    "url": "https://www.youtube.com/watch?v=8yNg9U4yfZw",
@@ -10,7 +21,8 @@
    "image": "https://www.youtube.com/v/8yNg9U4yfZw?version=3",
    "tag": "FPV",
    "fpv": true,
-   "video": true
+   "video": true,
+   "title_es": "¿El dron se tambalea y se cae? ¡El fallo de AM32 es la causa!"
   },
   {
    "title": "DJI’s latest enterprise drone updates focus on regulatory compliance",
@@ -1639,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Finlandia afirma que derribó un misil probablemente ruso Kh-101 y no ve indicios de intencionalidad"
-  },
-  {
-   "title": "Kazakhstan's President Orders a Drone Law the October Plan Left Out",
-   "url": "https://dronexl.co/2026/12/26/kazakhstan-tokayev-separate-law-unmanned-systems/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-26T10:15:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/tokayev-security-council-unmanned-systems-meeting.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "El presidente de Kazajistán ordena una ley sobre drones que el plan de octubre dejó fuera"
   }
  ]
 }
