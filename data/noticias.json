@@ -1,6 +1,28 @@
 {
- "updated": "2027-01-01T16:47:18.362Z",
+ "updated": "2027-01-01T17:12:30.303Z",
  "items": [
+  {
+   "title": "Robin Radar Is Hiring an AI & Work Transformation Lead in Delft",
+   "url": "https://dronexl.co/2027/01/01/robin-radar-is-hiring-an-ai-and-work-transformation-lead-in-delft/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2027-01-01T17:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2027/01/drone-job-robin-radar-ai-and-work-transformation-lead-20270101.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Robin Radar busca un responsable de IA y transformación del trabajo en Delft"
+  },
+  {
+   "title": "Best Analog FPV Cameras and Video Transmitters (VTX) – Buyer’s Guide",
+   "url": "https://oscarliang.com/analog-fpv/",
+   "source": "Oscar Liang",
+   "lang": "en",
+   "date": "2027-01-01T16:34:31.000Z",
+   "image": "",
+   "tag": "FPV",
+   "fpv": true,
+   "title_es": "Las mejores cámaras FPV analógicas y transmisores de vídeo (VTX): guía de compra"
+  },
   {
    "title": "Trump Signs ROTOR Act, Starting a 90-Day Clock on DC Drone Routes",
    "url": "https://dronexl.co/2027/01/01/trump-signs-rotor-act-faa-drone-route-review-washington/",
@@ -1629,28 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Irving Oil decide ahora quién hace volar drones sobre su refinería de Saint John"
-  },
-  {
-   "title": "Florida Police Flew Three Drones in Search for Porch Theft Suspect",
-   "url": "https://dronexl.co/2026/12/26/st-cloud-police-three-drones-porch-pirate-arrest/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-26T17:33:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/st-cloud-police-drone-flight-log-porch-pirate-arrest.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La policía de Florida hizo volar tres drones en busca de un sospechoso de robo en porches"
-  },
-  {
-   "title": "Saronic Is Hiring a Mission Training Manager in Austin",
-   "url": "https://dronexl.co/2026/12/26/saronic-is-hiring-a-mission-training-manager-in-austin/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-26T17:00:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/drone-job-saronic-mission-training-manager-20261226.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Saronic busca un gerente de formación para misiones en Austin"
   }
  ]
 }
