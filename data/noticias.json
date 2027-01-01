@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T04:57:20.999Z",
+ "updated": "2027-01-01T05:25:51.534Z",
  "items": [
+  {
+   "title": "Happy New Year From DroneXL, and All the Best for 2027",
+   "url": "https://dronexl.co/2027/01/01/happy-new-year-from-dronexl-2027/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2027-01-01T05:00:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2027/01/dronexl-new-year-card-2027.webp",
+   "tag": "Lanzamientos",
+   "fpv": false,
+   "title_es": "Feliz Año Nuevo de parte de DroneXL y todo lo mejor para 2027"
+  },
   {
    "title": "Should You Buy DJI Goggles 3 or N3 Just for Analog FPV?",
    "url": "https://oscarliang.com/buy-dji-g3-n3-analog/",
@@ -1641,17 +1652,6 @@
    "fpv": true,
    "video": true,
    "title_es": "¡Cascabeles, corazones felices y notas mágicas de piano! 🔔🎶🎄✨😍#JingleBells #FelizNavidad #MelodíaNavideña"
-  },
-  {
-   "title": "Leipzig Police Traced 28 Suspected Drone Pilots, Most on the Job",
-   "url": "https://dronexl.co/2026/12/26/leipzig-police-drone-flights-commercial-pilots/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-26T10:02:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/leipzig-halle-airport-apron-terminal.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La policía de Leipzig localizó a 28 personas sospechosas de pilotar drones, la mayoría en activo"
   }
  ]
 }
