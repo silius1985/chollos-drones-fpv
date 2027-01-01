@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T15:50:25.054Z",
+ "updated": "2027-01-01T16:18:50.448Z",
  "items": [
+  {
+   "title": "DJI's Non-Compete Listed 202 Rivals, Even Google's Drone Unit",
+   "url": "https://dronexl.co/2027/01/01/dji-non-compete-202-companies-bambu-lab-tao-ye/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2027-01-01T15:29:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2027/01/dji-sky-city-headquarters-shenzhen.webp",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La cláusula de no competencia de DJI incluía 202 rivales, incluso la división de drones de Google"
+  },
   {
    "title": "Trump Confirms Mar-a-Lago Drone Warning as Officials Cite Sea Drones",
    "url": "https://dronexl.co/2027/01/01/trump-confirms-mar-a-lago-cuba-drone-briefing-sea-drones/",
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Kataib Hezbolá reivindica el ataque a una base estadounidense en Kuwait, pero no la nombra"
-  },
-  {
-   "title": "FCC Exempts Windracers' ULTRA Cargo Drones From Its Foreign Drone Ban",
-   "url": "https://dronexl.co/2026/12/26/windracers-ultra-fcc-conditional-approval-covered-list/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-26T10:45:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/windracers-ultra-takeoff-nenana-alaska-acuasi.webp",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "La FCC exime a los drones de carga ULTRA de Windracers de su prohibición de drones extranjeros"
   }
  ]
 }
