@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T13:56:34.236Z",
+ "updated": "2027-01-01T14:25:12.503Z",
  "items": [
+  {
+   "title": "Drone wobbles and falls down? AM32 bug is the cause!",
+   "url": "https://www.youtube.com/watch?v=8yNg9U4yfZw",
+   "source": "Joshua Bardwell",
+   "lang": "en",
+   "date": "2027-01-01T14:00:03.000Z",
+   "image": "https://www.youtube.com/v/8yNg9U4yfZw?version=3",
+   "tag": "FPV",
+   "fpv": true,
+   "video": true
+  },
   {
    "title": "DJI’s latest enterprise drone updates focus on regulatory compliance",
    "url": "https://dronedj.com/2027/01/01/dji-matrice-enterprise-drone-firmware/",
@@ -220,18 +231,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "La FAA prohíbe los drones sobre zonas de ocho ciudades, pero Nueva York no figura en la lista"
-  },
-  {
-   "title": "FPV New Product Roundup December 2026",
-   "url": "https://www.youtube.com/watch?v=6Najyvr26mA",
-   "source": "Joshua Bardwell",
-   "lang": "en",
-   "date": "2026-12-31T14:00:14.000Z",
-   "image": "https://www.youtube.com/v/6Najyvr26mA?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "Resumen de nuevos productos de FPV de diciembre de 2026"
   },
   {
    "title": "MAA Publishes Regulatory Notice 2026/06 on Hosting Civil and Military UAS Over MOD Estate",
