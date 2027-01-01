@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T11:34:21.537Z",
+ "updated": "2027-01-01T12:02:49.441Z",
  "items": [
+  {
+   "title": "DJI’s latest enterprise drone updates focus on regulatory compliance",
+   "url": "https://dronedj.com/2027/01/01/dji-matrice-enterprise-drone-firmware/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2027-01-01T11:46:43.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/12/dji-matrice-4-enterprise-drone-us-construction-companies.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "Las últimas actualizaciones de los drones empresariales de DJI se centran en el cumplimiento de la normativa"
+  },
   {
    "title": "Happy New Year From DroneXL, and All the Best for 2027",
    "url": "https://dronexl.co/2027/01/01/happy-new-year-from-dronexl-2027/",
@@ -1640,18 +1651,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "El presidente de Kazajistán ordena una ley sobre drones que el plan de octubre dejó fuera"
-  },
-  {
-   "title": "Jingle bells, happy hearts & magical piano notes! 🔔🎶🎄✨😍#JingleBells #MerryChristmas #ChristmasMelody",
-   "url": "https://www.youtube.com/shorts/0JLVtU6WOss",
-   "source": "Mads Tech",
-   "lang": "en",
-   "date": "2026-12-26T10:02:53.000Z",
-   "image": "https://www.youtube.com/v/0JLVtU6WOss?version=3",
-   "tag": "FPV",
-   "fpv": true,
-   "video": true,
-   "title_es": "¡Cascabeles, corazones felices y notas mágicas de piano! 🔔🎶🎄✨😍#JingleBells #FelizNavidad #MelodíaNavideña"
   }
  ]
 }
