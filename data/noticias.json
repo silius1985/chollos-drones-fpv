@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:37:15.826Z",
+ "updated": "2027-01-01T11:05:45.575Z",
  "items": [
   {
    "title": "Happy New Year From DroneXL, and All the Best for 2027",
@@ -234,6 +234,39 @@
    "title_es": "La MAA publica el Aviso Regulatorio 2026/06 sobre la acogida de UAS civiles y militares en instalaciones del Ministerio de Defensa"
   },
   {
+   "title": "The FCC just closed another door for DJI-linked drones in the US",
+   "url": "https://dronedj.com/2026/12/30/dji-drone-us-fcc-ban-2/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-31T07:42:09.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/10/dji-logo.jpeg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "La FCC acaba de cerrar otra puerta a los drones vinculados a DJI en Estados Unidos"
+  },
+  {
+   "title": "DJI Mini 5 Pro owners, it’s time for a software check",
+   "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-31T07:16:45.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mini-5-pro-fcc-ban-military-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "Propietarios del DJI Mini 5 Pro, es hora de comprobar el «software»"
+  },
+  {
+   "title": "DJI says goodbye to four drones that changed commercial flying",
+   "url": "https://dronedj.com/2026/12/30/dji-phantom-4-drone-support/",
+   "source": "DroneDJ",
+   "lang": "en",
+   "date": "2026-12-31T07:09:00.000Z",
+   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-phantom-4-drone-rtk-service-support-end-2026.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "tag": "DJI",
+   "fpv": false,
+   "title_es": "DJI se despide de cuatro drones que cambiaron la aviación comercial"
+  },
+  {
    "title": "Review: Flywoo Firefly W18 – A 1S Tiny Whoop With DJI O4 Pro!",
    "url": "https://oscarliang.com/flywoo-firefly-w18-1s-whoop-o4-pro/",
    "source": "Oscar Liang",
@@ -298,17 +331,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El contrato de 1,7 millones de dólares del condado de Benton con Skydio F10 comienza en 2028 y se centra principalmente en el «software»"
-  },
-  {
-   "title": "DJI says goodbye to four drones that changed commercial flying",
-   "url": "https://dronedj.com/2026/12/30/dji-phantom-4-drone-support/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-30T19:09:00.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-phantom-4-drone-rtk-service-support-end-2026.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "DJI se despide de cuatro drones que cambiaron la aviación comercial"
   },
   {
    "title": "Dubai Grounds Hobby Drones for New Year as Abu Dhabi Flies 7,000",
@@ -584,28 +606,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Parker quiere conocer la opinión de los residentes antes de que finalice la suspensión de su centro de drones"
-  },
-  {
-   "title": "The FCC just closed another door for DJI-linked drones in the US",
-   "url": "https://dronedj.com/2026/12/30/dji-drone-us-fcc-ban-2/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-30T11:42:09.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/10/dji-logo.jpeg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "La FCC acaba de cerrar otra puerta a los drones vinculados a DJI en Estados Unidos"
-  },
-  {
-   "title": "DJI Mini 5 Pro owners, it’s time for a software check",
-   "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
-   "source": "DroneDJ",
-   "lang": "en",
-   "date": "2026-12-30T11:16:45.000Z",
-   "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mini-5-pro-fcc-ban-military-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "tag": "DJI",
-   "fpv": false,
-   "title_es": "Propietarios del DJI Mini 5 Pro, es hora de comprobar el «software»"
   },
   {
    "title": "OpenAI Codex Helps Design a 65 mm Drone and Its Flight Controller",
