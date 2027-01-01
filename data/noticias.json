@@ -1,6 +1,28 @@
 {
- "updated": "2027-01-01T16:18:50.448Z",
+ "updated": "2027-01-01T16:47:18.362Z",
  "items": [
+  {
+   "title": "Trump Signs ROTOR Act, Starting a 90-Day Clock on DC Drone Routes",
+   "url": "https://dronexl.co/2027/01/01/trump-signs-rotor-act-faa-drone-route-review-washington/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2027-01-01T16:03:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2027/01/army-vh-60m-black-hawk-jefferson-memorial-washington.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Trump firma la Ley ROTOR, dando inicio a un plazo de 90 días para las rutas de drones en Washington D. C."
+  },
+  {
+   "title": "Ben Biggs' Drone Averaged 727 km/h. Guinness Still Lists Luke Bell",
+   "url": "https://dronexl.co/2027/01/01/ben-biggs-blackbird-727-kmh-cape-town-guinness-bell/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2027-01-01T15:46:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/peregreen-v5-blackbird-i-build-stuff-speed-drones.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El dron de Ben Biggs alcanzó una media de 727 km/h. El Guinness sigue teniendo a Luke Bell en su lista"
+  },
   {
    "title": "DJI's Non-Compete Listed 202 Rivals, Even Google's Drone Unit",
    "url": "https://dronexl.co/2027/01/01/dji-non-compete-202-companies-bambu-lab-tao-ye/",
@@ -1629,28 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Saronic busca un gerente de formación para misiones en Austin"
-  },
-  {
-   "title": "KrateoSky Launches With a New Model for Building an American Drone Giant",
-   "url": "https://dronelife.com/2026/12/26/american-drone-manufacturing-krateosky/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-26T13:00:19.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2022/04/PXL_20210525_162635279-scaled-e1649949934731.jpg",
-   "tag": "Lanzamientos",
-   "fpv": false,
-   "title_es": "KrateoSky se lanza con un nuevo modelo para crear un gigante estadounidense de los drones"
-  },
-  {
-   "title": "Kataib Hezbollah Claims Attack on US Base in Kuwait, Doesn't Name It",
-   "url": "https://dronexl.co/2026/12/26/kataib-hezbollah-claims-us-base-kuwait-drones-iraq/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-26T10:57:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/patriot-launch-sky-shield-udari-range-kuwait.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Kataib Hezbolá reivindica el ataque a una base estadounidense en Kuwait, pero no la nombra"
   }
  ]
 }
