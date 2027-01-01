@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T21:10:30.724Z",
+ "updated": "2027-01-01T21:27:44.919Z",
  "items": [
+  {
+   "title": "Indian Wells Joins Sheriff Drone Program, Asks Residents Afterward",
+   "url": "https://dronexl.co/2027/01/01/indian-wells-riverside-sheriff-drone-first-responder-meeting-january-4/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2027-01-01T20:56:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-docks-rooftop-three-units.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Indian Wells se suma al programa de drones del sheriff y, después, pregunta a los residentes"
+  },
   {
    "title": "Thermal Drone Finds Shar-Pei Puppy Trapped Between I-95 and SR 528",
    "url": "https://dronexl.co/2027/01/01/thermal-drone-finds-shar-pei-puppy-i-95-sr-528-brevard-florida/",
@@ -1640,17 +1651,6 @@
    "tag": "Normativa",
    "fpv": false,
    "title_es": "De las cárceles a las centrales eléctricas: Carolina del Sur pretende ampliar las restricciones a los drones, incluso antes de que entre en vigor la ley anterior"
-  },
-  {
-   "title": "Building the Next Generation of Drone Professionals Starts in High School",
-   "url": "https://dronelife.com/2026/12/26/drone-workforce-development-high-school/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-26T21:36:14.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/STEM.png",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "La formación de la próxima generación de profesionales de los drones empieza en el instituto"
   }
  ]
 }
