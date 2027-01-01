@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T20:02:39.999Z",
+ "updated": "2027-01-01T20:30:56.260Z",
  "items": [
+  {
+   "title": "DOJ Calls Pentagon's Drone Defense 'Inadequate' in Trump Arch Appeal",
+   "url": "https://dronexl.co/2027/01/01/trump-arch-doj-fourth-circuit-reply-fixed-counter-drone-sensors/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2027-01-01T19:51:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/memorial-circle-triumphal-arch-rendering.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "El Departamento de Justicia califica de «inadecuada» la defensa con drones del Pentágono en el recurso de Trump contra el fallo del Arco"
+  },
   {
    "title": "Robin Radar Is Hiring an AI & Work Transformation Lead in Delft",
    "url": "https://dronexl.co/2027/01/01/robin-radar-is-hiring-an-ai-and-work-transformation-lead-in-delft/",
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "El presupuesto de Defensa de Japón, de 82 800 millones de dólares, financia 3 de los 17 drones MQ-9B en el primer año"
-  },
-  {
-   "title": "Irving Oil Now Decides Who Flies Drones Over Its Saint John Refinery",
-   "url": "https://dronexl.co/2026/12/26/irving-oil-refinery-drone-restricted-airspace-saint-john/",
-   "source": "DroneXL",
-   "lang": "en",
-   "date": "2026-12-26T17:46:00.000Z",
-   "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/irving-oil-refinery-saint-john-aerial.webp",
-   "tag": "Drones",
-   "fpv": false,
-   "title_es": "Irving Oil decide ahora quién hace volar drones sobre su refinería de Saint John"
   }
  ]
 }
