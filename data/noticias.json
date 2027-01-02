@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:03:15.414Z",
+ "updated": "2027-01-02T08:31:40.814Z",
  "items": [
   {
    "title": "RYDR Aero, an Australian company founded in 2026 with a vision to make personal flight as commonplace as driving a car",
@@ -9,7 +9,8 @@
    "date": "2027-01-02T07:11:13.000Z",
    "image": "",
    "tag": "Drones",
-   "fpv": false
+   "fpv": false,
+   "title_es": "RYDR Aero, una empresa australiana fundada en 2026 con la visión de hacer que volar de forma privada sea tan habitual como conducir un coche."
   },
   {
    "title": "Indian Wells Joins Sheriff Drone Program, Asks Residents Afterward",
