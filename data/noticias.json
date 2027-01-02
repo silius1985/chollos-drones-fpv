@@ -1,6 +1,16 @@
 {
- "updated": "2027-01-02T07:34:53.946Z",
+ "updated": "2027-01-02T08:03:15.414Z",
  "items": [
+  {
+   "title": "RYDR Aero, an Australian company founded in 2026 with a vision to make personal flight as commonplace as driving a car",
+   "url": "https://www.suasnews.com/2027/01/rydr-aero-an-australian-company-founded-in-2026-with-a-vision-to-make-personal-flight-as-commonplace-as-driving-a-car/",
+   "source": "sUAS News",
+   "lang": "en",
+   "date": "2027-01-02T07:11:13.000Z",
+   "image": "",
+   "tag": "Drones",
+   "fpv": false
+  },
   {
    "title": "Indian Wells Joins Sheriff Drone Program, Asks Residents Afterward",
    "url": "https://dronexl.co/2027/01/01/indian-wells-riverside-sheriff-drone-first-responder-meeting-january-4/",
@@ -734,7 +744,7 @@
    "source": "sUAS News",
    "lang": "en",
    "date": "2026-12-30T13:10:43.000Z",
-   "image": "",
+   "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/openplacerules.webp?fit=600%2C339&#038;ssl=1",
    "tag": "Normativa",
    "fpv": false,
    "title_es": "OpenPlaceRules lanza un registro abierto de las normas locales sobre vuelos de drones"
@@ -1640,17 +1650,6 @@
    "tag": "FPV",
    "fpv": true,
    "title_es": "Los mejores Tiny Whoop: guía para principiantes, recomendaciones de drones y accesorios"
-  },
-  {
-   "title": "From Prisons to Power Plants: South Carolina Looks to Expand Drone Restrictions, Even Before Earlier Law Takes Effect",
-   "url": "https://dronelife.com/2026/12/26/south-carolina-drone-restrictions-2027/",
-   "source": "DroneLife",
-   "lang": "en",
-   "date": "2026-12-26T21:47:52.000Z",
-   "image": "https://dronelife.com/wp-content/uploads/2026/12/Secure-Correctional-Facility-Complex.png",
-   "tag": "Normativa",
-   "fpv": false,
-   "title_es": "De las cárceles a las centrales eléctricas: Carolina del Sur pretende ampliar las restricciones a los drones, incluso antes de que entre en vigor la ley anterior"
   }
  ]
 }
