@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T11:02:50.905Z",
+ "updated": "2027-01-02T11:22:02.271Z",
  "items": [
+  {
+   "title": "Axon Buys More Skydio, BLM Eyes Drones, Part 108 Clears OIRA",
+   "url": "https://dronexl.co/2027/01/02/axon-skydio-stake-blm-drone-rule-part-108-oira-pilot-institute-news/",
+   "source": "DroneXL",
+   "lang": "en",
+   "date": "2027-01-02T10:58:00.000Z",
+   "image": "https://cdn.dronexl.co/wp-content/uploads/2027/01/pilot-institute-news-update-axon-skydio-blm-part-108-cover.webp",
+   "tag": "Drones",
+   "fpv": false,
+   "title_es": "Axon compra más Skydio, BLM se fija en los drones, la Parte 108 supera la OIRA"
+  },
   {
    "title": "RYDR Aero, an Australian company founded in 2026 with a vision to make personal flight as commonplace as driving a car",
    "url": "https://www.suasnews.com/2027/01/rydr-aero-an-australian-company-founded-in-2026-with-a-vision-to-make-personal-flight-as-commonplace-as-driving-a-car/",
@@ -1640,17 +1651,6 @@
    "tag": "Drones",
    "fpv": false,
    "title_es": "Escalado de la propulsión de drones: The Flywheel ofrece hasta 300 000 € a los líderes fundadores"
-  },
-  {
-   "title": "Best Tiny Whoops: Beginner’s Guide, Drone Recommendations and Accessories",
-   "url": "https://oscarliang.com/best-tiny-whoop/",
-   "source": "Oscar Liang",
-   "lang": "en",
-   "date": "2026-12-27T00:00:48.000Z",
-   "image": "https://oscarliang.com/wp-content/uploads/2025/08/Best-Tiny-Whoop-Buying-Guide-2027.jpg",
-   "tag": "FPV",
-   "fpv": true,
-   "title_es": "Los mejores Tiny Whoop: guía para principiantes, recomendaciones de drones y accesorios"
   }
  ]
 }
